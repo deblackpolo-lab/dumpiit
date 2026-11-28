@@ -42,6 +42,8 @@ Fetch before pushing; inspect independent remote work and reconcile safely. No f
 
 Engineering records a verified baseline/parent commit because a file cannot contain the hash of its own commit. The current HEAD is always resolved by Git. A follow-up documentation checkpoint may record successful remote verification; report its actual current SHA separately. Never make an endless amend cycle trying to embed a self hash.
 
+If concurrent work shares engineering.md, preserve its working text and stage only the reviewed task portion. Validate the staged documentation with `node tools/repository-check.mjs links-index`; do not publish links to reports that remain outside the staged snapshot. Identify the unrelated local files/sections in the delivery report. Partial staging must not overwrite or silently publish another task's proposals.
+
 ## Typical owner prompt
 
 ```text

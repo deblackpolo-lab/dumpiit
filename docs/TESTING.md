@@ -42,7 +42,7 @@ Use `--grep`/a named spec for focused reruns. [e2e/evidence.ts](../apps/admin/e2
 |[Full browser results](evidence/admin-frontend-acceptance-v02/browser-results.json)|One fresh final complete Chrome run; earlier failed and focused runs retained separately in the report.|
 |[Unit results](evidence/admin-frontend-acceptance-v02/unit-results.json)|352/352 unit/component cases, 17 files.|
 |[Final source check](evidence/admin-frontend-acceptance-v02/full-source-check.json)|113 frozen application/test/config files, 0changes during final full run.|
-|[Preservation](evidence/admin-frontend-acceptance-v02/preservation.json)|2731design/asset/export files and2857prior evidence/report files unchanged in that remediation audit.|
+|[Preservation](evidence/admin-frontend-acceptance-v02/preservation.json)|2,731 design/asset/export files and2,857 prior evidence/report files unchanged in that remediation audit.|
 |[Final preview inspection](evidence/admin-frontend-acceptance-v02/preview-inspection.json)|Three final review/order/combined images opened and compared with retained hashes. Static inspection is separate from browser assertions.|
 |Repository/documentation baseline checks|[New summary](evidence/repository-baseline-2026-11-28/verification-summary.json):352/352 newly rerun unit/component cases, both TypeScript checks, lint/build pass;125 source and 2761 design/asset/reference/export hashes unchanged;12 active docs/149path links valid; secret patterns and staged size/pointers reviewed. No new full Chrome run is claimed for documentation-only changes.|
 

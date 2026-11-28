@@ -15,14 +15,15 @@
     "buildAdvisory": "Existing >500kB bundle advisory retained"
   },
   "preservation": {
-    "time": "2026-11-28T05:13:58.067Z",
+    "time": "2026-11-28T06:36:20.538Z",
     "sourceChecked": 125,
     "sourceChanged": [],
     "designChecked": 2761,
     "designChanged": []
   },
   "links": {
-    "time": "2026-11-28T05:21:34.637Z",
+    "time": "2026-11-28T06:39:51.741Z",
+    "snapshot": "Git index",
     "documents": 12,
     "checked": 149,
     "failures": []
@@ -49,9 +50,49 @@
     "No new full Chrome run for unchanged application source",
     "Historical FigCraft BLOCKED; final owner functional acceptance pending",
     "No production/private-data/assistive/native/provider verification claimed",
-    "Historical AGENTS CRLF/EOF retained; no broad formatting",
-    "Full LFS fsck requires initial HEAD and is performed before push"
+    "Historical AGENTS CRLF/EOF retained; no broad formatting"
   ],
-  "git": "Baseline commit/push verification pending; actual results recorded in engineering.md and dated log",
-  "newAuthoredWhitespaceCheck": "Pass; retained historical AGENTS whitespace is separately documented."
+  "git": "Baseline a0920d1 verified on origin/main after successful push; metadata-only completion checkpoint follows.",
+  "newAuthoredWhitespaceCheck": "Pass; retained historical AGENTS whitespace is separately documented.",
+  "nativeFullIntegrity": "Git LFS fsck OK after initial baseline commit",
+  "localBaselineCommit": "a0920d1bc55ccdb6ae02071af6c6c8fac14d1720",
+  "portableLinks": {
+    "time": "2026-11-28T06:40:58.124Z",
+    "snapshot": "Git index",
+    "caseSensitivePaths": 149,
+    "headingAnchors": 6,
+    "failures": []
+  },
+  "localGitPackBytes": 322405170,
+  "baselineGitVerification": {
+    "time": "2026-11-28T06:34:19.249Z",
+    "branch": "main",
+    "defaultBranchVerified": "main",
+    "directLsRemoteSha": "a0920d1bc55ccdb6ae02071af6c6c8fac14d1720",
+    "fetchedSha": "a0920d1bc55ccdb6ae02071af6c6c8fac14d1720",
+    "localSha": "a0920d1bc55ccdb6ae02071af6c6c8fac14d1720",
+    "files": 9362,
+    "nativeFiles": 80,
+    "requiredFiles": 22,
+    "missing": [],
+    "baselineMatches": true,
+    "lfsUpload": "100% (68/68),2.4 GB,done; exit0 baseline push",
+    "originals": "All80native paths preserved; largest native is an LFS pointer"
+  },
+  "publicationScope": {
+    "includedFiles": 9362,
+    "unrelatedUntrackedFilesPreserved": 42,
+    "excluded": "Concurrent UI/UX evaluation reports/evidence and their working engineering section; no proposals published",
+    "partialStaging": "Repository-only engineering checkpoint staged separately without overwriting the working analysis text"
+  },
+  "completionReview": {
+    "time": "2026-11-28T06:40:58.125Z",
+    "applicationChanges": false,
+    "unexpectedStagedPaths": [],
+    "secretPatternPaths": [],
+    "indexOnlyEngineering": true,
+    "workingEvaluationPreserved": true,
+    "whitespace": "Pass with CR-at-EOL respected",
+    "helperSyntax": "Pass"
+  }
 }

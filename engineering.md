@@ -22,23 +22,24 @@ Read [product](docs/PRODUCT.md), [architecture](docs/ARCHITECTURE.md), [business
 
 ## Latest activity
 
-Owner request `c757b193-bbff-4371-a9aa-c9be08db00e9`: establish the saved-project GitHub baseline and durable engineering memory only. Remote was inspected before initialisation and had no refs; local folder had no Git history. `main` was created without replacing history. Existing credentials and global settings were preserved. Owner confirmed a $0 LFS budget and enough free storage for all 80 native originals. No application feature or business logic is changed by this milestone.
+Owner request `c757b193-bbff-4371-a9aa-c9be08db00e9`: repository and documentation baseline only. Completed source baseline `a0920d1bc55ccdb6ae02071af6c6c8fac14d1720` is published and independently verified on `main`: 9,362 files, including all 80 saved native FigCraft files. GitHub accepted all 68 unique LFS objects (2.4GB transferred). Native Git credentials/global settings, original assets and unsaved editor work were preserved; no paid service or application feature was introduced.
 
-Work: repository ignore/LFS rules, README, eight canonical documentation entry points, this checkpoint, dated [engineering log](docs/engineering/2026-11-28-repository-baseline.md), AGENTS continuity protocol and a repository validation tool. Source/design preservation, staged security/size review, links and local source checks are recorded in [baseline evidence](docs/evidence/repository-baseline-2026-11-28/). Generated dumps/caches remain locally; irreplaceable native sources are included.
+Added README, eight canonical guides, this live checkpoint, the dated [repository log](docs/engineering/2026-11-28-repository-baseline.md), AGENTS continuity protocol, Git ignore/LFS rules and repository verification tooling. Full original specs and historical evidence remain preserved. Reconciled stale stage notices without changing business policies.
 
-Repository checks pass: 352/352 newly rerun unit/component cases, production and strict audit TypeScript, lint and build;125 application/config/test files and 2761 design/asset/reference/export files unchanged. Active-document path checks pass for 12 documents /149 links. Secret-pattern scans report no findings, including decoded native text; no real Customer/payroll records were identified in the reviewed synthetic-source provenance. All 80 staged LFS pointers match saved native hashes/sizes; full LFS fsck follows the initial commit. See [new verification summary](docs/evidence/repository-baseline-2026-11-28/verification-summary.json). The existing build-size advisory and historical evidence/path limits remain documented. Exact Git delivery is being completed; no push success is implied until verified below.
+New checks: 352/352 unit/component cases, both TypeScript checks, lint/build pass; 125 application/config/test and 2,761 design/asset/reference/export hashes unchanged. All 149 active local paths and six heading anchors pass, including case-sensitive names. Credential-pattern scans, native ZIP text scan, staged size/pointers and full LFS integrity checks pass. Prior 317/317 Chrome evidence is reused for unchanged code; no new browser/native/screen-reader/provider claim. [Verification summary](docs/evidence/repository-baseline-2026-11-28/verification-summary.json) records exact scope and limits; full outputs remain in [baseline evidence](docs/evidence/repository-baseline-2026-11-28/).
+
+Concurrent local UI/UX evaluation work appeared during upload: 42 new reports/evidence files and a separate working engineering section. That work is preserved, uncommitted and excluded from this reviewed publication; its proposals are not approved here. The repository checkpoint is staged independently without overwriting the working analysis text.
 
 ## Git checkpoint
 
-- Branch: `main`; remote: `https://github.com/deblackpolo-lab/dumpiit.git`.
-- Verified baseline commit: pending initial reviewed commit.
-- Remote sync: pending upload and remote-SHA verification.
-- Saved working changes for this milestone: documentation/tooling/Git configuration above; use `git status --short` for actual outstanding changes. Ignored machine files, generated archives and unsaved FigCraft/editor state are not committed.
-- A commit cannot contain its own hash. A subsequent documentation checkpoint records the verified baseline/parent SHA here; resolve the current documentation HEAD with `git rev-parse HEAD` and compare `git ls-remote origin refs/heads/main`. Do not treat a recorded baseline SHA as necessarily the newest documentation commit.
+- Branch/default branch: `main`; remote: `https://github.com/deblackpolo-lab/dumpiit.git`.
+- Verified source baseline: `a0920d1bc55ccdb6ae02071af6c6c8fac14d1720`. Direct remote SHA and fresh fetched `origin/main` matched on 28 November 2026; all 22 required source/config/doc/evidence paths and all 80 native paths were present in the 9,362-file tree.
+- This metadata-only documentation checkpoint records the verified parent. A file cannot contain its own commit hash: resolve the current HEAD with `git rev-parse HEAD` and compare `git ls-remote origin refs/heads/main`; final delivery reports that actual SHA after verification.
+- Separate local UI/UX evaluation files/engineering notes remain intentionally outside the published baseline. Use `git status --short` for actual outstanding changes; do not infer a clean working tree. Ignored machine/cache files and unsaved editor state are not committed.
 
 ## Next authorised action and holds
 
-Finish this repository/documentation validation, commit, push and verification; then stop for owner review. The next development stage is **not authorised**. Owner functional review of the coded Admin remains pending. No visual polish, mobile/public implementation, backend, provider, database or deployment work follows automatically.
+Stop after the repository completion checkpoint and final remote verification. No next development stage is authorised. Owner functional review of coded Admin remains pending. Separate local evaluation proposals require their own owner review; no redesign/pilot or skill selection is approved by this publication. Broad polish, mobile/public implementation, backend/providers/databases/live operations and deployment remain held.
 
 ## New-chat recovery
 

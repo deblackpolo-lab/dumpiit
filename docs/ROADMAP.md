@@ -11,7 +11,7 @@ Reconciled 28 November 2026. This is a phase map, **not permission to begin a ph
 |Admin prototypes A01–A75|All 75 primaries designed across 14 batches; batch directions approved|Historical complete assembly **BLOCKED**. Option B later authorised coded verification; do not relabel native audit passed.|
 |Super Admin coded frontend|All 75implemented with synthetic browser-local data|Schema14, guarded canonical records; source verification complete within mock scope.|
 |Coded Admin functional audit|v0.2 **READY FOR OWNER FUNCTIONAL ACCEPTANCE** recommendation|317/317 Chrome, 352/352 unit; Critical/Major findings resolved in executed scope, MIN-A02 nonblocking. **Final owner acceptance pending.**|
-|Repository/engineering baseline|Current authorised milestone|Documentation, security/size/preservation/source checks, commit/push/remote verification, then stop. Actual completion in engineering checkpoint.|
+|Repository/engineering baseline|Source baseline published and independently verified|9,362 files on `main`, all80 native files in LFS; completion documentation records the verified source SHA. Separate local UI/UX evaluation work is preserved outside this publication. Stop after the documentation checkpoint.|
 |Admin visual polish|Deferred / not started as a broad phase|Requires owner authority after functional review. No automatic Doctor/redesign.|
 |Public companion pages|Four PW pages registered; construction outstanding|Prototype/content/legal acceptance and frontend work require explicit scope.|
 |Customer/Driver mobile coding|Not started|OneExpo/ReactNative/TypeScript app on Android/iOS; owner-authorised staged implementation and target-platform acceptance required.|

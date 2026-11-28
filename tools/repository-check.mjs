@@ -42,16 +42,17 @@ if(mode==='snapshot'){
   }
   const result={time:new Date().toISOString(),files:files.length,groups,nonLfsBytes,regularOver100,nativeCount:native.length,nativeBytes:native.reduce((s,f)=>s+f.bytes,0),native};
   write('staged-inventory.json',result);console.log(JSON.stringify({...result,native:undefined}));if(regularOver100.length||native.length!==80)process.exitCode=1;
-}else if(mode==='links'){
-  const docs=['README.md','engineering.md','AGENTS.md',...['PRODUCT','ARCHITECTURE','BUSINESS_RULES','DECISIONS','ROADMAP','OPEN_QUESTIONS','TESTING','WORKFLOW'].map(n=>`docs/${n}.md`),...walk('docs/engineering').filter(p=>p.endsWith('.md'))];
+}else if(mode==='links'||mode==='links-index'){
+  const staged=mode==='links-index'?new Set(names(git('ls-files','--cached','-z'))):null;
+  const docs=['README.md','engineering.md','AGENTS.md',...['PRODUCT','ARCHITECTURE','BUSINESS_RULES','DECISIONS','ROADMAP','OPEN_QUESTIONS','TESTING','WORKFLOW'].map(n=>`docs/${n}.md`),...walk('docs/engineering').filter(p=>p.endsWith('.md')&&(!staged||staged.has(p)))];
   const failures=[];let checked=0;
-  for(const p of docs){const txt=fs.readFileSync(p,'utf8').replace(/```[\s\S]*?```/g,'');for(const m of txt.matchAll(/!?\[[^\]]*\]\((<[^>]*>|[^)\s]+)(?:\s+[^)]*)?\)/g)){
+  for(const p of docs){const txt=(staged?git('show',':'+p):fs.readFileSync(p,'utf8')).replace(/```[\s\S]*?```/g,'');for(const m of txt.matchAll(/!?\[[^\]]*\]\((<[^>]*>|[^)\s]+)(?:\s+[^)]*)?\)/g)){
     let target=m[1].replace(/^<|>$/g,'');if(/^[a-z][a-z0-9+.-]*:/i.test(target)||target.startsWith('#'))continue;
     target=decodeURIComponent(target.split('#')[0]);if(!target)continue;checked++;
     const resolved=path.resolve(path.dirname(p),target);if(!resolved.startsWith(root+path.sep)||!fs.existsSync(resolved))failures.push({file:p,target,reason:'Missing or outside repository'});
-    else{const rel=path.relative(root,resolved).replaceAll('\\','/');let ignored=false;if(fs.statSync(resolved).isFile()){try{ignored=!!git('check-ignore','--no-index',rel).trim();}catch(e){if(e.status!==1)throw e;}}if(ignored)failures.push({file:p,target,reason:'Ignored in clone'});}
+    else{const rel=path.relative(root,resolved).replaceAll('\\','/');let ignored=false;if(staged){if(fs.statSync(resolved).isFile()?!staged.has(rel):![...staged].some(p=>p.startsWith(rel+'/')))failures.push({file:p,target,reason:'Not present in staged snapshot'});}else if(fs.statSync(resolved).isFile()){try{ignored=!!git('check-ignore','--no-index',rel).trim();}catch(e){if(e.status!==1)throw e;}}if(ignored)failures.push({file:p,target,reason:'Ignored in clone'});}
   }}
-  write('documentation-links.json',{time:new Date().toISOString(),documents:docs.length,checked,failures});console.log(JSON.stringify({documents:docs.length,checked,failures}));if(failures.length)process.exitCode=1;
+  write('documentation-links.json',{time:new Date().toISOString(),snapshot:staged?'Git index':'working files',documents:docs.length,checked,failures});console.log(JSON.stringify({documents:docs.length,checked,failures}));if(failures.length)process.exitCode=1;
 }else if(mode==='security'||mode==='security-text'){
   // Never print matched values. Streaming ZIP scan includes editable native JSON.
   const rules=[['private-key',/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/],['github-token',/\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})\b/],['provider-secret',/\b(?:sk_live_[A-Za-z0-9]{16,}|sk_test_[A-Za-z0-9]{16,}|re_[A-Za-z0-9]{24,}|sb_secret_[A-Za-z0-9_-]{20,})\b/],['database-url',/\bpostgres(?:ql)?:\/\/[^\s:'"<>]+:[^\s@'"<>]{8,}@[^\s'"<>]+/],['secret-assignment',/(?:SUPABASE_SERVICE_ROLE_KEY|CLERK_SECRET_KEY|PAYSTACK_SECRET_KEY|RESEND_API_KEY|CLOUDFLARE_API_TOKEN|GITHUB_TOKEN)\s*[:=]\s*["']?[A-Za-z0-9_./+-]{24,}/],['jwt',/\beyJ[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\.[A-Za-z0-9_-]{20,}\b/]];
@@ -69,4 +70,4 @@ if(mode==='snapshot'){
     }else if(/\.(md|json|jsonl|mjs|cjs|js|ts|tsx|jsx|ps1|py|txt|log|csv|html|css|toml|svg)$/.test(p)||['.gitignore','.gitattributes'].includes(p)){await scanStream(fs.createReadStream(p),p);textFiles++;}
   }
   const result={time:new Date().toISOString(),proposedTrackedFiles:files.length,textFiles,nativeTextEntries:zipEntries,decodedBytesScanned:bytes,findings:hits,limits:'Pattern/provenance review, not a proof of absence. Binary artwork/review images assessed through existing synthetic evidence and original-asset provenance; no OCR or production-data audit claimed.'};write(mode==='security'?'secret-scan.json':'secret-scan-final-text.json',result);console.log(JSON.stringify(result));if(hits.length)process.exitCode=1;
-}else{throw new Error('Use snapshot | archive-policy | preservation | inventory | links | security | security-text');}
+}else{throw new Error('Use snapshot | archive-policy | preservation | inventory | links | links-index | security | security-text');}
