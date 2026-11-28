@@ -1,0 +1,85 @@
+{
+  "sourceDocument": 24,
+  "hostDocument": 25,
+  "imported": {
+    "pages": [
+      8
+    ],
+    "summary": {
+      "images": 0,
+      "layers": 5,
+      "name": "DumpIt integration method probe source",
+      "pages": 1
+    }
+  },
+  "sourceIDs": {
+    "a": 2,
+    "b": 3,
+    "variable": "VariableID:1"
+  },
+  "importedIDs": {
+    "a": 3,
+    "b": 5,
+    "next": 4,
+    "back": 7
+  },
+  "variables": [
+    {
+      "id": "VariableID:1",
+      "name": "probeCount",
+      "collection": "VariableCollectionId:1",
+      "resolvedType": "number",
+      "values": {
+        "VariableCollectionId:1/mode1": {
+          "type": "number",
+          "value": 999
+        }
+      },
+      "description": ""
+    },
+    {
+      "id": "VariableID:2",
+      "name": "probeCount",
+      "collection": "VariableCollectionId:2",
+      "resolvedType": "number",
+      "values": {
+        "VariableCollectionId:2/mode1": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "description": ""
+    }
+  ],
+  "afterNext": {
+    "root": 5,
+    "variables": [
+      {
+        "id": "VariableID:1",
+        "value": 999
+      },
+      {
+        "id": "VariableID:2",
+        "value": 1
+      }
+    ]
+  },
+  "afterBack": {
+    "root": 3,
+    "variables": [
+      {
+        "id": "VariableID:1",
+        "value": 999
+      },
+      {
+        "id": "VariableID:2",
+        "value": 1
+      }
+    ]
+  },
+  "layerIDsRemapped": true,
+  "localNavigateAndBack": true,
+  "stateRetainedAfterBack": true,
+  "crossDocumentNavigation": "No documented document destination or state-transfer parameter; openUrl is an external URL boundary, not a shared-state prototype route.",
+  "methodScope": "Native file.import/save/readback plus actual saved-action replay; not yet a visible CUA playback claim"
+}

@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+const d='design/automation/admin-b07/', jobs=JSON.parse(fs.readFileSync(d+'capture-job.json')), wanted=new Set(['A34-keyboard-focus-representation.png','A38-statement-import-failure.png','A39-match-pending.png','A39-settlement-mismatch.png','A37-full-refund-confirmed.png']);
+const result=[];for(let i=0;i<jobs.length;i++){const j=jobs[i];if(j.name==='export'&&(/^A3[4-9]\.png$/.test(j.arguments.path.split('/').at(-1))||/A3[4-9]-1366\.png$/.test(j.arguments.path)||wanted.has(j.arguments.path.split('/').at(-1))))result.push(jobs[i-1],j)}result.push(...jobs.slice(-2));fs.writeFileSync(d+'finish-captures-job.json',JSON.stringify(result));console.log({exports:result.filter(x=>x.name==='export').length});

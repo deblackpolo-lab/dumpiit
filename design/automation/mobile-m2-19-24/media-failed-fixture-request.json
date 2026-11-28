@@ -1,0 +1,57 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 14,
+    "label": "Explicit local reviewer media fixture; no real upload",
+    "commands": [
+      {
+        "command": "variable.set",
+        "params": {
+          "variable": "VariableID:124",
+          "value": true
+        }
+      },
+      {
+        "command": "variable.set",
+        "params": {
+          "variable": "VariableID:125",
+          "value": false
+        }
+      },
+      {
+        "command": "variable.set",
+        "params": {
+          "variable": "VariableID:126",
+          "value": false
+        }
+      },
+      {
+        "command": "variable.set",
+        "params": {
+          "variable": "VariableID:186",
+          "value": true
+        }
+      },
+      {
+        "command": "variable.set",
+        "params": {
+          "variable": "VariableID:127",
+          "value": "Upload failed. Retry or remove the file."
+        }
+      },
+      {
+        "command": "variable.set",
+        "params": {
+          "variable": "VariableID:217",
+          "value": false
+        }
+      },
+      {
+        "command": "proto.present",
+        "params": {
+          "start": 8701
+        }
+      }
+    ]
+  }
+}

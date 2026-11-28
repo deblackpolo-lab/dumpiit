@@ -1,0 +1,4442 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 4,
+    "label": "M2 first-render corrections · compact profile and record-preserving navigation",
+    "commands": [
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3428
+          ],
+          "props": {
+            "y": 164
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3432
+          ],
+          "props": {
+            "y": 264
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3443
+          ],
+          "props": {
+            "y": 456
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3447
+          ],
+          "props": {
+            "y": 560
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3436
+          ],
+          "props": {
+            "y": 364
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3437
+          ],
+          "props": {
+            "y": 392
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3441
+          ],
+          "props": {
+            "y": 392
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3442
+          ],
+          "props": {
+            "y": 392
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3572
+          ],
+          "props": {
+            "x": 0,
+            "y": 1600
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3573
+          ],
+          "props": {
+            "x": 0,
+            "y": 1562
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3979
+          ],
+          "props": {
+            "x": 454,
+            "y": 1600
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3980
+          ],
+          "props": {
+            "x": 454,
+            "y": 1562
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3596
+          ],
+          "props": {
+            "x": 908,
+            "y": 1600
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3597
+          ],
+          "props": {
+            "x": 908,
+            "y": 1562
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3633
+          ],
+          "props": {
+            "x": 0,
+            "y": 2544
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3634
+          ],
+          "props": {
+            "x": 0,
+            "y": 2506
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3998
+          ],
+          "props": {
+            "x": 454,
+            "y": 2544
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3999
+          ],
+          "props": {
+            "x": 454,
+            "y": 2506
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3666
+          ],
+          "props": {
+            "x": 908,
+            "y": 2544
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3667
+          ],
+          "props": {
+            "x": 908,
+            "y": 2506
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": 1506,
+          "parent": 4251,
+          "x": 302,
+          "y": 54
+        },
+        "as": "largePencil"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            4008
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            4010
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": 4247,
+          "parent": 3998,
+          "x": 24,
+          "y": 176
+        },
+        "as": "largeAddressSegment"
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "largeAddressSegment"
+            }
+          ],
+          "properties": {
+            "First": "Map pin",
+            "Second": "Address"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "largeMethod0",
+        "params": {
+          "type": "frame",
+          "name": "Large address method target",
+          "parent": 3998,
+          "x": 24,
+          "y": 176,
+          "width": 171,
+          "height": 48,
+          "props": {
+            "fill": "none"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "largeMethod0"
+          },
+          "dest": 1678
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "largeMethod1",
+        "params": {
+          "type": "frame",
+          "name": "Large address method target",
+          "parent": 3998,
+          "x": 195,
+          "y": 176,
+          "width": 171,
+          "height": 48,
+          "props": {
+            "fill": "none"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "largeMethod1"
+          },
+          "dest": 2555
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1724
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1723
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1700
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1700,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1722
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1722,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2552
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2551
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2550
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2550,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2588
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2587
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2586
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2586,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2630
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2629
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2628
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2628,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2655
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2655,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2677
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2677,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2705
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2705,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2727
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2727,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2779
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2778
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2755
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2755,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2777
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2777,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2833
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2832
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2809
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2809,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2831
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2831,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2887
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2886
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2863
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2863,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2885
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2885,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2941
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2940
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2917
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2917,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2939
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2939,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2995
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2994
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2971
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2971,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2993
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2993,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3045
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3044
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3021
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3021,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3043
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3043,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3082
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3081
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3080
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3080,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3538
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3537
+          ],
+          "props": {
+            "y": 20
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3514
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3514,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3536
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3536,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            4019
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4019,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3839,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "openOverlay",
+                      "dest": 3804,
+                      "position": "center",
+                      "close_on_outside": true,
+                      "background": "#00000099"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3711
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3711,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "as": "shopEdit",
+        "params": {
+          "ids": [
+            2683
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopEdit",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "11 · CU-04 · Shop edit",
+            "x": 0,
+            "y": 11328,
+            "pluginData": {
+              "dumpit.canonicalId": "CU-04",
+              "dumpit.number": "11",
+              "dumpit.primary": "false",
+              "dumpit.variant": "Shop edit · authorised business fixture"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopEdit",
+              "field": "map/2715"
+            }
+          ],
+          "props": {
+            "characters": "Market Ln"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopEdit",
+              "field": "map/2729"
+            }
+          ],
+          "props": {
+            "characters": "Shop · Ama Mensah"
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "as": "shopContact",
+        "params": {
+          "ids": [
+            3839
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "x": 0,
+            "y": 2800,
+            "name": "CU-05 · Shop contact & access"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3849"
+            }
+          ],
+          "properties": {
+            "Label": "Location name",
+            "Value": "Shop"
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "as": "shopContactLower",
+        "params": {
+          "ids": [
+            3876
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "x": 454,
+            "y": 2800,
+            "name": "CU-05 · Shop contact & access"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3886"
+            }
+          ],
+          "properties": {
+            "Label": "Location name",
+            "Value": "Shop"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3872"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContact",
+            "field": "map/3872"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopEdit",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3874"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContact",
+            "field": "map/3874"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContactLower",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3867"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContact",
+            "field": "map/3867"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContactLower",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3849"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContact",
+            "field": "map/3849"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3853"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContact",
+            "field": "map/3853"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContact",
+              "field": "map/3857"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContact",
+            "field": "map/3857"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3909"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContactLower",
+            "field": "map/3909"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopEdit",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3911"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContactLower",
+            "field": "map/3911"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3904"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContactLower",
+            "field": "map/3904"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContactLower",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3886"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContactLower",
+            "field": "map/3886"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3890"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContactLower",
+            "field": "map/3890"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopContactLower",
+              "field": "map/3894"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopContactLower",
+            "field": "map/3894"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "swapOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopEdit",
+              "field": "map/2727"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopEdit",
+            "field": "map/2727"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": {
+                "$ref": "shopContact",
+                "field": "ids/0"
+              },
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopEdit",
+              "field": "map/2731"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopEdit",
+            "field": "map/2731"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3777,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopEdit",
+              "field": "map/2693"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopEdit",
+            "field": "map/2693"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": 2434
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1665
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1665,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1675
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1675,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopEdit",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1651
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1651,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2308
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2308,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2340
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2340,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2326
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2326,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2359
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2359,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2385
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2385,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2431
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2431,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2412
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2412,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2463
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2463,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2474
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2474,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopEdit",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2450
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2450,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2506
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2506,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2516
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2516,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopEdit",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2493
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2493,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3479
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3479,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3489
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3489,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopEdit",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3465
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3465,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3663
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3663,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 2683
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3649
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3649,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1678
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2999
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2999,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 650
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:5",
+                      "value": 1
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:4",
+                      "value": 1
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            471
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 471,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1251
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1251,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": false
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1575
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1575,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1780
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1780,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1809
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1809,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1838
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1838,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1862
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1862,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1891
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1891,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3385
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3385,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3594
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3594,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:3",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:5",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1840
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1840,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 650
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:6",
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 509
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "codeReview0",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 450,
+          "y": 984
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview0"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview0"
+            }
+          ],
+          "properties": {
+            "Label": "04 · Wrong code"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview0"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "codeReview0"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 828
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "codeReview1",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 876,
+          "y": 984
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview1"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview1"
+            }
+          ],
+          "properties": {
+            "Label": "04 · Expired code"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview1"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "codeReview1"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 874
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "codeReview2",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 1302,
+          "y": 984
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview2"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview2"
+            }
+          ],
+          "properties": {
+            "Label": "04 · Connection failure"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview2"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "codeReview2"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 920
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "codeReview3",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 24,
+          "y": 1048
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview3"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview3"
+            }
+          ],
+          "properties": {
+            "Label": "04 · Resending code"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview3"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "codeReview3"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 966
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "codeReview4",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 450,
+          "y": 1048
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview4"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview4"
+            }
+          ],
+          "properties": {
+            "Label": "04 · Code entered"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview4"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "codeReview4"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 786
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "codeReview5",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 876,
+          "y": 1048
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview5"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview5"
+            }
+          ],
+          "properties": {
+            "Label": "04 · Reduced-motion code"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "codeReview5"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "codeReview5"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:1",
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": 1150
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            4024
+          ],
+          "props": {
+            "x": 908,
+            "y": 10384
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            4040
+          ],
+          "props": {
+            "x": 1362,
+            "y": 10384
+          }
+        }
+      }
+    ]
+  }
+}

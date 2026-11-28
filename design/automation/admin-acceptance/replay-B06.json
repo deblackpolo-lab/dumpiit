@@ -1,0 +1,95 @@
+{
+  "kind": "Compiled native FigCraft graph checks; separate from actual presenter playback and product runtime",
+  "checks": 22,
+  "passed": 22,
+  "results": [
+    {
+      "name": "Bin → wash → planner → return task preserves Ama original identity",
+      "pass": true
+    },
+    {
+      "name": "QR identification alone creates no physical handover",
+      "pass": true
+    },
+    {
+      "name": "Wrong original ID and quantity mismatch preserve custody",
+      "pass": true
+    },
+    {
+      "name": "Original handback requires accepted depot-to-Driver release",
+      "pass": true
+    },
+    {
+      "name": "Full Ama exchange accepts independent outcomes with consistent custody",
+      "pass": true
+    },
+    {
+      "name": "Wrong temporary ID cannot retrieve a different physical asset",
+      "pass": true
+    },
+    {
+      "name": "Temporary-first outcome leaves original return owed",
+      "pass": true
+    },
+    {
+      "name": "Duplicate handover cannot add a second location or event",
+      "pass": true
+    },
+    {
+      "name": "Pending Driver update leaves accepted custody unchanged until confirmation",
+      "pass": true
+    },
+    {
+      "name": "Failed update retries once without premature custody movement",
+      "pass": true
+    },
+    {
+      "name": "Conflicting custody and inaccessible customer block acceptance",
+      "pass": true
+    },
+    {
+      "name": "Washing cannot skip depot receipt or actual washing confirmation",
+      "pass": true
+    },
+    {
+      "name": "Washing staff intake returns to the same wash record",
+      "pass": true
+    },
+    {
+      "name": "Multiple originals require per-bin readiness and independent handback",
+      "pass": true
+    },
+    {
+      "name": "Replacement optionality and reserved stock prevent duplicate allocation",
+      "pass": true
+    },
+    {
+      "name": "Appointment and route proposals do not overwrite agreed task or custody",
+      "pass": true
+    },
+    {
+      "name": "Washing and return filters use their own context",
+      "pass": true
+    },
+    {
+      "name": "Dirty handover can be retained or discarded without accepted events",
+      "pass": true
+    },
+    {
+      "name": "Loading, empty, failure and read-denied variants preserve accepted records",
+      "pass": true
+    },
+    {
+      "name": "Wrong physical location cannot release, retrieve or advance washing",
+      "pass": true
+    },
+    {
+      "name": "Lost write authority during pending confirmation cannot accept custody",
+      "pass": true
+    },
+    {
+      "name": "Several originals can finish only through per-bin intake, wash and return",
+      "pass": true
+    }
+  ]
+}

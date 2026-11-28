@@ -1,0 +1,113 @@
+[
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "depth": 6,
+      "maxBytes": 500000,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "x",
+        "y",
+        "width",
+        "height",
+        "absoluteBounds",
+        "characters",
+        "fontSize",
+        "fontFamily",
+        "fontStyle",
+        "fills",
+        "interactions",
+        "styles"
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        2
+      ],
+      "format": "png",
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/customer-home.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        66
+      ],
+      "format": "png",
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/driver-task.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        97
+      ],
+      "format": "png",
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/admin-bookings.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        175
+      ],
+      "format": "png",
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/customer-booking-entry.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        194
+      ],
+      "format": "png",
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/admin-assignment.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        209
+      ],
+      "format": "png",
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/foundations.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        18
+      ],
+      "format": "svg",
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/collection-worker.svg"
+    }
+  },
+  {
+    "name": "screenshot",
+    "arguments": {
+      "ids": [
+        2,
+        66,
+        97
+      ],
+      "maxSize": 1800
+    }
+  }
+]

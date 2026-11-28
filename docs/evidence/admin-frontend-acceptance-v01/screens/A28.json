@@ -1,0 +1,108 @@
+{
+  "id": "A28",
+  "route": "/bins",
+  "heading": "Company bin register",
+  "text": "Company bin registerMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Company binsWashingReturns & retrievalsSearch bin ID or customerSizeAllSmallMediumLargeConditionAllServiceableDamagedQuarantinedUnknownPhysical locationAllDepotCustomerDriverUnknownAllocationAllAvailableAllocatedUnallocatedClearRegister synthetic binPhysical bin / company propertyAllocationCustody / conditionAvailability / workActionDMP-M02Medium · Original · Company-ownedKofi OwusuWASH-KOFICompany depotServiceableUnavailable for new allocationWashingOpen DMP-M02DMP-M01Medium · Original · Company-ownedAma MensahRET-FEB-02Ready at depot · return owedServiceableUnavailable for new allocationReadyOpen DMP-M01TMP-M01Medium · Temporary · Company-ownedAma MensahRET-FEB-02With Ama MensahServiceableUnavailable for new allocationWith customerOpen TMP-M01DMP-M04Medium · Original · Company-ownedAdjoa AsareWASH-ADJOAWith Adjoa AsareServiceableUnavailable for new allocationWith customerOpen DMP-M04DMP-L01Large · Original · Company-ownedMensah StoresNo washing obligationCompany depotServiceableUnavailable for new allocationReservedOpen DMP-L01TMP-M02Medium · Temporary · Company-ownedMensah StoresNo washing obligationCompany depotServiceableUnavailable for new allocationReservedOpen TMP-M02TMP-M03Medium · Temporary · Company-ownedUnallocatedNo washing obligationCompany depotServiceableAvailable at depotAvailableOpen TMP-M03DMP-DEMO-03Large · Original · Company-ownedUnallocatedNo washing obligationCompany depotDamagedUnavailable for new allocationBlockedOpen DMP-DEMO-03DMP-DEMO-04Medium · Original · Company-ownedUnallocatedNo washing obligationPhysical location unresolvedUnknownUnavailable for new allocationMissingOpen DMP-DEMO-04",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Company bins",
+      "href": "/bins"
+    },
+    {
+      "text": "Washing",
+      "href": "/washing"
+    },
+    {
+      "text": "Returns & retrievals",
+      "href": "/returns"
+    },
+    {
+      "text": "Register synthetic bin",
+      "href": "/bins/new"
+    },
+    {
+      "text": "DMP-M02",
+      "href": "/bins/DMP-M02"
+    },
+    {
+      "text": "Open DMP-M02",
+      "href": "/bins/DMP-M02"
+    },
+    {
+      "text": "DMP-M01",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "Open DMP-M01",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "TMP-M01",
+      "href": "/bins/TMP-M01"
+    },
+    {
+      "text": "Open TMP-M01",
+      "href": "/bins/TMP-M01"
+    },
+    {
+      "text": "DMP-M04",
+      "href": "/bins/DMP-M04"
+    },
+    {
+      "text": "Open DMP-M04",
+      "href": "/bins/DMP-M04"
+    },
+    {
+      "text": "DMP-L01",
+      "href": "/bins/DMP-L01"
+    },
+    {
+      "text": "Open DMP-L01",
+      "href": "/bins/DMP-L01"
+    },
+    {
+      "text": "TMP-M02",
+      "href": "/bins/TMP-M02"
+    },
+    {
+      "text": "Open TMP-M02",
+      "href": "/bins/TMP-M02"
+    },
+    {
+      "text": "TMP-M03",
+      "href": "/bins/TMP-M03"
+    },
+    {
+      "text": "Open TMP-M03",
+      "href": "/bins/TMP-M03"
+    },
+    {
+      "text": "DMP-DEMO-03",
+      "href": "/bins/DMP-DEMO-03"
+    },
+    {
+      "text": "Open DMP-DEMO-03",
+      "href": "/bins/DMP-DEMO-03"
+    },
+    {
+      "text": "DMP-DEMO-04",
+      "href": "/bins/DMP-DEMO-04"
+    },
+    {
+      "text": "Open DMP-DEMO-04",
+      "href": "/bins/DMP-DEMO-04"
+    }
+  ],
+  "inputs": 5,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

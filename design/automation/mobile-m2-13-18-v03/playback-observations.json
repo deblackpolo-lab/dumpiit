@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-17",
+  "application": "Installed FigCraft 0.18.1, attached 7979, visible Windows presenter",
+  "method": "Actual Sky clicks against observed FigCraft controls; not proto.evaluate and not a native mobile runtime.",
+  "scope": "13–18 and BK07 only; reviewer launchers are outside customer UI.",
+  "checks": [
+    {
+      "name": "Custom binned path",
+      "observed": "Available-custom reviewer fixture opens16 with one Medium, custom24Nov,35 and no washing/replacement. Continue skips15 and opens17, still35."
+    },
+    {
+      "name": "Unavailable date feedback",
+      "observed": "Click21Nov unavailable: retains24Nov and35, shows recovery feedback above summary; selecting24Nov clears feedback. Initial playback exposed redundant selected-date echo clipping; final layout hides that echo in all11 date scenes, while cards/guards/date variable remain."
+    },
+    {
+      "name": "Washing without temporary",
+      "observed": "New below-price Medium plus on17 changes wash0→1 and35→42. Continue opens18 with original DMP-M01, no temporary and no further paid collection required. SelectMon30; Back retains42 and washing."
+    },
+    {
+      "name": "Optional temporary",
+      "observed": "BK07 starts qty0/fee0/Use disabled. Moved plus givesqty1/fee8. Use returns17 at50. Continue18 retainsMon30,DMP-M01,qty1,retrieval information and50."
+    },
+    {
+      "name": "Remove replacement",
+      "observed": "Back17→BK07 retainsqty1/fee8. Continue without returns17 at42, wash1, no temporary replacements."
+    },
+    {
+      "name": "Remove washing",
+      "observed": "No washing changes42→35, qty0, clears replacement/return and shows feedback. Back16 retains custom24Nov/35. Forward17 still35, Continue skips18 to existing outside-phone19 boundary."
+    },
+    {
+      "name": "Separate loose branch",
+      "observed": "Outside-phone Loose moving-house fixture opens13:6items,60cm,No bins,60. Continue14 retains load and60; Continue15 shows revised coloured Open-bed/Box truck cards, included transport selected,60. Continue16, select24Nov→75; Continue skips17/18 to existing boundary."
+    }
+  ],
+  "staticCorrectionAfterPlayback": "Removed redundant Chosen collection date echo from11 native scenes. Re-rendered and inspected final16 and overview; original interaction trees compare unchanged after removal of new display-only actions. The final hide itself is covered by static/native inspection, not a second full click replay.",
+  "notReplayed": "Not every stock, included-plan, Shop or revalidation branch was clicked again in v0.3. Historical v0.2 evidence is preserved separately.",
+  "limits": [
+    "No Android/iOS/React Native runtime tests",
+    "No OS-keyboard, Dynamic Type, TalkBack/VoiceOver or screen-reader tests",
+    "No live service, payment, booking, inventory or backend integration"
+  ]
+}

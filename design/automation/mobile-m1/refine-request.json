@@ -1,0 +1,527 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 2,
+    "label": "M1 five bounded visual corrections",
+    "commands": [
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            688
+          ],
+          "props": {
+            "width": 24,
+            "height": 24,
+            "x": 24,
+            "y": 366
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            692
+          ],
+          "props": {
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            719
+          ],
+          "props": {
+            "width": 24,
+            "height": 24,
+            "x": 24,
+            "y": 366
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            723
+          ],
+          "props": {
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            750
+          ],
+          "props": {
+            "width": 24,
+            "height": 24,
+            "x": 24,
+            "y": 366
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            754
+          ],
+          "props": {
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            863
+          ],
+          "props": {
+            "width": 24,
+            "height": 24,
+            "x": 24,
+            "y": 418
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            867
+          ],
+          "props": {
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            909
+          ],
+          "props": {
+            "width": 24,
+            "height": 24,
+            "x": 24,
+            "y": 418
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            913
+          ],
+          "props": {
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            955
+          ],
+          "props": {
+            "width": 24,
+            "height": 24,
+            "x": 24,
+            "y": 418
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            959
+          ],
+          "props": {
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            850
+          ],
+          "properties": {
+            "Digit1": "1",
+            "Digit2": "2",
+            "Digit3": "0",
+            "Digit4": "4",
+            "Digit5": "5",
+            "Digit6": "6"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            896
+          ],
+          "properties": {
+            "Digit1": "1",
+            "Digit2": "2",
+            "Digit3": "3",
+            "Digit4": "4",
+            "Digit5": "5",
+            "Digit6": "6"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            867
+          ],
+          "props": {
+            "characters": "That code doesn't match. Edit the code\nor request a new one."
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            913
+          ],
+          "props": {
+            "characters": "This code has expired.\nRequest a new code to continue."
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1207
+          ],
+          "props": {
+            "x": 175,
+            "y": 322
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1210
+          ],
+          "props": {
+            "y": 404
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1211
+          ],
+          "props": {
+            "y": 456
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1212
+          ],
+          "props": {
+            "y": 572
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1422
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1424
+          ],
+          "props": {
+            "fontSize": 20,
+            "lineHeight": 28
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1423
+          ],
+          "props": {
+            "height": 64
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1421
+          ],
+          "props": {
+            "height": 98
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1420
+          ],
+          "props": {
+            "fontSize": 20,
+            "lineHeight": 30,
+            "y": 238
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1425
+          ],
+          "props": {
+            "fontSize": 20,
+            "lineHeight": 30,
+            "y": 436
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1426
+          ],
+          "props": {
+            "y": 520,
+            "height": 64
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1427
+          ],
+          "props": {
+            "fontSize": 20,
+            "lineHeight": 28
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1428
+          ],
+          "props": {
+            "y": 608,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1429
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1403
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.textScale": "Body, field value and actions 125%; field label approximately 129%. Reflowed static layout; OS Dynamic Type and keyboard not tested."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1452
+          ],
+          "props": {
+            "fontSize": 20,
+            "lineHeight": 28
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1460
+          ],
+          "props": {
+            "fontSize": 15,
+            "lineHeight": 22
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1467
+          ],
+          "props": {
+            "fontSize": 15,
+            "lineHeight": 22
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1473
+          ],
+          "props": {
+            "fontSize": 15,
+            "lineHeight": 22
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1478
+          ],
+          "props": {
+            "fontSize": 15,
+            "lineHeight": 22
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1445
+          ],
+          "props": {
+            "fontSize": 32,
+            "lineHeight": 42
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1449
+          ],
+          "props": {
+            "fontSize": 28,
+            "lineHeight": 38
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1430
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.textScale": "Body/actions/tab labels 125% with explicit reflow; static layout, not a runtime text-scaling test."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "05 / bin front-rim occlusion",
+          "parent": 1110,
+          "x": 164,
+          "y": 346,
+          "width": 170,
+          "height": 168,
+          "props": {
+            "fill": "none",
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "rimMask"
+      },
+      {
+        "command": "image.place",
+        "params": {
+          "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/dumpit-verification-character-v2.png",
+          "parent": {
+            "$ref": "rimMask"
+          },
+          "x": -140,
+          "y": -174,
+          "width": 342,
+          "height": 342,
+          "mode": "fit",
+          "name": "Exact foreground rim and bin body"
+        }
+      }
+    ]
+  }
+}

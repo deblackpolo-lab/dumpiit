@@ -1,0 +1,42 @@
+{
+  "status": "Illustrative only; no approved rates or O1–O8 policy",
+  "rates": {
+    "collection": {
+      "Small": 12,
+      "Medium": 20,
+      "Large": 32
+    },
+    "washing": {
+      "Small": 4,
+      "Medium": 7,
+      "Large": 10
+    },
+    "temporary": {
+      "Small": 5,
+      "Medium": 8,
+      "Large": 12
+    },
+    "gardenPerCollection": 10,
+    "customDate": 15
+  },
+  "monthly": "Exactly4 included collections; example package is4×configured collection base, no discount or renewal inferred.",
+  "dates": [
+    "2026-12-04",
+    "2026-12-11",
+    "2026-12-18",
+    "2026-12-25"
+  ],
+  "weekly": {
+    "entitlements": null,
+    "price": null,
+    "published": false
+  },
+  "policyAlternatives": [
+    "First four January Fridays1/8/15/22; fifth29 treatment unresolved",
+    "Rolling mid-period15/22/29Jan+5Feb; billing/renewal unresolved"
+  ],
+  "refunds": "Recorded synthetic outcomes only; no entitlement, processing time or promise",
+  "amendment": "Original42 retained; extraMedium20 gives revised62, checked additional payment once; decreases require O3/O6 review",
+  "temporary": "Optional, unselected by default; fee includes any new rubbish at retrieval",
+  "noLiveServices": true
+}

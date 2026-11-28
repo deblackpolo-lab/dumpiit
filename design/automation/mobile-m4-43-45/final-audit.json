@@ -1,0 +1,992 @@
+{
+  "previousFiles": [
+    {
+      "path": "design/DumpIt-mobile-M1-v0.2.figcraft",
+      "sha256": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.3.figcraft",
+      "sha256": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.4.figcraft",
+      "sha256": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "sha256": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "sha256": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "sha256": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "sha256": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "sha256": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "sha256": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "sha256": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "sha256": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "sha256": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "sha256": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+      "sha256": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+      "sha256": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.2.figcraft",
+      "sha256": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+      "sha256": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.2.figcraft",
+      "sha256": "32993398d8e9f9f3b47c18d8ed785b95c36804d27337ea506af687d84f35271f",
+      "unchanged": true
+    },
+    {
+      "path": "design/DumpIt-representative-v0.1.figcraft",
+      "sha256": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425",
+      "unchanged": true
+    }
+  ],
+  "earlierGeometryChanges": [],
+  "earlierVariableChanges": [],
+  "exportCount": 88,
+  "duplicateExportPaths": [],
+  "png": [
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/43-primary.png",
+      "id": 37503,
+      "bytes": 133995,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "1549d8f11c4db1cc02f0a073514429ca787fd39b7834718c861495ad4749a14c"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/44-primary.png",
+      "id": 37578,
+      "bytes": 205509,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "e6f7aa510302d88f5c93f3d511ca3bc757b201fedddd1b2ba683f109222594d1"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/45-primary.png",
+      "id": 37626,
+      "bytes": 171461,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "2bace98cd73ea3e6a2283ad9958e3e7497c8d7711970c5288625fecebadbb0ed"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/privacy.png",
+      "id": 37668,
+      "bytes": 281311,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "56836cee56e037705ecdc3cd7ccc76e47706d02a4a60b76f83971644c229d60c"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/collection.png",
+      "id": 37705,
+      "bytes": 222640,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "d2e991e295c2b1a4839b7659bd3659685e605922119352b9655be625ca0d07a7"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/subscription.png",
+      "id": 37738,
+      "bytes": 262053,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "b1ccda0de1d144d7d40de2e3fa69416f6987fac202fa97316c1168d10dd58095"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/washing.png",
+      "id": 37775,
+      "bytes": 244416,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "bb492118818a8a6abe0dbd0b661ed28764cb49a32eeb7940d5197bafb471b9e9"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/bins.png",
+      "id": 37812,
+      "bytes": 241032,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "d364600ff89eac441728617d3d3a415cf13b49866192981cdc1c8f190c1cf82e"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/data.png",
+      "id": 37849,
+      "bytes": 252547,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "94e39e12010593ab710c844a5d322a4cfc06bf2d992c344ad65128bee3c2e6d1"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/readers/app.png",
+      "id": 37886,
+      "bytes": 161612,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "8b0becf62c2407f5932281422a4f5c2440ba57f0ca28473f4d742e1337ec330e"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/44-none.png",
+      "id": 37919,
+      "bytes": 140684,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "f3a174dbda129ec9681284cde69fb543d0144e85b04a272b9ce3140465a875f7"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/44-subscription.png",
+      "id": 37951,
+      "bytes": 174798,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "f6fe25840d6f2b0d3d933606e5e84ba28e849cc7904eb1ca7af4ae33052c2192"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/44-assigned.png",
+      "id": 37988,
+      "bytes": 169995,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "23bbcbaf664ab4b6afafe0ce56f5ada91a620ffc2b91dc5f4ce92f5a6a811720"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/44-return.png",
+      "id": 38025,
+      "bytes": 212250,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "67c9d95cb9c3c51bdd7da45bbd25129338902dbd08a0e6449ffa17b7e0a0247d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/44-dual.png",
+      "id": 38067,
+      "bytes": 215231,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "9c6528ac5ced1b704779285de9bec1ceec887a2c95b3c91d05387f248dca6bfa"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-identity.png",
+      "id": 38104,
+      "bytes": 109460,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "b6be3d93f24956639d49dec975560b97da406c97f4227d340d7fe9e6c293a46b"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-processing.png",
+      "id": 38137,
+      "bytes": 174399,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "738391f978d2492b37ae2b8a69357ce1faa873388c449674ba7f459b5ed1d7d6"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-action.png",
+      "id": 38176,
+      "bytes": 202967,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "d559a762c6621548e3f716f558caf06b027aa43b603cc4b958f5bc6232058626"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-completed.png",
+      "id": 38216,
+      "bytes": 195364,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "e918db8ad18cb4cfb98b5054158f18fa81c3750049af4ad847019c156b50c1b4"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-failed.png",
+      "id": 38252,
+      "bytes": 107242,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "160ea5652629c49d43ec292850734d50deb820fc1a42376c775dc7b5fec49b74"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-submission.png",
+      "id": 38285,
+      "bytes": 102130,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "4a986d66234a26b70214ad86906e75f0cf22834956ba63e418cbd8b3ff03fc44"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-already.png",
+      "id": 38312,
+      "bytes": 173077,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "03d49527b6d5440ab734217deef04e34fcdb3a2d18d9415be7ec5db837d715e3"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/compact/43-screen.png",
+      "id": 38351,
+      "bytes": 119111,
+      "width": 750,
+      "height": 1334,
+      "valid": true,
+      "sha256": "425db9cbc8a42b5fb11c64d598cc09f7df8785721a4616adb87ed4e2d6119508"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/compact/44-screen.png",
+      "id": 38426,
+      "bytes": 154007,
+      "width": 750,
+      "height": 1334,
+      "valid": true,
+      "sha256": "e55c3128943e90335b14d06895d4d8c363db2169000f5ed32b7b6732acec19d5"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/compact/45-received.png",
+      "id": 38474,
+      "bytes": 138287,
+      "width": 750,
+      "height": 1334,
+      "valid": true,
+      "sha256": "9d65bd8417b8a5708d34dcc429ff5d152e1bddc3b406ad8742c891a64b0dd11d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/compact/43-reader.png",
+      "id": 38516,
+      "bytes": 217564,
+      "width": 750,
+      "height": 1334,
+      "valid": true,
+      "sha256": "b73c4fe2646cce344ac939bcaf8483c254c58a8d614749b293058bdccdf4f909"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/compact/45-action.png",
+      "id": 38553,
+      "bytes": 150769,
+      "width": 750,
+      "height": 1334,
+      "valid": true,
+      "sha256": "1ce1fff484adecb7ab6c3b548b162106ed665c5caa1b58776e78bca6cabade4d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/large/43-screen.png",
+      "id": 38593,
+      "bytes": 149440,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "2a4c35516a1fdc53940acf80fd2ec883cf2baf73792e82700de820def595a8cc"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/large/44-screen.png",
+      "id": 38668,
+      "bytes": 194467,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "dd863730d445e0563ba882455387ff363ad96aaebc5e062b6bd514f1d0b38faf"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/large/45-received.png",
+      "id": 38716,
+      "bytes": 178820,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "a7c771c95651514937c13bff33de81908b41cfe9fcd43684beec8d5f8a5dc110"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/large/43-reader.png",
+      "id": 38758,
+      "bytes": 264707,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "7fd4b176476b23c3acd472e4ddb51069105ac1c94c3b58d0f17b0f53e9d8884d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/large/45-action.png",
+      "id": 38795,
+      "bytes": 179313,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "3a201e1a4ee0f85e77d4f17f4748803c90f767d571437bc63576d9e05291dca9"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-received-none.png",
+      "id": 39229,
+      "bytes": 142396,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "226ce2439abcdf0297cba661f044631df14c86347858b036ccf93fcfee89bcec"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-received-subscription.png",
+      "id": 39258,
+      "bytes": 143094,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "1f69938efbb4fccc4489e7879e4db8e4a60a9448c4f2f753edced76dbefc2d57"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-received-assigned.png",
+      "id": 39288,
+      "bytes": 138240,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "205e98d57e7806bf6d0cc8925333e8c5f590ceadabd82ad1970281553bc1ba50"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-received-return.png",
+      "id": 39318,
+      "bytes": 158024,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "823ef373b30fa4a862a460b6c33ddfbd72d75dff079ef38fe80dfd1745b5e8fd"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-received-dual.png",
+      "id": 39349,
+      "bytes": 165962,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "509ecdf02ace829de8bf08eb786ea0de2ba2960d0d8a7d31b83170c3e912a105"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-confirm.png",
+      "id": 38835,
+      "bytes": 97067,
+      "width": 780,
+      "height": 960,
+      "valid": true,
+      "sha256": "9a1da89b854c628407183b64fa2506099cd770085a638b3463094f88db4eae69"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-code.png",
+      "id": 38848,
+      "bytes": 75127,
+      "width": 780,
+      "height": 1240,
+      "valid": true,
+      "sha256": "63eac12ea9b0080b63c896ae918e61db4d16718bf7ef337d443ae2129a59a3f7"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-verified.png",
+      "id": 38865,
+      "bytes": 118823,
+      "width": 780,
+      "height": 960,
+      "valid": true,
+      "sha256": "3220d2074f271d74b57b24b8569988bff1d88c505a028da9f1d51428e7c4fffc"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-pending.png",
+      "id": 38879,
+      "bytes": 42336,
+      "width": 780,
+      "height": 680,
+      "valid": true,
+      "sha256": "ab65dee2fd937216088dd6de3282ec3314909dcf0a49b2a0f6353c167ad57cd2"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-failure.png",
+      "id": 38891,
+      "bytes": 67289,
+      "width": 780,
+      "height": 960,
+      "valid": true,
+      "sha256": "fe6dd5017c2b6a39c97e668f296e2e395ed8e6c78787a6b5f6b08ab919cb5219"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-wrong.png",
+      "id": 38903,
+      "bytes": 99729,
+      "width": 780,
+      "height": 1240,
+      "valid": true,
+      "sha256": "6a8b4f98f8935f3cde1638cdc27fedec8abd3160dacc96e2afd0dbf523ad6d32"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-expired.png",
+      "id": 38921,
+      "bytes": 97327,
+      "width": 780,
+      "height": 1240,
+      "valid": true,
+      "sha256": "690dfd92b14768e7e29cd7545268d1d112de536721e3a3389acad4280329ce51"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/normal-identityFailed.png",
+      "id": 38939,
+      "bytes": 95985,
+      "width": 780,
+      "height": 1240,
+      "valid": true,
+      "sha256": "2cb602de84e8856d1b4ce335a245b8d8e17d20d454f58f17477ade9cc3570d58"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-confirm.png",
+      "id": 38957,
+      "bytes": 96425,
+      "width": 750,
+      "height": 960,
+      "valid": true,
+      "sha256": "eb94b991ab9bcd085adb074d172518579b4823f900de83086bf8f9323c974e89"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-code.png",
+      "id": 38970,
+      "bytes": 77675,
+      "width": 750,
+      "height": 1184,
+      "valid": true,
+      "sha256": "cbc9da5ad787f5e94e1e9f417fd587a4fd86805527080e728f1cbb381930e77d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-verified.png",
+      "id": 38987,
+      "bytes": 118023,
+      "width": 750,
+      "height": 960,
+      "valid": true,
+      "sha256": "9f8fb6380d13004ab81a180c2dbe677a078e8f17d01d09d887b174fd55950d51"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-pending.png",
+      "id": 39001,
+      "bytes": 41889,
+      "width": 750,
+      "height": 680,
+      "valid": true,
+      "sha256": "562a6f8b3912efe946021ec0324474a5891edc140f89781d0e7cbca3a0ef7fa2"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-failure.png",
+      "id": 39013,
+      "bytes": 66599,
+      "width": 750,
+      "height": 960,
+      "valid": true,
+      "sha256": "bc2b16fe03bbfcf6d8f0c71394d3100e5469b16d178dba284a417da743c1303b"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-wrong.png",
+      "id": 39025,
+      "bytes": 97984,
+      "width": 750,
+      "height": 1184,
+      "valid": true,
+      "sha256": "74f3790d10a4faae9c49ad74f26b131f32504b744b50ed1c845d0a53ccb99da8"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-expired.png",
+      "id": 39043,
+      "bytes": 95574,
+      "width": 750,
+      "height": 1184,
+      "valid": true,
+      "sha256": "bfe3641dbfbb04ca47fed207fb5c90c5634285a780365895115df19ffd0038e5"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/compact-identityFailed.png",
+      "id": 39061,
+      "bytes": 94229,
+      "width": 750,
+      "height": 1184,
+      "valid": true,
+      "sha256": "fc39024d8ada819680c4e95d0e90fde03d8b41557cb0a591fcaab34d19951be6"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-confirm.png",
+      "id": 39079,
+      "bytes": 120808,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "210601c91715e6148832567d30c30aa7677e75ec6e380aac5e0f21884d025b25"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-code.png",
+      "id": 39092,
+      "bytes": 93735,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "fc973728cb3729bdac92e351da33680f7feb823523b6c9fd9b815bdc7917d3a7"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-verified.png",
+      "id": 39109,
+      "bytes": 147700,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "102bec713651f8d6a5ad31c888c01e35f13ab9bbbcf75a98856d8b7fee82d95d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-pending.png",
+      "id": 39123,
+      "bytes": 61248,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "d72a9a341869cfb5f3c91e872909a96c97c026a2927c74af9eb604f511b366b7"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-failure.png",
+      "id": 39135,
+      "bytes": 85408,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "47fd17672c10c82ebc76d355a8174a350583d048354239c24c62205b8c413bf7"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-wrong.png",
+      "id": 39147,
+      "bytes": 117937,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "9019574038361074824e1d99bf32f97e3fa4fc0d49c380578d4da81be87aac8a"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-expired.png",
+      "id": 39165,
+      "bytes": 115307,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "cd1f3ed444d8bdf5e4a892aba42596a3ba8de201c0a406e7742b8c2172feb146"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/AC-09/large-identityFailed.png",
+      "id": 39183,
+      "bytes": 112899,
+      "width": 780,
+      "height": 1504,
+      "valid": true,
+      "sha256": "051c34bf05df598a37d084e966c522b6dd25a0e2bec58bb6327a08cfcd9ccdee"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/M4-43-45-three-screen-overview.png",
+      "id": 39390,
+      "bytes": 546025,
+      "width": 2628,
+      "height": 1920,
+      "valid": true,
+      "sha256": "c121e5f46da56a36c91edd5888ef359ba160b3f6ae61e3553861be42c1de2500"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-main-screen.png",
+      "id": 39554,
+      "bytes": 137367,
+      "width": 780,
+      "height": 1878,
+      "valid": true,
+      "sha256": "16fdd5cc91479e401205760808686da703fa052165b0636bf735b63152c585e3"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/44-main-screen.png",
+      "id": 39628,
+      "bytes": 293074,
+      "width": 780,
+      "height": 2590,
+      "valid": true,
+      "sha256": "0828bf2735c2b9efeecdff408e6f0b68565f90211da25bd0121c967d51936b55"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/45-main-received.png",
+      "id": 39675,
+      "bytes": 184447,
+      "width": 780,
+      "height": 2100,
+      "valid": true,
+      "sha256": "9a8e9e90cff09346851cc3d62bae38113c081ef95f351278ed07fb11ba5c67e1"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-privacy.png",
+      "id": 39716,
+      "bytes": 298020,
+      "width": 780,
+      "height": 2296,
+      "valid": true,
+      "sha256": "073e0b97a8435449fbf995d344beb39e5f7566b1e02ec4b0defc0df8b87535a4"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-collection.png",
+      "id": 39752,
+      "bytes": 227865,
+      "width": 780,
+      "height": 1982,
+      "valid": true,
+      "sha256": "6cd79e584e703c97cee3e1bcc176c4a383cacf7095289178949e56f6f1165eca"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-subscription.png",
+      "id": 39784,
+      "bytes": 284206,
+      "width": 780,
+      "height": 2368,
+      "valid": true,
+      "sha256": "fcc4ee2a0057faf851bd0aed43aea75aec4c5171465e49c1b1c2167a276c8e42"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-washing.png",
+      "id": 39820,
+      "bytes": 259402,
+      "width": 780,
+      "height": 2200,
+      "valid": true,
+      "sha256": "2f037d7c8a272145747691152846014055f9cd4471befe1828cec8325c204712"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-bins.png",
+      "id": 39856,
+      "bytes": 256868,
+      "width": 780,
+      "height": 2248,
+      "valid": true,
+      "sha256": "f17d12bd38becf66beb725c85a2497a75c725b4013c60d876f7ef08c90f71216"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-data.png",
+      "id": 39892,
+      "bytes": 290871,
+      "width": 780,
+      "height": 2392,
+      "valid": true,
+      "sha256": "eeacba98b7029bb6f54a0c2bdea61cfbe5f48f24c86292052ee89b8092f00769"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-reader-app.png",
+      "id": 39928,
+      "bytes": 164701,
+      "width": 780,
+      "height": 1862,
+      "valid": true,
+      "sha256": "e8f503596bc334ba874ca8a0e264c3dda76314d7b63b0652a4f3d435ea491ecc"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/45-state-action.png",
+      "id": 39960,
+      "bytes": 218083,
+      "width": 780,
+      "height": 2220,
+      "valid": true,
+      "sha256": "4e54925cbeb093bf0fa60d20103144ad58997fff018b43b5d523a16536e36211"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-compact-screen.png",
+      "id": 39999,
+      "bytes": 136129,
+      "width": 750,
+      "height": 1878,
+      "valid": true,
+      "sha256": "d0b86e7fbfdf87a023a238bd40886e34590c8f19ff63d2f66ae1f72773d32ada"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/44-compact-screen.png",
+      "id": 40073,
+      "bytes": 291384,
+      "width": 750,
+      "height": 2590,
+      "valid": true,
+      "sha256": "a5f2a73782fe7e74b09eb28ba389defff88641a739bc76b935adc99d0193d4c0"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/45-compact-received.png",
+      "id": 40120,
+      "bytes": 183001,
+      "width": 750,
+      "height": 2100,
+      "valid": true,
+      "sha256": "a5c559796891b6178a03378b8c91f6b32ad0acf3f8545ddb9ccb9a58c5c374a9"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-compact-privacy.png",
+      "id": 40161,
+      "bytes": 296436,
+      "width": 750,
+      "height": 2296,
+      "valid": true,
+      "sha256": "d433b4a5917f7ce6cc1840bea6349325f0897e0b4646ebe3132a50fbb97e42a2"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/45-compact-action.png",
+      "id": 40197,
+      "bytes": 216449,
+      "width": 750,
+      "height": 2220,
+      "valid": true,
+      "sha256": "6c4d36322d85243afde531634a99b3197a2120fe768d6f0041e74e85c328d144"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-large-screen.png",
+      "id": 40236,
+      "bytes": 155866,
+      "width": 780,
+      "height": 2050,
+      "valid": true,
+      "sha256": "dc45aa753930a54ecc1f98313577671bd126849e02f264847a8eca029bd9b973"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/44-large-screen.png",
+      "id": 40310,
+      "bytes": 344732,
+      "width": 780,
+      "height": 3158,
+      "valid": true,
+      "sha256": "f7da33213717d5dded3d53352bc48a387e0aae5226a2d8f5f8968bd2c6847fd5"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/45-large-received.png",
+      "id": 40357,
+      "bytes": 212877,
+      "width": 780,
+      "height": 2488,
+      "valid": true,
+      "sha256": "7363485ac3924fb149dcda6190c801e94518eba752618a42ba1321d99ff37312"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/43-large-privacy.png",
+      "id": 40398,
+      "bytes": 352228,
+      "width": 780,
+      "height": 2816,
+      "valid": true,
+      "sha256": "e2572f5610b8fd2c8371b2cdb0dc04ac1a8ab77051b1894ee462f1ce88d78a1d"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/full/45-large-action.png",
+      "id": 40434,
+      "bytes": 255647,
+      "width": 780,
+      "height": 2740,
+      "valid": true,
+      "sha256": "65e313b758048a18961f6f40c62ce64e68926665b2b0bca1d123d19f48fe08c4"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-already-none.png",
+      "id": 40473,
+      "bytes": 148067,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "e6f9695431eb3879a8ec13b5451671be00444ff18ad6b2bc5c864c25cc023a7f"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-already-subscription.png",
+      "id": 40500,
+      "bytes": 148764,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "9231969d709a66f0092a5dc392a1558116987e42064981c4a9282ccb7be4fe43"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-already-assigned.png",
+      "id": 40528,
+      "bytes": 143911,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "aec072674651181bd0aa8e7cbfd602f89a5711f2c93638fac8f4906b978a7d91"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-already-return.png",
+      "id": 40556,
+      "bytes": 163694,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "791b3e8bc407b1aa2981eb3fe18fc9e16f84c30de778a18e95aa81f8be97ae99"
+    },
+    {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M4-43-45-v0.1/states/45-already-dual.png",
+      "id": 40585,
+      "bytes": 171632,
+      "width": 780,
+      "height": 1688,
+      "valid": true,
+      "sha256": "e8bd5699b0317a237d801cf978173c52677d52c0c83895e5cede6ff16211c56e"
+    }
+  ],
+  "clearances": [
+    {
+      "n": 44,
+      "group": "main",
+      "variant": "",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 45,
+      "group": "main",
+      "variant": "",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "state",
+      "variant": "none",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "state",
+      "variant": "subscription",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "state",
+      "variant": "assigned",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "state",
+      "variant": "return",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "state",
+      "variant": "dual",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "compact",
+      "variant": "Outstanding services",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 45,
+      "group": "compact",
+      "variant": "Request received",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 44,
+      "group": "large",
+      "variant": "Outstanding services",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    },
+    {
+      "n": 45,
+      "group": "large",
+      "variant": "Request received",
+      "gap": 24,
+      "bottom": 36,
+      "scroll": "vertical"
+    }
+  ],
+  "newDecorativeBrand": [],
+  "mainCount": 3,
+  "additionalScreens": 34,
+  "sheetStateFrames": 24,
+  "scope": "43–45 / AC09 only. No native-runtime, OS-keyboard, screen-reader or provider testing."
+}

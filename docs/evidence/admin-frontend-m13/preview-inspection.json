@@ -1,0 +1,212 @@
+{
+  "finalisedAt": "2026-11-27T17:13:03.017Z",
+  "totalReportingPngs": 29,
+  "selectedOpenedAndInspected": 19,
+  "mainViews": 10,
+  "scrolledViews": 4,
+  "selectedStateViews": 5,
+  "byteIdenticalToEarlierInspection": 16,
+  "reopenedAfterFullCapture": [
+    "A61-subscription-four-slots-recognition-unresolved.png",
+    "A62-accepted-mapping-original-history.png",
+    "A64-filtered-report-real-csv.png"
+  ],
+  "notIndependentlyVisuallyInspected": [
+    "A60-settlement142-fee3-transfer139.png",
+    "A60-source-overview.png",
+    "A62-duplicate-mapping-blocked.png",
+    "A62-pending-mapping-no-financial-effect.png",
+    "A62-read-only-approval-denied.png",
+    "A62-stale-proposal-preserves-current-map.png",
+    "A63-incomplete-empty-period-no-profit.png",
+    "A63-obligation-costs-not-payments.png",
+    "A64-fuel-issues-and-unvalued-variance.png",
+    "A64-internal-transfer-paired-net-zero.png"
+  ],
+  "findings": [
+    "Readable wrapped headings, fields and action labels at1024/390; no page overflow in the selected main previews.",
+    "Wide source tables intentionally scroll; final-column previews show reachable evidence and Inspect actions. Browser ArrowRight and last-column bounds are separately asserted.",
+    "Subscription detail distinguishes missing accepted amount and uncalculated earned/deferred amounts from legitimate zero confirmed refunds; four slots and two fulfilled services remain separate.",
+    "Accepted category mapping keeps source180 and original history; failed save retains review and controls; restricted report exposes no source table or export.",
+    "No broad visual polishing performed. No native-runtime, OS-keyboard, screen-reader or FigCraft playback claim."
+  ],
+  "files": [
+    {
+      "name": "A60-1024.png",
+      "width": 1024,
+      "height": 3448,
+      "sha256": "6896d552be9b122c4bcd9cb74ea163854bb15e349f22241c1768e1cea53ac2ef",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A60-390.png",
+      "width": 390,
+      "height": 4918,
+      "sha256": "ad8b98608c4f90cb1febab741fd8a7216256616b8d47f04c60eec52c6a29a4cb",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A61-1024.png",
+      "width": 1024,
+      "height": 2094,
+      "sha256": "514d60e0ed8c4ad7ac69d335c13a441c4e90cd0011eaf99e8a00c51686809694",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A61-390.png",
+      "width": 390,
+      "height": 2912,
+      "sha256": "a1fdf55e38ff325d5566839b4091df5f14d0248e528fa94dee918bc4eea653ec",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A62-1024.png",
+      "width": 1024,
+      "height": 1431,
+      "sha256": "285d378f302fa872580e3a644b4b390c4e82779ce1779c96e638514ded0390f4",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A62-390.png",
+      "width": 390,
+      "height": 2082,
+      "sha256": "a8cddda4a1a020999a072d28650d456285e93e94d7a988871abbaf7a52a4ce3a",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A63-1024.png",
+      "width": 1024,
+      "height": 3516,
+      "sha256": "3f1ed165aeba089911e8de22fdc45345e5b3183180a5a77da9e71b0c815d3e05",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A63-390.png",
+      "width": 390,
+      "height": 4615,
+      "sha256": "2678efb416470e8bf55a12836dd7e4e57e5896b21d9ce03c1b82c6e188827b1b",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A64-1024.png",
+      "width": 1024,
+      "height": 2548,
+      "sha256": "359969a366dfe740bdc899c06549cafdcbba8ccda6ce0519d5491c126b61ec41",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A64-390.png",
+      "width": 390,
+      "height": 3304,
+      "sha256": "273e1764bbb2fede52c0b066d95983d9762fc3d8d2805b18c4bbcbc3b2065ae2",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A60-390-scrolled.png",
+      "width": 390,
+      "height": 900,
+      "sha256": "bb8ab8edde553d93869ef9aab74a6d5c46369b0f8f202aeb873022e1702082d0",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A61-390-scrolled.png",
+      "width": 390,
+      "height": 900,
+      "sha256": "a95dcb0166e50329a6d45ab0f8782c2f12842542c7cb1837bed6c2d13d5f0f00",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A63-390-scrolled.png",
+      "width": 390,
+      "height": 900,
+      "sha256": "4391d41ef3d14c67a59390c9969723fdee052ebfb3e595667bfd416afe73a570",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A64-390-scrolled.png",
+      "width": 390,
+      "height": 900,
+      "sha256": "0426acab00587a3f0b8af07a68429ee8931a83b026b4122f0c4a53c07dfd1a9d",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A61-subscription-four-slots-recognition-unresolved.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "15f91fdea595b5cd0cd0028c685ba568e8523a4cae7423c90220d8305ad91856",
+      "unchangedSinceInspection": false,
+      "inspected": true,
+      "reopenedAfterFullCapture": true
+    },
+    {
+      "name": "A62-accepted-mapping-original-history.png",
+      "width": 1440,
+      "height": 1439,
+      "sha256": "0b1e5da652c8428fc2ac564411da12142bc94b99096bc444a42cf0e2fb8aa3f2",
+      "unchangedSinceInspection": false,
+      "inspected": true,
+      "reopenedAfterFullCapture": true
+    },
+    {
+      "name": "A62-failed-approval-no-partial-effect.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "fca96139d4cb6d5e329e5708c749d4158318c996ed80cbd36ca3f55fbef2fb2d",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    },
+    {
+      "name": "A64-filtered-report-real-csv.png",
+      "width": 1440,
+      "height": 1373,
+      "sha256": "8bc9019c21bef3ab59fea2af0fd467faa274d190382b81b28e382e111d564fe6",
+      "unchangedSinceInspection": false,
+      "inspected": true,
+      "reopenedAfterFullCapture": true
+    },
+    {
+      "name": "A64-restricted-fuel-report.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "bbe67d9c0bd102147a1f3a56a213e90b5621a591e990c2d50731f13a99349f13",
+      "unchangedSinceInspection": true,
+      "inspected": true,
+      "reopenedAfterFullCapture": false
+    }
+  ],
+  "notRun": [
+    "Native mobile/runtime",
+    "OS-keyboard",
+    "Screen-reader",
+    "FigCraft playback"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "A08",
+  "route": "/handover",
+  "heading": "Daily close and handover",
+  "text": "Daily close and handoverMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / BaatsonaStock and property follow-up3 inventory exceptions · no automatic financial loss or operational completionDisposable work gloves · 0 pairs available · threshold 10Cleaning cloths · 3 packs available · threshold 5INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains openOpen stock and assetsOffice fuel follow-up0 fuel exceptions · physical stock and consumption remain separateOpen office fuelAttention5 scheduled2 completed collections3 outstanding collections2 eligible unassignedOutstanding workAdjoa Asare · COL-B01-03Collection: Not started · UnassignedOpen bookingKwesi Appiah · COL-B01-04Collection: In progress · Kwame AduOpen bookingAbena Addo · COL-B01-05Collection: Not started · UnassignedOpen bookingKofi Owusu · DMP-M02Company depot · Washing · Original still owed · UnscheduledInspect return task WASH-KOFIInspect bin workAma Mensah · DMP-M01Ready at depot · return owed · Washed · Original still owed · 15 Feb · 09:00–12:00TMP-M01 · Temporary retrieval owed · Included rubbish owedInspect return task RET-FEB-02Inspect bin workDEL-M5-01 · Bin deliveryDMP-L01 · Planned · 12:00–15:00Review exceptions and follow-up ownersHandover reviewOriginals still owed2Temporary retrievals1Pending driver actions0Open critical exceptions2Handover note (required)Review and record handoverReviewing the day leaves unfinished work open. This is a local mock operational review, not an accounting close.",
+  "buttons": [
+    {
+      "text": "Review and record handover",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Disposable work gloves · 0 pairs available · threshold 10",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "Cleaning cloths · 3 packs available · threshold 5",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains open",
+      "href": "/incidents?incident=INC-TOOL-DEMO-01"
+    },
+    {
+      "text": "Open stock and assets",
+      "href": "/stock"
+    },
+    {
+      "text": "Open office fuel",
+      "href": "/fuel"
+    },
+    {
+      "text": "Attention",
+      "href": "/attention"
+    },
+    {
+      "text": "Open booking",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Open booking",
+      "href": "/bookings/COL-B01-04"
+    },
+    {
+      "text": "Open booking",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "Inspect return task WASH-KOFI",
+      "href": "/returns/WASH-KOFI"
+    },
+    {
+      "text": "Inspect bin work",
+      "href": "/routes?view=bins"
+    },
+    {
+      "text": "Inspect return task RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Inspect bin work",
+      "href": "/routes?view=bins"
+    },
+    {
+      "text": "Review exceptions and follow-up owners",
+      "href": "/attention"
+    }
+  ],
+  "inputs": 1,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

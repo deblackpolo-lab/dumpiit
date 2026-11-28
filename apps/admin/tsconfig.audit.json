@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "node",
+      "vite/client",
+      "vitest/globals",
+      "@testing-library/jest-dom"
+    ]
+  },
+  "include": [
+    "e2e/acceptance.spec.ts",
+    "e2e/acceptance-register.ts",
+    "e2e/evidence.ts",
+    "e2e/bin-helpers.ts",
+    "e2e/routing-workflows.spec.ts"
+  ]
+}

@@ -1,0 +1,1190 @@
+{
+  "V": {
+    "b3Tab": "VariableID:357",
+    "b3Bins": "VariableID:358",
+    "b3Waste": "VariableID:359",
+    "b3Vehicles": "VariableID:360",
+    "b3Load": "VariableID:361",
+    "b3Ready": "VariableID:362",
+    "b3Loading": "VariableID:363",
+    "b3Empty": "VariableID:364",
+    "b3NoResults": "VariableID:365",
+    "b3Failure": "VariableID:366",
+    "b3Denied": "VariableID:367",
+    "b3Stale": "VariableID:368",
+    "b3Query": "VariableID:369",
+    "b3Read": "VariableID:370",
+    "b3Write": "VariableID:371",
+    "b3Publish": "VariableID:372",
+    "b3ShowPublish": "VariableID:373",
+    "b3NoPublish": "VariableID:374",
+    "b3Info": "VariableID:375",
+    "b3InfoShow": "VariableID:376",
+    "b3AutoDialog": "VariableID:377",
+    "b3Dirty": "VariableID:378",
+    "b3CatalogName": "VariableID:379",
+    "b3CatalogDesc": "VariableID:380",
+    "b3CatalogueKind": "VariableID:381",
+    "b3Capacity": "VariableID:382",
+    "b3Available": "VariableID:383",
+    "b3WashEligible": "VariableID:384",
+    "b3TempEligible": "VariableID:385",
+    "b3CatSaved": "VariableID:386",
+    "b3CatError": "VariableID:387",
+    "b3CatErrorText": "VariableID:388",
+    "b3Image": "VariableID:389",
+    "b3Plan": "VariableID:390",
+    "b3PlanName": "VariableID:391",
+    "b3PlanCount": "VariableID:392",
+    "b3PlanPrice": "VariableID:393",
+    "b3Weekday": "VariableID:394",
+    "b3PlanStatus": "VariableID:395",
+    "b3PlanSaved": "VariableID:396",
+    "b3PlanError": "VariableID:397",
+    "b3PlanErrorText": "VariableID:398",
+    "b3Dates": "VariableID:399",
+    "b3DraftRate": "VariableID:400",
+    "b3DraftRateText": "VariableID:401",
+    "b3DraftSpecial": "VariableID:402",
+    "b3DraftSpecialText": "VariableID:403",
+    "b3PublishedRate": "VariableID:404",
+    "b3PublishedVersion": "VariableID:405",
+    "b3DraftVersion": "VariableID:406",
+    "b3Effective": "VariableID:407",
+    "b3EffectiveValid": "VariableID:408",
+    "b3RuleValid": "VariableID:409",
+    "b3RuleError": "VariableID:410",
+    "b3RuleErrorText": "VariableID:411",
+    "b3DraftSaved": "VariableID:412",
+    "b3FailPublish": "VariableID:413",
+    "b3PublishStage": "VariableID:414",
+    "b3StageReview": "VariableID:415",
+    "b3StagePending": "VariableID:416",
+    "b3StageFailed": "VariableID:417",
+    "b3StageSaved": "VariableID:418",
+    "b3PublishText": "VariableID:419",
+    "b3Reason": "VariableID:420",
+    "b3UseDraft": "VariableID:421",
+    "b3VersionLabel": "VariableID:422",
+    "b3Small": "VariableID:423",
+    "b3Medium": "VariableID:424",
+    "b3Large": "VariableID:425",
+    "b3Wash": "VariableID:426",
+    "b3Temp": "VariableID:427",
+    "b3SmallText": "VariableID:428",
+    "b3MediumText": "VariableID:429",
+    "b3LargeText": "VariableID:430",
+    "b3WashText": "VariableID:431",
+    "b3TempText": "VariableID:432",
+    "b3Custom": "VariableID:433",
+    "b3DateLabel": "VariableID:434",
+    "b3CapacityOK": "VariableID:435",
+    "b3WasteType": "VariableID:436",
+    "b3WasteLabel": "VariableID:437",
+    "b3Loose": "VariableID:438",
+    "b3LooseText": "VariableID:439",
+    "b3Vehicle": "VariableID:440",
+    "b3VehicleLabel": "VariableID:441",
+    "b3Funding": "VariableID:442",
+    "b3FundingLabel": "VariableID:443",
+    "b3CoverageLabel": "VariableID:444",
+    "b3Rate": "VariableID:445",
+    "b3Collection": "VariableID:446",
+    "b3Special": "VariableID:447",
+    "b3Washing": "VariableID:448",
+    "b3Temporary": "VariableID:449",
+    "b3Transport": "VariableID:450",
+    "b3WasteExtra": "VariableID:451",
+    "b3Credit": "VariableID:452",
+    "b3Total": "VariableID:453",
+    "b3CurrentTotal": "VariableID:454",
+    "b3DraftTotal": "VariableID:455",
+    "b3Delta": "VariableID:456",
+    "b3CollectionText": "VariableID:457",
+    "b3SpecialText": "VariableID:458",
+    "b3WashingText": "VariableID:459",
+    "b3TemporaryText": "VariableID:460",
+    "b3TransportText": "VariableID:461",
+    "b3WasteExtraText": "VariableID:462",
+    "b3CreditText": "VariableID:463",
+    "b3TotalText": "VariableID:464",
+    "b3CurrentTotalText": "VariableID:465",
+    "b3DraftTotalText": "VariableID:466",
+    "b3DeltaText": "VariableID:467",
+    "b3QuoteValid": "VariableID:468",
+    "b3QuoteBlocked": "VariableID:469",
+    "b3QuoteError": "VariableID:470",
+    "b3QuoteFailed": "VariableID:471",
+    "b3NoWash": "VariableID:472",
+    "b3AllWash": "VariableID:473",
+    "b3PartialWash": "VariableID:474",
+    "b3RuleScope": "VariableID:475",
+    "b3RuleCurrency": "VariableID:476",
+    "b3RuleQty": "VariableID:477",
+    "b3PublishedHistory": "VariableID:478",
+    "b3Historic": "VariableID:479",
+    "b3WashLabel": "VariableID:480",
+    "b3CompatLabel": "VariableID:481",
+    "b3CatBin": "VariableID:482",
+    "b3CatWaste": "VariableID:483",
+    "b3CatVehicle": "VariableID:484",
+    "b3ImageSmall": "VariableID:485",
+    "b3ImageMedium": "VariableID:486",
+    "b3ImageLarge": "VariableID:487",
+    "b3ImageOpen": "VariableID:488",
+    "b3ImageBox": "VariableID:489",
+    "b3Monthly": "VariableID:490",
+    "b3Weekly": "VariableID:491",
+    "b3CanContinue": "VariableID:492",
+    "b3CannotContinue": "VariableID:493",
+    "b3HistoricalLabel": "VariableID:494",
+    "b3ImageVisible": "VariableID:495",
+    "b3RuleFamily": "bqvb3RuleFamily",
+    "b3RuleAmount": "bqvb3RuleAmount",
+    "b3RuleUnit": "bqvb3RuleUnit",
+    "b3DraftWash": "bqvb3DraftWash",
+    "b3DraftTemp": "bqvb3DraftTemp",
+    "b3DraftUpgrade": "bqvb3DraftUpgrade",
+    "b3SelectedWash": "bqvb3SelectedWash",
+    "b3SelectedTemp": "bqvb3SelectedTemp",
+    "b3SelectedUpgrade": "bqvb3SelectedUpgrade",
+    "b3CurrentSpecial": "bqvb3CurrentSpecial",
+    "b3CurrentTransport": "bqvb3CurrentTransport",
+    "b3DraftTransport": "bqvb3DraftTransport",
+    "b3Scheduled": "bqvb3Scheduled",
+    "b3DraftState": "bqvb3DraftState",
+    "b3DraftStateDetail": "bqvb3DraftStateDetail",
+    "b3DraftWashText": "bqvb3DraftWashText",
+    "b3DraftTempText": "bqvb3DraftTempText",
+    "b3DraftUpgradeText": "bqvb3DraftUpgradeText"
+  },
+  "defaults": {
+    "b3RuleFamily": 0,
+    "b3RuleAmount": "GH₵22.00",
+    "b3RuleUnit": "Medium collection / bin",
+    "b3DraftWash": 7,
+    "b3DraftTemp": 8,
+    "b3DraftUpgrade": 24,
+    "b3SelectedWash": 7,
+    "b3SelectedTemp": 8,
+    "b3SelectedUpgrade": 24,
+    "b3CurrentSpecial": 15,
+    "b3CurrentTransport": 0,
+    "b3DraftTransport": 0,
+    "b3Scheduled": false,
+    "b3DraftState": "Draft",
+    "b3DraftStateDetail": "Unpublished",
+    "b3DraftWashText": "GH₵7.00",
+    "b3DraftTempText": "GH₵8.00",
+    "b3DraftUpgradeText": "GH₵24.00"
+  },
+  "calc": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3SelectedWash"
+      },
+      "value": 7
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3SelectedTemp"
+      },
+      "value": 8
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3SelectedUpgrade"
+      },
+      "value": 24
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3UseDraft",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3SelectedWash"
+              },
+              "expression": "b3DraftWash"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3SelectedTemp"
+              },
+              "expression": "b3DraftTemp"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3SelectedUpgrade"
+              },
+              "expression": "b3DraftUpgrade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3CurrentSpecial"
+      },
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Custom",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3CurrentSpecial"
+              },
+              "value": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3CurrentTransport"
+      },
+      "value": 0
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftTransport"
+      },
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3CurrentTransport"
+              },
+              "value": 24
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3DraftTransport"
+              },
+              "expression": "b3DraftUpgrade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:445",
+      "expression": "b3PublishedRate"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3UseDraft",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:445",
+              "expression": "b3DraftRate"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:422",
+              "value": "Draft · SAMPLE-PRICE-02"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:422",
+              "expression": "b3PublishedVersion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:446",
+      "expression": "b3Small * 12 + b3Medium * b3Rate + b3Large * 32 + b3Loose * 10"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:447",
+      "expression": "0"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Custom",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b3UseDraft",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:447",
+                      "expression": "b3DraftSpecial"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:447",
+                      "value": 15
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:448",
+      "expression": "b3Wash * b3SelectedWash"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Wash == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:427",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:449",
+      "expression": "b3Temp * b3SelectedTemp"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:450",
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:450",
+              "expression": "b3SelectedUpgrade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:451",
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:451",
+              "value": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:451",
+              "value": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:452",
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Funding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:452",
+              "expression": "b3Small * 12 + b3Medium * b3Rate + b3Large * 32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:453",
+      "expression": "b3Collection + b3Special + b3Washing + b3Temporary + b3Transport + b3WasteExtra - b3Credit"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:454",
+      "expression": "b3Small * 12 + b3Medium * b3PublishedRate + b3Large * 32 + b3Loose * 10 + b3CurrentSpecial + b3Wash * 7 + b3Temp * 8 + b3CurrentTransport + b3WasteExtra"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Funding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:454",
+              "expression": "b3CurrentTotal - (b3Small * 12 + b3Medium * b3PublishedRate + b3Large * 32)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:455",
+      "expression": "b3Small * 12 + b3Medium * b3DraftRate + b3Large * 32 + b3Loose * 10 + b3CurrentSpecial + b3Wash * b3DraftWash + b3Temp * b3DraftTemp + b3DraftTransport + b3WasteExtra"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Funding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:455",
+              "expression": "b3DraftTotal - (b3Small * 12 + b3Medium * b3DraftRate + b3Large * 32)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:456",
+      "expression": "b3DraftTotal - b3CurrentTotal"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:472",
+      "expression": "b3Wash == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:473",
+      "expression": "b3Wash > 0 && b3Wash == b3Medium"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:474",
+      "expression": "b3Wash > 0 && b3Wash < b3Medium"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:470",
+      "value": ""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:468",
+      "expression": "b3WasteType != 3 && b3CapacityOK && b3Vehicle != 3 && !(b3Funding == 1 && b3Custom) && !(b3WasteType == 2 && b3Loose == 0) && !(b3Loose > 0 && b3Vehicle == 0) && !(b3Loose > 0 && b3Vehicle == 1 && (b3Loose + b3Small + 2*b3Medium + 3*b3Large + 4 > 8)) && (b3Small + b3Medium + b3Large + b3Loose > 0) && !(b3Vehicle == 2 && b3Loose + b3Small + 2*b3Medium + 3*b3Large + 4 > 16)"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Unsupported waste. Select an eligible category; no automatic booking is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 2 && b3Loose == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Bulky waste requires the separate loose-load branch and a compatible vehicle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Choose a compatible transport category for the loose load."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 1 && (b3Loose + b3Small + 2*b3Medium + 3*b3Large + 4 > 8)",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Load exceeds this sample open-bed compatibility rule. Choose the eligible box-truck category."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Vehicle == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Selected vehicle category is unavailable. Choose an available compatible category."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "!b3CapacityOK",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "17 February has no configured collection capacity. A special-date fee cannot make it available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Funding == 1 && b3Custom",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Included-plan custom-date treatment needs O1/O3 review. No credit or fee is calculated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Small + b3Medium + b3Large + b3Loose == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Select at least one bin or loose item to calculate a price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Vehicle == 2 && b3Loose + b3Small + 2*b3Medium + 3*b3Large + 4 > 16",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Load exceeds the sample box-truck compatibility rule. Reduce this load; no quote fallback is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:469",
+      "expression": "!b3QuoteValid || b3QuoteFailed"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:468",
+      "expression": "b3QuoteValid && !b3QuoteFailed"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3QuoteFailed",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:470",
+              "value": "Calculation failed. Inputs are retained; retry the calculation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:428",
+      "expression": "\"\" + b3Small"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:429",
+      "expression": "\"\" + b3Medium"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:430",
+      "expression": "\"\" + b3Large"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:431",
+      "expression": "\"\" + b3Wash"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:432",
+      "expression": "\"\" + b3Temp"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:439",
+      "expression": "\"\" + b3Loose"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:457",
+      "expression": "\"GH₵\" + b3Collection + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:458",
+      "expression": "\"GH₵\" + b3Special + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:459",
+      "expression": "\"GH₵\" + b3Washing + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:460",
+      "expression": "\"GH₵\" + b3Temporary + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:462",
+      "expression": "\"GH₵\" + b3WasteExtra + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:464",
+      "expression": "\"GH₵\" + b3Total + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:465",
+      "expression": "\"GH₵\" + b3CurrentTotal + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:466",
+      "expression": "\"GH₵\" + b3DraftTotal + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:463",
+      "expression": "\"−GH₵\" + b3Credit + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:467",
+      "expression": "\"+GH₵\" + b3Delta + \".00\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Transport == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:461",
+              "value": "Included · GH₵0.00"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:461",
+              "expression": "\"GH₵\" + b3Transport + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:401",
+      "expression": "\"GH₵\" + b3DraftRate + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:403",
+      "expression": "\"GH₵\" + b3DraftSpecial + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3RuleUnit"
+      },
+      "value": "Medium collection / bin"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3RuleAmount"
+      },
+      "expression": "\"GH₵\" + b3DraftRate + \".00\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Medium washing / selected bin"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftWash + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Medium temporary / replacement"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftTemp + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Special date / eligible visit"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftSpecial + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 4",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Box-truck upgrade / loose load"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftUpgrade + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftWashText"
+      },
+      "expression": "\"GH₵\" + b3DraftWash + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftTempText"
+      },
+      "expression": "\"GH₵\" + b3DraftTemp + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftUpgradeText"
+      },
+      "expression": "\"GH₵\" + b3DraftUpgrade + \".00\""
+    }
+  ],
+  "modes": [
+    {
+      "type": "setVariable",
+      "variable": "VariableID:358",
+      "expression": "b3Tab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:359",
+      "expression": "b3Tab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:360",
+      "expression": "b3Tab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:362",
+      "expression": "b3Load == 0 || b3Load == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:363",
+      "expression": "b3Load == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:364",
+      "expression": "b3Load == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:365",
+      "expression": "b3Load == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:366",
+      "expression": "b3Load == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:367",
+      "expression": "b3Load == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:368",
+      "expression": "b3Load == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:373",
+      "expression": "b3Publish"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:374",
+      "expression": "!b3Publish"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:415",
+      "expression": "b3PublishStage == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:416",
+      "expression": "b3PublishStage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:417",
+      "expression": "b3PublishStage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:418",
+      "expression": "b3PublishStage == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:490",
+      "expression": "b3Plan == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:491",
+      "expression": "b3Plan == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:492",
+      "expression": "!b3Historic && b3Publish && b3RuleValid"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:493",
+      "expression": "b3Historic || !b3Publish || !b3RuleValid"
+    }
+  ],
+  "ruleAmount": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3RuleUnit"
+      },
+      "value": "Medium collection / bin"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3RuleAmount"
+      },
+      "expression": "\"GH₵\" + b3DraftRate + \".00\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Medium washing / selected bin"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftWash + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Medium temporary / replacement"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftTemp + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Special date / eligible visit"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftSpecial + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3RuleFamily == 4",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleUnit"
+              },
+              "value": "Box-truck upgrade / loose load"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3RuleAmount"
+              },
+              "expression": "\"GH₵\" + b3DraftUpgrade + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftWashText"
+      },
+      "expression": "\"GH₵\" + b3DraftWash + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftTempText"
+      },
+      "expression": "\"GH₵\" + b3DraftTemp + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftUpgradeText"
+      },
+      "expression": "\"GH₵\" + b3DraftUpgrade + \".00\""
+    }
+  ]
+}

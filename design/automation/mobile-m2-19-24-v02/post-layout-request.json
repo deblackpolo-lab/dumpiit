@@ -1,0 +1,110 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 15,
+      "label": "Preserve explicit unsuccessful return variant",
+      "commands": [
+        {
+          "command": "edit.duplicate",
+          "params": {
+            "ids": [
+              11174
+            ],
+            "dx": 0,
+            "dy": 0,
+            "map": true
+          },
+          "as": "failedReturn"
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "failedReturn",
+                "field": "ids/0"
+              }
+            ],
+            "props": {
+              "x": 0,
+              "y": 12272,
+              "name": "24 / HI-02 · unsuccessful original-bin return",
+              "pluginData": {
+                "dumpit.primary": "false",
+                "dumpit.number": "24",
+                "dumpit.canonicalId": "HI-02",
+                "dumpit.status": "Pending owner review",
+                "dumpit.variant": "Return unsuccessful; original still owed"
+              }
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "failedReturn",
+                "field": "map/11216"
+              }
+            ],
+            "props": {
+              "characters": "Mon 30 Nov · 09:00–12:00\nReturn unsuccessful · access unavailable\nOriginal bin still owed · contact support"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "failedReturn",
+                "field": "map/11214"
+              }
+            ],
+            "props": {
+              "characters": "Washed · ready for return"
+            }
+          }
+        },
+        {
+          "command": "node.create",
+          "params": {
+            "type": "text",
+            "parent": 8692,
+            "name": "Review label",
+            "x": 0,
+            "y": 12206,
+            "width": 390,
+            "height": 48,
+            "text": "24 / HI-02 · unsuccessful return\nSynthetic later-stage variant; original bin remains owed.",
+            "props": {
+              "fontFamily": "Poppins",
+              "fontSize": 12,
+              "lineHeight": 16,
+              "fill": "#B9B9B9"
+            },
+            "select": false
+          },
+          "as": "failedReturnLabel"
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 15,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft"
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": 15,
+      "depth": 1,
+      "maxBytes": 8000
+    }
+  }
+]

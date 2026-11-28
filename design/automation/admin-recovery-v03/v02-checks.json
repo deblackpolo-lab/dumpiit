@@ -1,0 +1,141 @@
+{
+  "method": "New replay of saved native action ASTs; no native UI/runtime claim",
+  "pass": 32,
+  "fail": 1,
+  "results": [
+    {
+      "name": "All 75 primary IDs and 150 width studies remain represented",
+      "pass": true
+    },
+    {
+      "name": "Every saved native action destination resolves",
+      "pass": true
+    },
+    {
+      "name": "B14 shared Dashboard and Bookings navigate to actual canonical tasks",
+      "pass": false,
+      "error": "Values have same structure but are not reference-equal:\n\n[]\n",
+      "stack": "AssertionError [ERR_ASSERTION]: Values have same structure but are not reference-equal:\n\n[]\n"
+    },
+    {
+      "name": "Global workspace module destinations and native Back retain selected state",
+      "pass": true
+    },
+    {
+      "name": "Global notifications and account open actual drawers",
+      "pass": true
+    },
+    {
+      "name": "Denied Finance remains denied; staff selection does not grant read permission",
+      "pass": true
+    },
+    {
+      "name": "Expired session recovers to requested task without clearing a custody event",
+      "pass": true
+    },
+    {
+      "name": "Unauthorised identity cannot recover or acquire Driver/Admin scope",
+      "pass": true
+    },
+    {
+      "name": "1024 and 1366 shared sidebar navigation retain their layout widths",
+      "pass": true
+    },
+    {
+      "name": "Journey B settlement → account → financial overview → report",
+      "pass": true
+    },
+    {
+      "name": "MAJ03 before original return projects depot custody and owed return",
+      "pass": true
+    },
+    {
+      "name": "Journey F support → original handback → customer → bin custody",
+      "pass": true
+    },
+    {
+      "name": "Temporary retrieval remains an independent physical event and included rubbish stays separate",
+      "pass": true
+    },
+    {
+      "name": "Wrong original identity blocks custody acceptance",
+      "pass": true
+    },
+    {
+      "name": "Failed and pending handover preserve accepted custody",
+      "pass": true
+    },
+    {
+      "name": "Repeated original completion preserves one accepted event",
+      "pass": true
+    },
+    {
+      "name": "Non-Ama customer selection does not acquire Ama handback",
+      "pass": true
+    },
+    {
+      "name": "Connected stock reflects accepted PO2 receipt without a duplicate stock event",
+      "pass": true
+    },
+    {
+      "name": "New supplier payment reduces the same account once and reports its unpaid obligation",
+      "pass": true
+    },
+    {
+      "name": "Salary payment changes paid/due/account projections without another salary cost",
+      "pass": true
+    },
+    {
+      "name": "Journey E full receipt, two vehicle issues, unaccepted variance and report",
+      "pass": true
+    },
+    {
+      "name": "Journey A operations reaches assignment and route with the same booking",
+      "pass": true
+    },
+    {
+      "name": "Journey C new PO2, accepted receipt, stock, invoice, payment, account and report",
+      "pass": true
+    },
+    {
+      "name": "Journey D employee salary payment keeps one obligation and reaches current account/report",
+      "pass": true
+    },
+    {
+      "name": "A21 temporary projection changes only after its own accepted handover",
+      "pass": true
+    },
+    {
+      "name": "Second accepted settlement changes account once without another customer sale",
+      "pass": true
+    },
+    {
+      "name": "Pending salary survives account navigation and resumes the same confirmation",
+      "pass": true
+    },
+    {
+      "name": "Pending fuel receipt survives source navigation and retains measured evidence",
+      "pass": true
+    },
+    {
+      "name": "Pending goods receipt survives account navigation and keeps its original source",
+      "pass": true
+    },
+    {
+      "name": "Pending supplier payment survives account navigation without a premature outflow",
+      "pass": true
+    },
+    {
+      "name": "Custody permission or unavailable source does not open the physical record",
+      "pass": true
+    },
+    {
+      "name": "Employee pay-history permission does not grant payroll access",
+      "pass": true
+    },
+    {
+      "name": "The linked receipt is counted once in inventory, and cannot be accepted again there",
+      "pass": true
+    }
+  ]
+}

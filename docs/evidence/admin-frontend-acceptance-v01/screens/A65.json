@@ -1,0 +1,65 @@
+{
+  "id": "A65",
+  "route": "/support",
+  "heading": "Support cases",
+  "text": "Support cases19 Feb · Spintex / Baatsona · Updated 10:40CasesRecoveryNotificationsDeletion requestsSynthetic fixture clock: 19 February 2027 · 13:30 UTC. Communications and coordination are mock records.Find case, customer or sourceCase status filterAll statusesOpenInvestigatingCustomer information neededRecovery reviewResolvedCase category filterAll categoriesMissed collectionIncomplete collectionDelayed collectionPayment disputeSubscription problemOriginal bin not returnedTemporary bin not retrievedWashing delayDamaged or missing binScheduling problemOtherCase reported dateClear case filtersNew support caseScroll horizontally for more columns.Case / customerIssue / sourceOwner / statusNext action / follow-upSUP-B13-DEMO-01Ama Mensah2027-02-19T13:00:00ZOriginal bin not returnedOriginal bin return follow-upReturn · RET-FEB-02UnassignedOpenReview original return and separate temporary retrievalNo staff follow-up recordedSUP-B13-DEMO-02Abena Addo2027-02-19T13:00:00ZMissed collectionReported missed included collectionBooking · COL-B01-05UnassignedInvestigatingInvestigate original service and arrangementNo staff follow-up recordedSUP-B13-DEMO-03Kofi Owusu2027-02-19T13:00:00ZWashing delayWashing and original-return follow-upBooking · COL-M5-01UnassignedOpenInspect washing source; no turnaround promiseNo staff follow-up recorded",
+  "buttons": [
+    {
+      "text": "Clear case filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "New support case",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Cases",
+      "href": "/support"
+    },
+    {
+      "text": "Recovery",
+      "href": "/service-recovery"
+    },
+    {
+      "text": "Notifications",
+      "href": "/notifications"
+    },
+    {
+      "text": "Deletion requests",
+      "href": "/deletion-requests"
+    },
+    {
+      "text": "SUP-B13-DEMO-01",
+      "href": "/support/SUP-B13-DEMO-01"
+    },
+    {
+      "text": "Return · RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "SUP-B13-DEMO-02",
+      "href": "/support/SUP-B13-DEMO-02"
+    },
+    {
+      "text": "Booking · COL-B01-05",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "SUP-B13-DEMO-03",
+      "href": "/support/SUP-B13-DEMO-03"
+    },
+    {
+      "text": "Booking · COL-M5-01",
+      "href": "/bookings/COL-M5-01"
+    }
+  ],
+  "inputs": 4,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

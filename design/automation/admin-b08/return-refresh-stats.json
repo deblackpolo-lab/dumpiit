@@ -1,0 +1,4366 @@
+{
+  "sourceCalculator": 495,
+  "handlers": 545,
+  "stats": [
+    {
+      "id": 42427,
+      "name": "Expenses & purchasing",
+      "key": "40-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37720,
+      "name": "Expenses",
+      "key": "40-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37724,
+      "name": "Suppliers",
+      "key": "40-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37727,
+      "name": "Purchases",
+      "key": "40-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37729,
+      "name": "Review scenarios",
+      "key": "40-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37735,
+      "name": "Retry loading",
+      "key": "40-1440",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 37740,
+      "name": "Reset scope",
+      "key": "40-1440",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 37745,
+      "name": "Clear search",
+      "key": "40-1440",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 37750,
+      "name": "Try again",
+      "key": "40-1440",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 37755,
+      "name": "Review access",
+      "key": "40-1440",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 37760,
+      "name": "Refresh source",
+      "key": "40-1440",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 37769,
+      "name": "Field/Find records",
+      "key": "40-1440",
+      "derive": 14,
+      "before": 7,
+      "after": 15
+    },
+    {
+      "id": 37773,
+      "name": "All records",
+      "key": "40-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37777,
+      "name": "Clear",
+      "key": "40-1440",
+      "derive": 17,
+      "before": 10,
+      "after": 18
+    },
+    {
+      "id": 37780,
+      "name": "Add expense",
+      "key": "40-1440",
+      "derive": 7,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37782,
+      "name": "Expense categories",
+      "key": "40-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37784,
+      "name": "Classification",
+      "key": "40-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37799,
+      "name": "Row EXP-REPAIR-DEMO-01",
+      "key": "40-1440",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37815,
+      "name": "Row EXP-REPAIR-DEMO-02",
+      "key": "40-1440",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37831,
+      "name": "Row EXP-NET-DEMO-01",
+      "key": "40-1440",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37847,
+      "name": "Row EXP-DISPOSAL-DEMO-01",
+      "key": "40-1440",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42429,
+      "name": "Expenses & purchasing",
+      "key": "41-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37952,
+      "name": "Expenses",
+      "key": "41-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37956,
+      "name": "Suppliers",
+      "key": "41-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37959,
+      "name": "Purchases",
+      "key": "41-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 37961,
+      "name": "Review scenarios",
+      "key": "41-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37967,
+      "name": "Retry loading",
+      "key": "41-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 37972,
+      "name": "Reset scope",
+      "key": "41-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 37977,
+      "name": "Clear search",
+      "key": "41-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 37982,
+      "name": "Try again",
+      "key": "41-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 37987,
+      "name": "Review access",
+      "key": "41-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 37992,
+      "name": "Refresh source",
+      "key": "41-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 37999,
+      "name": "Back to expenses",
+      "key": "41-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38001,
+      "name": "Receipt preview",
+      "key": "41-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38003,
+      "name": "Payment allocation",
+      "key": "41-1440",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38005,
+      "name": "History",
+      "key": "41-1440",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38066,
+      "name": "Edit expense draft",
+      "key": "41-1440",
+      "derive": 7,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38068,
+      "name": "Review correction",
+      "key": "41-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38070,
+      "name": "Linked supplier",
+      "key": "41-1440",
+      "derive": 93,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42431,
+      "name": "Expenses & purchasing",
+      "key": "42-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38164,
+      "name": "Expenses",
+      "key": "42-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38167,
+      "name": "Suppliers",
+      "key": "42-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38171,
+      "name": "Purchases",
+      "key": "42-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38173,
+      "name": "Review scenarios",
+      "key": "42-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38179,
+      "name": "Retry loading",
+      "key": "42-1440",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 38184,
+      "name": "Reset scope",
+      "key": "42-1440",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 38189,
+      "name": "Clear search",
+      "key": "42-1440",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 38194,
+      "name": "Try again",
+      "key": "42-1440",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 38199,
+      "name": "Review access",
+      "key": "42-1440",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 38204,
+      "name": "Refresh source",
+      "key": "42-1440",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 38213,
+      "name": "Field/Find records",
+      "key": "42-1440",
+      "derive": 14,
+      "before": 8,
+      "after": 15
+    },
+    {
+      "id": 38217,
+      "name": "All records",
+      "key": "42-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38221,
+      "name": "Clear",
+      "key": "42-1440",
+      "derive": 17,
+      "before": 11,
+      "after": 18
+    },
+    {
+      "id": 38223,
+      "name": "Add supplier",
+      "key": "42-1440",
+      "derive": 92,
+      "before": 33,
+      "after": 1
+    },
+    {
+      "id": 38236,
+      "name": "Row SUP-DEMO-01 · Tema Container Works",
+      "key": "42-1440",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 38249,
+      "name": "Row SUP-DEMO-02 · Spintex Auto Workshop",
+      "key": "42-1440",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 38262,
+      "name": "Row SUP-DEMO-03 · Baatsona Supply Store",
+      "key": "42-1440",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 38275,
+      "name": "Row SUP-DEMO-04 · Office Fuel Supply",
+      "key": "42-1440",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 38288,
+      "name": "Row SUP-DEMO-05 · Accra Equipment Workshop",
+      "key": "42-1440",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 42433,
+      "name": "Expenses & purchasing",
+      "key": "43-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38390,
+      "name": "Expenses",
+      "key": "43-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38393,
+      "name": "Suppliers",
+      "key": "43-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38397,
+      "name": "Purchases",
+      "key": "43-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38399,
+      "name": "Review scenarios",
+      "key": "43-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38405,
+      "name": "Retry loading",
+      "key": "43-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38410,
+      "name": "Reset scope",
+      "key": "43-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38415,
+      "name": "Clear search",
+      "key": "43-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38420,
+      "name": "Try again",
+      "key": "43-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38425,
+      "name": "Review access",
+      "key": "43-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38430,
+      "name": "Refresh source",
+      "key": "43-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38437,
+      "name": "Back to suppliers",
+      "key": "43-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38439,
+      "name": "Edit contact",
+      "key": "43-1440",
+      "derive": 3,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38441,
+      "name": "Create purchase order",
+      "key": "43-1440",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38443,
+      "name": "History",
+      "key": "43-1440",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38489,
+      "name": "Row INV-TCW-DEMO-01",
+      "key": "43-1440",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38502,
+      "name": "Row INV-TCW-DEMO-02",
+      "key": "43-1440",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38515,
+      "name": "Row INV-REPAIR-DEMO-01",
+      "key": "43-1440",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38528,
+      "name": "Row INV-CLEAN-DEMO-01",
+      "key": "43-1440",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38541,
+      "name": "Row INV-FUEL-DEMO-01",
+      "key": "43-1440",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38555,
+      "name": "Open source record",
+      "key": "43-1440",
+      "derive": 144,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38557,
+      "name": "Review payment source",
+      "key": "43-1440",
+      "derive": 65,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38565,
+      "name": "Deactivate supplier",
+      "key": "43-1440",
+      "derive": 1,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42435,
+      "name": "Expenses & purchasing",
+      "key": "44-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38656,
+      "name": "Expenses",
+      "key": "44-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38659,
+      "name": "Suppliers",
+      "key": "44-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38662,
+      "name": "Purchases",
+      "key": "44-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38665,
+      "name": "Review scenarios",
+      "key": "44-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38671,
+      "name": "Retry loading",
+      "key": "44-1440",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 38676,
+      "name": "Reset scope",
+      "key": "44-1440",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 38681,
+      "name": "Clear search",
+      "key": "44-1440",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 38686,
+      "name": "Try again",
+      "key": "44-1440",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 38691,
+      "name": "Review access",
+      "key": "44-1440",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 38696,
+      "name": "Refresh source",
+      "key": "44-1440",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 38705,
+      "name": "Field/Find records",
+      "key": "44-1440",
+      "derive": 14,
+      "before": 6,
+      "after": 15
+    },
+    {
+      "id": 38709,
+      "name": "All records",
+      "key": "44-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38713,
+      "name": "Clear",
+      "key": "44-1440",
+      "derive": 17,
+      "before": 9,
+      "after": 18
+    },
+    {
+      "id": 38716,
+      "name": "Create purchase order",
+      "key": "44-1440",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38718,
+      "name": "Office fuel purchase",
+      "key": "44-1440",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38720,
+      "name": "Classification",
+      "key": "44-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38735,
+      "name": "Row PO-BIN-DEMO-01",
+      "key": "44-1440",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38751,
+      "name": "Row PO-BIN-DEMO-02",
+      "key": "44-1440",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38767,
+      "name": "Row PO-FUEL-DEMO-01",
+      "key": "44-1440",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42437,
+      "name": "Expenses & purchasing",
+      "key": "45-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38872,
+      "name": "Expenses",
+      "key": "45-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38875,
+      "name": "Suppliers",
+      "key": "45-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38878,
+      "name": "Purchases",
+      "key": "45-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38881,
+      "name": "Review scenarios",
+      "key": "45-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38887,
+      "name": "Retry loading",
+      "key": "45-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38892,
+      "name": "Reset scope",
+      "key": "45-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38897,
+      "name": "Clear search",
+      "key": "45-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38902,
+      "name": "Try again",
+      "key": "45-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38907,
+      "name": "Review access",
+      "key": "45-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38912,
+      "name": "Refresh source",
+      "key": "45-1440",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 38919,
+      "name": "Back to purchases",
+      "key": "45-1440",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 38921,
+      "name": "Review order",
+      "key": "45-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38923,
+      "name": "Record goods receipt",
+      "key": "45-1440",
+      "derive": 35,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 38925,
+      "name": "History",
+      "key": "45-1440",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39010,
+      "name": "Record supplier invoice",
+      "key": "45-1440",
+      "derive": 8,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39012,
+      "name": "Allocate payment",
+      "key": "45-1440",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39014,
+      "name": "Source document",
+      "key": "45-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39016,
+      "name": "Inspect receipt discrepancy",
+      "key": "45-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39018,
+      "name": "Open inventory handoff",
+      "key": "45-1440",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42439,
+      "name": "Expenses & purchasing",
+      "key": "40-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39119,
+      "name": "Expenses",
+      "key": "40-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39123,
+      "name": "Suppliers",
+      "key": "40-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39126,
+      "name": "Purchases",
+      "key": "40-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39128,
+      "name": "Review scenarios",
+      "key": "40-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39134,
+      "name": "Retry loading",
+      "key": "40-1366",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 39139,
+      "name": "Reset scope",
+      "key": "40-1366",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 39144,
+      "name": "Clear search",
+      "key": "40-1366",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 39149,
+      "name": "Try again",
+      "key": "40-1366",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 39154,
+      "name": "Review access",
+      "key": "40-1366",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 39159,
+      "name": "Refresh source",
+      "key": "40-1366",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 39168,
+      "name": "Field/Find records",
+      "key": "40-1366",
+      "derive": 14,
+      "before": 7,
+      "after": 15
+    },
+    {
+      "id": 39172,
+      "name": "All records",
+      "key": "40-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39176,
+      "name": "Clear",
+      "key": "40-1366",
+      "derive": 17,
+      "before": 10,
+      "after": 18
+    },
+    {
+      "id": 39179,
+      "name": "Add expense",
+      "key": "40-1366",
+      "derive": 7,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39181,
+      "name": "Expense categories",
+      "key": "40-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39183,
+      "name": "Classification",
+      "key": "40-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39198,
+      "name": "Row EXP-REPAIR-DEMO-01",
+      "key": "40-1366",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39214,
+      "name": "Row EXP-REPAIR-DEMO-02",
+      "key": "40-1366",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39230,
+      "name": "Row EXP-NET-DEMO-01",
+      "key": "40-1366",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39246,
+      "name": "Row EXP-DISPOSAL-DEMO-01",
+      "key": "40-1366",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42441,
+      "name": "Expenses & purchasing",
+      "key": "41-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39351,
+      "name": "Expenses",
+      "key": "41-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39355,
+      "name": "Suppliers",
+      "key": "41-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39358,
+      "name": "Purchases",
+      "key": "41-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39360,
+      "name": "Review scenarios",
+      "key": "41-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39366,
+      "name": "Retry loading",
+      "key": "41-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39371,
+      "name": "Reset scope",
+      "key": "41-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39376,
+      "name": "Clear search",
+      "key": "41-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39381,
+      "name": "Try again",
+      "key": "41-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39386,
+      "name": "Review access",
+      "key": "41-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39391,
+      "name": "Refresh source",
+      "key": "41-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39398,
+      "name": "Back to expenses",
+      "key": "41-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39400,
+      "name": "Receipt preview",
+      "key": "41-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39402,
+      "name": "Payment allocation",
+      "key": "41-1366",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39404,
+      "name": "History",
+      "key": "41-1366",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39465,
+      "name": "Edit expense draft",
+      "key": "41-1366",
+      "derive": 7,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39467,
+      "name": "Review correction",
+      "key": "41-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39469,
+      "name": "Linked supplier",
+      "key": "41-1366",
+      "derive": 93,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42443,
+      "name": "Expenses & purchasing",
+      "key": "42-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39563,
+      "name": "Expenses",
+      "key": "42-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39566,
+      "name": "Suppliers",
+      "key": "42-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39570,
+      "name": "Purchases",
+      "key": "42-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39572,
+      "name": "Review scenarios",
+      "key": "42-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39578,
+      "name": "Retry loading",
+      "key": "42-1366",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 39583,
+      "name": "Reset scope",
+      "key": "42-1366",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 39588,
+      "name": "Clear search",
+      "key": "42-1366",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 39593,
+      "name": "Try again",
+      "key": "42-1366",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 39598,
+      "name": "Review access",
+      "key": "42-1366",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 39603,
+      "name": "Refresh source",
+      "key": "42-1366",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 39612,
+      "name": "Field/Find records",
+      "key": "42-1366",
+      "derive": 14,
+      "before": 8,
+      "after": 15
+    },
+    {
+      "id": 39616,
+      "name": "All records",
+      "key": "42-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39620,
+      "name": "Clear",
+      "key": "42-1366",
+      "derive": 17,
+      "before": 11,
+      "after": 18
+    },
+    {
+      "id": 39622,
+      "name": "Add supplier",
+      "key": "42-1366",
+      "derive": 92,
+      "before": 33,
+      "after": 1
+    },
+    {
+      "id": 39635,
+      "name": "Row SUP-DEMO-01 · Tema Container Works",
+      "key": "42-1366",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 39648,
+      "name": "Row SUP-DEMO-02 · Spintex Auto Workshop",
+      "key": "42-1366",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 39661,
+      "name": "Row SUP-DEMO-03 · Baatsona Supply Store",
+      "key": "42-1366",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 39674,
+      "name": "Row SUP-DEMO-04 · Office Fuel Supply",
+      "key": "42-1366",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 39687,
+      "name": "Row SUP-DEMO-05 · Accra Equipment Workshop",
+      "key": "42-1366",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 42445,
+      "name": "Expenses & purchasing",
+      "key": "43-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39789,
+      "name": "Expenses",
+      "key": "43-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39792,
+      "name": "Suppliers",
+      "key": "43-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39796,
+      "name": "Purchases",
+      "key": "43-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39798,
+      "name": "Review scenarios",
+      "key": "43-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39804,
+      "name": "Retry loading",
+      "key": "43-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39809,
+      "name": "Reset scope",
+      "key": "43-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39814,
+      "name": "Clear search",
+      "key": "43-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39819,
+      "name": "Try again",
+      "key": "43-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39824,
+      "name": "Review access",
+      "key": "43-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39829,
+      "name": "Refresh source",
+      "key": "43-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 39836,
+      "name": "Back to suppliers",
+      "key": "43-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39838,
+      "name": "Edit contact",
+      "key": "43-1366",
+      "derive": 3,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39840,
+      "name": "Create purchase order",
+      "key": "43-1366",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39842,
+      "name": "History",
+      "key": "43-1366",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39888,
+      "name": "Row INV-TCW-DEMO-01",
+      "key": "43-1366",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39901,
+      "name": "Row INV-TCW-DEMO-02",
+      "key": "43-1366",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39914,
+      "name": "Row INV-REPAIR-DEMO-01",
+      "key": "43-1366",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39927,
+      "name": "Row INV-CLEAN-DEMO-01",
+      "key": "43-1366",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39940,
+      "name": "Row INV-FUEL-DEMO-01",
+      "key": "43-1366",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39954,
+      "name": "Open source record",
+      "key": "43-1366",
+      "derive": 144,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 39956,
+      "name": "Review payment source",
+      "key": "43-1366",
+      "derive": 65,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 39964,
+      "name": "Deactivate supplier",
+      "key": "43-1366",
+      "derive": 1,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42447,
+      "name": "Expenses & purchasing",
+      "key": "44-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40055,
+      "name": "Expenses",
+      "key": "44-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40058,
+      "name": "Suppliers",
+      "key": "44-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40061,
+      "name": "Purchases",
+      "key": "44-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40064,
+      "name": "Review scenarios",
+      "key": "44-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40070,
+      "name": "Retry loading",
+      "key": "44-1366",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 40075,
+      "name": "Reset scope",
+      "key": "44-1366",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 40080,
+      "name": "Clear search",
+      "key": "44-1366",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 40085,
+      "name": "Try again",
+      "key": "44-1366",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 40090,
+      "name": "Review access",
+      "key": "44-1366",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 40095,
+      "name": "Refresh source",
+      "key": "44-1366",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 40104,
+      "name": "Field/Find records",
+      "key": "44-1366",
+      "derive": 14,
+      "before": 6,
+      "after": 15
+    },
+    {
+      "id": 40108,
+      "name": "All records",
+      "key": "44-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40112,
+      "name": "Clear",
+      "key": "44-1366",
+      "derive": 17,
+      "before": 9,
+      "after": 18
+    },
+    {
+      "id": 40115,
+      "name": "Create purchase order",
+      "key": "44-1366",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40117,
+      "name": "Office fuel purchase",
+      "key": "44-1366",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40119,
+      "name": "Classification",
+      "key": "44-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40134,
+      "name": "Row PO-BIN-DEMO-01",
+      "key": "44-1366",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40150,
+      "name": "Row PO-BIN-DEMO-02",
+      "key": "44-1366",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40166,
+      "name": "Row PO-FUEL-DEMO-01",
+      "key": "44-1366",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42449,
+      "name": "Expenses & purchasing",
+      "key": "45-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40271,
+      "name": "Expenses",
+      "key": "45-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40274,
+      "name": "Suppliers",
+      "key": "45-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40277,
+      "name": "Purchases",
+      "key": "45-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40280,
+      "name": "Review scenarios",
+      "key": "45-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40286,
+      "name": "Retry loading",
+      "key": "45-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40291,
+      "name": "Reset scope",
+      "key": "45-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40296,
+      "name": "Clear search",
+      "key": "45-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40301,
+      "name": "Try again",
+      "key": "45-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40306,
+      "name": "Review access",
+      "key": "45-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40311,
+      "name": "Refresh source",
+      "key": "45-1366",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40318,
+      "name": "Back to purchases",
+      "key": "45-1366",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40320,
+      "name": "Review order",
+      "key": "45-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40322,
+      "name": "Record goods receipt",
+      "key": "45-1366",
+      "derive": 35,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40324,
+      "name": "History",
+      "key": "45-1366",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40409,
+      "name": "Record supplier invoice",
+      "key": "45-1366",
+      "derive": 8,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40411,
+      "name": "Allocate payment",
+      "key": "45-1366",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40413,
+      "name": "Source document",
+      "key": "45-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40415,
+      "name": "Inspect receipt discrepancy",
+      "key": "45-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40417,
+      "name": "Open inventory handoff",
+      "key": "45-1366",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40462,
+      "name": "Menu",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40481,
+      "name": "Expenses",
+      "key": "40-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40485,
+      "name": "Suppliers",
+      "key": "40-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40488,
+      "name": "Purchases",
+      "key": "40-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40490,
+      "name": "Review scenarios",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40496,
+      "name": "Retry loading",
+      "key": "40-1024",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 40501,
+      "name": "Reset scope",
+      "key": "40-1024",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 40506,
+      "name": "Clear search",
+      "key": "40-1024",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 40511,
+      "name": "Try again",
+      "key": "40-1024",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 40516,
+      "name": "Review access",
+      "key": "40-1024",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 40521,
+      "name": "Refresh source",
+      "key": "40-1024",
+      "derive": 18,
+      "before": 11,
+      "after": 19
+    },
+    {
+      "id": 40530,
+      "name": "Field/Find records",
+      "key": "40-1024",
+      "derive": 14,
+      "before": 7,
+      "after": 15
+    },
+    {
+      "id": 40534,
+      "name": "All records",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40538,
+      "name": "Clear",
+      "key": "40-1024",
+      "derive": 17,
+      "before": 10,
+      "after": 18
+    },
+    {
+      "id": 40541,
+      "name": "Add expense",
+      "key": "40-1024",
+      "derive": 7,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40543,
+      "name": "Expense categories",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40545,
+      "name": "Classification",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40548,
+      "name": "First columns",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40550,
+      "name": "Show remaining columns",
+      "key": "40-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40566,
+      "name": "Row EXP-REPAIR-DEMO-01",
+      "key": "40-1024",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40582,
+      "name": "Row EXP-REPAIR-DEMO-02",
+      "key": "40-1024",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40598,
+      "name": "Row EXP-NET-DEMO-01",
+      "key": "40-1024",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40614,
+      "name": "Row EXP-DISPOSAL-DEMO-01",
+      "key": "40-1024",
+      "derive": 49,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40664,
+      "name": "Menu",
+      "key": "41-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40683,
+      "name": "Expenses",
+      "key": "41-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40687,
+      "name": "Suppliers",
+      "key": "41-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40690,
+      "name": "Purchases",
+      "key": "41-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40692,
+      "name": "Review scenarios",
+      "key": "41-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40698,
+      "name": "Retry loading",
+      "key": "41-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40703,
+      "name": "Reset scope",
+      "key": "41-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40708,
+      "name": "Clear search",
+      "key": "41-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40713,
+      "name": "Try again",
+      "key": "41-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40718,
+      "name": "Review access",
+      "key": "41-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40723,
+      "name": "Refresh source",
+      "key": "41-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 40730,
+      "name": "Back to expenses",
+      "key": "41-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40732,
+      "name": "Receipt preview",
+      "key": "41-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40734,
+      "name": "Payment allocation",
+      "key": "41-1024",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40736,
+      "name": "History",
+      "key": "41-1024",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40797,
+      "name": "Edit expense draft",
+      "key": "41-1024",
+      "derive": 7,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40799,
+      "name": "Review correction",
+      "key": "41-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40801,
+      "name": "Linked supplier",
+      "key": "41-1024",
+      "derive": 93,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40839,
+      "name": "Menu",
+      "key": "42-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40858,
+      "name": "Expenses",
+      "key": "42-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40861,
+      "name": "Suppliers",
+      "key": "42-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40865,
+      "name": "Purchases",
+      "key": "42-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 40867,
+      "name": "Review scenarios",
+      "key": "42-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40873,
+      "name": "Retry loading",
+      "key": "42-1024",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 40878,
+      "name": "Reset scope",
+      "key": "42-1024",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 40883,
+      "name": "Clear search",
+      "key": "42-1024",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 40888,
+      "name": "Try again",
+      "key": "42-1024",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 40893,
+      "name": "Review access",
+      "key": "42-1024",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 40898,
+      "name": "Refresh source",
+      "key": "42-1024",
+      "derive": 18,
+      "before": 12,
+      "after": 19
+    },
+    {
+      "id": 40907,
+      "name": "Field/Find records",
+      "key": "42-1024",
+      "derive": 14,
+      "before": 8,
+      "after": 15
+    },
+    {
+      "id": 40911,
+      "name": "All records",
+      "key": "42-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40915,
+      "name": "Clear",
+      "key": "42-1024",
+      "derive": 17,
+      "before": 11,
+      "after": 18
+    },
+    {
+      "id": 40917,
+      "name": "Add supplier",
+      "key": "42-1024",
+      "derive": 92,
+      "before": 33,
+      "after": 1
+    },
+    {
+      "id": 40920,
+      "name": "First columns",
+      "key": "42-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40922,
+      "name": "Show remaining columns",
+      "key": "42-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 40936,
+      "name": "Row SUP-DEMO-01 · Tema Container Works",
+      "key": "42-1024",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 40949,
+      "name": "Row SUP-DEMO-02 · Spintex Auto Workshop",
+      "key": "42-1024",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 40962,
+      "name": "Row SUP-DEMO-03 · Baatsona Supply Store",
+      "key": "42-1024",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 40975,
+      "name": "Row SUP-DEMO-04 · Office Fuel Supply",
+      "key": "42-1024",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 40988,
+      "name": "Row SUP-DEMO-05 · Accra Equipment Workshop",
+      "key": "42-1024",
+      "derive": 93,
+      "before": 37,
+      "after": 1
+    },
+    {
+      "id": 41035,
+      "name": "Menu",
+      "key": "43-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41054,
+      "name": "Expenses",
+      "key": "43-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41057,
+      "name": "Suppliers",
+      "key": "43-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41061,
+      "name": "Purchases",
+      "key": "43-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41063,
+      "name": "Review scenarios",
+      "key": "43-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41069,
+      "name": "Retry loading",
+      "key": "43-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41074,
+      "name": "Reset scope",
+      "key": "43-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41079,
+      "name": "Clear search",
+      "key": "43-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41084,
+      "name": "Try again",
+      "key": "43-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41089,
+      "name": "Review access",
+      "key": "43-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41094,
+      "name": "Refresh source",
+      "key": "43-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41101,
+      "name": "Back to suppliers",
+      "key": "43-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41103,
+      "name": "Edit contact",
+      "key": "43-1024",
+      "derive": 3,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41105,
+      "name": "Create purchase order",
+      "key": "43-1024",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41107,
+      "name": "History",
+      "key": "43-1024",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41143,
+      "name": "First columns",
+      "key": "43-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41145,
+      "name": "Show remaining columns",
+      "key": "43-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41159,
+      "name": "Row INV-TCW-DEMO-01",
+      "key": "43-1024",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41172,
+      "name": "Row INV-TCW-DEMO-02",
+      "key": "43-1024",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41185,
+      "name": "Row INV-REPAIR-DEMO-01",
+      "key": "43-1024",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41198,
+      "name": "Row INV-CLEAN-DEMO-01",
+      "key": "43-1024",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41211,
+      "name": "Row INV-FUEL-DEMO-01",
+      "key": "43-1024",
+      "derive": 187,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41226,
+      "name": "Open source record",
+      "key": "43-1024",
+      "derive": 144,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41228,
+      "name": "Review payment source",
+      "key": "43-1024",
+      "derive": 65,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41236,
+      "name": "Deactivate supplier",
+      "key": "43-1024",
+      "derive": 1,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41271,
+      "name": "Menu",
+      "key": "44-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41290,
+      "name": "Expenses",
+      "key": "44-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41293,
+      "name": "Suppliers",
+      "key": "44-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41296,
+      "name": "Purchases",
+      "key": "44-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41299,
+      "name": "Review scenarios",
+      "key": "44-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41305,
+      "name": "Retry loading",
+      "key": "44-1024",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 41310,
+      "name": "Reset scope",
+      "key": "44-1024",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 41315,
+      "name": "Clear search",
+      "key": "44-1024",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 41320,
+      "name": "Try again",
+      "key": "44-1024",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 41325,
+      "name": "Review access",
+      "key": "44-1024",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 41330,
+      "name": "Refresh source",
+      "key": "44-1024",
+      "derive": 18,
+      "before": 10,
+      "after": 19
+    },
+    {
+      "id": 41339,
+      "name": "Field/Find records",
+      "key": "44-1024",
+      "derive": 14,
+      "before": 6,
+      "after": 15
+    },
+    {
+      "id": 41343,
+      "name": "All records",
+      "key": "44-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41347,
+      "name": "Clear",
+      "key": "44-1024",
+      "derive": 17,
+      "before": 9,
+      "after": 18
+    },
+    {
+      "id": 41350,
+      "name": "Create purchase order",
+      "key": "44-1024",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41352,
+      "name": "Office fuel purchase",
+      "key": "44-1024",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41354,
+      "name": "Classification",
+      "key": "44-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41357,
+      "name": "First columns",
+      "key": "44-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41359,
+      "name": "Show remaining columns",
+      "key": "44-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41375,
+      "name": "Row PO-BIN-DEMO-01",
+      "key": "44-1024",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41391,
+      "name": "Row PO-BIN-DEMO-02",
+      "key": "44-1024",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41407,
+      "name": "Row PO-FUEL-DEMO-01",
+      "key": "44-1024",
+      "derive": 104,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41457,
+      "name": "Menu",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41476,
+      "name": "Expenses",
+      "key": "45-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41479,
+      "name": "Suppliers",
+      "key": "45-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41482,
+      "name": "Purchases",
+      "key": "45-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41485,
+      "name": "Review scenarios",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41491,
+      "name": "Retry loading",
+      "key": "45-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41496,
+      "name": "Reset scope",
+      "key": "45-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41501,
+      "name": "Clear search",
+      "key": "45-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41506,
+      "name": "Try again",
+      "key": "45-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41511,
+      "name": "Review access",
+      "key": "45-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41516,
+      "name": "Refresh source",
+      "key": "45-1024",
+      "derive": 18,
+      "before": 7,
+      "after": 19
+    },
+    {
+      "id": 41523,
+      "name": "Back to purchases",
+      "key": "45-1024",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 41525,
+      "name": "Review order",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41527,
+      "name": "Record goods receipt",
+      "key": "45-1024",
+      "derive": 35,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41529,
+      "name": "History",
+      "key": "45-1024",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41540,
+      "name": "First columns",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41542,
+      "name": "Show remaining columns",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41621,
+      "name": "Record supplier invoice",
+      "key": "45-1024",
+      "derive": 8,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41623,
+      "name": "Allocate payment",
+      "key": "45-1024",
+      "derive": 92,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41625,
+      "name": "Source document",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41627,
+      "name": "Inspect receipt discrepancy",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41629,
+      "name": "Open inventory handoff",
+      "key": "45-1024",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37514,
+      "name": "Close",
+      "key": "Filters",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41641,
+      "name": "All records",
+      "key": "Filters",
+      "derive": 17,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41643,
+      "name": "Needs attention",
+      "key": "Filters",
+      "derive": 17,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41645,
+      "name": "Confirmed records",
+      "key": "Filters",
+      "derive": 17,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41647,
+      "name": "No-result search",
+      "key": "Filters",
+      "derive": 14,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37519,
+      "name": "Close",
+      "key": "Expense editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42468,
+      "name": "Refresh source and retain draft",
+      "key": "Expense editor",
+      "derive": 8,
+      "before": 7,
+      "after": 15
+    },
+    {
+      "id": 41657,
+      "name": "Field/Category (required)",
+      "key": "Expense editor",
+      "derive": 2,
+      "before": 3,
+      "after": 3
+    },
+    {
+      "id": 41661,
+      "name": "Field/Amount GH₵ (required)",
+      "key": "Expense editor",
+      "derive": 5,
+      "before": 6,
+      "after": 6
+    },
+    {
+      "id": 41668,
+      "name": "Field/Supplier / payee (required)",
+      "key": "Expense editor",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41672,
+      "name": "Field/Incurred date (required)",
+      "key": "Expense editor",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41676,
+      "name": "Field/Description (required)",
+      "key": "Expense editor",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41680,
+      "name": "Field/Classification",
+      "key": "Expense editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41687,
+      "name": "Field/Related vehicle / route",
+      "key": "Expense editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41691,
+      "name": "Field/Business receipt",
+      "key": "Expense editor",
+      "derive": 40,
+      "before": 2,
+      "after": 41
+    },
+    {
+      "id": 41695,
+      "name": "Field/Payment status",
+      "key": "Expense editor",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41699,
+      "name": "Field/Payment evidence",
+      "key": "Expense editor",
+      "derive": 2,
+      "before": 2,
+      "after": 3
+    },
+    {
+      "id": 41701,
+      "name": "Review expense",
+      "key": "Expense editor",
+      "derive": 3,
+      "before": 3,
+      "after": 4
+    },
+    {
+      "id": 41703,
+      "name": "Open existing expense",
+      "key": "Expense editor",
+      "derive": 49,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41705,
+      "name": "Open purchases instead",
+      "key": "Expense editor",
+      "derive": 4,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37524,
+      "name": "Close",
+      "key": "Expense review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41735,
+      "name": "Confirm expense and payment allocation",
+      "key": "Expense review",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41737,
+      "name": "Save expense",
+      "key": "Expense review",
+      "derive": 6,
+      "before": 5,
+      "after": 7
+    },
+    {
+      "id": 41741,
+      "name": "Check save result",
+      "key": "Expense review",
+      "derive": 116,
+      "before": 5,
+      "after": 117
+    },
+    {
+      "id": 41746,
+      "name": "Open saved expense",
+      "key": "Expense review",
+      "derive": 49,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41751,
+      "name": "Retry same expense",
+      "key": "Expense review",
+      "derive": 4,
+      "before": 5,
+      "after": 5
+    },
+    {
+      "id": 41753,
+      "name": "Keep editing",
+      "key": "Expense review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37529,
+      "name": "Close",
+      "key": "Expense categories",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41825,
+      "name": "Record office fuel purchase",
+      "key": "Expense categories",
+      "derive": 101,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37534,
+      "name": "Close",
+      "key": "Classification",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41828,
+      "name": "Operating expense",
+      "key": "Classification",
+      "derive": 6,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41832,
+      "name": "Consumable inventory",
+      "key": "Classification",
+      "derive": 6,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41836,
+      "name": "Company asset",
+      "key": "Classification",
+      "derive": 6,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41840,
+      "name": "Supplier payment",
+      "key": "Classification",
+      "derive": 6,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41844,
+      "name": "Own-account transfer",
+      "key": "Classification",
+      "derive": 6,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42318,
+      "name": "Inspect own-account transfer",
+      "key": "Classification",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37539,
+      "name": "Close",
+      "key": "Receipt preview",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41868,
+      "name": "Open history",
+      "key": "Receipt preview",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37544,
+      "name": "Close",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41875,
+      "name": "Field/Supplier name (required)",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41879,
+      "name": "Field/Contact person",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41883,
+      "name": "Field/Email (required)",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41887,
+      "name": "Field/Location",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41891,
+      "name": "Field/Supplier category",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41895,
+      "name": "Field/Phone",
+      "key": "Supplier editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41900,
+      "name": "Save supplier contact",
+      "key": "Supplier editor",
+      "derive": 3,
+      "before": 4,
+      "after": 4
+    },
+    {
+      "id": 41904,
+      "name": "Check supplier save",
+      "key": "Supplier editor",
+      "derive": 22,
+      "before": 9,
+      "after": 23
+    },
+    {
+      "id": 41906,
+      "name": "Open supplier",
+      "key": "Supplier editor",
+      "derive": 4,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37549,
+      "name": "Close",
+      "key": "Deactivate supplier",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41916,
+      "name": "Field/Reason (required)",
+      "key": "Deactivate supplier",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41918,
+      "name": "Confirm retain invoices and history",
+      "key": "Deactivate supplier",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41923,
+      "name": "Deactivate for new purchases",
+      "key": "Deactivate supplier",
+      "derive": 29,
+      "before": 6,
+      "after": 30
+    },
+    {
+      "id": 37554,
+      "name": "Close",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41930,
+      "name": "Field/Supplier (required)",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41934,
+      "name": "Field/Item and classification",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41938,
+      "name": "Field/Ordered quantity",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41942,
+      "name": "Field/Unit",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41946,
+      "name": "Field/Unit price GH₵",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41950,
+      "name": "Field/Expected delivery",
+      "key": "Order editor",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41963,
+      "name": "Review purchase request",
+      "key": "Order editor",
+      "derive": 1,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37559,
+      "name": "Close",
+      "key": "Order review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41983,
+      "name": "Confirm line items and classification",
+      "key": "Order review",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 41985,
+      "name": "Submit purchase request",
+      "key": "Order review",
+      "derive": 116,
+      "before": 22,
+      "after": 117
+    },
+    {
+      "id": 41993,
+      "name": "Record authorised approval",
+      "key": "Order review",
+      "derive": 123,
+      "before": 22,
+      "after": 124
+    },
+    {
+      "id": 41997,
+      "name": "Field/Cancellation reason (required)",
+      "key": "Order review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 41999,
+      "name": "Confirm retained goods and obligations",
+      "key": "Order review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42001,
+      "name": "Cancel remaining order",
+      "key": "Order review",
+      "derive": 123,
+      "before": 22,
+      "after": 124
+    },
+    {
+      "id": 37564,
+      "name": "Close",
+      "key": "Goods receipt",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42014,
+      "name": "Field/Actual delivered quantity",
+      "key": "Goods receipt",
+      "derive": 15,
+      "before": 16,
+      "after": 16
+    },
+    {
+      "id": 42018,
+      "name": "Field/Rejected quantity",
+      "key": "Goods receipt",
+      "derive": 11,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42022,
+      "name": "Field/Order unit",
+      "key": "Goods receipt",
+      "derive": 3,
+      "before": 4,
+      "after": 4
+    },
+    {
+      "id": 42026,
+      "name": "Field/Discrepancy reason",
+      "key": "Goods receipt",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42031,
+      "name": "Confirm actual delivery",
+      "key": "Goods receipt",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42033,
+      "name": "Confirm inspection and acceptance",
+      "key": "Goods receipt",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42038,
+      "name": "Record goods receipt",
+      "key": "Goods receipt",
+      "derive": 5,
+      "before": 6,
+      "after": 6
+    },
+    {
+      "id": 42042,
+      "name": "Check receipt confirmation",
+      "key": "Goods receipt",
+      "derive": 147,
+      "before": 19,
+      "after": 148
+    },
+    {
+      "id": 42047,
+      "name": "Return to purchase",
+      "key": "Goods receipt",
+      "derive": 4,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42052,
+      "name": "Retry same receipt",
+      "key": "Goods receipt",
+      "derive": 5,
+      "before": 6,
+      "after": 6
+    },
+    {
+      "id": 42470,
+      "name": "Review receipt reference",
+      "key": "Goods receipt",
+      "derive": 5,
+      "before": 6,
+      "after": 6
+    },
+    {
+      "id": 42472,
+      "name": "Open accepted receipt history",
+      "key": "Goods receipt",
+      "derive": 5,
+      "before": 2,
+      "after": 7
+    },
+    {
+      "id": 37569,
+      "name": "Close",
+      "key": "Receipt discrepancy",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42070,
+      "name": "Review receipt history",
+      "key": "Receipt discrepancy",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37574,
+      "name": "Close",
+      "key": "Invoice review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42086,
+      "name": "Field/Invoice amount GH₵",
+      "key": "Invoice review",
+      "derive": 6,
+      "before": 7,
+      "after": 7
+    },
+    {
+      "id": 42088,
+      "name": "Attach supplier invoice",
+      "key": "Invoice review",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42090,
+      "name": "Confirm invoice source and amount",
+      "key": "Invoice review",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42095,
+      "name": "Accept supplier invoice",
+      "key": "Invoice review",
+      "derive": 247,
+      "before": 17,
+      "after": 248
+    },
+    {
+      "id": 37579,
+      "name": "Close",
+      "key": "Payment allocation",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42117,
+      "name": "Field/Payment reference",
+      "key": "Payment allocation",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42121,
+      "name": "Field/Amount paid GH₵",
+      "key": "Payment allocation",
+      "derive": 36,
+      "before": 16,
+      "after": 37
+    },
+    {
+      "id": 42125,
+      "name": "Field/Paying account",
+      "key": "Payment allocation",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42129,
+      "name": "Field/Payment date",
+      "key": "Payment allocation",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42131,
+      "name": "Use remaining balance",
+      "key": "Payment allocation",
+      "derive": 36,
+      "before": 16,
+      "after": 37
+    },
+    {
+      "id": 42133,
+      "name": "Attach payment evidence",
+      "key": "Payment allocation",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42135,
+      "name": "Confirm amount, source and allocation",
+      "key": "Payment allocation",
+      "derive": 1,
+      "before": 2,
+      "after": 2
+    },
+    {
+      "id": 42140,
+      "name": "Review payment reference",
+      "key": "Payment allocation",
+      "derive": 17,
+      "before": 7,
+      "after": 18
+    },
+    {
+      "id": 42142,
+      "name": "Record outgoing payment",
+      "key": "Payment allocation",
+      "derive": 17,
+      "before": 7,
+      "after": 18
+    },
+    {
+      "id": 42146,
+      "name": "Check payment confirmation",
+      "key": "Payment allocation",
+      "derive": 316,
+      "before": 44,
+      "after": 317
+    },
+    {
+      "id": 42151,
+      "name": "Open recorded payment",
+      "key": "Payment allocation",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42156,
+      "name": "Retry same payment",
+      "key": "Payment allocation",
+      "derive": 17,
+      "before": 7,
+      "after": 18
+    },
+    {
+      "id": 42161,
+      "name": "Review payment evidence",
+      "key": "Payment allocation",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42163,
+      "name": "Open existing payment source",
+      "key": "Payment allocation",
+      "derive": 17,
+      "before": 7,
+      "after": 18
+    },
+    {
+      "id": 42165,
+      "name": "Open source history",
+      "key": "Payment allocation",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37584,
+      "name": "Close",
+      "key": "Outgoing payment",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42192,
+      "name": "Record next payment",
+      "key": "Outgoing payment",
+      "derive": 92,
+      "before": 48,
+      "after": 1
+    },
+    {
+      "id": 42194,
+      "name": "Financial history",
+      "key": "Outgoing payment",
+      "derive": 5,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37589,
+      "name": "Close",
+      "key": "Correction review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42216,
+      "name": "Field/Correction reason (required)",
+      "key": "Correction review",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42221,
+      "name": "Record correction proposal",
+      "key": "Correction review",
+      "derive": 1,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": 37594,
+      "name": "Close",
+      "key": "History",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37599,
+      "name": "Close",
+      "key": "Inventory handoff",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37604,
+      "name": "Close",
+      "key": "Office fuel handoff",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37609,
+      "name": "Close",
+      "key": "Payment evidence",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37614,
+      "name": "Close",
+      "key": "Purchase document",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37619,
+      "name": "Close",
+      "key": "Access unavailable",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42289,
+      "name": "Return to current record",
+      "key": "Access unavailable",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 37624,
+      "name": "Close",
+      "key": "Discard draft?",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42292,
+      "name": "Keep editing",
+      "key": "Discard draft?",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42294,
+      "name": "Discard unsaved changes",
+      "key": "Discard draft?",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    },
+    {
+      "id": 42321,
+      "name": "A · Vehicle repair expense",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42323,
+      "name": "A · Missing amount and required fields",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42325,
+      "name": "A · Part-paid evidence required",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42327,
+      "name": "A · Save failure and retained draft",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42329,
+      "name": "A · Expense already exists",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42331,
+      "name": "B · Supplier to purchase",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42333,
+      "name": "B · New100-bin request",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42335,
+      "name": "B · Approval pending",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42337,
+      "name": "B ·60of100 accepted",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42339,
+      "name": "B · Over-receipt blocked",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42341,
+      "name": "B · Wrong receipt unit",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42343,
+      "name": "B · Five rejected units",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42345,
+      "name": "B · Duplicate accepted receipt",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42347,
+      "name": "B · Receipt failure / same identity",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42349,
+      "name": "C · Partial supplier payment",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42351,
+      "name": "C · Fully paid invoice",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42353,
+      "name": "C · Payment failed / retry",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42355,
+      "name": "C · Evidence needs reconciliation",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42357,
+      "name": "C · Duplicate payment reference",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42359,
+      "name": "C · Account unavailable",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42361,
+      "name": "D · Office fuel40L purchase",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42363,
+      "name": "D · Fuel ordered, not received",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42365,
+      "name": "D · Fuel source handoff",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42367,
+      "name": "Classification · Company asset",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42369,
+      "name": "Classification · Own-account transfer",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42371,
+      "name": "Supplier inactive with unpaid bill",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42373,
+      "name": "Supplier duplicate contact",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42375,
+      "name": "Supplier with no purchases",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42377,
+      "name": "Supplier contact, no financial access",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42379,
+      "name": "Employee expense submission only",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42381,
+      "name": "Posted expense and correction history",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42383,
+      "name": "Missing receipt / disputed source",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42385,
+      "name": "Correction proposal authority",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42387,
+      "name": "Concurrent expense edit",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42389,
+      "name": "Read-only financial review",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42391,
+      "name": "Loading",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42393,
+      "name": "Empty supplier directory",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42395,
+      "name": "No matching purchases",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42397,
+      "name": "Load failure, filters retained",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42399,
+      "name": "Stale purchase evidence",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42401,
+      "name": "Forbidden direct expense link",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42403,
+      "name": "Unavailable record",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42405,
+      "name": "Keyboard focus representation",
+      "key": "B08 scenarios",
+      "derive": 495,
+      "before": 496,
+      "after": 1
+    },
+    {
+      "id": 42454,
+      "name": "A40 · Expenses",
+      "key": "launcher",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42456,
+      "name": "A41 · Expense details",
+      "key": "launcher",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42458,
+      "name": "A42 · Suppliers",
+      "key": "launcher",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42460,
+      "name": "A43 · Supplier details and payables",
+      "key": "launcher",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42462,
+      "name": "A44 · Purchases and orders",
+      "key": "launcher",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42464,
+      "name": "A45 · Purchase details and goods receipt",
+      "key": "launcher",
+      "derive": 4,
+      "before": 5,
+      "after": 1
+    },
+    {
+      "id": 42466,
+      "name": "Required B08 scenarios",
+      "key": "launcher",
+      "derive": 0,
+      "before": 1,
+      "after": 1
+    }
+  ]
+}

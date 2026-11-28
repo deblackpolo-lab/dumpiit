@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const base='design/automation/mobile-m2-19-24-v03/';
+const checkpoint='design/checkpoints/2026-11-18-before-19-24-v03/';
+fs.mkdirSync(base,{recursive:true});fs.mkdirSync(checkpoint,{recursive:true});
+const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(p,e.name)):[path.join(p,e.name)]);
+const files=[...fs.readdirSync('design').filter(p=>p.endsWith('.figcraft')).map(p=>path.join('design',p)),...walk('design/assets'),...walk('design/references')];
+fs.writeFileSync(base+'preservation-before.json',JSON.stringify(files.map(p=>({path:path.resolve(p),sha256:crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex')})),null,2));
+for(const p of ['design/DumpIt-mobile-M2-19-24-v0.2.figcraft','design/M2-19-24-review.md','AGENTS.md','PRODUCT.md','DESIGN.md'])fs.copyFileSync(p,checkpoint+path.basename(p));
+fs.copyFileSync('design/automation/mobile-m2-19-24-v02/native-inspection.json',base+'native-before.json');
+fs.copyFileSync('design/automation/mobile-m2-19-24-v02/screen-ids.json',base+'screen-ids.json');
+fs.copyFileSync('design/automation/mobile-m2-19-24-v02/mock-config.json',base+'mock-config.json');
+console.log(JSON.stringify({originalFiles:files.length,checkpoint}));

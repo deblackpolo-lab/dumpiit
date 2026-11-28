@@ -1,0 +1,11 @@
+{
+  "passed": 4,
+  "restored": 3,
+  "sourceFields": 6,
+  "checks": [
+    "All restored native fields bind their intended saved variables",
+    "All six fuel source fields resolve from current source",
+    "Fuel source state explicitly remains a draft with no financial loss",
+    "Fuel source evidence retains consumption and real eligibility unresolved"
+  ]
+}

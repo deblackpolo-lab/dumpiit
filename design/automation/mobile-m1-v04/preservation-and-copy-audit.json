@@ -1,0 +1,101 @@
+{
+  "native": {
+    "nodes": 1496,
+    "styles": 60,
+    "pages": 5,
+    "embeddedImages": 3
+  },
+  "priorNativePreserved": true,
+  "preservedAssetAndExportFiles": 60,
+  "modifiedPreservedFiles": [],
+  "officialLogoSourceByteIdentical": true,
+  "logoMaster": 1489,
+  "logoInstances": [
+    {
+      "id": 1491,
+      "parent": 441,
+      "width": 342,
+      "height": 114,
+      "aspectRatio": 3
+    },
+    {
+      "id": 1493,
+      "parent": 624,
+      "width": 342,
+      "height": 114,
+      "aspectRatio": 3
+    },
+    {
+      "id": 1495,
+      "parent": 1221,
+      "width": 335,
+      "height": 111.66666666666667,
+      "aspectRatio": 3
+    }
+  ],
+  "wrongLogoUses": [],
+  "bannedCopyRemaining": [],
+  "bannedComponentProps": [],
+  "sampleEmailsRetainedOnlyInEmailFields": true,
+  "sampleEmailFieldNodes": [
+    660,
+    749,
+    780,
+    1424
+  ],
+  "oldTextWordmarksCleared": true,
+  "historicalPageUnchanged": true,
+  "stylesUnchanged": true,
+  "allExistingInteractionsUnchanged": true,
+  "homeNavigationAndNotificationsUnchanged": true,
+  "onlyM1Changed": true,
+  "newMainScreens": [],
+  "newNodes": [
+    {
+      "id": 1489,
+      "type": "component",
+      "name": "M1/Brand/Official dumpiit logo"
+    },
+    {
+      "id": 1490,
+      "type": "rectangle",
+      "name": "Official logo · supplied artwork"
+    },
+    {
+      "id": 1491,
+      "type": "instance",
+      "name": "Official dumpiit logo"
+    },
+    {
+      "id": 1492,
+      "type": "rectangle",
+      "name": "Official logo · supplied artwork"
+    },
+    {
+      "id": 1493,
+      "type": "instance",
+      "name": "Official dumpiit logo"
+    },
+    {
+      "id": 1494,
+      "type": "rectangle",
+      "name": "Official logo · supplied artwork"
+    },
+    {
+      "id": 1495,
+      "type": "instance",
+      "name": "Official dumpiit logo"
+    },
+    {
+      "id": 1496,
+      "type": "rectangle",
+      "name": "Official logo · supplied artwork"
+    }
+  ],
+  "inspection": "Six main PNGs, six compact layouts, two enlarged-text layouts and all 18 state/storyboard variants reviewed in actual FigCraft render exports. Empty verification-cell pixels match across base, resending and resent exports.",
+  "limits": [
+    "Static prototype inspection and native document comparison only.",
+    "Existing prototype interactions retained, not replayed in this revision. No native runtime, OS keyboard, screen-reader or provider tests.",
+    "Logo direction is approved; M1 visual approval is pending. Screen 07 onward, Driver and Admin are held. O1–O8 remain unresolved."
+  ]
+}

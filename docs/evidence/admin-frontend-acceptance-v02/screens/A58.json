@@ -1,0 +1,51 @@
+{
+  "id": "A58",
+  "route": "/fuel-issues",
+  "heading": "Fuel issues to vehicles",
+  "text": "Fuel issues to vehicles19 Feb · Spintex / Baatsona · Updated 10:40BalancesPurchases & receiptsVehicle issuesCount & variancesB11 review studyOffice opening measurements and real vehicle compatibility are unconfigured. Load the separate test study to exercise 60 L received − 12 L issued − 8 L issued = 40 L. These are synthetic records.Load B11 fuel studyRecord fuel issueRecord fuel returnRecord fuel transferFuel issues, returns and transfersFind fuel request or vehicleFuel request date filterFuel request status filterAll statusesPendingConfirmedFailedUncertainRejectedPending retryScroll horizontally for more columns.Reference / dateFuel / measured quantityStorage / vehicle / employeeStatus / outcomeNo matching fuel request.Fuel outcome evidenceFuel outcome reasonConsumptionIssued litres are physical vehicle handover records. Actual consumption, mileage, efficiency and route-cost allocation remain unmeasured.Accepted fuel movementsFind accepted fuel movementScroll horizontally for more columns.Source / movementFuel / litresFrom / toVehicle / employeeActor / timeNo matching accepted fuel movement.",
+  "buttons": [
+    {
+      "text": "Load B11 fuel study",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record fuel issue",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record fuel return",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record fuel transfer",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Balances",
+      "href": "/fuel"
+    },
+    {
+      "text": "Purchases & receipts",
+      "href": "/fuel-purchases"
+    },
+    {
+      "text": "Vehicle issues",
+      "href": "/fuel-issues"
+    },
+    {
+      "text": "Count & variances",
+      "href": "/fuel-counts"
+    }
+  ],
+  "inputs": 6,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

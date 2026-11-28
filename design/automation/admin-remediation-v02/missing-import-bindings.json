@@ -1,0 +1,2424 @@
+[
+  {
+    "id": 14211,
+    "source": 13984,
+    "name": "Done reviewing",
+    "field": "visible",
+    "variable": "VariableID:256"
+  },
+  {
+    "id": 15238,
+    "source": 16850,
+    "name": "Review missing decisions",
+    "field": "visible",
+    "variable": "VariableID:490"
+  },
+  {
+    "id": 16768,
+    "source": 17548,
+    "name": "Review missing decisions",
+    "field": "visible",
+    "variable": "VariableID:490"
+  },
+  {
+    "id": 18229,
+    "source": 18246,
+    "name": "Review missing decisions",
+    "field": "visible",
+    "variable": "VariableID:490"
+  },
+  {
+    "id": 20468,
+    "source": 20365,
+    "name": "Open monthly ledger",
+    "field": "visible",
+    "variable": "VariableID:596"
+  },
+  {
+    "id": 22108,
+    "source": 21991,
+    "name": "Open monthly ledger",
+    "field": "visible",
+    "variable": "VariableID:596"
+  },
+  {
+    "id": 23673,
+    "source": 23542,
+    "name": "Open monthly ledger",
+    "field": "visible",
+    "variable": "VariableID:596"
+  },
+  {
+    "id": 25118,
+    "source": 25013,
+    "name": "Open linked Driver",
+    "field": "visible",
+    "variable": "VariableID:749"
+  },
+  {
+    "id": 25634,
+    "source": 25511,
+    "name": "Open assigned Driver",
+    "field": "visible",
+    "variable": "VariableID:811"
+  },
+  {
+    "id": 26192,
+    "source": 26051,
+    "name": "Open linked Driver",
+    "field": "visible",
+    "variable": "VariableID:749"
+  },
+  {
+    "id": 26708,
+    "source": 26549,
+    "name": "Open assigned Driver",
+    "field": "visible",
+    "variable": "VariableID:811"
+  },
+  {
+    "id": 27195,
+    "source": 27034,
+    "name": "Open linked Driver",
+    "field": "visible",
+    "variable": "VariableID:749"
+  },
+  {
+    "id": 27647,
+    "source": 27484,
+    "name": "Open assigned Driver",
+    "field": "visible",
+    "variable": "VariableID:811"
+  },
+  {
+    "id": 36898,
+    "source": 36964,
+    "name": "No accepted receipt",
+    "field": "visible",
+    "variable": "VariableID:1199"
+  },
+  {
+    "id": 37135,
+    "source": 37159,
+    "name": "Accept reviewed match",
+    "field": "visible",
+    "variable": "VariableID:1231"
+  },
+  {
+    "id": 37700,
+    "source": 38003,
+    "name": "Payment allocation",
+    "field": "visible",
+    "variable": "VariableID:1472"
+  },
+  {
+    "id": 39123,
+    "source": 39402,
+    "name": "Payment allocation",
+    "field": "visible",
+    "variable": "VariableID:1472"
+  },
+  {
+    "id": 40475,
+    "source": 40734,
+    "name": "Payment allocation",
+    "field": "visible",
+    "variable": "VariableID:1472"
+  },
+  {
+    "id": 42463,
+    "source": 42915,
+    "name": "Create period draft",
+    "field": "visible",
+    "variable": "VariableID:1832"
+  },
+  {
+    "id": 42684,
+    "source": 43135,
+    "name": "Review adjustment",
+    "field": "visible",
+    "variable": "VariableID:1833"
+  },
+  {
+    "id": 42782,
+    "source": 43233,
+    "name": "Record salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 42787,
+    "source": 43238,
+    "name": "Review salary approval",
+    "field": "visible",
+    "variable": "VariableID:1834"
+  },
+  {
+    "id": 43176,
+    "source": 43625,
+    "name": "Internal transfer",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 43181,
+    "source": 43630,
+    "name": "Record cash movement",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 43561,
+    "source": 44009,
+    "name": "Create period draft",
+    "field": "visible",
+    "variable": "VariableID:1832"
+  },
+  {
+    "id": 43782,
+    "source": 44229,
+    "name": "Review adjustment",
+    "field": "visible",
+    "variable": "VariableID:1833"
+  },
+  {
+    "id": 43880,
+    "source": 44327,
+    "name": "Record salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 43885,
+    "source": 44332,
+    "name": "Review salary approval",
+    "field": "visible",
+    "variable": "VariableID:1834"
+  },
+  {
+    "id": 44274,
+    "source": 44719,
+    "name": "Internal transfer",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 44279,
+    "source": 44724,
+    "name": "Record cash movement",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 44618,
+    "source": 45062,
+    "name": "Create period draft",
+    "field": "visible",
+    "variable": "VariableID:1832"
+  },
+  {
+    "id": 44807,
+    "source": 45250,
+    "name": "Review adjustment",
+    "field": "visible",
+    "variable": "VariableID:1833"
+  },
+  {
+    "id": 44914,
+    "source": 45357,
+    "name": "Record salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 44919,
+    "source": 45362,
+    "name": "Review salary approval",
+    "field": "visible",
+    "variable": "VariableID:1834"
+  },
+  {
+    "id": 45244,
+    "source": 45685,
+    "name": "Internal transfer",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 45249,
+    "source": 45690,
+    "name": "Record cash movement",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 45506,
+    "source": 45939,
+    "name": "Save period draft",
+    "field": "visible",
+    "variable": "VariableID:1832"
+  },
+  {
+    "id": 45558,
+    "source": 45983,
+    "name": "Record salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45563,
+    "source": 45988,
+    "name": "Record authorised salary approval",
+    "field": "visible",
+    "variable": "VariableID:1834"
+  },
+  {
+    "id": 45611,
+    "source": 46028,
+    "name": "Use remaining salary balance",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45629,
+    "source": 46046,
+    "name": "Review salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45643,
+    "source": 46060,
+    "name": "Confirm simulated salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45654,
+    "source": 46071,
+    "name": "Check salary payment result",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45662,
+    "source": 46079,
+    "name": "Retry salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45711,
+    "source": 46120,
+    "name": "Record next salary payment",
+    "field": "visible",
+    "variable": "VariableID:1835"
+  },
+  {
+    "id": 45740,
+    "source": 46141,
+    "name": "Review adjustment authority",
+    "field": "visible",
+    "variable": "VariableID:1833"
+  },
+  {
+    "id": 45828,
+    "source": 46213,
+    "name": "Submit advance for approval",
+    "field": "visible",
+    "variable": "VariableID:1836"
+  },
+  {
+    "id": 45839,
+    "source": 46224,
+    "name": "Record authorised advance approval",
+    "field": "visible",
+    "variable": "VariableID:1837"
+  },
+  {
+    "id": 45844,
+    "source": 46229,
+    "name": "Issue authorised advance",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45849,
+    "source": 46234,
+    "name": "Review repayment",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45861,
+    "source": 46246,
+    "name": "Reject unissued request",
+    "field": "visible",
+    "variable": "VariableID:1837"
+  },
+  {
+    "id": 45866,
+    "source": 46251,
+    "name": "Cancel unissued request",
+    "field": "visible",
+    "variable": "VariableID:1836"
+  },
+  {
+    "id": 45899,
+    "source": 46276,
+    "name": "Record simulated advance issue",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45907,
+    "source": 46284,
+    "name": "Check advance issue result",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45915,
+    "source": 46292,
+    "name": "Retry advance issue",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45950,
+    "source": 46319,
+    "name": "Use remaining advance balance",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45955,
+    "source": 46324,
+    "name": "Attach repayment receipt",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45960,
+    "source": 46329,
+    "name": "Confirm cash received",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45968,
+    "source": 46337,
+    "name": "Record advance repayment",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45976,
+    "source": 46345,
+    "name": "Check repayment result",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 45987,
+    "source": 46356,
+    "name": "Apply payroll deduction",
+    "field": "visible",
+    "variable": "VariableID:1838"
+  },
+  {
+    "id": 46057,
+    "source": 46410,
+    "name": "Link existing approved spend",
+    "field": "visible",
+    "variable": "VariableID:1839"
+  },
+  {
+    "id": 46062,
+    "source": 46415,
+    "name": "Confirm returned cash evidence",
+    "field": "visible",
+    "variable": "VariableID:1839"
+  },
+  {
+    "id": 46070,
+    "source": 46423,
+    "name": "Review float settlement",
+    "field": "visible",
+    "variable": "VariableID:1839"
+  },
+  {
+    "id": 46078,
+    "source": 46431,
+    "name": "Check float settlement",
+    "field": "visible",
+    "variable": "VariableID:1839"
+  },
+  {
+    "id": 46089,
+    "source": 46442,
+    "name": "Retry float settlement",
+    "field": "visible",
+    "variable": "VariableID:1839"
+  },
+  {
+    "id": 46144,
+    "source": 46489,
+    "name": "Review internal transfer",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 46161,
+    "source": 46506,
+    "name": "Confirm simulated transfer",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 46172,
+    "source": 46517,
+    "name": "Check transfer result",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 46180,
+    "source": 46525,
+    "name": "Retry retained transfer",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 46235,
+    "source": 46572,
+    "name": "Review same transfer reference",
+    "field": "visible",
+    "variable": "VariableID:1840"
+  },
+  {
+    "id": 46316,
+    "source": 46629,
+    "name": "Attach cash source receipt",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 46321,
+    "source": 46634,
+    "name": "Confirm actual cash received",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 46329,
+    "source": 46642,
+    "name": "Record cash movement",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 46334,
+    "source": 46647,
+    "name": "Check cash movement",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 46372,
+    "source": 46677,
+    "name": "Use configured review fixture",
+    "field": "visible",
+    "variable": "VariableID:1841"
+  },
+  {
+    "id": 46736,
+    "source": 47295,
+    "name": "Create item draft",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 46744,
+    "source": 47303,
+    "name": "Start stock count",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 47015,
+    "source": 47573,
+    "name": "Issue supplies",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 47020,
+    "source": 47578,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 47025,
+    "source": 47583,
+    "name": "Stock settings",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 47187,
+    "source": 47745,
+    "name": "Count this item",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 47369,
+    "source": 47926,
+    "name": "Issue washing supplies",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 47377,
+    "source": 47934,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 47722,
+    "source": 48227,
+    "name": "Save count draft",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 47727,
+    "source": 48232,
+    "name": "Submit for review",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 47973,
+    "source": 48477,
+    "name": "Open equipment detail",
+    "field": "visible",
+    "variable": "VariableID:2129"
+  },
+  {
+    "id": 48228,
+    "source": 48731,
+    "name": "Review missing tool",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 48458,
+    "source": 48960,
+    "name": "Create item draft",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 48466,
+    "source": 48968,
+    "name": "Start stock count",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 48737,
+    "source": 49238,
+    "name": "Issue supplies",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 48742,
+    "source": 49243,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 48747,
+    "source": 49248,
+    "name": "Stock settings",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 48909,
+    "source": 49410,
+    "name": "Count this item",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 49091,
+    "source": 49591,
+    "name": "Issue washing supplies",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 49099,
+    "source": 49599,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 49444,
+    "source": 49892,
+    "name": "Save count draft",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 49449,
+    "source": 49897,
+    "name": "Submit for review",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 49695,
+    "source": 50142,
+    "name": "Open equipment detail",
+    "field": "visible",
+    "variable": "VariableID:2129"
+  },
+  {
+    "id": 49950,
+    "source": 50396,
+    "name": "Review missing tool",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 50139,
+    "source": 50584,
+    "name": "Create item draft",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 50147,
+    "source": 50592,
+    "name": "Start stock count",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 50386,
+    "source": 50830,
+    "name": "Issue supplies",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 50391,
+    "source": 50835,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 50396,
+    "source": 50840,
+    "name": "Stock settings",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 50567,
+    "source": 51011,
+    "name": "Count this item",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 50708,
+    "source": 51151,
+    "name": "Issue washing supplies",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 50716,
+    "source": 51159,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51038,
+    "source": 51429,
+    "name": "Save count draft",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 51043,
+    "source": 51434,
+    "name": "Submit for review",
+    "field": "visible",
+    "variable": "VariableID:2127"
+  },
+  {
+    "id": 51257,
+    "source": 51647,
+    "name": "Open equipment detail",
+    "field": "visible",
+    "variable": "VariableID:2129"
+  },
+  {
+    "id": 51480,
+    "source": 51869,
+    "name": "Review missing tool",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 51570,
+    "source": 51951,
+    "name": "Save item draft",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51593,
+    "source": 51966,
+    "name": "Save scoped threshold",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51598,
+    "source": 51971,
+    "name": "Archive item",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51603,
+    "source": 51976,
+    "name": "Restore archived item",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51664,
+    "source": 52029,
+    "name": "Record partial delivery",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51712,
+    "source": 52072,
+    "name": "Review accepted delivery",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51732,
+    "source": 52089,
+    "name": "Confirm simulated receipt",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51740,
+    "source": 52097,
+    "name": "Check receipt result",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51748,
+    "source": 52105,
+    "name": "Retry retained receipt",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51850,
+    "source": 52194,
+    "name": "Review stock issue",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51867,
+    "source": 52208,
+    "name": "Confirm simulated issue",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51875,
+    "source": 52216,
+    "name": "Check stock issue result",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51883,
+    "source": 52224,
+    "name": "Retry retained issue",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51940,
+    "source": 52273,
+    "name": "Record confirmed stock return",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 51945,
+    "source": 52278,
+    "name": "Record office-to-depot transfer",
+    "field": "visible",
+    "variable": "VariableID:2123"
+  },
+  {
+    "id": 52008,
+    "source": 52333,
+    "name": "Save correction proposal",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52052,
+    "source": 52369,
+    "name": "Record authorised correction review",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52057,
+    "source": 52374,
+    "name": "Apply authorised adjustment",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52062,
+    "source": 52379,
+    "name": "Reject correction",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52076,
+    "source": 52393,
+    "name": "Check adjustment result",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52175,
+    "source": 52476,
+    "name": "Report equipment damage",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52180,
+    "source": 52481,
+    "name": "Record physical workshop transfer",
+    "field": "visible",
+    "variable": "VariableID:2129"
+  },
+  {
+    "id": 52185,
+    "source": 52486,
+    "name": "Register asset draft",
+    "field": "visible",
+    "variable": "VariableID:2129"
+  },
+  {
+    "id": 52220,
+    "source": 52513,
+    "name": "Save asset draft",
+    "field": "visible",
+    "variable": "VariableID:2129"
+  },
+  {
+    "id": 52252,
+    "source": 52540,
+    "name": "Review and record damage report",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52263,
+    "source": 52548,
+    "name": "Check damage report result",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52271,
+    "source": 52556,
+    "name": "Retry damage report",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52352,
+    "source": 52621,
+    "name": "Update investigation",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52357,
+    "source": 52626,
+    "name": "Review loss or write-off",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52389,
+    "source": 52650,
+    "name": "Save investigation update",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52394,
+    "source": 52655,
+    "name": "Confirm physical tool recovery",
+    "field": "visible",
+    "variable": "VariableID:2131"
+  },
+  {
+    "id": 52423,
+    "source": 52676,
+    "name": "Record specific write-off authority",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52431,
+    "source": 52684,
+    "name": "Confirm simulated physical write-off",
+    "field": "visible",
+    "variable": "VariableID:2125"
+  },
+  {
+    "id": 52840,
+    "source": 53444,
+    "name": "Record fuel receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 52845,
+    "source": 53449,
+    "name": "Issue to vehicle",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 52850,
+    "source": 53454,
+    "name": "Start physical count",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 53196,
+    "source": 53797,
+    "name": "Record measured receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 53421,
+    "source": 54021,
+    "name": "Record fuel issue",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 53426,
+    "source": 54026,
+    "name": "Return / transfer fuel",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 53638,
+    "source": 54237,
+    "name": "Save count draft",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 53643,
+    "source": 54242,
+    "name": "Submit for review",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 53873,
+    "source": 54471,
+    "name": "Record fuel receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 53878,
+    "source": 54476,
+    "name": "Issue to vehicle",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 53883,
+    "source": 54481,
+    "name": "Start physical count",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 54229,
+    "source": 54824,
+    "name": "Record measured receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 54454,
+    "source": 55048,
+    "name": "Record fuel issue",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 54459,
+    "source": 55053,
+    "name": "Return / transfer fuel",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 54671,
+    "source": 55264,
+    "name": "Save count draft",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 54676,
+    "source": 55269,
+    "name": "Submit for review",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 54865,
+    "source": 55457,
+    "name": "Record fuel receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 54870,
+    "source": 55462,
+    "name": "Issue to vehicle",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 54875,
+    "source": 55467,
+    "name": "Start physical count",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 55198,
+    "source": 55787,
+    "name": "Record measured receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 55391,
+    "source": 55979,
+    "name": "Record fuel issue",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 55396,
+    "source": 55984,
+    "name": "Return / transfer fuel",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 55576,
+    "source": 56163,
+    "name": "Save count draft",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 55581,
+    "source": 56168,
+    "name": "Submit for review",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 55679,
+    "source": 56258,
+    "name": "Return / transfer",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 55684,
+    "source": 56263,
+    "name": "Start physical count",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 55736,
+    "source": 56305,
+    "name": "Record actual litres received",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 55789,
+    "source": 56347,
+    "name": "Review fuel receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 55797,
+    "source": 56355,
+    "name": "Confirm simulated receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 55805,
+    "source": 56363,
+    "name": "Check receipt result",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 55813,
+    "source": 56371,
+    "name": "Retry retained receipt",
+    "field": "visible",
+    "variable": "VariableID:2292"
+  },
+  {
+    "id": 55887,
+    "source": 56434,
+    "name": "Review fuel issue",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 55895,
+    "source": 56442,
+    "name": "Confirm simulated issue",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 55903,
+    "source": 56450,
+    "name": "Check issue result",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 55911,
+    "source": 56458,
+    "name": "Retry retained issue",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 56034,
+    "source": 56557,
+    "name": "Record specific correction authority",
+    "field": "visible",
+    "variable": "VariableID:2298"
+  },
+  {
+    "id": 56042,
+    "source": 56565,
+    "name": "Reverse incorrect second issue",
+    "field": "visible",
+    "variable": "VariableID:2298"
+  },
+  {
+    "id": 56082,
+    "source": 56597,
+    "name": "Confirm measured handover",
+    "field": "visible",
+    "variable": "VariableID:2294"
+  },
+  {
+    "id": 56133,
+    "source": 56640,
+    "name": "Record specific adjustment review",
+    "field": "visible",
+    "variable": "VariableID:2298"
+  },
+  {
+    "id": 56138,
+    "source": 56645,
+    "name": "Apply reviewed litre adjustment",
+    "field": "visible",
+    "variable": "VariableID:2298"
+  },
+  {
+    "id": 56143,
+    "source": 56650,
+    "name": "Reject adjustment",
+    "field": "visible",
+    "variable": "VariableID:2298"
+  },
+  {
+    "id": 56151,
+    "source": 56658,
+    "name": "Check adjustment result",
+    "field": "visible",
+    "variable": "VariableID:2298"
+  },
+  {
+    "id": 56171,
+    "source": 56678,
+    "name": "Start current count",
+    "field": "visible",
+    "variable": "VariableID:2296"
+  },
+  {
+    "id": 57048,
+    "source": 57664,
+    "name": "Prepare correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 58380,
+    "source": 58991,
+    "name": "Prepare correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 59604,
+    "source": 60210,
+    "name": "Prepare correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60561,
+    "source": 61093,
+    "name": "Choose existing expense source",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60566,
+    "source": 61098,
+    "name": "Use balanced180 /180 proposal",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60571,
+    "source": 61103,
+    "name": "Review correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60580,
+    "source": 61112,
+    "name": "Record specific case review",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60585,
+    "source": 61117,
+    "name": "Confirm reporting-only effect",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60590,
+    "source": 61122,
+    "name": "Confirm simulated correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60595,
+    "source": 61127,
+    "name": "Reject correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60603,
+    "source": 61135,
+    "name": "Check correction result",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60611,
+    "source": 61143,
+    "name": "Retry same correction",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60630,
+    "source": 61162,
+    "name": "Record reversal case review",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60635,
+    "source": 61167,
+    "name": "Confirm linked reversal",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60643,
+    "source": 61175,
+    "name": "Check reversal result",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 60689,
+    "source": 61213,
+    "name": "Prepare linked reversal",
+    "field": "visible",
+    "variable": "VariableID:2438"
+  },
+  {
+    "id": 61118,
+    "source": 61867,
+    "name": "New support case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61333,
+    "source": 62081,
+    "name": "Owner / follow-up",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61338,
+    "source": 62086,
+    "name": "Customer update",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 61343,
+    "source": 62091,
+    "name": "Internal note",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61348,
+    "source": 62096,
+    "name": "Review resolution",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61394,
+    "source": 62142,
+    "name": "Review recovery",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 61420,
+    "source": 62168,
+    "name": "Request customer information",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61425,
+    "source": 62173,
+    "name": "Escalate unresolved case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61430,
+    "source": 62178,
+    "name": "Reopen case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 61653,
+    "source": 62400,
+    "name": "Review recovery arrangement",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 62247,
+    "source": 62991,
+    "name": "New support case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62462,
+    "source": 63205,
+    "name": "Owner / follow-up",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62467,
+    "source": 63210,
+    "name": "Customer update",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 62472,
+    "source": 63215,
+    "name": "Internal note",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62477,
+    "source": 63220,
+    "name": "Review resolution",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62523,
+    "source": 63266,
+    "name": "Review recovery",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 62549,
+    "source": 63292,
+    "name": "Request customer information",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62554,
+    "source": 63297,
+    "name": "Escalate unresolved case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62559,
+    "source": 63302,
+    "name": "Reopen case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 62782,
+    "source": 63524,
+    "name": "Review recovery arrangement",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 63345,
+    "source": 64084,
+    "name": "New support case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63538,
+    "source": 64276,
+    "name": "Owner / follow-up",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63543,
+    "source": 64281,
+    "name": "Customer update",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 63548,
+    "source": 64286,
+    "name": "Internal note",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63553,
+    "source": 64291,
+    "name": "Review resolution",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63597,
+    "source": 64335,
+    "name": "Review recovery",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 63623,
+    "source": 64361,
+    "name": "Request customer information",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63628,
+    "source": 64366,
+    "name": "Escalate unresolved case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63633,
+    "source": 64371,
+    "name": "Reopen case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 63834,
+    "source": 64571,
+    "name": "Review recovery arrangement",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 64291,
+    "source": 64995,
+    "name": "Abena Ofori · EMP-DEMO-011",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64296,
+    "source": 65000,
+    "name": "Unassigned",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64301,
+    "source": 65005,
+    "name": "Review owner change",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64309,
+    "source": 65013,
+    "name": "Check owner result",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64328,
+    "source": 65032,
+    "name": "Record follow-up",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64336,
+    "source": 65040,
+    "name": "Check follow-up result",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64344,
+    "source": 65048,
+    "name": "Retry follow-up",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64375,
+    "source": 65071,
+    "name": "Save internal note",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64383,
+    "source": 65079,
+    "name": "Check note result",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64391,
+    "source": 65087,
+    "name": "Retry internal note",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64427,
+    "source": 65115,
+    "name": "Preview customer update",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64436,
+    "source": 65124,
+    "name": "Confirm permitted customer update",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64441,
+    "source": 65129,
+    "name": "Keep editing",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64449,
+    "source": 65137,
+    "name": "Check customer update result",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64457,
+    "source": 65145,
+    "name": "Retry same update",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64541,
+    "source": 65213,
+    "name": "Review coordination proposal",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 64548,
+    "source": 65220,
+    "name": "Record proposed recovery",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 64553,
+    "source": 65225,
+    "name": "Cancel proposal",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 64561,
+    "source": 65233,
+    "name": "Check recovery result",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 64569,
+    "source": 65241,
+    "name": "Retry same proposal",
+    "field": "visible",
+    "variable": "VariableID:2657"
+  },
+  {
+    "id": 64605,
+    "source": 65269,
+    "name": "Review resolution",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64613,
+    "source": 65277,
+    "name": "Confirm simulated resolution",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 64665,
+    "source": 65321,
+    "name": "Review permitted retry",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64673,
+    "source": 65329,
+    "name": "Check retry outcome",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64681,
+    "source": 65337,
+    "name": "Retry retained R1 attempt",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64809,
+    "source": 65449,
+    "name": "Edit permitted draft",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64814,
+    "source": 65454,
+    "name": "Preview recipient and message",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64820,
+    "source": 65460,
+    "name": "Discard draft changes",
+    "field": "visible",
+    "variable": "VariableID:2659"
+  },
+  {
+    "id": 64848,
+    "source": 65480,
+    "name": "Review simulated publication",
+    "field": "visible",
+    "variable": "VariableID:2661"
+  },
+  {
+    "id": 64855,
+    "source": 65487,
+    "name": "Record scoped test-case review",
+    "field": "visible",
+    "variable": "VariableID:2661"
+  },
+  {
+    "id": 64860,
+    "source": 65492,
+    "name": "Confirm simulated publication",
+    "field": "visible",
+    "variable": "VariableID:2661"
+  },
+  {
+    "id": 64865,
+    "source": 65497,
+    "name": "Cancel publication proposal",
+    "field": "visible",
+    "variable": "VariableID:2661"
+  },
+  {
+    "id": 64873,
+    "source": 65505,
+    "name": "Check publication result",
+    "field": "visible",
+    "variable": "VariableID:2661"
+  },
+  {
+    "id": 64881,
+    "source": 65513,
+    "name": "Retry same publication",
+    "field": "visible",
+    "variable": "VariableID:2661"
+  },
+  {
+    "id": 64934,
+    "source": 65558,
+    "name": "Record coordination step",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 64968,
+    "source": 65584,
+    "name": "Record identity follow-up",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 64973,
+    "source": 65589,
+    "name": "Review final processing outcome",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 65009,
+    "source": 65617,
+    "name": "Review coordination step",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 65016,
+    "source": 65624,
+    "name": "Confirm simulated coordination",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 65021,
+    "source": 65629,
+    "name": "Cancel coordination review",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 65029,
+    "source": 65637,
+    "name": "Check coordination result",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 65037,
+    "source": 65645,
+    "name": "Retry same coordination",
+    "field": "visible",
+    "variable": "VariableID:2663"
+  },
+  {
+    "id": 65068,
+    "source": 65668,
+    "name": "Missed collection",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65073,
+    "source": 65673,
+    "name": "Partially completed collection",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65078,
+    "source": 65678,
+    "name": "Customer access problem",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65083,
+    "source": 65683,
+    "name": "Payment complaint",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65088,
+    "source": 65688,
+    "name": "Subscription problem",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65093,
+    "source": 65693,
+    "name": "Damaged or missing bin",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65098,
+    "source": 65698,
+    "name": "Original bin not returned",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65103,
+    "source": 65703,
+    "name": "Washing delay",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65108,
+    "source": 65708,
+    "name": "Temporary bin not retrieved",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65113,
+    "source": 65713,
+    "name": "Other customer service issue",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65122,
+    "source": 65722,
+    "name": "Record new support case",
+    "field": "visible",
+    "variable": "VariableID:2655"
+  },
+  {
+    "id": 65463,
+    "source": 66266,
+    "name": "Review invitation",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 65982,
+    "source": 66731,
+    "name": "Edit support contact",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 66198,
+    "source": 66946,
+    "name": "Source / field mapping",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 66203,
+    "source": 66951,
+    "name": "Validate dry run",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 66208,
+    "source": 66956,
+    "name": "Review import proposal",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 66749,
+    "source": 67495,
+    "name": "Inspect cleanup task",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 66955,
+    "source": 67700,
+    "name": "Review invitation",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 67474,
+    "source": 68165,
+    "name": "Edit support contact",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 67690,
+    "source": 68380,
+    "name": "Source / field mapping",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 67695,
+    "source": 68385,
+    "name": "Validate dry run",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 67700,
+    "source": 68390,
+    "name": "Review import proposal",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 68241,
+    "source": 68929,
+    "name": "Inspect cleanup task",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 68416,
+    "source": 69103,
+    "name": "Review invitation",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 68891,
+    "source": 69524,
+    "name": "Edit support contact",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 69076,
+    "source": 69708,
+    "name": "Source / field mapping",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 69081,
+    "source": 69713,
+    "name": "Validate dry run",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 69086,
+    "source": 69718,
+    "name": "Review import proposal",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 69592,
+    "source": 70222,
+    "name": "Inspect cleanup task",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 69691,
+    "source": 70298,
+    "name": "Review Driver revocation",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69738,
+    "source": 70339,
+    "name": "Review proposed access change",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69750,
+    "source": 70350,
+    "name": "Record existing-SA re-auth simulation",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69755,
+    "source": 70355,
+    "name": "Confirm simulated revocation",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69760,
+    "source": 70360,
+    "name": "Cancel access proposal",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69767,
+    "source": 70366,
+    "name": "Check access-change result",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69782,
+    "source": 70379,
+    "name": "Retry same access proposal",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69801,
+    "source": 70389,
+    "name": "Prepare invitation draft only",
+    "field": "visible",
+    "variable": "VariableID:2894"
+  },
+  {
+    "id": 69921,
+    "source": 70477,
+    "name": "Use invalid test value",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 69926,
+    "source": 70482,
+    "name": "Review configuration impact",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 69959,
+    "source": 70510,
+    "name": "Record scoped configuration review",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 69964,
+    "source": 70515,
+    "name": "Confirm simulated setting",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 69973,
+    "source": 70523,
+    "name": "Check configuration result",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 69985,
+    "source": 70533,
+    "name": "Retry same configuration proposal",
+    "field": "visible",
+    "variable": "VariableID:2896"
+  },
+  {
+    "id": 70002,
+    "source": 70542,
+    "name": "Company bins CSV",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70007,
+    "source": 70547,
+    "name": "Employees CSV",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70012,
+    "source": 70552,
+    "name": "Opening bank / MoMo / cash",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70017,
+    "source": 70557,
+    "name": "Fuel unit-error CSV",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70074,
+    "source": 70571,
+    "name": "Wrong file-type fixture",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70079,
+    "source": 70576,
+    "name": "Invalid mapping fixture",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70084,
+    "source": 70581,
+    "name": "Restore valid mapping",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70089,
+    "source": 70586,
+    "name": "Use selected dry-run source",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70121,
+    "source": 70610,
+    "name": "Use explicit valid row correction",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70160,
+    "source": 70644,
+    "name": "Acknowledge rejected / skipped rows",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70176,
+    "source": 70657,
+    "name": "Check import result",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70188,
+    "source": 70667,
+    "name": "Retry same import batch",
+    "field": "visible",
+    "variable": "VariableID:2897"
+  },
+  {
+    "id": 70226,
+    "source": 70697,
+    "name": "Review safe retry",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70263,
+    "source": 70732,
+    "name": "Review repeat-safe attempt",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70269,
+    "source": 70737,
+    "name": "Confirm simulated retry",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70279,
+    "source": 70746,
+    "name": "Check retry progress",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70286,
+    "source": 70752,
+    "name": "Inspect confirmed retry result",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70296,
+    "source": 70761,
+    "name": "Review same retry key",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70303,
+    "source": 70767,
+    "name": "Retry same correlation",
+    "field": "visible",
+    "variable": "VariableID:2898"
+  },
+  {
+    "id": 70379,
+    "source": 70826,
+    "name": "Review cleanup retry",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70416,
+    "source": 70860,
+    "name": "Review cleanup consequences",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70422,
+    "source": 70865,
+    "name": "Confirm simulated cleanup retry",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70429,
+    "source": 70871,
+    "name": "Check cleanup progress",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70436,
+    "source": 70877,
+    "name": "Inspect storage acknowledgement",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70443,
+    "source": 70883,
+    "name": "Return to cleanup task",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70450,
+    "source": 70889,
+    "name": "Retry same deletion event",
+    "field": "visible",
+    "variable": "VariableID:2899"
+  },
+  {
+    "id": 70169,
+    "source": 71300,
+    "name": "Confirm simulated import · Ineligible",
+    "field": "visible",
+    "variable": "VariableID:3000"
+  }
+]

@@ -1,0 +1,1666 @@
+{
+  "pages": {
+    "main": "bqpagemain",
+    "layouts": "bqpagelayouts",
+    "dialogs": "bqpagedialogs",
+    "review": "bqpagereview"
+  },
+  "main": {
+    "12": {
+      "num": 12,
+      "w": 1440,
+      "root": "bqn0",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn62",
+      "header": "bqn63",
+      "view": "bqn64",
+      "body": "bqn65",
+      "content": "bqn105",
+      "binTable": {
+        "root": "bqn887",
+        "inside": "bqn888",
+        "rows": [
+          "bqn895",
+          "bqn904",
+          "bqn913"
+        ]
+      }
+    },
+    "13": {
+      "num": 13,
+      "w": 1440,
+      "root": "bqn1",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn107",
+      "header": "bqn108",
+      "view": "bqn109",
+      "body": "bqn110",
+      "content": "bqn150"
+    },
+    "14": {
+      "num": 14,
+      "w": 1440,
+      "root": "bqn2",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn152",
+      "header": "bqn153",
+      "view": "bqn154",
+      "body": "bqn155",
+      "content": "bqn195"
+    },
+    "15": {
+      "num": 15,
+      "w": 1440,
+      "root": "bqn3",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn197",
+      "header": "bqn198",
+      "view": "bqn199",
+      "body": "bqn200",
+      "content": "bqn240"
+    },
+    "16": {
+      "num": 16,
+      "w": 1440,
+      "root": "bqn4",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn242",
+      "header": "bqn243",
+      "view": "bqn244",
+      "body": "bqn245",
+      "content": "bqn285"
+    },
+    "17": {
+      "num": 17,
+      "w": 1440,
+      "root": "bqn5",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn287",
+      "header": "bqn288",
+      "view": "bqn289",
+      "body": "bqn290",
+      "content": "bqn330"
+    }
+  },
+  "layouts": {
+    "12-1366": {
+      "num": 12,
+      "w": 1366,
+      "root": "bqn6",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn332",
+      "header": "bqn333",
+      "view": "bqn334",
+      "body": "bqn335",
+      "content": "bqn375",
+      "binTable": {
+        "root": "bqn1296",
+        "inside": "bqn1297",
+        "rows": [
+          "bqn1304",
+          "bqn1313",
+          "bqn1322"
+        ]
+      }
+    },
+    "13-1366": {
+      "num": 13,
+      "w": 1366,
+      "root": "bqn7",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn377",
+      "header": "bqn378",
+      "view": "bqn379",
+      "body": "bqn380",
+      "content": "bqn420"
+    },
+    "14-1366": {
+      "num": 14,
+      "w": 1366,
+      "root": "bqn8",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn422",
+      "header": "bqn423",
+      "view": "bqn424",
+      "body": "bqn425",
+      "content": "bqn465"
+    },
+    "15-1366": {
+      "num": 15,
+      "w": 1366,
+      "root": "bqn9",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn467",
+      "header": "bqn468",
+      "view": "bqn469",
+      "body": "bqn470",
+      "content": "bqn510"
+    },
+    "16-1366": {
+      "num": 16,
+      "w": 1366,
+      "root": "bqn10",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn512",
+      "header": "bqn513",
+      "view": "bqn514",
+      "body": "bqn515",
+      "content": "bqn555"
+    },
+    "17-1366": {
+      "num": 17,
+      "w": 1366,
+      "root": "bqn11",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn557",
+      "header": "bqn558",
+      "view": "bqn559",
+      "body": "bqn560",
+      "content": "bqn600"
+    },
+    "12-1024": {
+      "num": 12,
+      "w": 1024,
+      "root": "bqn12",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn602",
+      "header": "bqn603",
+      "view": "bqn604",
+      "body": "bqn605",
+      "content": "bqn645",
+      "binTable": {
+        "root": "bqn1705",
+        "inside": "bqn1706",
+        "rows": [
+          "bqn1713",
+          "bqn1722",
+          "bqn1731"
+        ]
+      }
+    },
+    "13-1024": {
+      "num": 13,
+      "w": 1024,
+      "root": "bqn13",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn647",
+      "header": "bqn648",
+      "view": "bqn649",
+      "body": "bqn650",
+      "content": "bqn690"
+    },
+    "14-1024": {
+      "num": 14,
+      "w": 1024,
+      "root": "bqn14",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn692",
+      "header": "bqn693",
+      "view": "bqn694",
+      "body": "bqn695",
+      "content": "bqn735"
+    },
+    "15-1024": {
+      "num": 15,
+      "w": 1024,
+      "root": "bqn15",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn737",
+      "header": "bqn738",
+      "view": "bqn739",
+      "body": "bqn740",
+      "content": "bqn780"
+    },
+    "16-1024": {
+      "num": 16,
+      "w": 1024,
+      "root": "bqn16",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn782",
+      "header": "bqn783",
+      "view": "bqn784",
+      "body": "bqn785",
+      "content": "bqn825"
+    },
+    "17-1024": {
+      "num": 17,
+      "w": 1024,
+      "root": "bqn17",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn827",
+      "header": "bqn828",
+      "view": "bqn829",
+      "body": "bqn830",
+      "content": "bqn870"
+    }
+  },
+  "dialogs": {
+    "Catalogue item": {
+      "root": "bqn18",
+      "w": 612,
+      "close": "bqn21"
+    },
+    "Choose product image": {
+      "root": "bqn22",
+      "w": 592,
+      "close": "bqn25"
+    },
+    "Archive catalogue item": {
+      "root": "bqn26",
+      "w": 512,
+      "close": "bqn29"
+    },
+    "Discard draft changes?": {
+      "root": "bqn30",
+      "w": 472,
+      "close": "bqn33"
+    },
+    "Plan publication review": {
+      "root": "bqn34",
+      "w": 632,
+      "close": "bqn37"
+    },
+    "Pricing rule conditions": {
+      "root": "bqn38",
+      "w": 612,
+      "close": "bqn41"
+    },
+    "Compare pricing versions": {
+      "root": "bqn42",
+      "w": 672,
+      "close": "bqn45"
+    },
+    "Publish pricing draft": {
+      "root": "bqn46",
+      "w": 572,
+      "close": "bqn49"
+    },
+    "Action unavailable": {
+      "root": "bqn50",
+      "w": 472,
+      "close": "bqn53"
+    },
+    "Preview inputs": {
+      "root": "bqn54",
+      "w": 572,
+      "close": "bqn57"
+    },
+    "Preview scenarios": {
+      "root": "bqn58",
+      "w": 632,
+      "close": "bqn61"
+    }
+  },
+  "V": {
+    "b3Tab": "bqvb3Tab",
+    "b3Bins": "bqvb3Bins",
+    "b3Waste": "bqvb3Waste",
+    "b3Vehicles": "bqvb3Vehicles",
+    "b3Load": "bqvb3Load",
+    "b3Ready": "bqvb3Ready",
+    "b3Loading": "bqvb3Loading",
+    "b3Empty": "bqvb3Empty",
+    "b3NoResults": "bqvb3NoResults",
+    "b3Failure": "bqvb3Failure",
+    "b3Denied": "bqvb3Denied",
+    "b3Stale": "bqvb3Stale",
+    "b3Query": "bqvb3Query",
+    "b3Read": "bqvb3Read",
+    "b3Write": "bqvb3Write",
+    "b3Publish": "bqvb3Publish",
+    "b3ShowPublish": "bqvb3ShowPublish",
+    "b3NoPublish": "bqvb3NoPublish",
+    "b3Info": "bqvb3Info",
+    "b3InfoShow": "bqvb3InfoShow",
+    "b3AutoDialog": "bqvb3AutoDialog",
+    "b3Dirty": "bqvb3Dirty",
+    "b3CatalogName": "bqvb3CatalogName",
+    "b3CatalogDesc": "bqvb3CatalogDesc",
+    "b3CatalogueKind": "bqvb3CatalogueKind",
+    "b3Capacity": "bqvb3Capacity",
+    "b3Available": "bqvb3Available",
+    "b3WashEligible": "bqvb3WashEligible",
+    "b3TempEligible": "bqvb3TempEligible",
+    "b3CatSaved": "bqvb3CatSaved",
+    "b3CatError": "bqvb3CatError",
+    "b3CatErrorText": "bqvb3CatErrorText",
+    "b3Image": "bqvb3Image",
+    "b3Plan": "bqvb3Plan",
+    "b3PlanName": "bqvb3PlanName",
+    "b3PlanCount": "bqvb3PlanCount",
+    "b3PlanPrice": "bqvb3PlanPrice",
+    "b3Weekday": "bqvb3Weekday",
+    "b3PlanStatus": "bqvb3PlanStatus",
+    "b3PlanSaved": "bqvb3PlanSaved",
+    "b3PlanError": "bqvb3PlanError",
+    "b3PlanErrorText": "bqvb3PlanErrorText",
+    "b3Dates": "bqvb3Dates",
+    "b3DraftRate": "bqvb3DraftRate",
+    "b3DraftRateText": "bqvb3DraftRateText",
+    "b3DraftSpecial": "bqvb3DraftSpecial",
+    "b3DraftSpecialText": "bqvb3DraftSpecialText",
+    "b3PublishedRate": "bqvb3PublishedRate",
+    "b3PublishedVersion": "bqvb3PublishedVersion",
+    "b3DraftVersion": "bqvb3DraftVersion",
+    "b3Effective": "bqvb3Effective",
+    "b3EffectiveValid": "bqvb3EffectiveValid",
+    "b3RuleValid": "bqvb3RuleValid",
+    "b3RuleError": "bqvb3RuleError",
+    "b3RuleErrorText": "bqvb3RuleErrorText",
+    "b3DraftSaved": "bqvb3DraftSaved",
+    "b3FailPublish": "bqvb3FailPublish",
+    "b3PublishStage": "bqvb3PublishStage",
+    "b3StageReview": "bqvb3StageReview",
+    "b3StagePending": "bqvb3StagePending",
+    "b3StageFailed": "bqvb3StageFailed",
+    "b3StageSaved": "bqvb3StageSaved",
+    "b3PublishText": "bqvb3PublishText",
+    "b3Reason": "bqvb3Reason",
+    "b3UseDraft": "bqvb3UseDraft",
+    "b3VersionLabel": "bqvb3VersionLabel",
+    "b3Small": "bqvb3Small",
+    "b3Medium": "bqvb3Medium",
+    "b3Large": "bqvb3Large",
+    "b3Wash": "bqvb3Wash",
+    "b3Temp": "bqvb3Temp",
+    "b3SmallText": "bqvb3SmallText",
+    "b3MediumText": "bqvb3MediumText",
+    "b3LargeText": "bqvb3LargeText",
+    "b3WashText": "bqvb3WashText",
+    "b3TempText": "bqvb3TempText",
+    "b3Custom": "bqvb3Custom",
+    "b3DateLabel": "bqvb3DateLabel",
+    "b3CapacityOK": "bqvb3CapacityOK",
+    "b3WasteType": "bqvb3WasteType",
+    "b3WasteLabel": "bqvb3WasteLabel",
+    "b3Loose": "bqvb3Loose",
+    "b3LooseText": "bqvb3LooseText",
+    "b3Vehicle": "bqvb3Vehicle",
+    "b3VehicleLabel": "bqvb3VehicleLabel",
+    "b3Funding": "bqvb3Funding",
+    "b3FundingLabel": "bqvb3FundingLabel",
+    "b3CoverageLabel": "bqvb3CoverageLabel",
+    "b3Rate": "bqvb3Rate",
+    "b3Collection": "bqvb3Collection",
+    "b3Special": "bqvb3Special",
+    "b3Washing": "bqvb3Washing",
+    "b3Temporary": "bqvb3Temporary",
+    "b3Transport": "bqvb3Transport",
+    "b3WasteExtra": "bqvb3WasteExtra",
+    "b3Credit": "bqvb3Credit",
+    "b3Total": "bqvb3Total",
+    "b3CurrentTotal": "bqvb3CurrentTotal",
+    "b3DraftTotal": "bqvb3DraftTotal",
+    "b3Delta": "bqvb3Delta",
+    "b3CollectionText": "bqvb3CollectionText",
+    "b3SpecialText": "bqvb3SpecialText",
+    "b3WashingText": "bqvb3WashingText",
+    "b3TemporaryText": "bqvb3TemporaryText",
+    "b3TransportText": "bqvb3TransportText",
+    "b3WasteExtraText": "bqvb3WasteExtraText",
+    "b3CreditText": "bqvb3CreditText",
+    "b3TotalText": "bqvb3TotalText",
+    "b3CurrentTotalText": "bqvb3CurrentTotalText",
+    "b3DraftTotalText": "bqvb3DraftTotalText",
+    "b3DeltaText": "bqvb3DeltaText",
+    "b3QuoteValid": "bqvb3QuoteValid",
+    "b3QuoteBlocked": "bqvb3QuoteBlocked",
+    "b3QuoteError": "bqvb3QuoteError",
+    "b3QuoteFailed": "bqvb3QuoteFailed",
+    "b3NoWash": "bqvb3NoWash",
+    "b3AllWash": "bqvb3AllWash",
+    "b3PartialWash": "bqvb3PartialWash",
+    "b3RuleScope": "bqvb3RuleScope",
+    "b3RuleCurrency": "bqvb3RuleCurrency",
+    "b3RuleQty": "bqvb3RuleQty",
+    "b3PublishedHistory": "bqvb3PublishedHistory",
+    "b3Historic": "bqvb3Historic"
+  },
+  "defaults": {
+    "b3Tab": 0,
+    "b3Bins": true,
+    "b3Waste": false,
+    "b3Vehicles": false,
+    "b3Load": 0,
+    "b3Ready": true,
+    "b3Loading": false,
+    "b3Empty": false,
+    "b3NoResults": false,
+    "b3Failure": false,
+    "b3Denied": false,
+    "b3Stale": false,
+    "b3Query": "Search catalogue",
+    "b3Read": true,
+    "b3Write": true,
+    "b3Publish": true,
+    "b3ShowPublish": true,
+    "b3NoPublish": false,
+    "b3Info": "",
+    "b3InfoShow": false,
+    "b3AutoDialog": 0,
+    "b3Dirty": false,
+    "b3CatalogName": "Medium bin",
+    "b3CatalogDesc": "Company-supplied medium bin",
+    "b3CatalogueKind": 0,
+    "b3Capacity": "Not approved · O4",
+    "b3Available": "Active · sample configuration",
+    "b3WashEligible": "Eligible · medium-bin washing",
+    "b3TempEligible": "Medium temporary replacement · optional",
+    "b3CatSaved": false,
+    "b3CatError": false,
+    "b3CatErrorText": "Capacity and compatibility need review before publication.",
+    "b3Image": "medium",
+    "b3Plan": 1,
+    "b3PlanName": "Monthly · four collections",
+    "b3PlanCount": "4 collections",
+    "b3PlanPrice": "Not approved · O1",
+    "b3Weekday": "Friday",
+    "b3PlanStatus": "Policy incomplete · O1",
+    "b3PlanSaved": false,
+    "b3PlanError": false,
+    "b3PlanErrorText": "Billing anchor, activation and fifth-weekday policy are unresolved. Publication blocked.",
+    "b3Dates": "5, 12, 19, 26 March 2027",
+    "b3DraftRate": 22,
+    "b3DraftRateText": "GH₵22.00",
+    "b3DraftSpecial": 15,
+    "b3DraftSpecialText": "GH₵15.00",
+    "b3PublishedRate": 20,
+    "b3PublishedVersion": "SAMPLE-PRICE-01",
+    "b3DraftVersion": "SAMPLE-PRICE-02",
+    "b3Effective": "22 February 2027",
+    "b3EffectiveValid": true,
+    "b3RuleValid": true,
+    "b3RuleError": false,
+    "b3RuleErrorText": "",
+    "b3DraftSaved": false,
+    "b3FailPublish": true,
+    "b3PublishStage": 0,
+    "b3StageReview": true,
+    "b3StagePending": false,
+    "b3StageFailed": false,
+    "b3StageSaved": false,
+    "b3PublishText": "No publication attempted",
+    "b3Reason": "Medium collection rate review · synthetic",
+    "b3UseDraft": false,
+    "b3VersionLabel": "Published · SAMPLE-PRICE-01",
+    "b3Small": 0,
+    "b3Medium": 1,
+    "b3Large": 0,
+    "b3Wash": 1,
+    "b3Temp": 0,
+    "b3SmallText": "0",
+    "b3MediumText": "1",
+    "b3LargeText": "0",
+    "b3WashText": "1",
+    "b3TempText": "0",
+    "b3Custom": true,
+    "b3DateLabel": "16 Feb 2027 · Special date · 09:00–12:00",
+    "b3CapacityOK": true,
+    "b3WasteType": 0,
+    "b3WasteLabel": "General household waste",
+    "b3Loose": 0,
+    "b3LooseText": "0",
+    "b3Vehicle": 0,
+    "b3VehicleLabel": "Included transport · binned service",
+    "b3Funding": 0,
+    "b3FundingLabel": "Pay as you go",
+    "b3CoverageLabel": "No entitlement applied",
+    "b3Rate": 20,
+    "b3Collection": 20,
+    "b3Special": 15,
+    "b3Washing": 7,
+    "b3Temporary": 0,
+    "b3Transport": 0,
+    "b3WasteExtra": 0,
+    "b3Credit": 0,
+    "b3Total": 42,
+    "b3CurrentTotal": 42,
+    "b3DraftTotal": 44,
+    "b3Delta": 2,
+    "b3CollectionText": "GH₵20.00",
+    "b3SpecialText": "GH₵15.00",
+    "b3WashingText": "GH₵7.00",
+    "b3TemporaryText": "GH₵0.00",
+    "b3TransportText": "Included · GH₵0.00",
+    "b3WasteExtraText": "GH₵0.00",
+    "b3CreditText": "−GH₵0.00",
+    "b3TotalText": "GH₵42.00",
+    "b3CurrentTotalText": "GH₵42.00",
+    "b3DraftTotalText": "GH₵44.00",
+    "b3DeltaText": "+GH₵2.00",
+    "b3QuoteValid": true,
+    "b3QuoteBlocked": false,
+    "b3QuoteError": "",
+    "b3QuoteFailed": false,
+    "b3NoWash": false,
+    "b3AllWash": true,
+    "b3PartialWash": false,
+    "b3RuleScope": "Medium bin · general waste · Spintex / Baatsona",
+    "b3RuleCurrency": "GHS",
+    "b3RuleQty": "Positive whole bin count",
+    "b3PublishedHistory": "Current · sample",
+    "b3Historic": false
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436
+  },
+  "screens": [
+    {
+      "num": 12,
+      "w": 1440,
+      "root": "bqn0",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn62",
+      "header": "bqn63",
+      "view": "bqn64",
+      "body": "bqn65",
+      "content": "bqn105",
+      "binTable": {
+        "root": "bqn887",
+        "inside": "bqn888",
+        "rows": [
+          "bqn895",
+          "bqn904",
+          "bqn913"
+        ]
+      }
+    },
+    {
+      "num": 13,
+      "w": 1440,
+      "root": "bqn1",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn107",
+      "header": "bqn108",
+      "view": "bqn109",
+      "body": "bqn110",
+      "content": "bqn150"
+    },
+    {
+      "num": 14,
+      "w": 1440,
+      "root": "bqn2",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn152",
+      "header": "bqn153",
+      "view": "bqn154",
+      "body": "bqn155",
+      "content": "bqn195"
+    },
+    {
+      "num": 15,
+      "w": 1440,
+      "root": "bqn3",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn197",
+      "header": "bqn198",
+      "view": "bqn199",
+      "body": "bqn200",
+      "content": "bqn240"
+    },
+    {
+      "num": 16,
+      "w": 1440,
+      "root": "bqn4",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn242",
+      "header": "bqn243",
+      "view": "bqn244",
+      "body": "bqn245",
+      "content": "bqn285"
+    },
+    {
+      "num": 17,
+      "w": 1440,
+      "root": "bqn5",
+      "state": "main",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn287",
+      "header": "bqn288",
+      "view": "bqn289",
+      "body": "bqn290",
+      "content": "bqn330"
+    },
+    {
+      "num": 12,
+      "w": 1366,
+      "root": "bqn6",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn332",
+      "header": "bqn333",
+      "view": "bqn334",
+      "body": "bqn335",
+      "content": "bqn375",
+      "binTable": {
+        "root": "bqn1296",
+        "inside": "bqn1297",
+        "rows": [
+          "bqn1304",
+          "bqn1313",
+          "bqn1322"
+        ]
+      }
+    },
+    {
+      "num": 13,
+      "w": 1366,
+      "root": "bqn7",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn377",
+      "header": "bqn378",
+      "view": "bqn379",
+      "body": "bqn380",
+      "content": "bqn420"
+    },
+    {
+      "num": 14,
+      "w": 1366,
+      "root": "bqn8",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn422",
+      "header": "bqn423",
+      "view": "bqn424",
+      "body": "bqn425",
+      "content": "bqn465"
+    },
+    {
+      "num": 15,
+      "w": 1366,
+      "root": "bqn9",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn467",
+      "header": "bqn468",
+      "view": "bqn469",
+      "body": "bqn470",
+      "content": "bqn510"
+    },
+    {
+      "num": 16,
+      "w": 1366,
+      "root": "bqn10",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn512",
+      "header": "bqn513",
+      "view": "bqn514",
+      "body": "bqn515",
+      "content": "bqn555"
+    },
+    {
+      "num": 17,
+      "w": 1366,
+      "root": "bqn11",
+      "state": "layout-study",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn557",
+      "header": "bqn558",
+      "view": "bqn559",
+      "body": "bqn560",
+      "content": "bqn600"
+    },
+    {
+      "num": 12,
+      "w": 1024,
+      "root": "bqn12",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn602",
+      "header": "bqn603",
+      "view": "bqn604",
+      "body": "bqn605",
+      "content": "bqn645",
+      "binTable": {
+        "root": "bqn1705",
+        "inside": "bqn1706",
+        "rows": [
+          "bqn1713",
+          "bqn1722",
+          "bqn1731"
+        ]
+      }
+    },
+    {
+      "num": 13,
+      "w": 1024,
+      "root": "bqn13",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn647",
+      "header": "bqn648",
+      "view": "bqn649",
+      "body": "bqn650",
+      "content": "bqn690"
+    },
+    {
+      "num": 14,
+      "w": 1024,
+      "root": "bqn14",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn692",
+      "header": "bqn693",
+      "view": "bqn694",
+      "body": "bqn695",
+      "content": "bqn735"
+    },
+    {
+      "num": 15,
+      "w": 1024,
+      "root": "bqn15",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn737",
+      "header": "bqn738",
+      "view": "bqn739",
+      "body": "bqn740",
+      "content": "bqn780"
+    },
+    {
+      "num": 16,
+      "w": 1024,
+      "root": "bqn16",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn782",
+      "header": "bqn783",
+      "view": "bqn784",
+      "body": "bqn785",
+      "content": "bqn825"
+    },
+    {
+      "num": 17,
+      "w": 1024,
+      "root": "bqn17",
+      "state": "layout-study",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn827",
+      "header": "bqn828",
+      "view": "bqn829",
+      "body": "bqn830",
+      "content": "bqn870"
+    }
+  ],
+  "calc": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Rate"
+      },
+      "expression": "b3PublishedRate"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3UseDraft",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3Rate"
+              },
+              "expression": "b3DraftRate"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3VersionLabel"
+              },
+              "value": "Draft · SAMPLE-PRICE-02"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3VersionLabel"
+              },
+              "expression": "b3PublishedVersion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Collection"
+      },
+      "expression": "b3Small * 12 + b3Medium * b3Rate + b3Large * 32 + b3Loose * 10"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Special"
+      },
+      "expression": "0"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Custom",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3Special"
+              },
+              "expression": "b3DraftSpecial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Washing"
+      },
+      "expression": "b3Wash * 7"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Wash == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3Temp"
+              },
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Temporary"
+      },
+      "expression": "b3Temp * 8"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Transport"
+      },
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3Transport"
+              },
+              "value": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3WasteExtra"
+      },
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3WasteExtra"
+              },
+              "value": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3WasteExtra"
+              },
+              "value": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Credit"
+      },
+      "value": 0
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Funding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3Credit"
+              },
+              "expression": "b3Small * 12 + b3Medium * b3Rate + b3Large * 32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Total"
+      },
+      "expression": "b3Collection + b3Special + b3Washing + b3Temporary + b3Transport + b3WasteExtra - b3Credit"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3CurrentTotal"
+      },
+      "expression": "b3Small * 12 + b3Medium * b3PublishedRate + b3Large * 32 + b3Loose * 10 + b3Special + b3Washing + b3Temporary + b3Transport + b3WasteExtra - b3Credit"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftTotal"
+      },
+      "expression": "b3Small * 12 + b3Medium * b3DraftRate + b3Large * 32 + b3Loose * 10 + b3Special + b3Washing + b3Temporary + b3Transport + b3WasteExtra - b3Credit"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Delta"
+      },
+      "expression": "b3DraftTotal - b3CurrentTotal"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3NoWash"
+      },
+      "expression": "b3Wash == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3AllWash"
+      },
+      "expression": "b3Wash > 0 && b3Wash == b3Medium"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3PartialWash"
+      },
+      "expression": "b3Wash > 0 && b3Wash < b3Medium"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3QuoteError"
+      },
+      "value": ""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3QuoteValid"
+      },
+      "expression": "b3WasteType != 3 && b3CapacityOK && b3Vehicle != 3 && !(b3Funding == 1 && b3Custom) && !(b3WasteType == 2 && b3Loose == 0) && !(b3Loose > 0 && b3Vehicle == 0) && !(b3Loose > 0 && b3Vehicle == 1 && (b3Loose + b3Small + 2*b3Medium + 3*b3Large + 4 > 8))"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Unsupported waste. Select an eligible category; no automatic booking is available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3WasteType == 2 && b3Loose == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Bulky waste requires the separate loose-load branch and a compatible vehicle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Choose a compatible transport category for the loose load."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Loose > 0 && b3Vehicle == 1 && (b3Loose + b3Small + 2*b3Medium + 3*b3Large + 4 > 8)",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Load exceeds this sample open-bed compatibility rule. Choose the eligible box-truck category."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Vehicle == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Selected vehicle category is unavailable. Choose an available compatible category."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "!b3CapacityOK",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "17 February has no configured collection capacity. A special-date fee cannot make it available."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Funding == 1 && b3Custom",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Included-plan custom-date treatment needs O1/O3 review. No credit or fee is calculated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3QuoteBlocked"
+      },
+      "expression": "!b3QuoteValid || b3QuoteFailed"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3QuoteValid"
+      },
+      "expression": "b3QuoteValid && !b3QuoteFailed"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3QuoteFailed",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3QuoteError"
+              },
+              "value": "Calculation failed. Inputs are retained; retry the calculation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3SmallText"
+      },
+      "expression": "\"\" + b3Small"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3MediumText"
+      },
+      "expression": "\"\" + b3Medium"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3LargeText"
+      },
+      "expression": "\"\" + b3Large"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3WashText"
+      },
+      "expression": "\"\" + b3Wash"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3TempText"
+      },
+      "expression": "\"\" + b3Temp"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3LooseText"
+      },
+      "expression": "\"\" + b3Loose"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3CollectionText"
+      },
+      "expression": "\"GH₵\" + b3Collection + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3SpecialText"
+      },
+      "expression": "\"GH₵\" + b3Special + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3WashingText"
+      },
+      "expression": "\"GH₵\" + b3Washing + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3TemporaryText"
+      },
+      "expression": "\"GH₵\" + b3Temporary + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3WasteExtraText"
+      },
+      "expression": "\"GH₵\" + b3WasteExtra + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3TotalText"
+      },
+      "expression": "\"GH₵\" + b3Total + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3CurrentTotalText"
+      },
+      "expression": "\"GH₵\" + b3CurrentTotal + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftTotalText"
+      },
+      "expression": "\"GH₵\" + b3DraftTotal + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3CreditText"
+      },
+      "expression": "\"−GH₵\" + b3Credit + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DeltaText"
+      },
+      "expression": "\"+GH₵\" + b3Delta + \".00\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b3Transport == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3TransportText"
+              },
+              "value": "Included · GH₵0.00"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb3TransportText"
+              },
+              "expression": "\"GH₵\" + b3Transport + \".00\""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftRateText"
+      },
+      "expression": "\"GH₵\" + b3DraftRate + \".00\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3DraftSpecialText"
+      },
+      "expression": "\"GH₵\" + b3DraftSpecial + \".00\""
+    }
+  ],
+  "modes": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Bins"
+      },
+      "expression": "b3Tab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Waste"
+      },
+      "expression": "b3Tab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Vehicles"
+      },
+      "expression": "b3Tab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Ready"
+      },
+      "expression": "b3Load == 0 || b3Load == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Loading"
+      },
+      "expression": "b3Load == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Empty"
+      },
+      "expression": "b3Load == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3NoResults"
+      },
+      "expression": "b3Load == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Failure"
+      },
+      "expression": "b3Load == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Denied"
+      },
+      "expression": "b3Load == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3Stale"
+      },
+      "expression": "b3Load == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3ShowPublish"
+      },
+      "expression": "b3Publish"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3NoPublish"
+      },
+      "expression": "!b3Publish"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3StageReview"
+      },
+      "expression": "b3PublishStage == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3StagePending"
+      },
+      "expression": "b3PublishStage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3StageFailed"
+      },
+      "expression": "b3PublishStage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb3StageSaved"
+      },
+      "expression": "b3PublishStage == 3"
+    }
+  ],
+  "baseline": {
+    "b3Small": 0,
+    "b3Medium": 1,
+    "b3Large": 0,
+    "b3Wash": 1,
+    "b3Temp": 0,
+    "b3Custom": true,
+    "b3CapacityOK": true,
+    "b3WasteType": 0,
+    "b3WasteLabel": "General household waste",
+    "b3Loose": 0,
+    "b3Vehicle": 0,
+    "b3VehicleLabel": "Included transport · binned service",
+    "b3Funding": 0,
+    "b3FundingLabel": "Pay as you go",
+    "b3CoverageLabel": "No entitlement applied",
+    "b3DateLabel": "16 Feb 2027 · Special date · 09:00–12:00",
+    "b3UseDraft": false,
+    "b3QuoteFailed": false
+  },
+  "scenariosData": [
+    [
+      "20 +15 +7 =42",
+      {}
+    ],
+    [
+      "Optional temporary · 50",
+      {
+        "b3Temp": 1
+      }
+    ],
+    [
+      "Multiple bins · wash subset",
+      {
+        "b3Small": 1,
+        "b3Medium": 2,
+        "b3Large": 1,
+        "b3Wash": 1
+      }
+    ],
+    [
+      "Included collection",
+      {
+        "b3Funding": 1,
+        "b3FundingLabel": "Monthly included collection",
+        "b3CoverageLabel": "Existing entitlement fixture · No credit consumed",
+        "b3Custom": false,
+        "b3DateLabel": "19 Feb 2027 · Regular · 09:00–12:00",
+        "b3Wash": 0
+      }
+    ],
+    [
+      "Additional paid collection",
+      {
+        "b3Funding": 2,
+        "b3FundingLabel": "Additional paid collection · O3 proposal",
+        "b3CoverageLabel": "Separate paid visit · Existing entitlement retained",
+        "b3Custom": false,
+        "b3Wash": 0,
+        "b3DateLabel": "19 Feb 2027 · Regular · 09:00–12:00"
+      }
+    ],
+    [
+      "Loose bulky / box truck",
+      {
+        "b3Medium": 0,
+        "b3Wash": 0,
+        "b3Loose": 6,
+        "b3WasteType": 2,
+        "b3WasteLabel": "Bulky items · loose load",
+        "b3Vehicle": 2,
+        "b3VehicleLabel": "Box truck · compatible · +GH₵24",
+        "b3Custom": false,
+        "b3DateLabel": "19 Feb 2027 · Regular · 09:00–12:00"
+      }
+    ],
+    [
+      "Unsupported waste",
+      {
+        "b3WasteType": 3,
+        "b3WasteLabel": "Hazardous · unsupported"
+      }
+    ],
+    [
+      "Unavailable vehicle",
+      {
+        "b3Vehicle": 3,
+        "b3VehicleLabel": "Box truck · unavailable"
+      }
+    ],
+    [
+      "No configured capacity",
+      {
+        "b3CapacityOK": false,
+        "b3DateLabel": "17 Feb 2027 · No configured capacity"
+      }
+    ],
+    [
+      "Calculation failure",
+      {
+        "b3QuoteFailed": true
+      }
+    ]
+  ],
+  "launcher": "bqn2302",
+  "names": {
+    "12": "Service catalogue",
+    "13": "Plan definitions",
+    "14": "Plan definition editor",
+    "15": "Pricing versions",
+    "16": "Pricing rule editor",
+    "17": "Automatic price preview"
+  },
+  "regs": {
+    "12": "AW-09.01",
+    "13": "AW-09.02",
+    "14": "AW-09.03",
+    "15": "AW-09.04",
+    "16": "AW-09.05",
+    "17": "AW-09.06"
+  }
+}

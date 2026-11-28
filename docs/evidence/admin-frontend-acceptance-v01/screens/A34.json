@@ -1,0 +1,136 @@
+{
+  "id": "A34",
+  "route": "/payments",
+  "heading": "Customer payments",
+  "text": "Customer payments16 Feb · Spintex / Baatsona · Updated 10:40PaymentsRefundsReconciliationOpen business cashbookSearch customer, booking or payment referenceStatusAll statesInitiatedPending verificationVerified / paidFailedVerification unresolvedPartially refundedFully refundedDateClearIncluded collection fundingPayment / customerPurpose / sourceAccepted grossEvidence stateRefund / settlementActionHISTORICAL-COL-M5-01Kofi OwusuCOL-M5-01Operational sourceAmount not recordedGHS · Imported time unverifiedVerified / paidProvider reference not loadedGH₵0.00 refundedNo settlement linkedOpen payment HISTORICAL-COL-M5-01PAY-B01-03Adjoa AsareCOL-B01-03Operational sourceGH₵42.00GHS · 2027-02-15T08:30:00ZVerified / paidPS-DEMO-03GH₵0.00 refundedSET-DEMO-01Open payment PAY-B01-03PAY-B01-04Kwesi AppiahCOL-B01-04Operational sourceGH₵20.00GHS · 2027-02-15T08:35:00ZVerified / paidPS-DEMO-04GH₵0.00 refundedSET-DEMO-03Open payment PAY-B01-04PAY-B01-06Kojo AddyPAY-B01-06Operational sourceGH₵20.00GHS · 2027-02-15T10:10:00ZVerified / paidPS-DEMO-06GH₵0.00 refundedSET-DEMO-02Open payment PAY-B01-06PAY-SUB-AMA01Ama MensahPP-FEB-AMAOperational sourceAmount not recordedGHS · Imported time unverifiedVerified / paidProvider reference not loadedGH₵0.00 refundedNo settlement linkedOpen payment PAY-SUB-AMA01PAY-REN-AMA01Ama MensahSUB-FEB-AMAOperational sourceAmount not recordedGHS · Imported time unverifiedPending verificationProvider reference not loadedGH₵0.00 refundedUnverified · no settlementOpen payment PAY-REN-AMA01PAY-DEMO-FULL-07Mensah StoresCOL-DEMO-FULL-07B07 financial studyGH₵100.00GHS · 2027-02-15T14:10:00ZVerified / paidPS-DEMO-FULL-07GH₵0.00 refundedSET-DEMO-01Open payment PAY-DEMO-FULL-07PAY-PEND-07Adjoa AsareDRAFT-PAY-PEND-07B07 financial studyGH₵42.00GHS · 2027-02-16T09:05:00ZPending verificationProvider reference not loadedGH₵0.00 refundedUnverified · no settlementOpen payment PAY-PEND-07PAY-INIT-07Adjoa AsareDRAFT-PAY-INIT-07B07 financial studyGH₵42.00GHS · 2027-02-16T09:05:00ZInitiatedPS-INIT-07GH₵0.00 refundedUnverified · no settlementOpen payment PAY-INIT-07PAY-FAIL-07Adjoa AsareDRAFT-PAY-FAIL-07B07 financial studyGH₵42.00GHS · 2027-02-16T09:05:00ZFailedPS-FAIL-07GH₵0.00 refundedUnverified · no settlementOpen payment PAY-FAIL-07PAY-VERIFY-07Adjoa AsareDRAFT-PAY-VERIFY-07B07 financial studyGH₵42.00GHS · 2027-02-16T09:05:00ZPending verificationPS-VERIFY-07GH₵0.00 refundedUnverified · no settlementOpen payment PAY-VERIFY-07PAY-UNRESOLVED-07Adjoa AsareDRAFT-PAY-UNRESOLVED-07B07 financial studyGH₵42.00GHS · 2027-02-16T09:05:00ZVerification unresolvedPS-UNRESOLVED-07GH₵0.00 refundedUnverified · no settlementOpen payment PAY-UNRESOLVED-07",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "Open business cashbook",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Included collection funding",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "HISTORICAL-COL-M5-01",
+      "href": "/payments/HISTORICAL-COL-M5-01"
+    },
+    {
+      "text": "Open payment HISTORICAL-COL-M5-01",
+      "href": "/payments/HISTORICAL-COL-M5-01"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "Open payment PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "PAY-B01-04",
+      "href": "/payments/PAY-B01-04"
+    },
+    {
+      "text": "Open payment PAY-B01-04",
+      "href": "/payments/PAY-B01-04"
+    },
+    {
+      "text": "PAY-B01-06",
+      "href": "/payments/PAY-B01-06"
+    },
+    {
+      "text": "Open payment PAY-B01-06",
+      "href": "/payments/PAY-B01-06"
+    },
+    {
+      "text": "PAY-SUB-AMA01",
+      "href": "/payments/PAY-SUB-AMA01"
+    },
+    {
+      "text": "Open payment PAY-SUB-AMA01",
+      "href": "/payments/PAY-SUB-AMA01"
+    },
+    {
+      "text": "PAY-REN-AMA01",
+      "href": "/payments/PAY-REN-AMA01"
+    },
+    {
+      "text": "Open payment PAY-REN-AMA01",
+      "href": "/payments/PAY-REN-AMA01"
+    },
+    {
+      "text": "PAY-DEMO-FULL-07",
+      "href": "/payments/PAY-DEMO-FULL-07"
+    },
+    {
+      "text": "Open payment PAY-DEMO-FULL-07",
+      "href": "/payments/PAY-DEMO-FULL-07"
+    },
+    {
+      "text": "PAY-PEND-07",
+      "href": "/payments/PAY-PEND-07"
+    },
+    {
+      "text": "Open payment PAY-PEND-07",
+      "href": "/payments/PAY-PEND-07"
+    },
+    {
+      "text": "PAY-INIT-07",
+      "href": "/payments/PAY-INIT-07"
+    },
+    {
+      "text": "Open payment PAY-INIT-07",
+      "href": "/payments/PAY-INIT-07"
+    },
+    {
+      "text": "PAY-FAIL-07",
+      "href": "/payments/PAY-FAIL-07"
+    },
+    {
+      "text": "Open payment PAY-FAIL-07",
+      "href": "/payments/PAY-FAIL-07"
+    },
+    {
+      "text": "PAY-VERIFY-07",
+      "href": "/payments/PAY-VERIFY-07"
+    },
+    {
+      "text": "Open payment PAY-VERIFY-07",
+      "href": "/payments/PAY-VERIFY-07"
+    },
+    {
+      "text": "PAY-UNRESOLVED-07",
+      "href": "/payments/PAY-UNRESOLVED-07"
+    },
+    {
+      "text": "Open payment PAY-UNRESOLVED-07",
+      "href": "/payments/PAY-UNRESOLVED-07"
+    }
+  ],
+  "inputs": 3,
+  "rows": 12,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

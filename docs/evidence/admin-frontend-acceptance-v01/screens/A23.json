@@ -1,0 +1,85 @@
+{
+  "id": "A23",
+  "route": "/drivers/DRV-007",
+  "heading": "Driver profile, access and availability",
+  "text": "Driver profile, access and availabilityMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Payroll and staff funding sourcesSAL-YAW-FEBGH₵1,650.00 obligation · GH₵0.00 confirmed paid · GH₵1,650.00 unpaidSAL-YAW-JANGH₵1,500.00 obligation · GH₵1,500.00 confirmed paid · GH₵0.00 unpaidADV-EMP007-DEMO-01 · AdvanceGH₵0.00 outstandingFLT-DRV007-DEMO-01 · Driver floatGH₵0.00 outstandingSubscriptionsCustomersDriversBack to driversReview driver accessEdit driver availabilityInspect assigned routesCompany identityOpen linked Employee EMP-007Yaw OwusuDRV-007 · PERSON-007 · Linked employee EMP-007yaw.owusu@example.testEmployment: Active sample · Eligible for new dispatchOperational access: AuthorisedBase availability: Available fixtureCompany driver fixture; no production access grant.One person with linked Driver and Employee identities. Employee and payroll are separate; no salary obligation is changed here.Availability recordsNo permanent shift/working hours are inferred. Dated fixtures constrain new dispatch; availability cannot grant staff authorisation.Assigned collections and completed historyASG-M5-COMPLETED · 2027-02-15 · GA-2418-24COL-M5-01 · CompletedCOL-M5-04 · CompletedOpen assignment ASG-M5-COMPLETEDOutstanding physical workDMP-M01 · Ready at depot · return owedTMP-M01 · With Ama Mensah · retrieval and included rubbish owedOpen customer custody DMP-M01DEL-M5-01 · Bin delivery · DMP-L01 · 2027-02-15 · PlannedCompany bins in physical custodyOperational and access history15 Feb 2027 · 10:10 · Waste collection completed; washing and return remain separate.15 Feb 2027 · 08:10 · Included waste collection completed.RET-M5-05 · Original returned recorded · 2027-02-15",
+  "buttons": [
+    {
+      "text": "Review driver access",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Edit driver availability",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "SAL-YAW-FEB",
+      "href": "/salary-periods/SAL-FEB-DEMO-01"
+    },
+    {
+      "text": "SAL-YAW-JAN",
+      "href": "/salary-periods/SAL-JAN-DEMO-01"
+    },
+    {
+      "text": "ADV-EMP007-DEMO-01 · Advance",
+      "href": "/staff-funds?fund=ADV-EMP007-DEMO-01"
+    },
+    {
+      "text": "FLT-DRV007-DEMO-01 · Driver float",
+      "href": "/staff-funds?fund=FLT-DRV007-DEMO-01"
+    },
+    {
+      "text": "Subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Back to drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Inspect assigned routes",
+      "href": "/routes?driver=DRV-007"
+    },
+    {
+      "text": "Open linked Employee EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "COL-M5-01",
+      "href": "/bookings/COL-M5-01"
+    },
+    {
+      "text": "COL-M5-04",
+      "href": "/bookings/COL-M5-04"
+    },
+    {
+      "text": "Open assignment ASG-M5-COMPLETED",
+      "href": "/routes?assignment=ASG-M5-COMPLETED"
+    },
+    {
+      "text": "Open customer custody DMP-M01",
+      "href": "/customers/CUS-AMA?tab=Bins"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

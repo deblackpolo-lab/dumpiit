@@ -1,0 +1,21 @@
+{
+  "surface": "Existing Windows FigCraft presenter",
+  "method": "Sky window screenshots and clicks",
+  "observed": [
+    "Returning-customer filled Sign in → sending → shared email verification.",
+    "Paste code → verify → checking → Home directly, skipping new-registration celebration.",
+    "Home booking action with returning profile fixture → saved locations.",
+    "Select Shop → Use this location → Start a pickup shows Shop / 8 Market Lane / Mensah Stores with pay-as-you-go and price not calculated.",
+    "Choose bins opens a wide reviewer-only frame-13 boundary; no bin-selection app screen, booking or payment is created."
+  ],
+  "issueObservedAndCorrected": "During the initial playback a loading frame briefly displayed Home before Shop. The loading frame now shows neutral service-eligibility progress; revised export inspected.",
+  "notTested": [
+    "Real email sending/authentication or staff authorisation",
+    "React Native runtime",
+    "OS keyboard",
+    "Actual OS permissions or location services",
+    "Screen reader",
+    "Real payment or booking",
+    "Every prototype branch via click playback"
+  ]
+}

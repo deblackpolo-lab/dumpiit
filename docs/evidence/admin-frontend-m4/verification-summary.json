@@ -1,0 +1,24 @@
+{
+  "milestone": "Admin A12-A17",
+  "date": "2026-11-26",
+  "typecheckAndBuild": "PASS: npm run build (tsc -b and vite build)",
+  "lint": "PASS: npm run lint",
+  "unit": {
+    "passed": 73,
+    "total": 73
+  },
+  "chrome": {
+    "startTime": "2026-11-26T18:30:59.938Z",
+    "duration": 104152.14,
+    "expected": 41,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preservation": {
+    "checked": 2721,
+    "changed": 0
+  },
+  "artworkCopies": 5,
+  "scope": "Frontend-only. Schema-v1 to v2 migration verified. Owner functional review pending; A18 onward held."
+}

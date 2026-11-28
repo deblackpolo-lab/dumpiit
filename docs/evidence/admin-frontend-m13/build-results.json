@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-27",
+  "typecheck": {
+    "command": "npm run typecheck",
+    "status": "passed"
+  },
+  "lint": {
+    "command": "npm run lint",
+    "status": "passed"
+  },
+  "build": {
+    "command": "npm run build",
+    "status": "passed",
+    "modules": 147,
+    "htmlKB": 0.45,
+    "cssKB": 20.18,
+    "cssGzipKB": 4.88,
+    "jsKB": 917.79,
+    "jsGzipKB": 238.6,
+    "advisory": "Existing Vite500kB minified-chunk advisory; broad optimisation outside this milestone."
+  }
+}

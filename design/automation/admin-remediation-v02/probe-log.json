@@ -1,0 +1,251 @@
+[
+  {
+    "command": "file.new",
+    "result": {
+      "index": 8,
+      "kind": "design"
+    }
+  },
+  {
+    "command": "doc.list",
+    "result": [
+      {
+        "active": false,
+        "dirty": false,
+        "id": 1,
+        "index": 0,
+        "name": "Untitled"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 4,
+        "index": 1,
+        "name": "DumpIt-Admin-B08-A40-45-v0.2"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 6,
+        "index": 2,
+        "name": "DumpIt-Admin-B09-A46-49-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 8,
+        "index": 3,
+        "name": "DumpIt-Admin-B10-A50-55-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 12,
+        "index": 4,
+        "name": "DumpIt-Admin-B11-A56-59-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 17,
+        "index": 5,
+        "name": "DumpIt-Admin-B12-A60-64-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 21,
+        "index": 6,
+        "name": "DumpIt-Admin-B13-A65-69-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 23,
+        "index": 7,
+        "name": "DumpIt-Admin-B14-A70-75-v0.1"
+      },
+      {
+        "active": true,
+        "dirty": false,
+        "id": 24,
+        "index": 8,
+        "name": "DumpIt integration method probe source"
+      }
+    ]
+  },
+  {
+    "command": "variable.createCollection",
+    "result": {
+      "id": "VariableCollectionId:1"
+    }
+  },
+  {
+    "command": "variable.create",
+    "result": {
+      "id": "VariableID:1"
+    }
+  },
+  {
+    "command": "node.create",
+    "result": {
+      "id": 2
+    }
+  },
+  {
+    "command": "node.create",
+    "result": {
+      "id": 3
+    }
+  },
+  {
+    "command": "node.create",
+    "result": {
+      "id": 4
+    }
+  },
+  {
+    "command": "variable.bind",
+    "result": {
+      "ok": true
+    }
+  },
+  {
+    "command": "node.create",
+    "result": {
+      "id": 5
+    }
+  },
+  {
+    "command": "proto.interaction.add",
+    "result": {
+      "index": 0
+    }
+  },
+  {
+    "command": "node.create",
+    "result": {
+      "id": 6
+    }
+  },
+  {
+    "command": "proto.interaction.add",
+    "result": {
+      "index": 0
+    }
+  },
+  {
+    "command": "file.new",
+    "result": {
+      "index": 9,
+      "kind": "design"
+    }
+  },
+  {
+    "command": "doc.list",
+    "result": [
+      {
+        "active": false,
+        "dirty": false,
+        "id": 1,
+        "index": 0,
+        "name": "Untitled"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 4,
+        "index": 1,
+        "name": "DumpIt-Admin-B08-A40-45-v0.2"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 6,
+        "index": 2,
+        "name": "DumpIt-Admin-B09-A46-49-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 8,
+        "index": 3,
+        "name": "DumpIt-Admin-B10-A50-55-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 12,
+        "index": 4,
+        "name": "DumpIt-Admin-B11-A56-59-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 17,
+        "index": 5,
+        "name": "DumpIt-Admin-B12-A60-64-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 21,
+        "index": 6,
+        "name": "DumpIt-Admin-B13-A65-69-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 23,
+        "index": 7,
+        "name": "DumpIt-Admin-B14-A70-75-v0.1"
+      },
+      {
+        "active": false,
+        "dirty": false,
+        "id": 24,
+        "index": 8,
+        "name": "DumpIt integration method probe source"
+      },
+      {
+        "active": true,
+        "dirty": false,
+        "id": 25,
+        "index": 9,
+        "name": "DumpIt integration method probe host"
+      }
+    ]
+  },
+  {
+    "command": "variable.createCollection",
+    "result": {
+      "id": "VariableCollectionId:1"
+    }
+  },
+  {
+    "command": "variable.create",
+    "result": {
+      "id": "VariableID:1"
+    }
+  },
+  {
+    "command": "node.create",
+    "result": {
+      "id": 2
+    }
+  },
+  {
+    "command": "file.import",
+    "result": {
+      "pages": [
+        8
+      ],
+      "summary": {
+        "images": 0,
+        "layers": 5,
+        "name": "DumpIt integration method probe source",
+        "pages": 1
+      }
+    }
+  }
+]

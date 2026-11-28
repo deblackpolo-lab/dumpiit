@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-18",
+  "revision": "M3 25–30 v0.2",
+  "native": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+  "reopenedDocument": 21,
+  "reopenedDirty": false,
+  "exports": 103,
+  "invalidPngs": [],
+  "preservedFiles": 50,
+  "originalsUnchanged": true,
+  "changedOriginals": [],
+  "previousPngs": 98,
+  "previousPngsUnchanged": true,
+  "missingPreviousNodes": [],
+  "outsideM3Changes": [
+    {
+      "id": 8987,
+      "name": "Plans"
+    },
+    {
+      "id": 9035,
+      "name": "Bin washing group"
+    }
+  ],
+  "priorVariableChanges": [],
+  "newDefaultMismatches": [],
+  "variables": 409,
+  "primaryNumbers": [
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+  ],
+  "dates": [
+    {
+      "label": "Fri 5 Feb 2027",
+      "friday": true,
+      "month": 2
+    },
+    {
+      "label": "Fri 12 Feb 2027",
+      "friday": true,
+      "month": 2
+    },
+    {
+      "label": "Fri 19 Feb 2027",
+      "friday": true,
+      "month": 2
+    },
+    {
+      "label": "Fri 26 Feb 2027",
+      "friday": true,
+      "month": 2
+    }
+  ],
+  "oldPlanDates": [],
+  "greenReceiptStrokes": [],
+  "configuration": [
+    {
+      "group": "main",
+      "root": 15186,
+      "overflow": "vertical",
+      "clip": true,
+      "viewportFooterGap": 14,
+      "bottomPadding": 64,
+      "cardDimensions": [
+        {
+          "name": "Small plan collection",
+          "width": 342,
+          "height": 148,
+          "unchanged": true
+        },
+        {
+          "name": "Medium plan collection",
+          "width": 342,
+          "height": 148,
+          "unchanged": true
+        },
+        {
+          "name": "Large plan collection",
+          "width": 342,
+          "height": 148,
+          "unchanged": true
+        }
+      ],
+      "controlTargets": [
+        {
+          "key": "PlanSmallMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanSmallPlus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanMediumMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanMediumPlus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanLargeMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanLargePlus",
+          "width": 48,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "group": "compact",
+      "root": 18659,
+      "overflow": "vertical",
+      "clip": true,
+      "viewportFooterGap": 14,
+      "bottomPadding": 64,
+      "cardDimensions": [
+        {
+          "name": "Small plan collection",
+          "width": 335,
+          "height": 148,
+          "unchanged": true
+        },
+        {
+          "name": "Medium plan collection",
+          "width": 335,
+          "height": 148,
+          "unchanged": true
+        },
+        {
+          "name": "Large plan collection",
+          "width": 335,
+          "height": 148,
+          "unchanged": true
+        }
+      ],
+      "controlTargets": [
+        {
+          "key": "PlanSmallMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanSmallPlus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanMediumMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanMediumPlus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanLargeMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanLargePlus",
+          "width": 48,
+          "height": 48
+        }
+      ]
+    },
+    {
+      "group": "large",
+      "root": 19086,
+      "overflow": "vertical",
+      "clip": true,
+      "viewportFooterGap": 14,
+      "bottomPadding": 80,
+      "cardDimensions": [
+        {
+          "name": "Small plan collection",
+          "width": 342,
+          "height": 184,
+          "unchanged": true
+        },
+        {
+          "name": "Medium plan collection",
+          "width": 342,
+          "height": 184,
+          "unchanged": true
+        },
+        {
+          "name": "Large plan collection",
+          "width": 342,
+          "height": 184,
+          "unchanged": true
+        }
+      ],
+      "controlTargets": [
+        {
+          "key": "PlanSmallMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanSmallPlus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanMediumMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanMediumPlus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanLargeMinus",
+          "width": 48,
+          "height": 48
+        },
+        {
+          "key": "PlanLargePlus",
+          "width": 48,
+          "height": 48
+        }
+      ]
+    }
+  ],
+  "playbackCaptures": 26,
+  "policy": "O1–O8 open; weekly unpublished is a fixture, not exclusion; dates/rates are illustrative; holiday service/billing not approved",
+  "status": "Owner final visual approval pending;31+ and later roles/stages held",
+  "limits": "Static/native-document inspection and actual FigCraft playback; authored compact/enlarged layouts. No native-runtime, OS keyboard, screen-reader or live Paystack tests."
+}

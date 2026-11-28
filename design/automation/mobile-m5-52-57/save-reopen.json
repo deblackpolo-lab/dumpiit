@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-11-20",
+  "application": "Installed FigCraft 0.18.1; existing attached 127.0.0.1:7979",
+  "environment": "Native Windows PowerShell",
+  "operation": "save_file then file.open reload:true, followed by actual FigCraft playback and final read-only inspect",
+  "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M5-52-57-v0.1.figcraft",
+  "name": "DumpIt-mobile-M5-52-57-v0.1",
+  "dirty": false,
+  "pages": 69,
+  "images": 14,
+  "variables": 938,
+  "bytes": 54260874,
+  "sha256": "495c678d2c8bc4dbe59189f7b6a58ae70ef47d0ad022537ae519dbbe769bb5d7",
+  "scope": "Prototype persistence and actual tool connection; no native app/backend acceptance"
+}

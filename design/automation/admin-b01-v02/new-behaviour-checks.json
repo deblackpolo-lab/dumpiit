@@ -1,0 +1,21 @@
+{
+  "method": "Saved FigCraft action-graph simulation; not frontend/runtime tests",
+  "results": [
+    {
+      "name": "New financial source is readonly and excludes unknown historical receipts",
+      "pass": true
+    },
+    {
+      "name": "Financial snapshot remains gated by its separate finance-read fixture",
+      "pass": true
+    },
+    {
+      "name": "New monthly route row numbers agree for Abena-only and both assignments",
+      "pass": true
+    },
+    {
+      "name": "Refined assigned stop opens the accepted Adjoa booking without losing allocation",
+      "pass": true
+    }
+  ]
+}

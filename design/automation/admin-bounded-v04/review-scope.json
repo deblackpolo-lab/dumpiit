@@ -1,0 +1,11 @@
+{
+  "reviewer": "/root/impeccable_bounded_v04_review",
+  "freshContext": true,
+  "scope": "Read-only A66 image and diagnostic evidence review, no new playback",
+  "overall": "BLOCKED",
+  "disposition": "recapture",
+  "A66": "Prior heading clip NOT REPRODUCED; complete leading S visible, no heading-layout edit justified",
+  "imageIdentity": {"bytes":221827,"width":1440,"height":900,"sha256":"f7ac04e21642a5634ac8a3f0d06594ae785a4bdc40f84383e841e36fd6efd96a","before":"design/exports/admin-acceptance-v0.3/A66-saved-corrected-1440.png","current":"design/exports/admin-bounded-v04/A66-initialised-static-check.png"},
+  "evidenceVerdicts": {"A":"Navigation/Back pass, session recovery fail","B":"Pass within bounded case scope","C":"Incomplete","D":"Incomplete; Windows lock interrupted observation","fullAssembly":"Not opened or played"},
+  "noFullAcceptanceClaim": true
+}

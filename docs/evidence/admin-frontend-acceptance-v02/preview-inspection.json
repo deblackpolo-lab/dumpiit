@@ -1,0 +1,24 @@
+{
+  "time": "2026-11-28T04:31:38.5735197Z",
+  "files": [
+    {
+      "file": "reassignment-review.png",
+      "sha256": "096C79798866A6FA5E8EFAB05371BDFCAAB7054C6E198186BA8CA51E578EC39F",
+      "inspected": true,
+      "note": "Current and replacement resources, reason, date/progress, source identity and confirmation fit the modal without clipping."
+    },
+    {
+      "file": "route-keyboard-order-1024.png",
+      "sha256": "2EFF65D229C02C44D127119E61E7577C0C68EA4867AC2088384CB31CFD4FC7C4",
+      "inspected": true,
+      "note": "Actual moved-stop focus outline visible; one ordered-list number; locked controls and labels readable, vertical scrolling intentional."
+    },
+    {
+      "file": "route-transfer-saved.png",
+      "sha256": "FA04DE08C2D642FC49E48EB43BCB776919B4537F534E6D6F4958752DFAFA85AA",
+      "inspected": true,
+      "note": "Saved destination sequence and current resource context agree with table; unrelated locked completed stop retained."
+    }
+  ],
+  "scope": "Final complete-run images opened and inspected; no OS keyboard/screen-reader claim"
+}

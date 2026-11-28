@@ -1,0 +1,12 @@
+{
+  "name": "dumpiit-workspace", "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @dumpiit/admin",
+    "build": "npm run build --workspace @dumpiit/admin",
+    "typecheck": "npm run typecheck --workspace @dumpiit/admin",
+    "lint": "npm run lint --workspace @dumpiit/admin",
+    "test": "npm run test --workspace @dumpiit/admin"
+  },
+  "engines": {"node": ">=22.12.0"}
+}

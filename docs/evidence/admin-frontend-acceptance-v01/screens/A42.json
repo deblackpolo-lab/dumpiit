@@ -1,0 +1,53 @@
+{
+  "id": "A42",
+  "route": "/suppliers",
+  "heading": "Suppliers",
+  "text": "Suppliers17 Feb · Spintex / Baatsona · Updated 10:40ExpensesSuppliersPurchasesFind purchasing recordsRecord statusAll statusesActiveInactiveClear filtersAdd supplierSupplier / contactCategory / locationStatusVerified payable outstandingSUP-DEMO-01 · Tema Container Worksorders@tema-containers.exampleReusable company binsTema Industrial Area, GhanaActiveGH₵5,200.00SUP-DEMO-02 · Spintex Auto Workshoprepairs@spintex-auto.exampleVehicle repairsSpintex, GhanaActiveGH₵300.00SUP-DEMO-03 · Baatsona Supply Storeorders@baatsona-supplies.exampleWashing consumablesBaatsona, GhanaActiveGH₵0.00SUP-DEMO-04 · Office Fuel Supplyoffice@fuel-supply.exampleOffice fuelTema, GhanaActiveGH₵0.00",
+  "buttons": [
+    {
+      "text": "Clear filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Add supplier",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "SUP-DEMO-01 · Tema Container Works",
+      "href": "/suppliers/SUP-DEMO-01"
+    },
+    {
+      "text": "SUP-DEMO-02 · Spintex Auto Workshop",
+      "href": "/suppliers/SUP-DEMO-02"
+    },
+    {
+      "text": "SUP-DEMO-03 · Baatsona Supply Store",
+      "href": "/suppliers/SUP-DEMO-03"
+    },
+    {
+      "text": "SUP-DEMO-04 · Office Fuel Supply",
+      "href": "/suppliers/SUP-DEMO-04"
+    }
+  ],
+  "inputs": 2,
+  "rows": 4,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

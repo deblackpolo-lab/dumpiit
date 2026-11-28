@@ -1,0 +1,53 @@
+[
+  {
+    "arguments": {
+      "document": 2,
+      "label": "M1 preserve invalid email on repeat submit",
+      "commands": [
+        {
+          "params": {
+            "ids": [
+              724
+            ]
+          },
+          "command": "proto.interaction.clear"
+        },
+        {
+          "params": {
+            "id": 724,
+            "durationMs": 180,
+            "dest": 697,
+            "transition": {
+              "type": "dissolve"
+            }
+          },
+          "command": "proto.interaction.add"
+        }
+      ]
+    },
+    "name": "batch"
+  },
+  {
+    "arguments": {
+      "document": 2
+    },
+    "name": "save_file"
+  },
+  {
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/02-sh-07-authorised-staff-entry.png",
+      "ids": [
+        1214
+      ],
+      "scale": 2
+    },
+    "name": "export"
+  },
+  {
+    "arguments": {
+      "document": 2,
+      "depth": 0
+    },
+    "name": "inspect_document"
+  }
+]

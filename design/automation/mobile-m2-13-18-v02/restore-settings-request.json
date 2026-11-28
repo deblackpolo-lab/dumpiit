@@ -1,0 +1,49 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "label": "Preserve owner prototype presentation settings after playback",
+      "commands": [
+        {
+          "command": "page.select",
+          "params": {
+            "id": 4864
+          }
+        },
+        {
+          "command": "proto.settings",
+          "params": {
+            "device": "iPhone 17 Pro Max",
+            "background": "#1E1E1E",
+            "rotation": "portrait",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft"
+    }
+  },
+  {
+    "name": "open_file",
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "reload": true
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "depth": 2,
+      "allPages": true,
+      "maxBytes": 600000
+    }
+  }
+]

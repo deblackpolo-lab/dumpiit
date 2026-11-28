@@ -1,0 +1,86 @@
+{
+  "id": "A66",
+  "route": "/support/SUP-B13-DEMO-01",
+  "heading": "Support case details",
+  "text": "Support case details19 Feb · Spintex / Baatsona · Updated 10:40CasesCase detailsRecoveryNotificationsDeletion requestsSynthetic fixture clock: 19 February 2027 · 13:30 UTC. Communications and coordination are mock records.Back to casesOriginal bin return follow-upCaseSUP-B13-DEMO-01CustomerAma MensahCategoryOriginal bin not returnedReported2027-02-19T13:00:00ZStatusOpenOwnerUnassignedSourceReturn · RET-FEB-02Next actionReview original return and separate temporary retrievalRecorded staff follow-upNot recordedCustomer reports a delayed original-bin return. Inspect actual DMP-M01 and TMP-M01 custody; source pickup reference is not loaded.Owner, follow-up and statusAdd internal noteCustomer updateReview recoveryCurrent source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYesInternal investigation notesInternal notes are excluded from recipient snapshots.Customer-visible updatesCommunication records do not complete the source operation.Coordination historyNo accepted coordination event yet.",
+  "buttons": [
+    {
+      "text": "Owner, follow-up and status",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Add internal note",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Customer update",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Cases",
+      "href": "/support"
+    },
+    {
+      "text": "Case details",
+      "href": "/support/SUP-B13-DEMO-01"
+    },
+    {
+      "text": "Recovery",
+      "href": "/service-recovery"
+    },
+    {
+      "text": "Notifications",
+      "href": "/notifications"
+    },
+    {
+      "text": "Deletion requests",
+      "href": "/deletion-requests"
+    },
+    {
+      "text": "Back to cases",
+      "href": "/support"
+    },
+    {
+      "text": "Ama Mensah",
+      "href": "/customers/CUS-AMA"
+    },
+    {
+      "text": "Return · RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Review recovery",
+      "href": "/service-recovery?case=SUP-B13-DEMO-01"
+    },
+    {
+      "text": "DMP-M01",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Inspect DMP-M01 custody",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "TMP-M01",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Inspect TMP-M01 custody",
+      "href": "/bins/TMP-M01"
+    },
+    {
+      "text": "TMP-M01-rubbish",
+      "href": "/returns/RET-FEB-02"
+    }
+  ],
+  "inputs": 0,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

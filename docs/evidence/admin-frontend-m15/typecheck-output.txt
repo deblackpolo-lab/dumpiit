@@ -1,0 +1,8 @@
+
+> typecheck
+> npm run typecheck --workspace @dumpiit/admin
+
+
+> @dumpiit/admin@0.1.0 typecheck
+> tsc -b
+

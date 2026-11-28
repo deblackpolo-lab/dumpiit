@@ -1,0 +1,8 @@
+import fs from'node:fs';const dir='design/automation/admin-b02/',m=JSON.parse(fs.readFileSync(dir+'model.json')),plans=JSON.parse(fs.readFileSync(dir+'preview-plan.json')),states=JSON.parse(fs.readFileSync(dir+'capture-states.json')),base='C:/Users/Nana Kwadwo/Documents/DumpiiT/';
+fs.mkdirSync('.impeccable/review/admin-b02',{recursive:true});fs.mkdirSync('design/exports/admin-B02-v0.1',{recursive:true});const jobs=[],manifest=[];
+const variables=values=>Object.entries(values).map(([variable,value])=>({command:'variable.set',params:{variable,value}}));
+function add(name,id,values,output){const path=base+output;jobs.push({name:'batch',arguments:{document:4,label:'Capture '+name,commands:variables(values)},quiet:true},{name:'export',arguments:{document:4,ids:[id],format:'png',path,scale:1,colorProfile:'srgb'},quiet:true});manifest.push({name,id,path,values});}
+for(const p of plans){const main=p.w===1440;add(p.name,p.id,p.values,main?'design/exports/admin-B02-v0.1/'+p.name+'.png':'.impeccable/review/admin-b02/'+p.name+'.png');}
+for(const s of states)add(s.name,s.id,s.values,'design/exports/admin-B02-v0.1/'+s.name+'.png');
+const narrow=plans.find(p=>p.num===11&&p.w===1024);add('A11-service-calendar-1024',narrow.id,narrow.values,'design/exports/admin-B02-v0.1/A11-service-calendar-1024.png');
+fs.writeFileSync(dir+'export-jobs.json',JSON.stringify(jobs));fs.writeFileSync(dir+'export-manifest.json',JSON.stringify(manifest,null,2));console.log(JSON.stringify({captures:manifest.length,delivery:manifest.filter(x=>x.path.includes('/exports/')).length,inspection:manifest.filter(x=>x.path.includes('.impeccable')).length}));

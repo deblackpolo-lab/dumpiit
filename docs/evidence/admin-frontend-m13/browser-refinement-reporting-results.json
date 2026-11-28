@@ -1,0 +1,734 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "reporting.spec.ts"
+    ],
+    "configFile": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\playwright.config.ts",
+    "rootDir": "C:/Users/Nana Kwadwo/Documents/DumpiiT/apps/admin/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Nana Kwadwo/Documents/DumpiiT/docs/evidence/admin-frontend-m13/test-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/Nana Kwadwo/Documents/DumpiiT/apps/admin/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e",
+        "snapshotDir": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "headless": true,
+          "launchOptions": {
+            "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+          },
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../../docs/evidence/admin-frontend-m13/browser-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "reporting.spec.ts",
+      "file": "reporting.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "A: source-derived overview and three owning-module drill-downs preserve custom reporting dates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15639,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:35:14.077Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-b94a0232a1d94ce4358b",
+          "file": "reporting.spec.ts",
+          "line": 123,
+          "column": 1
+        },
+        {
+          "title": "B:142 gross/3fee/139 settlement stays one transfer and does not create a second sale",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10674,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:35:30.041Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-0f24641b12562eade3c1",
+          "file": "reporting.spec.ts",
+          "line": 167,
+          "column": 1
+        },
+        {
+          "title": "C: paid subscription unknown amount, four entitlements and two fulfilled services remain separate from earned revenue",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16047,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeChecked\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByLabel('Include undated source snapshots separately')\nExpected: checked\nReceived: unchecked\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeChecked\" getByLabel('Include undated source snapshots separately') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Include undated source snapshots separately')\u001b[22m\n\u001b[2m    11 × locator resolved to <input type=\"checkbox\"/>\u001b[22m\n\u001b[2m       - unexpected value \"unchecked\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeChecked\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByLabel('Include undated source snapshots separately')\nExpected: checked\nReceived: unchecked\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeChecked\" getByLabel('Include undated source snapshots separately') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Include undated source snapshots separately')\u001b[22m\n\u001b[2m    11 × locator resolved to <input type=\"checkbox\"/>\u001b[22m\n\u001b[2m       - unexpected value \"unchecked\"\u001b[22m\n\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts:223:5",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                      "column": 5,
+                      "line": 223
+                    },
+                    "snippet": " \u001b[90m 221 |\u001b[39m   \u001b[36mawait\u001b[39m expect(\n \u001b[90m 222 |\u001b[39m     page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m\"Include undated source snapshots separately\"\u001b[39m)\u001b[33m,\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 223 |\u001b[39m   )\u001b[33m.\u001b[39mtoBeChecked()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 224 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 225 |\u001b[39m test(\u001b[32m\"D: salary2850 terms/1700paid/1150outstanding and supplier sources are not duplicate expenses\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({\n \u001b[90m 226 |\u001b[39m   page\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                        "column": 5,
+                        "line": 223
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeChecked\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByLabel('Include undated source snapshots separately')\nExpected: checked\nReceived: unchecked\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeChecked\" getByLabel('Include undated source snapshots separately') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Include undated source snapshots separately')\u001b[22m\n\u001b[2m    11 × locator resolved to <input type=\"checkbox\"/>\u001b[22m\n\u001b[2m       - unexpected value \"unchecked\"\u001b[22m\n\n\n  221 |   await expect(\n  222 |     page.getByLabel(\"Include undated source snapshots separately\"),\n> 223 |   ).toBeChecked();\n      |     ^\n  224 | });\n  225 | test(\"D: salary2850 terms/1700paid/1150outstanding and supplier sources are not duplicate expenses\", async ({\n  226 |   page,\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts:223:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:35:40.846Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts\\reporting-C-paid-subscript-b2ba0-eparate-from-earned-revenue\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts\\reporting-C-paid-subscript-b2ba0-eparate-from-earned-revenue\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                    "column": 5,
+                    "line": 223
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "382b87a739753bb94717-29a4faeb053961af69f8",
+          "file": "reporting.spec.ts",
+          "line": 192,
+          "column": 1
+        },
+        {
+          "title": "D: salary2850 terms/1700paid/1150outstanding and supplier sources are not duplicate expenses",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10146,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:36:00.119Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-2cb24de3b8dc69b05c00",
+          "file": "reporting.spec.ts",
+          "line": 225,
+          "column": 1
+        },
+        {
+          "title": "E: fuel20L issued is not consumption and minus2L variance has no recognised financial loss",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10585,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:36:11.104Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-c44c1521f45ebf412bdc",
+          "file": "reporting.spec.ts",
+          "line": 254,
+          "column": 1
+        },
+        {
+          "title": "F: actual pending adjustment, accepted mapping once, preserved original180 amount and traceable reversal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17115,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:36:21.782Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-68c7c72e897b6424d413",
+          "file": "reporting.spec.ts",
+          "line": 279,
+          "column": 1
+        },
+        {
+          "title": "G: stale competing proposal and rejected review retain accepted classification and money",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:36:39.088Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-6a47f81140d86856a65c",
+          "file": "reporting.spec.ts",
+          "line": 333,
+          "column": 1
+        },
+        {
+          "title": "H: incomplete or empty selected period never fabricates recognised revenue, consumption or complete profit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7252,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:36:54.786Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-03684705532704656d20",
+          "file": "reporting.spec.ts",
+          "line": 358,
+          "column": 1
+        },
+        {
+          "title": "I: filtered report chart/table share source rows and an actual CSV download contains the selected records",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6569,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:37:02.175Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-c503f5ef2df15d5025fd",
+          "file": "reporting.spec.ts",
+          "line": 387,
+          "column": 1
+        },
+        {
+          "title": "J: accepted500 transfer is paired and conserved without appearing as income or operating expense",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4532,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:37:08.858Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-a703632af92c705fd4a0",
+          "file": "reporting.spec.ts",
+          "line": 426,
+          "column": 1
+        },
+        {
+          "title": "K: schema10 migration does not write on hydration; accepted mapping saves11, refresh and confirmed reset are coherent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15549,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:37:13.448Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-22d22dccfce84222da30",
+          "file": "reporting.spec.ts",
+          "line": 451,
+          "column": 1
+        },
+        {
+          "title": "read-only reports hide payroll/fuel and cannot approve adjustments or export restricted evidence",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 18479,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('alert')\nExpected substring: \u001b[32m\"cannot access this report family\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('alert')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('alert')\nExpected substring: \u001b[32m\"cannot access this report family\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('alert')\u001b[22m\n\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts:537:43",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                      "column": 43,
+                      "line": 537
+                    },
+                    "snippet": " \u001b[90m 535 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m kind \u001b[36mof\u001b[39m [\u001b[32m\"Payroll\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"Fuel\"\u001b[39m]) {\n \u001b[90m 536 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByLabel(\u001b[32m\"Report family\"\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mselectOption(kind)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 537 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"alert\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m     |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 538 |\u001b[39m       \u001b[32m\"cannot access this report family\"\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 539 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 540 |\u001b[39m     \u001b[36mawait\u001b[39m expect("
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                        "column": 43,
+                        "line": 537
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('alert')\nExpected substring: \u001b[32m\"cannot access this report family\"\u001b[39m\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('alert')\u001b[22m\n\n\n  535 |   for (const kind of [\"Payroll\", \"Fuel\"]) {\n  536 |     await page.getByLabel(\"Report family\", { exact: true }).selectOption(kind);\n> 537 |     await expect(page.getByRole(\"alert\")).toContainText(\n      |                                           ^\n  538 |       \"cannot access this report family\",\n  539 |     );\n  540 |     await expect(\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts:537:43"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:37:29.076Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts\\reporting-read-only-report-bb23d--export-restricted-evidence\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts\\reporting-read-only-report-bb23d--export-restricted-evidence\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                    "column": 43,
+                    "line": 537
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "382b87a739753bb94717-3a79f3188c95deb9fea8",
+          "file": "reporting.spec.ts",
+          "line": 514,
+          "column": 1
+        },
+        {
+          "title": "failed approval save keeps pending proposal and retries the same reviewed mapping once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15405,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:37:53.582Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-4339af90f56a4f05bc68",
+          "file": "reporting.spec.ts",
+          "line": 546,
+          "column": 1
+        },
+        {
+          "title": "CSV text quoting and formula protection survive a real browser export of an arbitrary draft source",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 8805,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: not \u001b[32m\"EXP-REPAIR-DEMO-01\"\u001b[39m\nReceived string:        \u001b[31m\"﻿\\\"report\\\",\\\"period_start\\\",\\\"period_end\\\",\\\"source_id\\\",\\\"cohort\\\",\\\"source_date\\\",\\\"date_basis\\\",\\\"source_period_start\\\",\\\"source_period_end\\\",\\\"category\\\",\\\"status\\\",\\\"amount_pesewas\\\",\\\"amount_state\\\",\\\"quantity\\\",\\\"quantity_unit\\\",\\\"customer_id\\\",\\\"employee_id\\\",\\\"driver_id\\\",\\\"vehicle_id\\\",\\\"supplier_id\\\",\\\"area_id\\\",\\\"route_id\\\",\\\"service\\\",\\\"source_link\\\",\\\"evidence\\\",\\\"detail\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"\u001b[7mEXP-REPAIR-DEMO-01\u001b[27m\\\",\\\"B08 purchasing source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Vehicle maintenance\\\",\\\"Accepted provisional\\\",45000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"SUP-DEMO-02\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-REPAIR-DEMO-01\\\",\\\"repair-receipt-demo.pdf\\\",\\\"Original 45000; current 45000; paid 15000 pesewas. Invoice INV-REPAIR-DEMO-01; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-NET-DEMO-01\\\",\\\"B08 purchasing source\\\",\\\"2027-02-16\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Communication and software\\\",\\\"Accepted provisional\\\",18000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-NET-DEMO-01\\\",\\\"internet-receipt-demo.pdf\\\",\\\"Original 20000; current 18000; paid 18000 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-DISPOSAL-DEMO-01\\\",\\\"B08 purchasing source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Waste disposal\\\",\\\"Disputed\\\",20000,\\\"Disputed\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-DISPOSAL-DEMO-01\\\",\\\"Disputed source; receipt not supplied\\\",\\\"Original 20000; current 20000; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-FLOAT-120\\\",\\\"B09 supported expenditure source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Waste disposal\\\",\\\"Accepted provisional\\\",12000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"EMP-007\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-FLOAT-120\\\",\\\"B09-SPEND-120\\\",\\\"Original 12000; current 12000; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"CSV-TEXT-DRAFT\\\",\\\"B08 purchasing source\\\",\\\"2027-02-19\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Communication and software\\\",\\\"Draft\\\",123,\\\"Draft, not incurred\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/CSV-TEXT-DRAFT\\\",\\\"'=SUM(1,2)\u001b[39m\n\u001b[31m\\\"\\\"quoted\\\"\\\"\\\",\\\"Original 123; current 123; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: not \u001b[32m\"EXP-REPAIR-DEMO-01\"\u001b[39m\nReceived string:        \u001b[31m\"﻿\\\"report\\\",\\\"period_start\\\",\\\"period_end\\\",\\\"source_id\\\",\\\"cohort\\\",\\\"source_date\\\",\\\"date_basis\\\",\\\"source_period_start\\\",\\\"source_period_end\\\",\\\"category\\\",\\\"status\\\",\\\"amount_pesewas\\\",\\\"amount_state\\\",\\\"quantity\\\",\\\"quantity_unit\\\",\\\"customer_id\\\",\\\"employee_id\\\",\\\"driver_id\\\",\\\"vehicle_id\\\",\\\"supplier_id\\\",\\\"area_id\\\",\\\"route_id\\\",\\\"service\\\",\\\"source_link\\\",\\\"evidence\\\",\\\"detail\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"\u001b[7mEXP-REPAIR-DEMO-01\u001b[27m\\\",\\\"B08 purchasing source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Vehicle maintenance\\\",\\\"Accepted provisional\\\",45000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"SUP-DEMO-02\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-REPAIR-DEMO-01\\\",\\\"repair-receipt-demo.pdf\\\",\\\"Original 45000; current 45000; paid 15000 pesewas. Invoice INV-REPAIR-DEMO-01; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-NET-DEMO-01\\\",\\\"B08 purchasing source\\\",\\\"2027-02-16\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Communication and software\\\",\\\"Accepted provisional\\\",18000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-NET-DEMO-01\\\",\\\"internet-receipt-demo.pdf\\\",\\\"Original 20000; current 18000; paid 18000 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-DISPOSAL-DEMO-01\\\",\\\"B08 purchasing source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Waste disposal\\\",\\\"Disputed\\\",20000,\\\"Disputed\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-DISPOSAL-DEMO-01\\\",\\\"Disputed source; receipt not supplied\\\",\\\"Original 20000; current 20000; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-FLOAT-120\\\",\\\"B09 supported expenditure source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Waste disposal\\\",\\\"Accepted provisional\\\",12000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"EMP-007\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-FLOAT-120\\\",\\\"B09-SPEND-120\\\",\\\"Original 12000; current 12000; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"CSV-TEXT-DRAFT\\\",\\\"B08 purchasing source\\\",\\\"2027-02-19\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Communication and software\\\",\\\"Draft\\\",123,\\\"Draft, not incurred\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/CSV-TEXT-DRAFT\\\",\\\"'=SUM(1,2)\u001b[39m\n\u001b[31m\\\"\\\"quoted\\\"\\\"\\\",\\\"Original 123; current 123; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\"\u001b[39m\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts:610:19",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                      "column": 19,
+                      "line": 610
+                    },
+                    "snippet": " \u001b[90m 608 |\u001b[39m   expect(csv)\u001b[33m.\u001b[39mtoContain(\u001b[32m'\"\\u0027=SUM(1,2)\\n\"\"quoted\"\"\"'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 609 |\u001b[39m   expect(csv)\u001b[33m.\u001b[39mtoContain(\u001b[32m\"Draft, not incurred\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 610 |\u001b[39m   expect(csv)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContain(\u001b[32m\"EXP-REPAIR-DEMO-01\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 611 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 612 |\u001b[39m test(\u001b[32m\"all five primaries and compact source columns remain usable at1024 and390 without page overflow\"\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({\n \u001b[90m 613 |\u001b[39m   page\u001b[33m,\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                        "column": 19,
+                        "line": 610
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: not \u001b[32m\"EXP-REPAIR-DEMO-01\"\u001b[39m\nReceived string:        \u001b[31m\"﻿\\\"report\\\",\\\"period_start\\\",\\\"period_end\\\",\\\"source_id\\\",\\\"cohort\\\",\\\"source_date\\\",\\\"date_basis\\\",\\\"source_period_start\\\",\\\"source_period_end\\\",\\\"category\\\",\\\"status\\\",\\\"amount_pesewas\\\",\\\"amount_state\\\",\\\"quantity\\\",\\\"quantity_unit\\\",\\\"customer_id\\\",\\\"employee_id\\\",\\\"driver_id\\\",\\\"vehicle_id\\\",\\\"supplier_id\\\",\\\"area_id\\\",\\\"route_id\\\",\\\"service\\\",\\\"source_link\\\",\\\"evidence\\\",\\\"detail\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"\u001b[7mEXP-REPAIR-DEMO-01\u001b[27m\\\",\\\"B08 purchasing source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Vehicle maintenance\\\",\\\"Accepted provisional\\\",45000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"SUP-DEMO-02\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-REPAIR-DEMO-01\\\",\\\"repair-receipt-demo.pdf\\\",\\\"Original 45000; current 45000; paid 15000 pesewas. Invoice INV-REPAIR-DEMO-01; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-NET-DEMO-01\\\",\\\"B08 purchasing source\\\",\\\"2027-02-16\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Communication and software\\\",\\\"Accepted provisional\\\",18000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-NET-DEMO-01\\\",\\\"internet-receipt-demo.pdf\\\",\\\"Original 20000; current 18000; paid 18000 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-DISPOSAL-DEMO-01\\\",\\\"B08 purchasing source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Waste disposal\\\",\\\"Disputed\\\",20000,\\\"Disputed\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-DISPOSAL-DEMO-01\\\",\\\"Disputed source; receipt not supplied\\\",\\\"Original 20000; current 20000; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"EXP-FLOAT-120\\\",\\\"B09 supported expenditure source\\\",\\\"2027-02-17\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Waste disposal\\\",\\\"Accepted provisional\\\",12000,\\\"Provisional source cost\\\",,\\\"\\\",\\\"\\\",\\\"EMP-007\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/EXP-FLOAT-120\\\",\\\"B09-SPEND-120\\\",\\\"Original 12000; current 12000; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\\\"Operating costs\\\",\\\"2027-02-01\\\",\\\"2027-02-28\\\",\\\"CSV-TEXT-DRAFT\\\",\\\"B08 purchasing source\\\",\\\"2027-02-19\\\",\\\"Original expense source date; O7 recognition provisional\\\",\\\"\\\",\\\"\\\",\\\"Communication and software\\\",\\\"Draft\\\",123,\\\"Draft, not incurred\\\",,\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"\\\",\\\"/expenses/CSV-TEXT-DRAFT\\\",\\\"'=SUM(1,2)\u001b[39m\n\u001b[31m\\\"\\\"quoted\\\"\\\"\\\",\\\"Original 123; current 123; paid 0 pesewas. Invoice none; payment is not another cost.\\\"\u001b[39m\r\n\u001b[31m\"\u001b[39m\n\n  608 |   expect(csv).toContain('\"\\u0027=SUM(1,2)\\n\"\"quoted\"\"\"');\n  609 |   expect(csv).toContain(\"Draft, not incurred\");\n> 610 |   expect(csv).not.toContain(\"EXP-REPAIR-DEMO-01\");\n      |                   ^\n  611 | });\n  612 | test(\"all five primaries and compact source columns remain usable at1024 and390 without page overflow\", async ({\n  613 |   page,\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts:610:19"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:38:11.216Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts\\reporting-CSV-text-quoting-5e74f-f-an-arbitrary-draft-source\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m13\\test-artifacts\\reporting-CSV-text-quoting-5e74f-f-an-arbitrary-draft-source\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts",
+                    "column": 19,
+                    "line": 610
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "382b87a739753bb94717-47f82d499756341bc4ad",
+          "file": "reporting.spec.ts",
+          "line": 571,
+          "column": 1
+        },
+        {
+          "title": "all five primaries and compact source columns remain usable at1024 and390 without page overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 36824,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T13:38:24.372Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "382b87a739753bb94717-002f0cd93d855d19cb56",
+          "file": "reporting.spec.ts",
+          "line": 612,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-27T13:35:13.325Z",
+    "duration": 230109.031,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

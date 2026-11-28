@@ -1,0 +1,262 @@
+{
+  "native": {
+    "path": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+    "bytes": 83413345,
+    "sha256": "0aada341fcda4c170b152e002ab6c67bf6fdff65c6fa2d2f850c16e1b152a511"
+  },
+  "publicPNGs": 24,
+  "internalPNGs": 9,
+  "pngs": [
+    {
+      "path": "design/exports/admin-B05-v0.1/A24-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 167665,
+      "sha256": "84b3f7f2f998eff6cee6755faac79e76218ec1e6320c28cc2bcd86b84d7209d6"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A24-pay-availability-restricted.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 216474,
+      "sha256": "78970fba1852bed86e314427100bcbfa788496097607027a692e6aac2e498681"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A24-pay-restricted-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 168070,
+      "sha256": "d03030672a0b93763f58dc70d1053368006423e24c0756a60ed64e19b913421c"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A24.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 216069,
+      "sha256": "5d9220aef243a2afbbc471ce52a9ad50510de64d4efbb468f2ed52f302676e1f"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-employee-action-restricted.png",
+      "width": 560,
+      "height": 236,
+      "bytes": 26538,
+      "sha256": "d6e02ae51fc3f0c6247fddc8a7438423de7dd79eee195f6a2232ee8d8df7472c"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-future-terms-proposal.png",
+      "width": 680,
+      "height": 456,
+      "bytes": 61932,
+      "sha256": "ffc871a0996268a8dac207e1f8de254692af1f3a1bff1c5876a1448f1a260823"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-long-name-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 131130,
+      "sha256": "24c1e96f8a457ad7300536ad1b24f3e303fe9f9e894449f49825f88aa694615f"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-multi-area-driver-draft.png",
+      "width": 1136,
+      "height": 740,
+      "bytes": 121854,
+      "sha256": "0e41f42242cbd64f5c8c45c96c32e319771c7c887a11a4119f4bb2251ade791a"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-non-driver-no-app.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 198580,
+      "sha256": "adb5ab5f575a5957c0501b9dc31eaed400949b076d8edd6ec6ed6eb01fb34515"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-pay-history.png",
+      "width": 1136,
+      "height": 778,
+      "bytes": 120689,
+      "sha256": "80350de1493731d659bf12b115cd73f4c46b36e4cc855146098f98bc46cde264"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25-pay-restricted.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 142400,
+      "sha256": "d1abf3a2a69c2dd23ea30b6f6e96c69f7ad5cd8f5e38fc4c052ba23a3d8b7cc3"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A25.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 192599,
+      "sha256": "8c1b4819df3b8076de2d8b1cf4d86e6c7cf27cc552429c3443bb28842af158af"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A26-new-dispatch-blocked.png",
+      "width": 600,
+      "height": 206,
+      "bytes": 37083,
+      "sha256": "a5f70cf890ee04640d6bbc7859a590f8d09c5df7577e05564220c1ff8f47d21b"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A26.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 198648,
+      "sha256": "14eeb73dc30eca8f5d00a84d08810a67140ad059bf3691ead496eb39cbdd4165"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-affected-two-handovers.png",
+      "width": 760,
+      "height": 498,
+      "bytes": 72047,
+      "sha256": "51ab91b718738d7f3657e8cb1630cf23ca0203f4839b2b260dcf145b0b9db639"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-maintenance-proposal.png",
+      "width": 720,
+      "height": 702,
+      "bytes": 71305,
+      "sha256": "3d90ba03fb440007a611002e6678c7114576354269db7225a2c307a2baf81166"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-maintenance-unassigned-vehicle.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 198370,
+      "sha256": "4573916155ff983f7c194604591120bed79849968a799e435f665e99721eaa7b"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 138913,
+      "sha256": "e2e22b3034e1aa57eb51f3ffd0b44d174d67db3ba57e1ace6b8cadbb24604cc3"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-office-fuel-issue-20L.png",
+      "width": 680,
+      "height": 468,
+      "bytes": 72562,
+      "sha256": "a79a040c3820a12c0e21a3e42f4ddd7c12d8a22c0a6af4b16872de32f5b4f9d3"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-restricted-work-retained.png",
+      "width": 1136,
+      "height": 470,
+      "bytes": 78963,
+      "sha256": "6be172a5255dd192ca6b5ddd5454201558feabb301bdc0077b3c491469fa43fe"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-restriction-failed.png",
+      "width": 760,
+      "height": 226,
+      "bytes": 30244,
+      "sha256": "b94dc2ebe146e0f5926cce62d89c4e1077c9517012376378a2d5c8b40d235dda"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27-restriction-recorded.png",
+      "width": 760,
+      "height": 226,
+      "bytes": 26869,
+      "sha256": "153ac41d6115b8af5e7201cc21256a167b4ba3aa06d367acbd49f3f4ecf75c25"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/A27.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 184986,
+      "sha256": "d6db64e6b174789f8565f85185d3d3057115873cbb4116c1ad88972528a908ef"
+    },
+    {
+      "path": "design/exports/admin-B05-v0.1/B05-A24-27-overview.png",
+      "width": 1512,
+      "height": 1130,
+      "bytes": 421291,
+      "sha256": "299216a2e07a70b305cead9d3af9d3022af9fc04dc7e6a5b2702014a3f5c56c0"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A24-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 167665,
+      "sha256": "84b3f7f2f998eff6cee6755faac79e76218ec1e6320c28cc2bcd86b84d7209d6"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A24-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 214817,
+      "sha256": "073a441716dcae864acd606811be78589372a08b4ef7506e2ee848fc6df4543b"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A25-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 130313,
+      "sha256": "f269e477445e8072217f697f6e824e2c918bb7f00a14fec49ffcafe3eebdbe76"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A25-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 191304,
+      "sha256": "37b2f9656dfd3a8f84a8049b6bb83e0968014819c68509e5b08f04c7f6c3d735"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A26-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 159333,
+      "sha256": "8a9cb3b16079029f28bef8e8142aad41c8c8ed01d65ab559cd6ca047cc9c56b4"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A26-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 197390,
+      "sha256": "ac3e9a3ba75c338ccae7f41c3dba2d659c0009876dfaf49832cb8b0ec850efe7"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A27-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 138913,
+      "sha256": "e2e22b3034e1aa57eb51f3ffd0b44d174d67db3ba57e1ace6b8cadbb24604cc3"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/A27-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 183672,
+      "sha256": "0119f3701d3b23e35028b29cefbd0b271859b8f1fb0a4b76665fca2a6a328736"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/reopened-A24.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 216069,
+      "sha256": "5d9220aef243a2afbbc471ce52a9ad50510de64d4efbb468f2ed52f302676e1f"
+    }
+  ],
+  "preservation": {
+    "checked": 2414,
+    "unchanged": 2414,
+    "changed": []
+  },
+  "reopen": {
+    "path": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+    "documentAfterReload": 15,
+    "cleanReload": true,
+    "currentPages": 22,
+    "b05Pages": 4,
+    "primaryFrames": 4,
+    "separateSizeStudies": 8,
+    "dialogFamilies": 15,
+    "variables": 889,
+    "warningsReported": [],
+    "pixelDataIdentical": true,
+    "main": "design/exports/admin-B05-v0.1/A24.png",
+    "reopened": ".impeccable/review/admin-b05/reopened-A24.png"
+  }
+}

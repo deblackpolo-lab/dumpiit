@@ -1,0 +1,109 @@
+{
+  "time": "2026-11-28T03:25:51.752Z",
+  "verdict": "BLOCKED",
+  "openCritical": [],
+  "openMajor": [
+    "MAJ-A01",
+    "MAJ-A02"
+  ],
+  "openMinor": [
+    "MIN-A02"
+  ],
+  "fixed": [
+    "MIN-A01"
+  ],
+  "fullChrome": {
+    "startTime": "2026-11-28T03:16:10.676Z",
+    "duration": 574091.791,
+    "expected": 301,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "distinctCases": 301,
+  "byFile": {
+    "acceptance.spec.ts": 95,
+    "admin.spec.ts": 12,
+    "administration.spec.ts": 24,
+    "areas.spec.ts": 8,
+    "bins.spec.ts": 13,
+    "finance.spec.ts": 14,
+    "fuel.spec.ts": 16,
+    "inventory.spec.ts": 16,
+    "operations.spec.ts": 11,
+    "people.spec.ts": 10,
+    "pricing.spec.ts": 10,
+    "purchasing.spec.ts": 13,
+    "reporting.spec.ts": 15,
+    "support.spec.ts": 19,
+    "treasury.spec.ts": 14,
+    "workforce.spec.ts": 11
+  },
+  "existingCases": 206,
+  "newAuditCases": 95,
+  "importantCountLimit": "Known-gap reproduction passes by detecting absent required controls; it is not a PASS for reassignment/ordering or whole Admin acceptance. Focused reruns are not added.",
+  "focused21": {
+    "startTime": "2026-11-28T03:12:08.125Z",
+    "duration": 130012.698,
+    "expected": 21,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "focused4": {
+    "startTime": "2026-11-28T03:15:17.826Z",
+    "duration": 18728.298,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "initial": {
+    "startTime": "2026-11-28T03:05:04.851Z",
+    "duration": 373085.587,
+    "expected": 75,
+    "skipped": 3,
+    "unexpected": 5,
+    "flaky": 0
+  },
+  "unit": {
+    "total": 334,
+    "passed": 334,
+    "failed": 0,
+    "pending": 0,
+    "files": 16,
+    "success": true
+  },
+  "codeChecks": {
+    "productionTypeScriptBuild": 0,
+    "eslint": 0,
+    "strictAuditTypeScript": 0
+  },
+  "screens": 75,
+  "groups": 21,
+  "navigationTargets": 156,
+  "sourceFiles": {
+    "checked": 108,
+    "changed": []
+  },
+  "assetCopies": {
+    "checked": 5,
+    "changed": []
+  },
+  "previews": {
+    "checked": 10,
+    "changed": []
+  },
+  "historicalFigCraft": "BLOCKED; unchanged; no playback attempted",
+  "notRun": [
+    "Native mobile/runtime",
+    "OS keyboard",
+    "Screen reader",
+    "Physical devices",
+    "Safari/Firefox",
+    "Production security/authentication",
+    "Real providers, financial operations or messaging",
+    "Actual storage/cache deletion or restore",
+    "Backend transactions or database migration/deployment"
+  ]
+}

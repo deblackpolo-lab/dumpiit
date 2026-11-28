@@ -1,0 +1,7 @@
+import fs from 'node:fs';import crypto from 'node:crypto';
+const p='design/automation/admin-recovery-v03/',before=JSON.parse(fs.readFileSync('design/automation/admin-remediation-v02/preservation-before.json'));
+const hash=file=>new Promise((resolve,reject)=>{const h=crypto.createHash('sha256'),s=fs.createReadStream(file);s.on('data',b=>h.update(b));s.once('error',reject);s.once('end',()=>resolve(h.digest('hex')))});
+let at=0;const changed=[];await Promise.all(Array.from({length:4},async()=>{while(at<before.length){const x=before[at++],actual=fs.existsSync(x.path)?await hash(x.path):null;if(actual!==x.sha256)changed.push({path:x.path,expected:x.sha256,actual})}}));
+const additional=[];for(const file of['design/DumpIt-Admin-Acceptance-v0.2.figcraft','docs/DumpIt-Admin-Prototype-Acceptance-v0.1.md','docs/DumpIt-Admin-Prototype-Acceptance-v0.2.md','design/checkpoints/admin-recovery-v03/owner-recovery-16332-1.figcraft','design/checkpoints/admin-recovery-v03/probe-source-readonly.figcraft'])additional.push({path:file,bytes:fs.statSync(file).size,sha256:await hash(file)});
+const result={at:new Date().toISOString(),originalFiles:before.length,unchanged:before.length-changed.length,changed,additional,method:'Original6402-file baseline rehashed without rewriting earlier evidence. Additional current hashes record preserved v0.2/audits/checkpoints; native v0.2 also compared with its recorded SHA.'};
+fs.writeFileSync(p+'preservation-26.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));if(changed.length)process.exitCode=1;

@@ -1,0 +1,3336 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+    "label": "Service-stage reading order and explicit lower-scroll review studies",
+    "commands": [
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9018
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9019
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9020
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9022
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9023
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9035
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9041
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9024
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9025
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9027
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9028
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9029
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9031
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9032
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9033
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9034
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9045
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9046
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9048
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9049
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9052
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            9054
+          ],
+          "parent": 9015
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10909
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10910
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10911
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10913
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10914
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10926
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10932
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10915
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10916
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10918
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10919
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10920
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10922
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10923
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10924
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10925
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10936
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10937
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10939
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10940
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10943
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10945
+          ],
+          "parent": 10906
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10966
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10967
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10968
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10970
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10971
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10983
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10989
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10972
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10973
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10975
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10976
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10977
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10979
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10980
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10981
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10982
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10993
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10994
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10996
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            10997
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11000
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11002
+          ],
+          "parent": 10963
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "parent": 10989,
+          "index": 1,
+          "name": "Temporary quantity",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "Temporary replacements · 1",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11023
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11024
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11025
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11027
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11028
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11040
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11046
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11029
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11030
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11032
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11033
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11034
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11036
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11037
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11038
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11039
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11050
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11051
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11053
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11054
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11057
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11059
+          ],
+          "parent": 11020
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11080
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11081
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11082
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11084
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11085
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11097
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11103
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11086
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11087
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11089
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11090
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11091
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11093
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11094
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11095
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11096
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11107
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11108
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11110
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11111
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11114
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11116
+          ],
+          "parent": 11077
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11137
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11138
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11139
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11141
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11142
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11154
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11160
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11143
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11144
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11146
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11147
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11148
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11150
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11151
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11152
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11153
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11164
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11165
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11167
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11168
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11171
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11173
+          ],
+          "parent": 11134
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11194
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11195
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11196
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11198
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11199
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11211
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11217
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11200
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11201
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11203
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11204
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11205
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11207
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11208
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11209
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11210
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11221
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11222
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11224
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11225
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11228
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11230
+          ],
+          "parent": 11191
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11251
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11252
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11253
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11255
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11256
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11268
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11274
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11257
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11258
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11260
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11261
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11262
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11264
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11265
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11266
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11267
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11278
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11279
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11281
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11282
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11285
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11287
+          ],
+          "parent": 11248
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "parent": 11274,
+          "index": 1,
+          "name": "Temporary quantity",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "Temporary replacements · 1",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11308
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11309
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11310
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11312
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11313
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11325
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11331
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11314
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11315
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11317
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11318
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11319
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11321
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11322
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11323
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11324
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11335
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11336
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11338
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11339
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11342
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11344
+          ],
+          "parent": 11305
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11365
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11366
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11367
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11369
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11370
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11382
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11388
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11371
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11372
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11374
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11375
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11376
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11378
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11379
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11380
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11381
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11392
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11393
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11395
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11396
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11399
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11401
+          ],
+          "parent": 11362
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "parent": 11388,
+          "index": 1,
+          "name": "Temporary quantity",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "Temporary replacements · 1",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11719
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11720
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11721
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11723
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11724
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11736
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11742
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11725
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11726
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11728
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11729
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11730
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11732
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11733
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11734
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11735
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11746
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11747
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11749
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11750
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11753
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            11755
+          ],
+          "parent": 11716
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12073
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12074
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12075
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12077
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12078
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12090
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12096
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12079
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12080
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12082
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12083
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12084
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12086
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12087
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12088
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12089
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12100
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12101
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12103
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12104
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12107
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12109
+          ],
+          "parent": 12070
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12427
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12428
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12429
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12431
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12432
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12444
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12450
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12433
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12434
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12436
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12437
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12438
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12440
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12441
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12442
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12443
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12454
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12455
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12457
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12458
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12461
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.reparent",
+        "params": {
+          "ids": [
+            12463
+          ],
+          "parent": 12424
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            12567
+          ],
+          "props": {
+            "name": "Later Customer destinations · held"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            12569
+          ],
+          "props": {
+            "characters": "Later Customer destinations · held"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            12570
+          ],
+          "props": {
+            "characters": "Receipt/payment detail25, support, Plans and Account are later-screen boundaries. No later customer interface has been designed."
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11402
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11402"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11402",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "19 / BK-09 · compact lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11402",
+              "field": "map/11419"
+            }
+          ],
+          "props": {
+            "y": -201
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11452
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11452"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11452",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "20 / BK-10 · compact lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11452",
+              "field": "map/11469"
+            }
+          ],
+          "props": {
+            "y": -601
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11533
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11533"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11533",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "21 / BK-12 · compact lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11533",
+              "field": "map/11550"
+            }
+          ],
+          "props": {
+            "y": 0
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11561
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11561"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11561",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "22 / BK-13 · compact lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11561",
+              "field": "map/11578"
+            }
+          ],
+          "props": {
+            "y": -28
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11593
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11593"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11593",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "23 / HI-01 · compact lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11593",
+              "field": "map/11610"
+            }
+          ],
+          "props": {
+            "y": -717
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11699
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11699"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11699",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "24 / HI-02 · compact lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11699",
+              "field": "map/11716"
+            }
+          ],
+          "props": {
+            "y": -621
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11756
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11756"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11756",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "19 / BK-09 · large lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11756",
+              "field": "map/11773"
+            }
+          ],
+          "props": {
+            "y": -136
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11806
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11806"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11806",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "20 / BK-10 · large lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11806",
+              "field": "map/11823"
+            }
+          ],
+          "props": {
+            "y": -514
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11887
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11887"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11887",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "21 / BK-12 · large lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11887",
+              "field": "map/11904"
+            }
+          ],
+          "props": {
+            "y": 0
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11915
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11915"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11915",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "22 / BK-13 · large lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11915",
+              "field": "map/11932"
+            }
+          ],
+          "props": {
+            "y": 0
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            11947
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower11947"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11947",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "23 / HI-01 · large lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower11947",
+              "field": "map/11964"
+            }
+          ],
+          "props": {
+            "y": -700
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            12053
+          ],
+          "dx": 1500,
+          "dy": 0,
+          "map": true
+        },
+        "as": "lower12053"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower12053",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "24 / HI-02 · large lower scroll",
+            "pluginData": {
+              "dumpit.primary": "false",
+              "dumpit.layoutStudy": "Lower position; not a new main screen"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "lower12053",
+              "field": "map/12070"
+            }
+          ],
+          "props": {
+            "y": -588
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            12160
+          ],
+          "dx": 3000,
+          "dy": 0,
+          "map": true
+        },
+        "as": "focus12160"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "focus12160",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "20-price-breakdown · lower review",
+            "pluginData": {
+              "dumpit.primary": "false"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "focus12160",
+              "field": "map/12177"
+            }
+          ],
+          "props": {
+            "y": -424
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            9155
+          ],
+          "dx": 3000,
+          "dy": 0,
+          "map": true
+        },
+        "as": "focus9155"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "focus9155",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "19-upload-progress · lower review",
+            "pluginData": {
+              "dumpit.primary": "false"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "focus9155",
+              "field": "map/9172"
+            }
+          ],
+          "props": {
+            "y": -176
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            10889
+          ],
+          "dx": 3000,
+          "dy": 0,
+          "map": true
+        },
+        "as": "focus10889"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "focus10889",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "24-payment-media · lower review",
+            "pluginData": {
+              "dumpit.primary": "false"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "focus10889",
+              "field": "map/10906"
+            }
+          ],
+          "props": {
+            "y": -444
+          }
+        }
+      }
+    ]
+  }
+}

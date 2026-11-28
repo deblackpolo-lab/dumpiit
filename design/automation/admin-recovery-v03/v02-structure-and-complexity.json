@@ -1,0 +1,20 @@
+{
+  "savedRevision": "design/DumpIt-Admin-Acceptance-v0.2.figcraft",
+  "sha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded",
+  "originalChecksSha256": "472fecb62ec4acec57f200065ebd29210470364eb20ee86cbbba6cdca48709ac",
+  "sourceEvidenceUnmodified": true,
+  "nodes": 70891,
+  "pages": 60,
+  "variables": 3077,
+  "bindings": 8210,
+  "interactions": 11135,
+  "actions": 3777551,
+  "expressions": 698911,
+  "maxTopLevel": 3797,
+  "launcher": {
+    "id": 71959,
+    "operationsControl": 71962,
+    "actions": 3031
+  },
+  "method": "One existing saved-action check run, without rewriting previous evidence. This is not visible FigCraft playback."
+}

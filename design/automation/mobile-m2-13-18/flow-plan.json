@@ -1,0 +1,1755 @@
+{
+  "extraVars": {
+    "Started": false,
+    "NoTemp": true,
+    "PickupDetail": "Included transport",
+    "BoxDetail": "Upgrade · +GH₵ 24",
+    "PickupOpacity": 100,
+    "BoxOpacity": 100,
+    "D1Detail": "Regular collection",
+    "D2Detail": "Regular collection",
+    "D3Detail": "Custom date · +GH₵ 15",
+    "D1Opacity": 100,
+    "D2Opacity": 100,
+    "D3Opacity": 100,
+    "R1Detail": "09:00–12:00",
+    "R2Detail": "13:00–16:00",
+    "R1Opacity": 100,
+    "R2Opacity": 100
+  },
+  "scenarioFixtures": [
+    {
+      "Medium": 1
+    },
+    {
+      "Medium": 1,
+      "WashM": 1,
+      "Date": 1
+    },
+    {
+      "Medium": 1,
+      "WashM": 1,
+      "Date": 1
+    },
+    {
+      "Small": 1,
+      "Medium": 2,
+      "WashM": 1,
+      "Date": 1
+    },
+    {
+      "Medium": 0,
+      "Loose": true,
+      "Items": 6,
+      "NotesText": "6 moving boxes; longest side 60 cm"
+    },
+    {
+      "Medium": 1,
+      "Date": 3
+    },
+    {
+      "Medium": 1,
+      "Feedback": "This date is unavailable. Choose another."
+    },
+    {
+      "Medium": 1,
+      "Funding": 1
+    },
+    {
+      "Medium": 1,
+      "Location": 2
+    },
+    {
+      "Medium": 2,
+      "Loose": true,
+      "Items": 10,
+      "Vehicle": 1,
+      "Date": 1,
+      "WashM": 2,
+      "TempM": 1,
+      "Return": 2
+    },
+    {
+      "Medium": 2,
+      "WashM": 2,
+      "StockM": 1,
+      "Date": 1
+    },
+    {
+      "Medium": 1,
+      "WashM": 1,
+      "Date": 1,
+      "ReturnsAvailable": false
+    }
+  ],
+  "recalcActions": [
+    {
+      "type": "setVariable",
+      "variable": "VariableID:42",
+      "expression": "bkSmall + bkMedium + bkLarge"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:73",
+      "expression": "bkSmall > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:74",
+      "expression": "bkMedium > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:75",
+      "expression": "bkLarge > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:81",
+      "expression": "bkLoose"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:82",
+      "expression": "bkBinCount > 0 || (bkLoose && bkItems > 0)"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:83",
+      "expression": "bkLoose || bkBulky"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:45",
+      "expression": "bkSmall + 2*bkMedium + 3*bkLarge"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLoose",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:45",
+              "expression": "bkScore + bkItems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLoose && bkLargestCm > 120",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:45",
+              "expression": "bkScore + 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkBulky",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:45",
+              "expression": "bkScore + 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashS > bkSmall",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:25",
+              "expression": "bkSmall"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Washing choices changed with the selected bins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempS > bkWashS",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:28",
+              "expression": "bkWashS"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Replacement quantity reduced. Review the fee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempS > bkStockS",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:28",
+              "expression": "bkStockS"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Replacement stock changed. Review the quantity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashM > bkMedium",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:26",
+              "expression": "bkMedium"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Washing choices changed with the selected bins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempM > bkWashM",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:29",
+              "expression": "bkWashM"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Replacement quantity reduced. Review the fee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempM > bkStockM",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:29",
+              "expression": "bkStockM"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Replacement stock changed. Review the quantity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashL > bkLarge",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:27",
+              "expression": "bkLarge"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Washing choices changed with the selected bins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempL > bkWashL",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:30",
+              "expression": "bkWashL"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Replacement quantity reduced. Review the fee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempL > bkStockL",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:30",
+              "expression": "bkStockL"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Replacement stock changed. Review the quantity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:43",
+      "expression": "bkWashS + bkWashM + bkWashL"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:76",
+      "expression": "bkWashCount > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:77",
+      "expression": "bkWashS > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:78",
+      "expression": "bkWashM > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:79",
+      "expression": "bkWashL > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:98",
+      "expression": "bkWashCount == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:99",
+      "expression": "bkWashCount > 0 && bkWashCount == bkBinCount"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashCount == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:28",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:29",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:30",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:36",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:44",
+      "expression": "bkTempS + bkTempM + bkTempL"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:80",
+      "expression": "bkTempCount > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bk_extra_NoTemp"
+      },
+      "expression": "bkTempCount == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:84",
+      "expression": "bkScore <= 8"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:85",
+      "expression": "bkScore <= 16"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:86",
+      "expression": "bkScore <= 16"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:87",
+      "expression": "bkScore > 16"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkNeedsVehicle && bkVehicle == 0 && bkScore > 8",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:34",
+              "value": -1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Pickup no longer fits. Choose compatible transport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkNeedsVehicle && bkScore > 16",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:34",
+              "value": -1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "No compatible vehicle. Reduce the load."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "!bkNeedsVehicle && bkVehicle != 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:34",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Vehicle upgrade removed for ordinary collection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:88",
+      "expression": "bkVehicle == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:89",
+      "expression": "bkVehicle == 1"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkPickupCompatible",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_PickupDetail"
+              },
+              "value": "Included transport"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_PickupOpacity"
+              },
+              "value": 100
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_PickupDetail"
+              },
+              "value": "Unavailable for this load"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_PickupOpacity"
+              },
+              "value": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkBoxCompatible",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_BoxDetail"
+              },
+              "value": "Upgrade · +GH₵ 24"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_BoxOpacity"
+              },
+              "value": 100
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_BoxDetail"
+              },
+              "value": "Unavailable for this load"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_BoxOpacity"
+              },
+              "value": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:93",
+      "expression": "bkDatesAvailable && bkScore <= 12"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:94",
+      "expression": "bkDatesAvailable && bkScore <= 16"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:95",
+      "expression": "bkDatesAvailable && bkScore <= 10"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkD1Available",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D1Detail"
+              },
+              "value": "Regular collection"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D1Opacity"
+              },
+              "value": 100
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D1Detail"
+              },
+              "value": "Unavailable"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D1Opacity"
+              },
+              "value": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkD2Available",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D2Detail"
+              },
+              "value": "Regular collection"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D2Opacity"
+              },
+              "value": 100
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D2Detail"
+              },
+              "value": "Unavailable"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D2Opacity"
+              },
+              "value": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkD3Available",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D3Detail"
+              },
+              "value": "Custom date · +GH₵ 15"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D3Opacity"
+              },
+              "value": 100
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D3Detail"
+              },
+              "value": "Unavailable"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_D3Opacity"
+              },
+              "value": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "(bkDate == 1 && !bkD1Available) || (bkDate == 2 && !bkD2Available) || (bkDate == 3 && !bkD3Available)",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:35",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:36",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "Your date no longer fits. Choose an available date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:39",
+      "expression": "bkReturnsAvailable && bkDate != 2"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "(bkReturn == 1 && !bkReturnsAvailable) || (bkReturn == 2 && !bkReturn2Available)",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:36",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:54",
+              "value": "The return time changed. Choose another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkReturnsAvailable",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R1Detail"
+              },
+              "value": "09:00–12:00"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R1Opacity"
+              },
+              "value": 100
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R1Detail"
+              },
+              "value": "Unavailable"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R1Opacity"
+              },
+              "value": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkReturn2Available",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R2Detail"
+              },
+              "value": "13:00–16:00"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R2Opacity"
+              },
+              "value": 100
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:100",
+              "value": "Available"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R2Detail"
+              },
+              "value": "Unavailable"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bk_extra_R2Opacity"
+              },
+              "value": 42
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:100",
+              "value": "Unavailable for this collection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkFunding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:46",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:46",
+              "expression": "12*bkSmall + 20*bkMedium + 32*bkLarge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLoose",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:46",
+              "expression": "bkCollection + 10*bkItems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLoose && bkLargestCm > 120",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:46",
+              "expression": "bkCollection + 20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkGarden",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:46",
+              "expression": "bkCollection + 10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkBulky",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:46",
+              "expression": "bkCollection + 30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkVehicle == 1 && bkNeedsVehicle",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:47",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:47",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkDate == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:48",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:48",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:49",
+      "expression": "4*bkWashS + 7*bkWashM + 10*bkWashL"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:50",
+      "expression": "5*bkTempS + 8*bkTempM + 12*bkTempL"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:51",
+      "expression": "bkCollection + bkVehicleFee + bkDateFee + bkWashFee + bkTempFee"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkFunding == 1 && bkTotal == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:53",
+              "value": "Collection covered"
+            }
+          ]
+        },
+        {
+          "expression": "bkFunding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:53",
+              "expression": "'Extras · GH₵ ' + bkTotal"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:53",
+              "expression": "'Draft subtotal · GH₵ ' + bkTotal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:55",
+      "expression": "'' + bkSmall"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:56",
+      "expression": "'' + bkMedium"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:57",
+      "expression": "'' + bkLarge"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:58",
+      "expression": "'' + bkItems"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:59",
+      "expression": "'' + bkWashS"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:60",
+      "expression": "'' + bkWashM"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:61",
+      "expression": "'' + bkWashL"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:62",
+      "expression": "'' + bkTempS"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:63",
+      "expression": "'' + bkTempM"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:64",
+      "expression": "'' + bkTempL"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:65",
+      "value": ""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkSmall > 0",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkBinsText == ''",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:65",
+                      "expression": "'' + bkSmall + ' small'"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:65",
+                      "expression": "bkBinsText + ', ' + bkSmall + ' small'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkMedium > 0",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkBinsText == ''",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:65",
+                      "expression": "'' + bkMedium + ' medium'"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:65",
+                      "expression": "bkBinsText + ', ' + bkMedium + ' medium'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLarge > 0",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkBinsText == ''",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:65",
+                      "expression": "'' + bkLarge + ' large'"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:65",
+                      "expression": "bkBinsText + ', ' + bkLarge + ' large'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkBinsText == ''",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:65",
+              "value": "No bins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLoose",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:66",
+              "expression": "'Loose load · ' + bkItems + ' items · ' + bkLargestCm + ' cm longest'"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:66",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:67",
+      "value": ""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashS > 0",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkOriginalsText != ''",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + '\\n'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkWashS == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + 'Small · DMP-S01'"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + 'Small · DMP-S01 / S02'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashM > 0",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkOriginalsText != ''",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + '\\n'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkWashM == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + 'Medium · DMP-M01'"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + 'Medium · DMP-M01 / M02'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkWashL > 0",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkOriginalsText != ''",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + '\\n'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkWashL == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + 'Large · DMP-L01'"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:67",
+                      "expression": "bkOriginalsText + 'Large · DMP-L01 / L02'"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkTempCount > 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:68",
+              "expression": "'Temporary replacements · ' + bkTempCount"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:68",
+              "value": "No temporary replacements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:69",
+      "expression": "'Washing · GH₵ ' + bkWashFee"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:70",
+      "expression": "'Temporary bins · GH₵ ' + bkTempFee"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkFunding == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:52",
+              "value": "Included collection"
+            }
+          ]
+        },
+        {
+          "expression": "bkFunding == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:52",
+              "value": "Additional service"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:52",
+              "value": "Pay as you go"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkLocation == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:52",
+              "expression": "'Shop · Spintex / Baatsona\\nMensah Stores · ' + bkContext"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:52",
+              "expression": "'Home · Spintex / Baatsona\\n' + bkContext"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkDate == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:71",
+              "value": "Fri 20 Nov 2026"
+            }
+          ]
+        },
+        {
+          "expression": "bkDate == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:71",
+              "value": "Fri 27 Nov 2026"
+            }
+          ]
+        },
+        {
+          "expression": "bkDate == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:71",
+              "value": "Tue 24 Nov 2026 · custom"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:71",
+              "value": "Choose a collection date"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "bkReturn == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:72",
+              "value": "Mon 30 Nov · 09:00–12:00"
+            }
+          ]
+        },
+        {
+          "expression": "bkReturn == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:72",
+              "value": "Wed 2 Dec · 13:00–16:00"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:72",
+              "value": "Choose a return appointment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:90",
+      "expression": "bkDate == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:91",
+      "expression": "bkDate == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:92",
+      "expression": "bkDate == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:96",
+      "expression": "bkReturn == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:97",
+      "expression": "bkReturn == 2"
+    }
+  ],
+  "vars": {
+    "Small": "VariableID:14",
+    "Medium": "VariableID:15",
+    "Large": "VariableID:16",
+    "Items": "VariableID:17",
+    "Loose": "VariableID:18",
+    "General": "VariableID:19",
+    "Garden": "VariableID:20",
+    "Bulky": "VariableID:21",
+    "Unsupported": "VariableID:22",
+    "NotesText": "VariableID:23",
+    "LargestCm": "VariableID:24",
+    "WashS": "VariableID:25",
+    "WashM": "VariableID:26",
+    "WashL": "VariableID:27",
+    "TempS": "VariableID:28",
+    "TempM": "VariableID:29",
+    "TempL": "VariableID:30",
+    "StockS": "VariableID:31",
+    "StockM": "VariableID:32",
+    "StockL": "VariableID:33",
+    "Vehicle": "VariableID:34",
+    "Date": "VariableID:35",
+    "Return": "VariableID:36",
+    "DatesAvailable": "VariableID:37",
+    "ReturnsAvailable": "VariableID:38",
+    "Return2Available": "VariableID:39",
+    "Funding": "VariableID:40",
+    "Location": "VariableID:41",
+    "BinCount": "VariableID:42",
+    "WashCount": "VariableID:43",
+    "TempCount": "VariableID:44",
+    "Score": "VariableID:45",
+    "Collection": "VariableID:46",
+    "VehicleFee": "VariableID:47",
+    "DateFee": "VariableID:48",
+    "WashFee": "VariableID:49",
+    "TempFee": "VariableID:50",
+    "Total": "VariableID:51",
+    "Context": "VariableID:52",
+    "PriceText": "VariableID:53",
+    "Feedback": "VariableID:54",
+    "SmallT": "VariableID:55",
+    "MediumT": "VariableID:56",
+    "LargeT": "VariableID:57",
+    "ItemsT": "VariableID:58",
+    "WashST": "VariableID:59",
+    "WashMT": "VariableID:60",
+    "WashLT": "VariableID:61",
+    "TempST": "VariableID:62",
+    "TempMT": "VariableID:63",
+    "TempLT": "VariableID:64",
+    "BinsText": "VariableID:65",
+    "LooseText": "VariableID:66",
+    "OriginalsText": "VariableID:67",
+    "TempText": "VariableID:68",
+    "WashPriceText": "VariableID:69",
+    "TempPriceText": "VariableID:70",
+    "DateText": "VariableID:71",
+    "ReturnText": "VariableID:72",
+    "HasSmall": "VariableID:73",
+    "HasMedium": "VariableID:74",
+    "HasLarge": "VariableID:75",
+    "HasWash": "VariableID:76",
+    "HasWashSmall": "VariableID:77",
+    "HasWashMedium": "VariableID:78",
+    "HasWashLarge": "VariableID:79",
+    "HasTemp": "VariableID:80",
+    "HasLoose": "VariableID:81",
+    "HasLoad": "VariableID:82",
+    "NeedsVehicle": "VariableID:83",
+    "PickupCompatible": "VariableID:84",
+    "BoxCompatible": "VariableID:85",
+    "AnyVehicle": "VariableID:86",
+    "NoVehicle": "VariableID:87",
+    "PickupSelected": "VariableID:88",
+    "BoxSelected": "VariableID:89",
+    "D1Selected": "VariableID:90",
+    "D2Selected": "VariableID:91",
+    "D3Selected": "VariableID:92",
+    "D1Available": "VariableID:93",
+    "D2Available": "VariableID:94",
+    "D3Available": "VariableID:95",
+    "R1Selected": "VariableID:96",
+    "R2Selected": "VariableID:97",
+    "NoWashing": "VariableID:98",
+    "AllWashing": "VariableID:99",
+    "Return2Detail": "VariableID:100",
+    "LargestText": "VariableID:101",
+    "Started": {
+      "$ref": "bk_extra_Started"
+    },
+    "NoTemp": {
+      "$ref": "bk_extra_NoTemp"
+    },
+    "PickupDetail": {
+      "$ref": "bk_extra_PickupDetail"
+    },
+    "BoxDetail": {
+      "$ref": "bk_extra_BoxDetail"
+    },
+    "PickupOpacity": {
+      "$ref": "bk_extra_PickupOpacity"
+    },
+    "BoxOpacity": {
+      "$ref": "bk_extra_BoxOpacity"
+    },
+    "D1Detail": {
+      "$ref": "bk_extra_D1Detail"
+    },
+    "D2Detail": {
+      "$ref": "bk_extra_D2Detail"
+    },
+    "D3Detail": {
+      "$ref": "bk_extra_D3Detail"
+    },
+    "D1Opacity": {
+      "$ref": "bk_extra_D1Opacity"
+    },
+    "D2Opacity": {
+      "$ref": "bk_extra_D2Opacity"
+    },
+    "D3Opacity": {
+      "$ref": "bk_extra_D3Opacity"
+    },
+    "R1Detail": {
+      "$ref": "bk_extra_R1Detail"
+    },
+    "R2Detail": {
+      "$ref": "bk_extra_R2Detail"
+    },
+    "R1Opacity": {
+      "$ref": "bk_extra_R1Opacity"
+    },
+    "R2Opacity": {
+      "$ref": "bk_extra_R2Opacity"
+    }
+  }
+}

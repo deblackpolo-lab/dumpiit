@@ -1,0 +1,115 @@
+{
+  "kind": "Compiled native FigCraft interaction graph; separate from actual presenter playback and real runtime",
+  "checks": 27,
+  "passed": 27,
+  "results": [
+    {
+      "name": "Verified payment connects accepted42 snapshot to matching139 payout",
+      "pass": true
+    },
+    {
+      "name": "Pending Paystack return cannot create verification, receipt or booking",
+      "pass": true
+    },
+    {
+      "name": "Investigation requires reason and retains unresolved payment",
+      "pass": true
+    },
+    {
+      "name": "Duplicate provider events leave one commercial receipt identity",
+      "pass": true
+    },
+    {
+      "name": "Verified late payment does not promise unavailable service",
+      "pass": true
+    },
+    {
+      "name": "Unverified payment cannot preview a commercial receipt or refund case",
+      "pass": true
+    },
+    {
+      "name": "Included monthly collection creates no additional ordinary payment",
+      "pass": true
+    },
+    {
+      "name": "Refund policy gap cannot silently grant case authorisation",
+      "pass": true
+    },
+    {
+      "name": "Authorised refund still needs explicit consequence confirmation",
+      "pass": true
+    },
+    {
+      "name": "Refund request cannot exceed affected line or remaining balance",
+      "pass": true
+    },
+    {
+      "name": "Refund cannot be submitted without a reason",
+      "pass": true
+    },
+    {
+      "name": "Processing refund is not returned money",
+      "pass": true
+    },
+    {
+      "name": "Partial refund records7 once and preserves collection and return",
+      "pass": true
+    },
+    {
+      "name": "Full-refund study preserves original100 and prevents duplicate100",
+      "pass": true
+    },
+    {
+      "name": "Failed refund retries the same reference without premature money",
+      "pass": true
+    },
+    {
+      "name": "Read permission cannot grant refund or reconciliation writes",
+      "pass": true
+    },
+    {
+      "name": "Losing refund authority while pending cannot record returned money",
+      "pass": true
+    },
+    {
+      "name": "Mismatched settlement stays open until amount reference account and reason agree",
+      "pass": true
+    },
+    {
+      "name": "Pending settlement with unknown fee has no invented net or match",
+      "pass": true
+    },
+    {
+      "name": "Correction needs its separate permission and reason; source money never overwritten",
+      "pass": true
+    },
+    {
+      "name": "Record history follows payment refund settlement and own-account transfer",
+      "pass": true
+    },
+    {
+      "name": "Refunds cannot rewrite historical payout139",
+      "pass": true
+    },
+    {
+      "name": "Later refunds stay scoped to their included settlement",
+      "pass": true
+    },
+    {
+      "name": "Combined later refunds reconcile to107 without rewriting payout",
+      "pass": true
+    },
+    {
+      "name": "Financial actions do not alter inherited accepted service payment or custody variables",
+      "pass": true
+    },
+    {
+      "name": "Loading failure and denied financial read preserve source receipt counts",
+      "pass": true
+    },
+    {
+      "name": "Full refund success copy asserts no collection or bin handover",
+      "pass": true
+    }
+  ]
+}

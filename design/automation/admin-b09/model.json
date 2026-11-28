@@ -1,0 +1,1424 @@
+{
+  "source": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+  "sourceSHA256": "05255b727c14c54c4b9ff6cfa629f63e7b5f57e16fbd3485ade03e543efa42c7",
+  "outputPath": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft",
+  "document": 6,
+  "b08GatePassed": true,
+  "sidebar": 42495,
+  "pages": {
+    "main": 42569,
+    "layouts": 42570,
+    "dialogs": 42571,
+    "review": 42572
+  },
+  "main": {
+    "46": {
+      "num": 46,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42573,
+      "sidebar": 42753,
+      "view": 42838,
+      "body": 42839,
+      "content": 42899,
+      "table": {
+        "root": 42919,
+        "rows": [
+          42932,
+          42948,
+          42964
+        ]
+      }
+    },
+    "47": {
+      "num": 47,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42574,
+      "sidebar": 42983,
+      "view": 43068,
+      "body": 43069,
+      "content": 43129,
+      "table": {
+        "root": 43155,
+        "rows": [
+          43168,
+          43184
+        ]
+      }
+    },
+    "48": {
+      "num": 48,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42575,
+      "sidebar": 43245,
+      "view": 43330,
+      "body": 43331,
+      "content": 43391
+    },
+    "49": {
+      "num": 49,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42576,
+      "sidebar": 43476,
+      "view": 43561,
+      "body": 43562,
+      "content": 43622,
+      "table": {
+        "root": 43643,
+        "rows": [
+          43654,
+          43667,
+          43680
+        ]
+      }
+    }
+  },
+  "layouts": {
+    "46-1366": {
+      "num": 46,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42577,
+      "sidebar": 43847,
+      "view": 43932,
+      "body": 43933,
+      "content": 43993,
+      "table": {
+        "root": 44013,
+        "rows": [
+          44026,
+          44042,
+          44058
+        ]
+      }
+    },
+    "47-1366": {
+      "num": 47,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42578,
+      "sidebar": 44077,
+      "view": 44162,
+      "body": 44163,
+      "content": 44223,
+      "table": {
+        "root": 44249,
+        "rows": [
+          44262,
+          44278
+        ]
+      }
+    },
+    "48-1366": {
+      "num": 48,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42579,
+      "sidebar": 44339,
+      "view": 44424,
+      "body": 44425,
+      "content": 44485
+    },
+    "49-1366": {
+      "num": 49,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42580,
+      "sidebar": 44570,
+      "view": 44655,
+      "body": 44656,
+      "content": 44716,
+      "table": {
+        "root": 44737,
+        "rows": [
+          44748,
+          44761,
+          44774
+        ]
+      }
+    },
+    "46-1024": {
+      "num": 46,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42581,
+      "sidebar": 44941,
+      "view": 44985,
+      "body": 44986,
+      "content": 45046,
+      "table": {
+        "root": 45074,
+        "rows": [
+          45087,
+          45103,
+          45119
+        ]
+      }
+    },
+    "47-1024": {
+      "num": 47,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42582,
+      "sidebar": 45139,
+      "view": 45183,
+      "body": 45184,
+      "content": 45244,
+      "table": {
+        "root": 45278,
+        "rows": [
+          45291,
+          45307
+        ]
+      }
+    },
+    "48-1024": {
+      "num": 48,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42583,
+      "sidebar": 45369,
+      "view": 45413,
+      "body": 45414,
+      "content": 45474
+    },
+    "49-1024": {
+      "num": 49,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42584,
+      "sidebar": 45577,
+      "view": 45621,
+      "body": 45622,
+      "content": 45682,
+      "table": {
+        "root": 45711,
+        "rows": [
+          45722,
+          45735,
+          45748
+        ]
+      }
+    }
+  },
+  "screens": [
+    {
+      "num": 46,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42573,
+      "sidebar": 42753,
+      "view": 42838,
+      "body": 42839,
+      "content": 42899,
+      "table": {
+        "root": 42919,
+        "rows": [
+          42932,
+          42948,
+          42964
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42574,
+      "sidebar": 42983,
+      "view": 43068,
+      "body": 43069,
+      "content": 43129,
+      "table": {
+        "root": 43155,
+        "rows": [
+          43168,
+          43184
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42575,
+      "sidebar": 43245,
+      "view": 43330,
+      "body": 43331,
+      "content": 43391
+    },
+    {
+      "num": 49,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 42576,
+      "sidebar": 43476,
+      "view": 43561,
+      "body": 43562,
+      "content": 43622,
+      "table": {
+        "root": 43643,
+        "rows": [
+          43654,
+          43667,
+          43680
+        ]
+      }
+    },
+    {
+      "num": 46,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42577,
+      "sidebar": 43847,
+      "view": 43932,
+      "body": 43933,
+      "content": 43993,
+      "table": {
+        "root": 44013,
+        "rows": [
+          44026,
+          44042,
+          44058
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42578,
+      "sidebar": 44077,
+      "view": 44162,
+      "body": 44163,
+      "content": 44223,
+      "table": {
+        "root": 44249,
+        "rows": [
+          44262,
+          44278
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42579,
+      "sidebar": 44339,
+      "view": 44424,
+      "body": 44425,
+      "content": 44485
+    },
+    {
+      "num": 49,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 42580,
+      "sidebar": 44570,
+      "view": 44655,
+      "body": 44656,
+      "content": 44716,
+      "table": {
+        "root": 44737,
+        "rows": [
+          44748,
+          44761,
+          44774
+        ]
+      }
+    },
+    {
+      "num": 46,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42581,
+      "sidebar": 44941,
+      "view": 44985,
+      "body": 44986,
+      "content": 45046,
+      "table": {
+        "root": 45074,
+        "rows": [
+          45087,
+          45103,
+          45119
+        ]
+      }
+    },
+    {
+      "num": 47,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42582,
+      "sidebar": 45139,
+      "view": 45183,
+      "body": 45184,
+      "content": 45244,
+      "table": {
+        "root": 45278,
+        "rows": [
+          45291,
+          45307
+        ]
+      }
+    },
+    {
+      "num": 48,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42583,
+      "sidebar": 45369,
+      "view": 45413,
+      "body": 45414,
+      "content": 45474
+    },
+    {
+      "num": 49,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 42584,
+      "sidebar": 45577,
+      "view": 45621,
+      "body": 45622,
+      "content": 45682,
+      "table": {
+        "root": 45711,
+        "rows": [
+          45722,
+          45735,
+          45748
+        ]
+      }
+    }
+  ],
+  "dialogs": {
+    "Period draft": {
+      "root": 42585,
+      "body": 42587,
+      "w": 712,
+      "view": 42586
+    },
+    "Employee salary": {
+      "root": 42593,
+      "body": 42595,
+      "w": 752,
+      "view": 42594
+    },
+    "Salary payment": {
+      "root": 42601,
+      "body": 42603,
+      "w": 752,
+      "view": 42602
+    },
+    "Recorded salary payment": {
+      "root": 42609,
+      "body": 42611,
+      "w": 692,
+      "view": 42610
+    },
+    "Salary adjustment": {
+      "root": 42617,
+      "body": 42619,
+      "w": 692,
+      "view": 42618
+    },
+    "Salary history": {
+      "root": 42625,
+      "body": 42627,
+      "w": 732,
+      "view": 42626
+    },
+    "Advance review": {
+      "root": 42633,
+      "body": 42635,
+      "w": 732,
+      "view": 42634
+    },
+    "Issue advance": {
+      "root": 42641,
+      "body": 42643,
+      "w": 712,
+      "view": 42642
+    },
+    "Advance repayment": {
+      "root": 42649,
+      "body": 42651,
+      "w": 712,
+      "view": 42650
+    },
+    "Advance history": {
+      "root": 42657,
+      "body": 42659,
+      "w": 712,
+      "view": 42658
+    },
+    "Float settlement": {
+      "root": 42665,
+      "body": 42667,
+      "w": 752,
+      "view": 42666
+    },
+    "Transfer review": {
+      "root": 42673,
+      "body": 42675,
+      "w": 752,
+      "view": 42674
+    },
+    "Transfer record": {
+      "root": 42681,
+      "body": 42683,
+      "w": 712,
+      "view": 42682
+    },
+    "Account selection": {
+      "root": 42689,
+      "body": 42691,
+      "w": 592,
+      "view": 42690
+    },
+    "Account source": {
+      "root": 42697,
+      "body": 42699,
+      "w": 732,
+      "view": 42698
+    },
+    "Cash movement": {
+      "root": 42705,
+      "body": 42707,
+      "w": 712,
+      "view": 42706
+    },
+    "Opening balance": {
+      "root": 42713,
+      "body": 42715,
+      "w": 672,
+      "view": 42714
+    },
+    "Business history": {
+      "root": 42721,
+      "body": 42723,
+      "w": 732,
+      "view": 42722
+    },
+    "Access unavailable": {
+      "root": 42729,
+      "body": 42731,
+      "w": 592,
+      "view": 42730
+    },
+    "Workspace boundary": {
+      "root": 42737,
+      "body": 42739,
+      "w": 632,
+      "view": 42738
+    },
+    "B09 scenarios": {
+      "root": 42745,
+      "body": 42747,
+      "w": 852,
+      "view": 42746
+    }
+  },
+  "launcher": 46814,
+  "V": {
+    "b9read": "VariableID:1596",
+    "b9payrollRead": "VariableID:1597",
+    "b9payrollWrite": "VariableID:1598",
+    "b9payrollApprove": "VariableID:1599",
+    "b9payrollPay": "VariableID:1600",
+    "b9advanceRead": "VariableID:1601",
+    "b9advanceWrite": "VariableID:1602",
+    "b9advanceApprove": "VariableID:1603",
+    "b9advancePay": "VariableID:1604",
+    "b9floatRead": "VariableID:1605",
+    "b9floatWrite": "VariableID:1606",
+    "b9accountsRead": "VariableID:1607",
+    "b9accountsWrite": "VariableID:1608",
+    "b9auditRead": "VariableID:1609",
+    "b9screen": "VariableID:1610",
+    "b9load": "VariableID:1611",
+    "b9query": "VariableID:1612",
+    "b9filter": "VariableID:1613",
+    "b9periodIdx": "VariableID:1614",
+    "b9employeeIdx": "VariableID:1615",
+    "b9accountIdx": "VariableID:1616",
+    "b9info": "VariableID:1617",
+    "b9infoShow": "VariableID:1618",
+    "b9error": "VariableID:1619",
+    "b9errorShow": "VariableID:1620",
+    "b9fresh": "VariableID:1621",
+    "b9salaryApproved": "VariableID:1622",
+    "b9yawDue": "VariableID:1623",
+    "b9yawPaidText": "VariableID:1624",
+    "b9yawDueText": "VariableID:1625",
+    "b9direction": "VariableID:1626",
+    "b9payReviewAccountText": "VariableID:1627",
+    "b9transferReviewSourceText": "VariableID:1628",
+    "b9transferReviewDestText": "VariableID:1629",
+    "b9transferSignedText": "VariableID:1630",
+    "b9recoveryRef": "VariableID:1631",
+    "b9recoveryReviewAmount": "VariableID:1632",
+    "b9recoveryReviewFirst": "VariableID:1633",
+    "b9salaryPaid": "VariableID:1634",
+    "b9bankSalaryPaid": "VariableID:1635",
+    "b9momoSalaryPaid": "VariableID:1636",
+    "b9payStage": "VariableID:1637",
+    "b9payAmount": "VariableID:1638",
+    "b9payReviewAmount": "VariableID:1639",
+    "b9payAccount": "VariableID:1640",
+    "b9payReviewAccount": "VariableID:1641",
+    "b9payRef": "VariableID:1642",
+    "b9payReviewRef": "VariableID:1643",
+    "b9payFirst": "VariableID:1644",
+    "b9payBooked1": "VariableID:1645",
+    "b9payBooked2": "VariableID:1646",
+    "b9payEvidence": "VariableID:1647",
+    "b9payConfirmed": "VariableID:1648",
+    "b9payFail": "VariableID:1649",
+    "b9adjustReason": "VariableID:1650",
+    "b9adjustEvidence": "VariableID:1651",
+    "b9adjustApproved": "VariableID:1652",
+    "b9advanceStage": "VariableID:1653",
+    "b9advanceIssued": "VariableID:1654",
+    "b9advanceRecovered": "VariableID:1655",
+    "b9advanceEvidence": "VariableID:1656",
+    "b9advanceAuthority": "VariableID:1657",
+    "b9advanceIssueStage": "VariableID:1658",
+    "b9advanceIssueFail": "VariableID:1659",
+    "b9recoveryStage": "VariableID:1660",
+    "b9recoveryAmount": "VariableID:1661",
+    "b9recoveryFirst": "VariableID:1662",
+    "b9recoveryBooked1": "VariableID:1663",
+    "b9recoveryBooked2": "VariableID:1664",
+    "b9recoveryEvidence": "VariableID:1665",
+    "b9recoveryConfirmed": "VariableID:1666",
+    "b9recoveryFail": "VariableID:1667",
+    "b9recoveryReason": "VariableID:1668",
+    "b9floatSupported": "VariableID:1669",
+    "b9floatReturned": "VariableID:1670",
+    "b9floatEvidence": "VariableID:1671",
+    "b9floatReturnEvidence": "VariableID:1672",
+    "b9floatConfirmed": "VariableID:1673",
+    "b9floatStage": "VariableID:1674",
+    "b9floatBooked": "VariableID:1675",
+    "b9floatFail": "VariableID:1676",
+    "b9floatDisputed": "VariableID:1677",
+    "b9bankTransfer": "VariableID:1678",
+    "b9momoTransfer": "VariableID:1679",
+    "b9cashTransfer": "VariableID:1680",
+    "b9transferStage": "VariableID:1681",
+    "b9transferAmount": "VariableID:1682",
+    "b9transferReviewAmount": "VariableID:1683",
+    "b9transferSource": "VariableID:1684",
+    "b9transferDest": "VariableID:1685",
+    "b9transferReviewSource": "VariableID:1686",
+    "b9transferReviewDest": "VariableID:1687",
+    "b9transferRef": "VariableID:1688",
+    "b9transferReviewRef": "VariableID:1689",
+    "b9transferFirst": "VariableID:1690",
+    "b9transferBooked1": "VariableID:1691",
+    "b9transferBooked2": "VariableID:1692",
+    "b9transferEvidence": "VariableID:1693",
+    "b9transferConfirmed": "VariableID:1694",
+    "b9transferFail": "VariableID:1695",
+    "b9transferMismatch": "VariableID:1696",
+    "b9cashContribution": "VariableID:1697",
+    "b9movementEvidence": "VariableID:1698",
+    "b9movementConfirmed": "VariableID:1699",
+    "b9movementBooked": "VariableID:1700",
+    "b9movementStage": "VariableID:1701",
+    "b9openingConfigured": "VariableID:1702",
+    "b9periodDraftSaved": "VariableID:1703",
+    "b9periodReason": "VariableID:1704",
+    "b9correctionReason": "VariableID:1705",
+    "b9historyScope": "VariableID:1706",
+    "b9salTotal": "VariableID:1707",
+    "b9salDue": "VariableID:1708",
+    "b9periodPaid": "VariableID:1709",
+    "b9periodDue": "VariableID:1710",
+    "b9bankBalance": "VariableID:1711",
+    "b9momoBalance": "VariableID:1712",
+    "b9cashBalance": "VariableID:1713",
+    "b9companyMoney": "VariableID:1714",
+    "b9advanceDue": "VariableID:1715",
+    "b9floatDue": "VariableID:1716",
+    "b9paySourceBalance": "VariableID:1717",
+    "b9transferSourceBalance": "VariableID:1718",
+    "b9periodTitle": "VariableID:1719",
+    "b9employeeName": "VariableID:1720",
+    "b9employeeID": "VariableID:1721",
+    "b9employeeRole": "VariableID:1722",
+    "b9salBaseText": "VariableID:1723",
+    "b9salAllowanceText": "VariableID:1724",
+    "b9salAdjustmentText": "VariableID:1725",
+    "b9salTotalText": "VariableID:1726",
+    "b9salPaidText": "VariableID:1727",
+    "b9salDueText": "VariableID:1728",
+    "b9salStatus": "VariableID:1729",
+    "b9periodPaidText": "VariableID:1730",
+    "b9periodDueText": "VariableID:1731",
+    "b9periodApprovedText": "VariableID:1732",
+    "b9payAmountText": "VariableID:1733",
+    "b9payReviewText": "VariableID:1734",
+    "b9payAccountText": "VariableID:1735",
+    "b9payEvidenceText": "VariableID:1736",
+    "b9payConfirmText": "VariableID:1737",
+    "b9advanceStatus": "VariableID:1738",
+    "b9advanceIssuedText": "VariableID:1739",
+    "b9advanceRecoveredText": "VariableID:1740",
+    "b9advanceDueText": "VariableID:1741",
+    "b9recoveryAmountText": "VariableID:1742",
+    "b9floatSupportedText": "VariableID:1743",
+    "b9floatReturnedText": "VariableID:1744",
+    "b9floatDueText": "VariableID:1745",
+    "b9floatStatus": "VariableID:1746",
+    "b9bankText": "VariableID:1747",
+    "b9momoText": "VariableID:1748",
+    "b9cashText": "VariableID:1749",
+    "b9totalMoneyText": "VariableID:1750",
+    "b9selectedAccount": "VariableID:1751",
+    "b9selectedBalance": "VariableID:1752",
+    "b9transferAmountText": "VariableID:1753",
+    "b9transferReviewText": "VariableID:1754",
+    "b9transferSourceText": "VariableID:1755",
+    "b9transferDestText": "VariableID:1756",
+    "b9transferStatus": "VariableID:1757",
+    "b9historyTitle": "VariableID:1758",
+    "b9historyBody": "VariableID:1759",
+    "b9sourceTitle": "VariableID:1760",
+    "b9sourceBody": "VariableID:1761",
+    "b9payStatus": "VariableID:1762",
+    "b9recoveryStatus": "VariableID:1763",
+    "b9movementStatus": "VariableID:1764",
+    "b9scopeText": "VariableID:1765",
+    "b9searchText": "VariableID:1766",
+    "b9salaryObligationRecords": "VariableID:1767",
+    "b9payAccepted": "VariableID:1768",
+    "b9transferAccepted": "VariableID:1769",
+    "b9advanceAccepted": "VariableID:1770",
+    "b9recoveryAccepted": "VariableID:1771",
+    "b9floatAccepted": "VariableID:1772",
+    "b9revenueEffects": "VariableID:1773",
+    "b9newExpenseEffects": "VariableID:1774",
+    "b9ledgerSalarySource": "VariableID:1864",
+    "b9ledgerSalaryDetail": "VariableID:1865",
+    "b9ledgerYawSource": "VariableID:1866",
+    "b9historySalarySource": "VariableID:1867",
+    "b9historyFloatSource": "VariableID:1868",
+    "b9ready": "VariableID:1775",
+    "b9loading": "VariableID:1776",
+    "b9empty": "VariableID:1777",
+    "b9failed": "VariableID:1778",
+    "b9denied": "VariableID:1779",
+    "b9stale": "VariableID:1780",
+    "b9readOnly": "VariableID:1781",
+    "b9showFebruary": "VariableID:1782",
+    "b9showJanuary": "VariableID:1783",
+    "b9showMarch": "VariableID:1784",
+    "b9showNoResults": "VariableID:1785",
+    "b9showSalary": "VariableID:1786",
+    "b9showNoSalary": "VariableID:1787",
+    "b9isFebruary": "VariableID:1788",
+    "b9isMarch": "VariableID:1789",
+    "b9showAdvance": "VariableID:1790",
+    "b9showFloat": "VariableID:1791",
+    "b9advanceRestricted": "VariableID:1792",
+    "b9floatRestricted": "VariableID:1793",
+    "b9salaryCanApprove": "VariableID:1794",
+    "b9salaryCanPay": "VariableID:1795",
+    "b9payIdle": "VariableID:1796",
+    "b9payReview": "VariableID:1797",
+    "b9payPending": "VariableID:1798",
+    "b9payFailed": "VariableID:1799",
+    "b9payDone": "VariableID:1800",
+    "b9advanceRequested": "VariableID:1801",
+    "b9advanceAwaiting": "VariableID:1802",
+    "b9advanceApproved": "VariableID:1803",
+    "b9advanceUnissued": "VariableID:1804",
+    "b9advanceOwed": "VariableID:1805",
+    "b9advanceClosed": "VariableID:1806",
+    "b9advanceCanReject": "VariableID:1807",
+    "b9advanceIssueIdle": "VariableID:1808",
+    "b9advanceIssuePending": "VariableID:1809",
+    "b9advanceIssueFailed": "VariableID:1810",
+    "b9advanceIssueDone": "VariableID:1811",
+    "b9recoveryIdle": "VariableID:1812",
+    "b9recoveryPending": "VariableID:1813",
+    "b9recoveryDone": "VariableID:1814",
+    "b9floatIdle": "VariableID:1815",
+    "b9floatPending": "VariableID:1816",
+    "b9floatDone": "VariableID:1817",
+    "b9floatFailed": "VariableID:1818",
+    "b9transferIdle": "VariableID:1819",
+    "b9transferReview": "VariableID:1820",
+    "b9transferPending": "VariableID:1821",
+    "b9transferFailed": "VariableID:1822",
+    "b9transferDone": "VariableID:1823",
+    "b9showTransferRow": "VariableID:1824",
+    "b9showSalaryRow": "VariableID:1825",
+    "b9showAdvanceRow": "VariableID:1826",
+    "b9showRecoveryRow": "VariableID:1827",
+    "b9showFloatRow": "VariableID:1828",
+    "b9showContributionRow": "VariableID:1829",
+    "b9openingUnknown": "VariableID:1830",
+    "b9accountKnown": "VariableID:1831",
+    "b9canPeriod": "VariableID:1832",
+    "b9canAdjustment": "VariableID:1833",
+    "b9canApprove": "VariableID:1834",
+    "b9canPay": "VariableID:1835",
+    "b9canAdvanceWrite": "VariableID:1836",
+    "b9canAdvanceApprove": "VariableID:1837",
+    "b9canAdvancePay": "VariableID:1838",
+    "b9canFloat": "VariableID:1839",
+    "b9canTransfer": "VariableID:1840",
+    "b9canMovement": "VariableID:1841",
+    "b9offPeriod": "VariableID:1842",
+    "b9offAdjustment": "VariableID:1843",
+    "b9offApprove": "VariableID:1844",
+    "b9offPay": "VariableID:1845",
+    "b9offAdvanceWrite": "VariableID:1846",
+    "b9offAdvanceApprove": "VariableID:1847",
+    "b9offAdvancePay": "VariableID:1848",
+    "b9offFloat": "VariableID:1849",
+    "b9offTransfer": "VariableID:1850",
+    "b9offMovement": "VariableID:1851",
+    "b9txSettlement": "VariableID:1852",
+    "b9txSupplier": "VariableID:1853",
+    "b9txRepair": "VariableID:1854",
+    "b9txAbena": "VariableID:1855",
+    "b9txFloat": "VariableID:1856",
+    "b9txSalary": "VariableID:1857",
+    "b9txTransfer": "VariableID:1858",
+    "b9txAdvance": "VariableID:1859",
+    "b9txRecovery": "VariableID:1860",
+    "b9txFloatReturn": "VariableID:1861",
+    "b9txContribution": "VariableID:1862",
+    "b9txUnmatched": "VariableID:1863",
+    "b9periodApprovalStatus": "VariableID:1869",
+    "b9periodPaymentStatus": "VariableID:1870",
+    "b9transferEvidenceText": "VariableID:1871",
+    "b9transferConfirmText": "VariableID:1872",
+    "b9advanceEvidenceText": "VariableID:1873",
+    "b9recoveryEvidenceText": "VariableID:1874",
+    "b9recoveryConfirmText": "VariableID:1875",
+    "b9floatEvidenceText": "VariableID:1876",
+    "b9floatReturnText": "VariableID:1877",
+    "b9movementEvidenceText": "VariableID:1878",
+    "b9movementConfirmText": "VariableID:1879",
+    "b9payReferenceDisplay": "VariableID:1880",
+    "b9transferReferenceDisplay": "VariableID:1881",
+    "b9bankBasisText": "VariableID:1882",
+    "b9momoBasisText": "VariableID:1883",
+    "b9cashBasisText": "VariableID:1884"
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143,
+    "b07Sidebar": 37306,
+    "b08Sidebar": 37417,
+    "b09Sidebar": 42495
+  },
+  "names": {
+    "46": "Salary periods",
+    "47": "Salary period review",
+    "48": "Advances and driver floats",
+    "49": "Business accounts and cashbook"
+  },
+  "regs": {
+    "46": "AW-16.03",
+    "47": "AW-16.04",
+    "48": "AW-16.05",
+    "49": "AW-19.01"
+  },
+  "defaults": {
+    "b9read": true,
+    "b9payrollRead": true,
+    "b9payrollWrite": true,
+    "b9payrollApprove": true,
+    "b9payrollPay": true,
+    "b9advanceRead": true,
+    "b9advanceWrite": true,
+    "b9advanceApprove": true,
+    "b9advancePay": true,
+    "b9floatRead": true,
+    "b9floatWrite": true,
+    "b9accountsRead": true,
+    "b9accountsWrite": true,
+    "b9auditRead": true,
+    "b9screen": 46,
+    "b9load": 0,
+    "b9query": 0,
+    "b9filter": 0,
+    "b9periodIdx": 0,
+    "b9employeeIdx": 0,
+    "b9accountIdx": 1,
+    "b9info": "",
+    "b9infoShow": false,
+    "b9error": "",
+    "b9errorShow": false,
+    "b9fresh": true,
+    "b9salaryApproved": true,
+    "b9yawDue": 1650,
+    "b9yawPaidText": "0.00",
+    "b9yawDueText": "1,650.00",
+    "b9direction": 0,
+    "b9payReviewAccountText": "Business bank A ·••2048",
+    "b9transferReviewSourceText": "Business MoMo B ·••4107",
+    "b9transferReviewDestText": "Business bank A ·••2048",
+    "b9transferSignedText": "500.00",
+    "b9recoveryRef": "REC-ADV-DEMO-01",
+    "b9recoveryReviewAmount": 100,
+    "b9recoveryReviewFirst": true,
+    "b9salaryPaid": 0,
+    "b9bankSalaryPaid": 0,
+    "b9momoSalaryPaid": 0,
+    "b9payStage": 0,
+    "b9payAmount": 500,
+    "b9payReviewAmount": 500,
+    "b9payAccount": 0,
+    "b9payReviewAccount": 0,
+    "b9payRef": "SAL-YAW-FEB-01",
+    "b9payReviewRef": "SAL-YAW-FEB-01",
+    "b9payFirst": true,
+    "b9payBooked1": false,
+    "b9payBooked2": false,
+    "b9payEvidence": false,
+    "b9payConfirmed": false,
+    "b9payFail": false,
+    "b9adjustReason": "",
+    "b9adjustEvidence": false,
+    "b9adjustApproved": false,
+    "b9advanceStage": 0,
+    "b9advanceIssued": 0,
+    "b9advanceRecovered": 0,
+    "b9advanceEvidence": false,
+    "b9advanceAuthority": false,
+    "b9advanceIssueStage": 0,
+    "b9advanceIssueFail": false,
+    "b9recoveryStage": 0,
+    "b9recoveryAmount": 100,
+    "b9recoveryFirst": true,
+    "b9recoveryBooked1": false,
+    "b9recoveryBooked2": false,
+    "b9recoveryEvidence": false,
+    "b9recoveryConfirmed": false,
+    "b9recoveryFail": false,
+    "b9recoveryReason": "",
+    "b9floatSupported": 0,
+    "b9floatReturned": 0,
+    "b9floatEvidence": false,
+    "b9floatReturnEvidence": false,
+    "b9floatConfirmed": false,
+    "b9floatStage": 0,
+    "b9floatBooked": false,
+    "b9floatFail": false,
+    "b9floatDisputed": false,
+    "b9bankTransfer": 0,
+    "b9momoTransfer": 0,
+    "b9cashTransfer": 0,
+    "b9transferStage": 0,
+    "b9transferAmount": 500,
+    "b9transferReviewAmount": 500,
+    "b9transferSource": 1,
+    "b9transferDest": 0,
+    "b9transferReviewSource": 1,
+    "b9transferReviewDest": 0,
+    "b9transferRef": "TRF-MOMO-BANK-01",
+    "b9transferReviewRef": "TRF-MOMO-BANK-01",
+    "b9transferFirst": true,
+    "b9transferBooked1": false,
+    "b9transferBooked2": false,
+    "b9transferEvidence": false,
+    "b9transferConfirmed": false,
+    "b9transferFail": false,
+    "b9transferMismatch": false,
+    "b9cashContribution": 0,
+    "b9movementEvidence": false,
+    "b9movementConfirmed": false,
+    "b9movementBooked": false,
+    "b9movementStage": 0,
+    "b9openingConfigured": true,
+    "b9periodDraftSaved": false,
+    "b9periodReason": "",
+    "b9correctionReason": "",
+    "b9historyScope": 0,
+    "b9salTotal": 1650,
+    "b9salDue": 1650,
+    "b9periodPaid": 1200,
+    "b9periodDue": 1650,
+    "b9bankBalance": 8139,
+    "b9momoBalance": 1650,
+    "b9cashBalance": 600,
+    "b9companyMoney": 10389,
+    "b9advanceDue": 0,
+    "b9floatDue": 200,
+    "b9paySourceBalance": 8139,
+    "b9transferSourceBalance": 1650,
+    "b9periodTitle": "February 2027",
+    "b9employeeName": "Yaw Owusu",
+    "b9employeeID": "EMP-007",
+    "b9employeeRole": "Driver · Operations",
+    "b9salBaseText": "1,500.00",
+    "b9salAllowanceText": "100.00",
+    "b9salAdjustmentText": "50.00",
+    "b9salTotalText": "1,650.00",
+    "b9salPaidText": "0.00",
+    "b9salDueText": "1,650.00",
+    "b9salStatus": "Unpaid",
+    "b9periodPaidText": "1,200.00",
+    "b9periodDueText": "1,650.00",
+    "b9periodApprovedText": "2,850.00",
+    "b9payAmountText": "500.00",
+    "b9payReviewText": "500.00",
+    "b9payAccountText": "Business bank A ·••2048",
+    "b9payEvidenceText": "Attach payment evidence",
+    "b9payConfirmText": "Confirm amount, source and allocation",
+    "b9advanceStatus": "Requested",
+    "b9advanceIssuedText": "Not issued",
+    "b9advanceRecoveredText": "0.00",
+    "b9advanceDueText": "Not issued",
+    "b9recoveryAmountText": "100.00",
+    "b9floatSupportedText": "0.00",
+    "b9floatReturnedText": "0.00",
+    "b9floatDueText": "200.00",
+    "b9floatStatus": "Issued · Settlement outstanding",
+    "b9bankText": "8,139.00",
+    "b9momoText": "1,650.00",
+    "b9cashText": "600.00",
+    "b9totalMoneyText": "10,389.00",
+    "b9selectedAccount": "Business MoMo B ·••4107",
+    "b9selectedBalance": "1,650.00",
+    "b9transferAmountText": "500.00",
+    "b9transferReviewText": "500.00",
+    "b9transferSourceText": "Business MoMo B ·••4107",
+    "b9transferDestText": "Business bank A ·••2048",
+    "b9transferStatus": "Draft",
+    "b9historyTitle": "Salary history",
+    "b9historyBody": "",
+    "b9sourceTitle": "Linked business source",
+    "b9sourceBody": "",
+    "b9payStatus": "Not recorded",
+    "b9recoveryStatus": "Not recorded",
+    "b9movementStatus": "Not recorded",
+    "b9scopeText": "All records",
+    "b9searchText": "Search period or employee",
+    "b9salaryObligationRecords": 2,
+    "b9payAccepted": 0,
+    "b9transferAccepted": 0,
+    "b9advanceAccepted": 0,
+    "b9recoveryAccepted": 0,
+    "b9floatAccepted": 0,
+    "b9revenueEffects": 0,
+    "b9newExpenseEffects": 0,
+    "b9ledgerSalarySource": "SAL-ABENA-FEB-01",
+    "b9ledgerSalaryDetail": "EMP-DEMO-011 · February",
+    "b9ledgerYawSource": "SAL-YAW-FEB-01",
+    "b9historySalarySource": "SAL-ABENA-FEB-01:1200.00 · Existing obligation settled",
+    "b9historyFloatSource": "FLT-DRV007-DEMO-01:200.00 in accountable custody",
+    "b9ready": false,
+    "b9loading": false,
+    "b9empty": false,
+    "b9failed": false,
+    "b9denied": false,
+    "b9stale": false,
+    "b9readOnly": false,
+    "b9showFebruary": false,
+    "b9showJanuary": false,
+    "b9showMarch": false,
+    "b9showNoResults": false,
+    "b9showSalary": false,
+    "b9showNoSalary": false,
+    "b9isFebruary": false,
+    "b9isMarch": false,
+    "b9showAdvance": false,
+    "b9showFloat": false,
+    "b9advanceRestricted": false,
+    "b9floatRestricted": false,
+    "b9salaryCanApprove": false,
+    "b9salaryCanPay": false,
+    "b9payIdle": false,
+    "b9payReview": false,
+    "b9payPending": false,
+    "b9payFailed": false,
+    "b9payDone": false,
+    "b9advanceRequested": false,
+    "b9advanceAwaiting": false,
+    "b9advanceApproved": false,
+    "b9advanceUnissued": false,
+    "b9advanceOwed": false,
+    "b9advanceClosed": false,
+    "b9advanceCanReject": false,
+    "b9advanceIssueIdle": false,
+    "b9advanceIssuePending": false,
+    "b9advanceIssueFailed": false,
+    "b9advanceIssueDone": false,
+    "b9recoveryIdle": false,
+    "b9recoveryPending": false,
+    "b9recoveryDone": false,
+    "b9floatIdle": false,
+    "b9floatPending": false,
+    "b9floatDone": false,
+    "b9floatFailed": false,
+    "b9transferIdle": false,
+    "b9transferReview": false,
+    "b9transferPending": false,
+    "b9transferFailed": false,
+    "b9transferDone": false,
+    "b9showTransferRow": false,
+    "b9showSalaryRow": false,
+    "b9showAdvanceRow": false,
+    "b9showRecoveryRow": false,
+    "b9showFloatRow": false,
+    "b9showContributionRow": false,
+    "b9openingUnknown": false,
+    "b9accountKnown": false,
+    "b9canPeriod": false,
+    "b9canAdjustment": false,
+    "b9canApprove": false,
+    "b9canPay": false,
+    "b9canAdvanceWrite": false,
+    "b9canAdvanceApprove": false,
+    "b9canAdvancePay": false,
+    "b9canFloat": false,
+    "b9canTransfer": false,
+    "b9canMovement": false,
+    "b9offPeriod": false,
+    "b9offAdjustment": false,
+    "b9offApprove": false,
+    "b9offPay": false,
+    "b9offAdvanceWrite": false,
+    "b9offAdvanceApprove": false,
+    "b9offAdvancePay": false,
+    "b9offFloat": false,
+    "b9offTransfer": false,
+    "b9offMovement": false,
+    "b9txSettlement": false,
+    "b9txSupplier": false,
+    "b9txRepair": false,
+    "b9txAbena": false,
+    "b9txFloat": false,
+    "b9txSalary": false,
+    "b9txTransfer": false,
+    "b9txAdvance": false,
+    "b9txRecovery": false,
+    "b9txFloatReturn": false,
+    "b9txContribution": false,
+    "b9txUnmatched": false,
+    "b9periodApprovalStatus": "Approved",
+    "b9periodPaymentStatus": "Partially paid",
+    "b9transferEvidenceText": "Attach matching transfer evidence",
+    "b9transferConfirmText": "Confirm source and destination legs",
+    "b9advanceEvidenceText": "Attach advance handover evidence",
+    "b9recoveryEvidenceText": "Attach repayment receipt",
+    "b9recoveryConfirmText": "Confirm cash received",
+    "b9floatEvidenceText": "Link existing approved spend",
+    "b9floatReturnText": "Confirm returned cash evidence",
+    "b9movementEvidenceText": "Attach cash source receipt",
+    "b9movementConfirmText": "Confirm actual cash received",
+    "b9payReferenceDisplay": "SAL-YAW-FEB-01",
+    "b9transferReferenceDisplay": "TRF-MOMO-BANK-01",
+    "b9bankBasisText": "10000 opening + confirmed movements",
+    "b9momoBasisText": "3000 opening + confirmed movements",
+    "b9cashBasisText": "800 opening + custody movements"
+  },
+  "scenarios": [
+    [
+      "Default salary periods",
+      46,
+      {}
+    ],
+    [
+      "Salary partly paid",
+      47,
+      {
+        "salaryPaid": 500,
+        "bankSalaryPaid": 500,
+        "payAccepted": 1,
+        "payBooked1": true,
+        "payReviewAmount": 500
+      }
+    ],
+    [
+      "Salary fully paid",
+      47,
+      {
+        "salaryPaid": 1650,
+        "bankSalaryPaid": 1650,
+        "payAccepted": 1,
+        "payBooked1": true,
+        "payReviewAmount": 1650
+      }
+    ],
+    [
+      "Salary approval pending",
+      47,
+      {
+        "salaryApproved": false,
+        "salaryObligationRecords": 1
+      }
+    ],
+    [
+      "No active salary arrangement",
+      47,
+      {
+        "employeeIdx": 2
+      }
+    ],
+    [
+      "March draft / terms unverified",
+      47,
+      {
+        "periodIdx": 2
+      }
+    ],
+    [
+      "Missing payment reference",
+      47,
+      {
+        "payRef": ""
+      }
+    ],
+    [
+      "Salary payment failure",
+      47,
+      {
+        "payFail": true
+      }
+    ],
+    [
+      "Advance awaiting approval",
+      48,
+      {
+        "advanceStage": 1
+      }
+    ],
+    [
+      "Advance issued",
+      48,
+      {
+        "advanceStage": 4,
+        "advanceIssued": 300,
+        "advanceAuthority": true,
+        "advanceAccepted": 1
+      }
+    ],
+    [
+      "Advance partially recovered",
+      48,
+      {
+        "advanceStage": 5,
+        "advanceIssued": 300,
+        "advanceRecovered": 100,
+        "advanceAuthority": true,
+        "recoveryBooked1": true,
+        "recoveryAccepted": 1
+      }
+    ],
+    [
+      "Advance fully recovered",
+      48,
+      {
+        "advanceStage": 6,
+        "advanceIssued": 300,
+        "advanceRecovered": 300,
+        "advanceAuthority": true
+      }
+    ],
+    [
+      "Advance rejected",
+      48,
+      {
+        "advanceStage": 7
+      }
+    ],
+    [
+      "Advance cancelled",
+      48,
+      {
+        "advanceStage": 8
+      }
+    ],
+    [
+      "Advance correction required",
+      48,
+      {
+        "advanceStage": 9
+      }
+    ],
+    [
+      "Float partially settled / disputed",
+      48,
+      {
+        "floatSupported": 120,
+        "floatReturned": 50,
+        "floatBooked": true,
+        "floatStage": 2,
+        "floatDisputed": true
+      }
+    ],
+    [
+      "Float fully returned",
+      48,
+      {
+        "floatReturned": 200,
+        "floatBooked": true,
+        "floatStage": 2
+      }
+    ],
+    [
+      "Business accounts default",
+      49,
+      {}
+    ],
+    [
+      "Failed transfer fixture",
+      49,
+      {
+        "transferFail": true
+      }
+    ],
+    [
+      "Transfer requires reconciliation",
+      49,
+      {
+        "transferMismatch": true
+      }
+    ],
+    [
+      "Opening unconfigured",
+      49,
+      {
+        "openingConfigured": false
+      }
+    ],
+    [
+      "Read-only finance",
+      46,
+      {
+        "payrollWrite": false,
+        "payrollApprove": false,
+        "payrollPay": false,
+        "advanceWrite": false,
+        "advanceApprove": false,
+        "advancePay": false,
+        "floatWrite": false,
+        "accountsWrite": false
+      }
+    ],
+    [
+      "Payroll denied / accounts allowed",
+      46,
+      {
+        "payrollRead": false
+      }
+    ],
+    [
+      "Employee-only financial denial",
+      46,
+      {
+        "read": false,
+        "payrollRead": false,
+        "advanceRead": false,
+        "floatRead": false,
+        "accountsRead": false
+      }
+    ],
+    [
+      "Float permission only",
+      48,
+      {
+        "advanceRead": false,
+        "advanceWrite": false,
+        "advancePay": false
+      }
+    ],
+    [
+      "Loading",
+      46,
+      {
+        "load": 1
+      }
+    ],
+    [
+      "Empty",
+      46,
+      {
+        "load": 2
+      }
+    ],
+    [
+      "Failed load / draft retained",
+      46,
+      {
+        "load": 3
+      }
+    ],
+    [
+      "No results",
+      46,
+      {
+        "query": 2
+      }
+    ],
+    [
+      "Stale source",
+      49,
+      {
+        "fresh": false
+      }
+    ]
+  ],
+  "overview": 46834
+}

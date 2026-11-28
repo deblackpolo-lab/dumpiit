@@ -1,0 +1,15 @@
+{
+  "shopRoot": {
+    "$ref": "shopEdit",
+    "field": "ids/0"
+  },
+  "shopTop": {
+    "$ref": "shopContact",
+    "field": "ids/0"
+  },
+  "shopLower": {
+    "$ref": "shopContactLower",
+    "field": "ids/0"
+  },
+  "mappedSource": 2683
+}

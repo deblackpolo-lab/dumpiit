@@ -1,0 +1,2068 @@
+{
+  "document": 4,
+  "pages": {
+    "main": 37489,
+    "layouts": 37490,
+    "dialogs": 37491,
+    "review": 37492
+  },
+  "main": {
+    "40": {
+      "num": 40,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37493,
+      "sidebar": 37631,
+      "view": 37714,
+      "body": 37715,
+      "content": 37765,
+      "table": {
+        "root": 37786,
+        "inner": 37787,
+        "rows": [
+          37799,
+          37815,
+          37831,
+          37847
+        ]
+      }
+    },
+    "41": {
+      "num": 41,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37494,
+      "sidebar": 37863,
+      "view": 37946,
+      "body": 37947,
+      "content": 37997
+    },
+    "42": {
+      "num": 42,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37495,
+      "sidebar": 38075,
+      "view": 38158,
+      "body": 38159,
+      "content": 38209,
+      "table": {
+        "root": 38225,
+        "inner": 38226,
+        "rows": [
+          38236,
+          38249,
+          38262,
+          38275,
+          38288
+        ]
+      }
+    },
+    "43": {
+      "num": 43,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37496,
+      "sidebar": 38301,
+      "view": 38384,
+      "body": 38385,
+      "content": 38435,
+      "table": {
+        "root": 38478,
+        "inner": 38479,
+        "rows": [
+          38489,
+          38502,
+          38515,
+          38528,
+          38541
+        ]
+      }
+    },
+    "44": {
+      "num": 44,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37497,
+      "sidebar": 38567,
+      "view": 38650,
+      "body": 38651,
+      "content": 38701,
+      "table": {
+        "root": 38722,
+        "inner": 38723,
+        "rows": [
+          38735,
+          38751,
+          38767
+        ]
+      }
+    },
+    "45": {
+      "num": 45,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37498,
+      "sidebar": 38783,
+      "view": 38866,
+      "body": 38867,
+      "content": 38917,
+      "table": {
+        "root": 38935,
+        "inner": 38936,
+        "rows": [
+          38952
+        ]
+      }
+    }
+  },
+  "layouts": {
+    "40-1366": {
+      "num": 40,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37499,
+      "sidebar": 39030,
+      "view": 39113,
+      "body": 39114,
+      "content": 39164,
+      "table": {
+        "root": 39185,
+        "inner": 39186,
+        "rows": [
+          39198,
+          39214,
+          39230,
+          39246
+        ]
+      }
+    },
+    "41-1366": {
+      "num": 41,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37500,
+      "sidebar": 39262,
+      "view": 39345,
+      "body": 39346,
+      "content": 39396
+    },
+    "42-1366": {
+      "num": 42,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37501,
+      "sidebar": 39474,
+      "view": 39557,
+      "body": 39558,
+      "content": 39608,
+      "table": {
+        "root": 39624,
+        "inner": 39625,
+        "rows": [
+          39635,
+          39648,
+          39661,
+          39674,
+          39687
+        ]
+      }
+    },
+    "43-1366": {
+      "num": 43,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37502,
+      "sidebar": 39700,
+      "view": 39783,
+      "body": 39784,
+      "content": 39834,
+      "table": {
+        "root": 39877,
+        "inner": 39878,
+        "rows": [
+          39888,
+          39901,
+          39914,
+          39927,
+          39940
+        ]
+      }
+    },
+    "44-1366": {
+      "num": 44,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37503,
+      "sidebar": 39966,
+      "view": 40049,
+      "body": 40050,
+      "content": 40100,
+      "table": {
+        "root": 40121,
+        "inner": 40122,
+        "rows": [
+          40134,
+          40150,
+          40166
+        ]
+      }
+    },
+    "45-1366": {
+      "num": 45,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37504,
+      "sidebar": 40182,
+      "view": 40265,
+      "body": 40266,
+      "content": 40316,
+      "table": {
+        "root": 40334,
+        "inner": 40335,
+        "rows": [
+          40351
+        ]
+      }
+    },
+    "40-1024": {
+      "num": 40,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37505,
+      "sidebar": 40429,
+      "view": 40475,
+      "body": 40476,
+      "content": 40526,
+      "table": {
+        "root": 40553,
+        "inner": 40554,
+        "rows": [
+          40566,
+          40582,
+          40598,
+          40614
+        ]
+      }
+    },
+    "41-1024": {
+      "num": 41,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37506,
+      "sidebar": 40631,
+      "view": 40677,
+      "body": 40678,
+      "content": 40728
+    },
+    "42-1024": {
+      "num": 42,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37507,
+      "sidebar": 40806,
+      "view": 40852,
+      "body": 40853,
+      "content": 40903,
+      "table": {
+        "root": 40925,
+        "inner": 40926,
+        "rows": [
+          40936,
+          40949,
+          40962,
+          40975,
+          40988
+        ]
+      }
+    },
+    "43-1024": {
+      "num": 43,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37508,
+      "sidebar": 41002,
+      "view": 41048,
+      "body": 41049,
+      "content": 41099,
+      "table": {
+        "root": 41148,
+        "inner": 41149,
+        "rows": [
+          41159,
+          41172,
+          41185,
+          41198,
+          41211
+        ]
+      }
+    },
+    "44-1024": {
+      "num": 44,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37509,
+      "sidebar": 41238,
+      "view": 41284,
+      "body": 41285,
+      "content": 41335,
+      "table": {
+        "root": 41362,
+        "inner": 41363,
+        "rows": [
+          41375,
+          41391,
+          41407
+        ]
+      }
+    },
+    "45-1024": {
+      "num": 45,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37510,
+      "sidebar": 41424,
+      "view": 41470,
+      "body": 41471,
+      "content": 41521,
+      "table": {
+        "root": 41545,
+        "inner": 41546,
+        "rows": [
+          41562
+        ]
+      }
+    }
+  },
+  "screens": [
+    {
+      "num": 40,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37493,
+      "sidebar": 37631,
+      "view": 37714,
+      "body": 37715,
+      "content": 37765,
+      "table": {
+        "root": 37786,
+        "inner": 37787,
+        "rows": [
+          37799,
+          37815,
+          37831,
+          37847
+        ]
+      }
+    },
+    {
+      "num": 41,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37494,
+      "sidebar": 37863,
+      "view": 37946,
+      "body": 37947,
+      "content": 37997
+    },
+    {
+      "num": 42,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37495,
+      "sidebar": 38075,
+      "view": 38158,
+      "body": 38159,
+      "content": 38209,
+      "table": {
+        "root": 38225,
+        "inner": 38226,
+        "rows": [
+          38236,
+          38249,
+          38262,
+          38275,
+          38288
+        ]
+      }
+    },
+    {
+      "num": 43,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37496,
+      "sidebar": 38301,
+      "view": 38384,
+      "body": 38385,
+      "content": 38435,
+      "table": {
+        "root": 38478,
+        "inner": 38479,
+        "rows": [
+          38489,
+          38502,
+          38515,
+          38528,
+          38541
+        ]
+      }
+    },
+    {
+      "num": 44,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37497,
+      "sidebar": 38567,
+      "view": 38650,
+      "body": 38651,
+      "content": 38701,
+      "table": {
+        "root": 38722,
+        "inner": 38723,
+        "rows": [
+          38735,
+          38751,
+          38767
+        ]
+      }
+    },
+    {
+      "num": 45,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 37498,
+      "sidebar": 38783,
+      "view": 38866,
+      "body": 38867,
+      "content": 38917,
+      "table": {
+        "root": 38935,
+        "inner": 38936,
+        "rows": [
+          38952
+        ]
+      }
+    },
+    {
+      "num": 40,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37499,
+      "sidebar": 39030,
+      "view": 39113,
+      "body": 39114,
+      "content": 39164,
+      "table": {
+        "root": 39185,
+        "inner": 39186,
+        "rows": [
+          39198,
+          39214,
+          39230,
+          39246
+        ]
+      }
+    },
+    {
+      "num": 41,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37500,
+      "sidebar": 39262,
+      "view": 39345,
+      "body": 39346,
+      "content": 39396
+    },
+    {
+      "num": 42,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37501,
+      "sidebar": 39474,
+      "view": 39557,
+      "body": 39558,
+      "content": 39608,
+      "table": {
+        "root": 39624,
+        "inner": 39625,
+        "rows": [
+          39635,
+          39648,
+          39661,
+          39674,
+          39687
+        ]
+      }
+    },
+    {
+      "num": 43,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37502,
+      "sidebar": 39700,
+      "view": 39783,
+      "body": 39784,
+      "content": 39834,
+      "table": {
+        "root": 39877,
+        "inner": 39878,
+        "rows": [
+          39888,
+          39901,
+          39914,
+          39927,
+          39940
+        ]
+      }
+    },
+    {
+      "num": 44,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37503,
+      "sidebar": 39966,
+      "view": 40049,
+      "body": 40050,
+      "content": 40100,
+      "table": {
+        "root": 40121,
+        "inner": 40122,
+        "rows": [
+          40134,
+          40150,
+          40166
+        ]
+      }
+    },
+    {
+      "num": 45,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 37504,
+      "sidebar": 40182,
+      "view": 40265,
+      "body": 40266,
+      "content": 40316,
+      "table": {
+        "root": 40334,
+        "inner": 40335,
+        "rows": [
+          40351
+        ]
+      }
+    },
+    {
+      "num": 40,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37505,
+      "sidebar": 40429,
+      "view": 40475,
+      "body": 40476,
+      "content": 40526,
+      "table": {
+        "root": 40553,
+        "inner": 40554,
+        "rows": [
+          40566,
+          40582,
+          40598,
+          40614
+        ]
+      }
+    },
+    {
+      "num": 41,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37506,
+      "sidebar": 40631,
+      "view": 40677,
+      "body": 40678,
+      "content": 40728
+    },
+    {
+      "num": 42,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37507,
+      "sidebar": 40806,
+      "view": 40852,
+      "body": 40853,
+      "content": 40903,
+      "table": {
+        "root": 40925,
+        "inner": 40926,
+        "rows": [
+          40936,
+          40949,
+          40962,
+          40975,
+          40988
+        ]
+      }
+    },
+    {
+      "num": 43,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37508,
+      "sidebar": 41002,
+      "view": 41048,
+      "body": 41049,
+      "content": 41099,
+      "table": {
+        "root": 41148,
+        "inner": 41149,
+        "rows": [
+          41159,
+          41172,
+          41185,
+          41198,
+          41211
+        ]
+      }
+    },
+    {
+      "num": 44,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37509,
+      "sidebar": 41238,
+      "view": 41284,
+      "body": 41285,
+      "content": 41335,
+      "table": {
+        "root": 41362,
+        "inner": 41363,
+        "rows": [
+          41375,
+          41391,
+          41407
+        ]
+      }
+    },
+    {
+      "num": 45,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 37510,
+      "sidebar": 41424,
+      "view": 41470,
+      "body": 41471,
+      "content": 41521,
+      "table": {
+        "root": 41545,
+        "inner": 41546,
+        "rows": [
+          41562
+        ]
+      }
+    }
+  ],
+  "dialogs": {
+    "Filters": {
+      "root": 37511,
+      "w": 512,
+      "close": 37514
+    },
+    "Expense editor": {
+      "root": 37516,
+      "w": 772,
+      "close": 37519
+    },
+    "Expense review": {
+      "root": 37521,
+      "w": 672,
+      "close": 37524
+    },
+    "Expense categories": {
+      "root": 37526,
+      "w": 752,
+      "close": 37529
+    },
+    "Classification": {
+      "root": 37531,
+      "w": 712,
+      "close": 37534
+    },
+    "Receipt preview": {
+      "root": 37536,
+      "w": 672,
+      "close": 37539
+    },
+    "Supplier editor": {
+      "root": 37541,
+      "w": 752,
+      "close": 37544
+    },
+    "Deactivate supplier": {
+      "root": 37546,
+      "w": 592,
+      "close": 37549
+    },
+    "Order editor": {
+      "root": 37551,
+      "w": 772,
+      "close": 37554
+    },
+    "Order review": {
+      "root": 37556,
+      "w": 732,
+      "close": 37559
+    },
+    "Goods receipt": {
+      "root": 37561,
+      "w": 752,
+      "close": 37564
+    },
+    "Receipt discrepancy": {
+      "root": 37566,
+      "w": 652,
+      "close": 37569
+    },
+    "Invoice review": {
+      "root": 37571,
+      "w": 712,
+      "close": 37574
+    },
+    "Payment allocation": {
+      "root": 37576,
+      "w": 732,
+      "close": 37579
+    },
+    "Outgoing payment": {
+      "root": 37581,
+      "w": 712,
+      "close": 37584
+    },
+    "Correction review": {
+      "root": 37586,
+      "w": 692,
+      "close": 37589
+    },
+    "History": {
+      "root": 37591,
+      "w": 712,
+      "close": 37594
+    },
+    "Inventory handoff": {
+      "root": 37596,
+      "w": 712,
+      "close": 37599
+    },
+    "Office fuel handoff": {
+      "root": 37601,
+      "w": 712,
+      "close": 37604
+    },
+    "Payment evidence": {
+      "root": 37606,
+      "w": 652,
+      "close": 37609
+    },
+    "Purchase document": {
+      "root": 37611,
+      "w": 672,
+      "close": 37614
+    },
+    "Access unavailable": {
+      "root": 37616,
+      "w": 512,
+      "close": 37619
+    },
+    "Discard draft?": {
+      "root": 37621,
+      "w": 472,
+      "close": 37624
+    },
+    "B08 scenarios": {
+      "root": 37626,
+      "w": 752,
+      "close": 37629
+    }
+  },
+  "V": {
+    "b8read": "VariableID:1232",
+    "b8expenseRead": "VariableID:1233",
+    "b8expenseWrite": "VariableID:1234",
+    "b8supplierRead": "VariableID:1235",
+    "b8supplierWrite": "VariableID:1236",
+    "b8procRead": "VariableID:1237",
+    "b8procWrite": "VariableID:1238",
+    "b8financeRead": "VariableID:1239",
+    "b8payWrite": "VariableID:1240",
+    "b8receiveWrite": "VariableID:1241",
+    "b8correctionWrite": "VariableID:1242",
+    "b8approver": "VariableID:1243",
+    "b8ownOnly": "VariableID:1244",
+    "b8screen": "VariableID:1245",
+    "b8load": "VariableID:1246",
+    "b8query": "VariableID:1247",
+    "b8queryText": "VariableID:1248",
+    "b8filter": "VariableID:1249",
+    "b8filterText": "VariableID:1250",
+    "b8info": "VariableID:1251",
+    "b8infoShow": "VariableID:1252",
+    "b8auto": "VariableID:1253",
+    "b8dirty": "VariableID:1254",
+    "b8conflict": "VariableID:1255",
+    "b8fresh": "VariableID:1256",
+    "b8focus": "VariableID:1257",
+    "b8expIdx": "VariableID:1258",
+    "b8expNewSaved": "VariableID:1259",
+    "b8expCount": "VariableID:1260",
+    "b8expStage": "VariableID:1261",
+    "b8expFail": "VariableID:1262",
+    "b8expError": "VariableID:1263",
+    "b8expErrorText": "VariableID:1264",
+    "b8expClass": "VariableID:1265",
+    "b8formCategory": "VariableID:1266",
+    "b8formAmount": "VariableID:1267",
+    "b8formSupplier": "VariableID:1268",
+    "b8formDate": "VariableID:1269",
+    "b8formDescription": "VariableID:1270",
+    "b8formReceipt": "VariableID:1271",
+    "b8formPartPaid": "VariableID:1272",
+    "b8formPaymentEvidence": "VariableID:1273",
+    "b8accountAvailable": "VariableID:1274",
+    "b8expConfirmed": "VariableID:1275",
+    "b8newExpensePaid": "VariableID:1276",
+    "b8proofAllocated": "VariableID:1277",
+    "b8supplierIdx": "VariableID:1278",
+    "b8newSupplierAdded": "VariableID:1279",
+    "b8contactChanged": "VariableID:1280",
+    "b8contactDuplicate": "VariableID:1281",
+    "b8contactStage": "VariableID:1282",
+    "b8contactFail": "VariableID:1283",
+    "b8contactError": "VariableID:1284",
+    "b8contactName": "VariableID:1285",
+    "b8contactEmail": "VariableID:1286",
+    "b8contactReason": "VariableID:1287",
+    "b8deactivateConfirmed": "VariableID:1288",
+    "b8orderIdx": "VariableID:1289",
+    "b8baseStage": "VariableID:1290",
+    "b8baseReceived": "VariableID:1291",
+    "b8baseAccepted": "VariableID:1292",
+    "b8baseRejected": "VariableID:1293",
+    "b8basePaid": "VariableID:1294",
+    "b8newExists": "VariableID:1295",
+    "b8newStage": "VariableID:1296",
+    "b8newReceived": "VariableID:1297",
+    "b8newAccepted": "VariableID:1298",
+    "b8newRejected": "VariableID:1299",
+    "b8newInvoiceKnown": "VariableID:1300",
+    "b8newInvoice": "VariableID:1301",
+    "b8newPaid": "VariableID:1302",
+    "b8fuelExists": "VariableID:1303",
+    "b8fuelStage": "VariableID:1304",
+    "b8fuelReceived": "VariableID:1305",
+    "b8fuelAccepted": "VariableID:1306",
+    "b8fuelRejected": "VariableID:1307",
+    "b8fuelInvoiceKnown": "VariableID:1308",
+    "b8fuelInvoice": "VariableID:1309",
+    "b8fuelPaid": "VariableID:1310",
+    "b8baseReceipt1": "VariableID:1311",
+    "b8baseReceipt2": "VariableID:1312",
+    "b8newReceipt1": "VariableID:1313",
+    "b8newReceipt2": "VariableID:1314",
+    "b8fuelReceipt1": "VariableID:1315",
+    "b8poCount": "VariableID:1316",
+    "b8orderKind": "VariableID:1317",
+    "b8orderFormQty": "VariableID:1318",
+    "b8orderFormUnit": "VariableID:1319",
+    "b8orderConfirmed": "VariableID:1320",
+    "b8orderError": "VariableID:1321",
+    "b8orderErrorText": "VariableID:1322",
+    "b8orderReason": "VariableID:1323",
+    "b8approvalCase": "VariableID:1324",
+    "b8receiptOrder": "VariableID:1325",
+    "b8receiptSeq": "VariableID:1326",
+    "b8receiptStage": "VariableID:1327",
+    "b8receiptQty": "VariableID:1328",
+    "b8receiptReject": "VariableID:1329",
+    "b8receiptUnit": "VariableID:1330",
+    "b8receiptInspection": "VariableID:1331",
+    "b8receiptPhysical": "VariableID:1332",
+    "b8receiptFail": "VariableID:1333",
+    "b8receiptError": "VariableID:1334",
+    "b8receiptErrorText": "VariableID:1335",
+    "b8receiptReason": "VariableID:1336",
+    "b8receiptCount": "VariableID:1337",
+    "b8invoiceDraft": "VariableID:1338",
+    "b8invoiceEvidence": "VariableID:1339",
+    "b8invoiceConfirmed": "VariableID:1340",
+    "b8invoiceError": "VariableID:1341",
+    "b8invoiceErrorText": "VariableID:1342",
+    "b8invoiceCount": "VariableID:1343",
+    "b8payTarget": "VariableID:1344",
+    "b8paySeq": "VariableID:1345",
+    "b8payAmount": "VariableID:1346",
+    "b8payStage": "VariableID:1347",
+    "b8payEvidence": "VariableID:1348",
+    "b8payConfirmed": "VariableID:1349",
+    "b8payFail": "VariableID:1350",
+    "b8payMismatch": "VariableID:1351",
+    "b8payError": "VariableID:1352",
+    "b8payErrorText": "VariableID:1353",
+    "b8payCount": "VariableID:1354",
+    "b8correctionReason": "VariableID:1355",
+    "b8correctionRecorded": "VariableID:1356",
+    "b8historyScope": "VariableID:1357",
+    "b8transfer": "VariableID:1358",
+    "b8expRef": "VariableID:1359",
+    "b8expPayee": "VariableID:1360",
+    "b8expCategory": "VariableID:1361",
+    "b8expDescription": "VariableID:1362",
+    "b8expGross": "VariableID:1363",
+    "b8expPaid": "VariableID:1364",
+    "b8expBalance": "VariableID:1365",
+    "b8expReceipt": "VariableID:1366",
+    "b8expStatus": "VariableID:1367",
+    "b8expBasis": "VariableID:1368",
+    "b8expSource": "VariableID:1369",
+    "b8expRecorder": "VariableID:1370",
+    "b8expGrossText": "VariableID:1371",
+    "b8expPaidText": "VariableID:1372",
+    "b8expBalanceText": "VariableID:1373",
+    "b8formAmountText": "VariableID:1374",
+    "b8formCategoryText": "VariableID:1375",
+    "b8formClassText": "VariableID:1376",
+    "b8formReceiptText": "VariableID:1377",
+    "b8formPaymentText": "VariableID:1378",
+    "b8formEvidenceText": "VariableID:1379",
+    "b8formSupplierText": "VariableID:1380",
+    "b8formDateText": "VariableID:1381",
+    "b8formDescriptionText": "VariableID:1382",
+    "b8supplierName": "VariableID:1383",
+    "b8supplierRef": "VariableID:1384",
+    "b8supplierContact": "VariableID:1385",
+    "b8supplierEmail": "VariableID:1386",
+    "b8supplierLocation": "VariableID:1387",
+    "b8supplierCategory": "VariableID:1388",
+    "b8supplierStatus": "VariableID:1389",
+    "b8supplierActive": "VariableID:1390",
+    "b8supplierDue": "VariableID:1391",
+    "b8supplierDueText": "VariableID:1392",
+    "b8binDue": "VariableID:1393",
+    "b8binDueText": "VariableID:1394",
+    "b8repairDueText": "VariableID:1395",
+    "b8fuelDueText": "VariableID:1396",
+    "b8newSupplierStatus": "VariableID:1397",
+    "b8orderRef": "VariableID:1398",
+    "b8orderSupplier": "VariableID:1399",
+    "b8orderClassification": "VariableID:1400",
+    "b8orderItem": "VariableID:1401",
+    "b8orderUnit": "VariableID:1402",
+    "b8orderQty": "VariableID:1403",
+    "b8orderUnitCents": "VariableID:1404",
+    "b8orderTotal": "VariableID:1405",
+    "b8orderTotalText": "VariableID:1406",
+    "b8orderUnitPriceText": "VariableID:1407",
+    "b8orderStatus": "VariableID:1408",
+    "b8orderStage": "VariableID:1409",
+    "b8orderReceived": "VariableID:1410",
+    "b8orderAccepted": "VariableID:1411",
+    "b8orderRejected": "VariableID:1412",
+    "b8orderOutstanding": "VariableID:1413",
+    "b8orderReceivedText": "VariableID:1414",
+    "b8orderAcceptedText": "VariableID:1415",
+    "b8orderRejectedText": "VariableID:1416",
+    "b8orderOutstandingText": "VariableID:1417",
+    "b8orderQtyText": "VariableID:1418",
+    "b8orderInventory": "VariableID:1419",
+    "b8orderInvoiceKnown": "VariableID:1420",
+    "b8orderInvoice": "VariableID:1421",
+    "b8orderPaid": "VariableID:1422",
+    "b8orderBalance": "VariableID:1423",
+    "b8orderInvoiceText": "VariableID:1424",
+    "b8orderPaidText": "VariableID:1425",
+    "b8orderBalanceText": "VariableID:1426",
+    "b8orderInvoiceRef": "VariableID:1427",
+    "b8orderApproval": "VariableID:1428",
+    "b8receiptRef": "VariableID:1429",
+    "b8receiptQtyText": "VariableID:1430",
+    "b8receiptRejectText": "VariableID:1431",
+    "b8receiptAcceptedText": "VariableID:1432",
+    "b8receiptUnitText": "VariableID:1433",
+    "b8receiptInspectionText": "VariableID:1434",
+    "b8receiptPhysicalText": "VariableID:1435",
+    "b8receiptCurrentReceived": "VariableID:1436",
+    "b8receiptRemaining": "VariableID:1437",
+    "b8receiptExpectedUnit": "VariableID:1438",
+    "b8receiptBooked": "VariableID:1439",
+    "b8targetInvoice": "VariableID:1440",
+    "b8targetSupplier": "VariableID:1441",
+    "b8targetTotal": "VariableID:1442",
+    "b8targetPaid": "VariableID:1443",
+    "b8targetBalance": "VariableID:1444",
+    "b8targetAvailable": "VariableID:1445",
+    "b8targetTotalText": "VariableID:1446",
+    "b8targetPaidText": "VariableID:1447",
+    "b8targetBalanceText": "VariableID:1448",
+    "b8payAmountText": "VariableID:1449",
+    "b8payRef": "VariableID:1450",
+    "b8payBooked": "VariableID:1451",
+    "b8payStatus": "VariableID:1452",
+    "b8payEvidenceText": "VariableID:1453",
+    "b8payConfirmText": "VariableID:1454",
+    "b8payAccountText": "VariableID:1455",
+    "b8invoiceDraftText": "VariableID:1456",
+    "b8historyRef": "VariableID:1457",
+    "b8historySource": "VariableID:1458",
+    "b8historyOutcome": "VariableID:1459",
+    "b8payRecordedAmount": "VariableID:1460",
+    "b8payRecordedAmountText": "VariableID:1461",
+    "b8canNextPayment": "VariableID:1462",
+    "b8expConfirmText": "VariableID:1463",
+    "b8orderConfirmText": "VariableID:1464",
+    "b8invoiceEvidenceText": "VariableID:1465",
+    "b8invoiceConfirmText": "VariableID:1466",
+    "b8deactivateConfirmText": "VariableID:1467",
+    "b8cancelConfirmed": "VariableID:1468",
+    "b8cleanDueText": "VariableID:1469",
+    "b8noPurchaseDueText": "VariableID:1470",
+    "b8invoiceWrite": "VariableID:1471",
+    "b8expenseNotPosted": "VariableID:1472",
+    "b8expCanEdit": "VariableID:1473",
+    "b8expDate": "VariableID:1474",
+    "b8supplierCanOrder": "VariableID:1475",
+    "b8newInvoiceBalance": "VariableID:1476",
+    "b8fuelInvoiceBalance": "VariableID:1477",
+    "b8supplierEmail0": "VariableID:1478",
+    "b8supplierEmail1": "VariableID:1479",
+    "b8supplierEmail2": "VariableID:1480",
+    "b8supplierEmail3": "VariableID:1481",
+    "b8supplierEmail4": "VariableID:1482",
+    "b8repairPaid": "VariableID:1483",
+    "b8repairDue": "VariableID:1484",
+    "b8receiptAcceptedPreview": "VariableID:1485",
+    "b8formAmountValid": "VariableID:1486",
+    "b8receiptScope": "VariableID:1487",
+    "b8supplierBins": "VariableID:1488",
+    "b8supplierRepair": "VariableID:1489",
+    "b8supplierClean": "VariableID:1490",
+    "b8supplierFuel": "VariableID:1491",
+    "b8supplierState0": "VariableID:1492",
+    "b8supplierState1": "VariableID:1493",
+    "b8supplierState2": "VariableID:1494",
+    "b8supplierState3": "VariableID:1495",
+    "b8supplierState4": "VariableID:1496",
+    "b8repairPaymentLine": "VariableID:1497",
+    "b8repairBalanceLine": "VariableID:1498",
+    "b8newPaymentLine": "VariableID:1499",
+    "b8newBalanceLine": "VariableID:1500",
+    "b8basePaidLine": "VariableID:1501",
+    "b8baseBalanceLine": "VariableID:1502",
+    "b8newPaidLine": "VariableID:1503",
+    "b8newOrderBalanceLine": "VariableID:1504",
+    "b8fuelPaidLine": "VariableID:1505",
+    "b8fuelBalanceLine": "VariableID:1506",
+    "b8baseDeliveryText": "VariableID:1507",
+    "b8newDeliveryText": "VariableID:1508",
+    "b8fuelDeliveryText": "VariableID:1509",
+    "b8baseStateText": "VariableID:1510",
+    "b8newStateText": "VariableID:1511",
+    "b8fuelStateText": "VariableID:1512",
+    "b8active0": "VariableID:1513",
+    "b8pay0Booked1": "VariableID:1514",
+    "b8pay0Booked2": "VariableID:1515",
+    "b8p0Amount1": "VariableID:1516",
+    "b8p0Amount2": "VariableID:1517",
+    "b8active1": "VariableID:1518",
+    "b8pay1Booked1": "VariableID:1519",
+    "b8pay1Booked2": "VariableID:1520",
+    "b8p1Amount1": "VariableID:1521",
+    "b8p1Amount2": "VariableID:1522",
+    "b8active2": "VariableID:1523",
+    "b8pay2Booked1": "VariableID:1524",
+    "b8pay2Booked2": "VariableID:1525",
+    "b8p2Amount1": "VariableID:1526",
+    "b8p2Amount2": "VariableID:1527",
+    "b8active3": "VariableID:1528",
+    "b8pay3Booked1": "VariableID:1529",
+    "b8pay3Booked2": "VariableID:1530",
+    "b8p3Amount1": "VariableID:1531",
+    "b8p3Amount2": "VariableID:1532",
+    "b8active4": "VariableID:1533",
+    "b8pay4Booked1": "VariableID:1534",
+    "b8pay4Booked2": "VariableID:1535",
+    "b8p4Amount1": "VariableID:1536",
+    "b8p4Amount2": "VariableID:1537",
+    "b8ready": "VariableID:1538",
+    "b8loading": "VariableID:1539",
+    "b8empty": "VariableID:1540",
+    "b8noResults": "VariableID:1541",
+    "b8failure": "VariableID:1542",
+    "b8denied": "VariableID:1543",
+    "b8stale": "VariableID:1544",
+    "b8readOnly": "VariableID:1545",
+    "b8showBaseExpense": "VariableID:1546",
+    "b8showNewExpense": "VariableID:1547",
+    "b8showPostedExpense": "VariableID:1548",
+    "b8showDisposal": "VariableID:1549",
+    "b8showBaseOrder": "VariableID:1550",
+    "b8showNewOrder": "VariableID:1551",
+    "b8showFuelOrder": "VariableID:1552",
+    "b8showS0": "VariableID:1553",
+    "b8showS1": "VariableID:1554",
+    "b8showS2": "VariableID:1555",
+    "b8showS3": "VariableID:1556",
+    "b8showS4": "VariableID:1557",
+    "b8expensePosted": "VariableID:1558",
+    "b8expenseMissingReceipt": "VariableID:1559",
+    "b8expenseDisputed": "VariableID:1560",
+    "b8expSaving": "VariableID:1561",
+    "b8expSaved": "VariableID:1562",
+    "b8expFailed": "VariableID:1563",
+    "b8expIdle": "VariableID:1564",
+    "b8expAmountInvalid": "VariableID:1565",
+    "b8expClassInvalid": "VariableID:1566",
+    "b8contactSaving": "VariableID:1567",
+    "b8contactSaved": "VariableID:1568",
+    "b8contactIdle": "VariableID:1569",
+    "b8orderBin": "VariableID:1570",
+    "b8orderFuel": "VariableID:1571",
+    "b8orderDraft": "VariableID:1572",
+    "b8orderAwaiting": "VariableID:1573",
+    "b8orderCanReceive": "VariableID:1574",
+    "b8orderCanInvoice": "VariableID:1575",
+    "b8showNewInvoice": "VariableID:1576",
+    "b8financeRestricted": "VariableID:1577",
+    "b8receiptIdle": "VariableID:1578",
+    "b8receiptPending": "VariableID:1579",
+    "b8receiptDone": "VariableID:1580",
+    "b8receiptFailed": "VariableID:1581",
+    "b8receiptCanSubmit": "VariableID:1582",
+    "b8payIdle": "VariableID:1583",
+    "b8payPending": "VariableID:1584",
+    "b8payDone": "VariableID:1585",
+    "b8payFailed": "VariableID:1586",
+    "b8payInvestigation": "VariableID:1587",
+    "b8canPaySubmit": "VariableID:1588",
+    "b8showInvoice": "VariableID:1589",
+    "b8noInvoice": "VariableID:1590",
+    "b8canApprove": "VariableID:1591",
+    "b8canSubmitOrder": "VariableID:1592",
+    "b8hasCorrection": "VariableID:1593",
+    "b8noPurchases": "VariableID:1594",
+    "b8NewInvoiceAmountText": "VariableID:1595"
+  },
+  "defaults": {
+    "b8read": true,
+    "b8expenseRead": true,
+    "b8expenseWrite": true,
+    "b8supplierRead": true,
+    "b8supplierWrite": true,
+    "b8procRead": true,
+    "b8procWrite": true,
+    "b8financeRead": true,
+    "b8payWrite": true,
+    "b8receiveWrite": true,
+    "b8correctionWrite": false,
+    "b8approver": true,
+    "b8ownOnly": false,
+    "b8screen": 40,
+    "b8load": 0,
+    "b8query": 0,
+    "b8queryText": "Search reference or supplier",
+    "b8filter": 0,
+    "b8filterText": "All records",
+    "b8info": "",
+    "b8infoShow": false,
+    "b8auto": 0,
+    "b8dirty": false,
+    "b8conflict": false,
+    "b8fresh": true,
+    "b8focus": false,
+    "b8expIdx": 0,
+    "b8expNewSaved": false,
+    "b8expCount": 3,
+    "b8expStage": 0,
+    "b8expFail": false,
+    "b8expError": false,
+    "b8expErrorText": "Review the required fields.",
+    "b8expClass": 0,
+    "b8formCategory": 0,
+    "b8formAmount": 45000,
+    "b8formSupplier": true,
+    "b8formDate": true,
+    "b8formDescription": true,
+    "b8formReceipt": false,
+    "b8formPartPaid": false,
+    "b8formPaymentEvidence": false,
+    "b8accountAvailable": true,
+    "b8expConfirmed": false,
+    "b8newExpensePaid": 0,
+    "b8proofAllocated": false,
+    "b8supplierIdx": 0,
+    "b8newSupplierAdded": false,
+    "b8contactChanged": false,
+    "b8contactDuplicate": false,
+    "b8contactStage": 0,
+    "b8contactFail": false,
+    "b8contactError": false,
+    "b8contactName": "Accra Equipment Workshop",
+    "b8contactEmail": "orders@accra-equipment.example",
+    "b8contactReason": "",
+    "b8deactivateConfirmed": false,
+    "b8orderIdx": 0,
+    "b8baseStage": 3,
+    "b8baseReceived": 60,
+    "b8baseAccepted": 60,
+    "b8baseRejected": 0,
+    "b8basePaid": 0,
+    "b8newExists": false,
+    "b8newStage": 0,
+    "b8newReceived": 0,
+    "b8newAccepted": 0,
+    "b8newRejected": 0,
+    "b8newInvoiceKnown": false,
+    "b8newInvoice": 0,
+    "b8newPaid": 0,
+    "b8fuelExists": false,
+    "b8fuelStage": 0,
+    "b8fuelReceived": 0,
+    "b8fuelAccepted": 0,
+    "b8fuelRejected": 0,
+    "b8fuelInvoiceKnown": false,
+    "b8fuelInvoice": 0,
+    "b8fuelPaid": 0,
+    "b8baseReceipt1": true,
+    "b8baseReceipt2": false,
+    "b8newReceipt1": false,
+    "b8newReceipt2": false,
+    "b8fuelReceipt1": false,
+    "b8poCount": 2,
+    "b8orderKind": 0,
+    "b8orderFormQty": 100,
+    "b8orderFormUnit": 0,
+    "b8orderConfirmed": false,
+    "b8orderError": false,
+    "b8orderErrorText": "Review the order.",
+    "b8orderReason": "",
+    "b8approvalCase": false,
+    "b8receiptOrder": 0,
+    "b8receiptSeq": 2,
+    "b8receiptStage": 0,
+    "b8receiptQty": 40,
+    "b8receiptReject": 0,
+    "b8receiptUnit": 0,
+    "b8receiptInspection": false,
+    "b8receiptPhysical": false,
+    "b8receiptFail": false,
+    "b8receiptError": false,
+    "b8receiptErrorText": "Review the delivered quantity and unit.",
+    "b8receiptReason": "",
+    "b8receiptCount": 1,
+    "b8invoiceDraft": 720000,
+    "b8invoiceEvidence": false,
+    "b8invoiceConfirmed": false,
+    "b8invoiceError": false,
+    "b8invoiceErrorText": "Review the invoice source.",
+    "b8invoiceCount": 3,
+    "b8payTarget": 0,
+    "b8paySeq": 1,
+    "b8payAmount": 200000,
+    "b8payStage": 0,
+    "b8payEvidence": false,
+    "b8payConfirmed": false,
+    "b8payFail": false,
+    "b8payMismatch": false,
+    "b8payError": false,
+    "b8payErrorText": "Review the payment source.",
+    "b8payCount": 3,
+    "b8correctionReason": "",
+    "b8correctionRecorded": false,
+    "b8historyScope": 0,
+    "b8transfer": false,
+    "b8expRef": "EXP-REPAIR-DEMO-01",
+    "b8expPayee": "Spintex Auto Workshop",
+    "b8expCategory": "Vehicle repairs",
+    "b8expDescription": "Brake-pad replacement · SPF-01",
+    "b8expGross": 45000,
+    "b8expPaid": 15000,
+    "b8expBalance": 30000,
+    "b8expReceipt": "repair-receipt-demo.pdf",
+    "b8expStatus": "Partially paid",
+    "b8expBasis": "Operating expense",
+    "b8expSource": "INV-REPAIR-DEMO-01",
+    "b8expRecorder": "Ama · Finance (synthetic)",
+    "b8expGrossText": "450.00",
+    "b8expPaidText": "150.00",
+    "b8expBalanceText": "300.00",
+    "b8formAmountText": "450.00",
+    "b8formCategoryText": "Vehicle repairs",
+    "b8formClassText": "Operating expense",
+    "b8formReceiptText": "Attach receipt",
+    "b8formPaymentText": "Unpaid",
+    "b8formEvidenceText": "Link recorded payment evidence",
+    "b8formSupplierText": "Spintex Auto Workshop",
+    "b8formDateText": "17 Feb 2027",
+    "b8formDescriptionText": "Brake-pad replacement · SPF-01",
+    "b8supplierName": "Tema Container Works",
+    "b8supplierRef": "SUP-DEMO-01",
+    "b8supplierContact": "Akosua Mensimah",
+    "b8supplierEmail": "orders@tema-containers.example",
+    "b8supplierLocation": "Tema Industrial Area, Ghana",
+    "b8supplierCategory": "Reusable company bins",
+    "b8supplierStatus": "Active",
+    "b8supplierActive": true,
+    "b8supplierDue": 720000,
+    "b8supplierDueText": "7,200.00",
+    "b8binDue": 720000,
+    "b8binDueText": "7,200.00",
+    "b8repairDueText": "300.00",
+    "b8fuelDueText": "0.00",
+    "b8newSupplierStatus": "Active",
+    "b8orderRef": "PO-BIN-DEMO-01",
+    "b8orderSupplier": "Tema Container Works",
+    "b8orderClassification": "Company asset · Reusable bins",
+    "b8orderItem": "Medium reusable bins",
+    "b8orderUnit": "bins",
+    "b8orderQty": 100,
+    "b8orderUnitCents": 12000,
+    "b8orderTotal": 1200000,
+    "b8orderTotalText": "12,000.00",
+    "b8orderUnitPriceText": "120.00",
+    "b8orderStatus": "Partially received",
+    "b8orderStage": 3,
+    "b8orderReceived": 60,
+    "b8orderAccepted": 60,
+    "b8orderRejected": 0,
+    "b8orderOutstanding": 40,
+    "b8orderReceivedText": "60",
+    "b8orderAcceptedText": "60",
+    "b8orderRejectedText": "0",
+    "b8orderOutstandingText": "40",
+    "b8orderQtyText": "100",
+    "b8orderInventory": "60 accepted · Inventory handoff pending",
+    "b8orderInvoiceKnown": true,
+    "b8orderInvoice": 720000,
+    "b8orderPaid": 0,
+    "b8orderBalance": 720000,
+    "b8orderInvoiceText": "7,200.00",
+    "b8orderPaidText": "0.00",
+    "b8orderBalanceText": "7,200.00",
+    "b8orderInvoiceRef": "INV-TCW-DEMO-01",
+    "b8orderApproval": "APR-PO-DEMO-01 · Recorded case",
+    "b8receiptRef": "GR-BIN-DEMO-02",
+    "b8receiptQtyText": "40",
+    "b8receiptRejectText": "0",
+    "b8receiptAcceptedText": "40",
+    "b8receiptUnitText": "bins",
+    "b8receiptInspectionText": "Confirm inspection outcome",
+    "b8receiptPhysicalText": "Confirm actual delivery",
+    "b8receiptCurrentReceived": 60,
+    "b8receiptRemaining": 40,
+    "b8receiptExpectedUnit": 0,
+    "b8receiptBooked": false,
+    "b8targetInvoice": "INV-TCW-DEMO-01",
+    "b8targetSupplier": "Tema Container Works",
+    "b8targetTotal": 720000,
+    "b8targetPaid": 0,
+    "b8targetBalance": 720000,
+    "b8targetAvailable": true,
+    "b8targetTotalText": "7,200.00",
+    "b8targetPaidText": "0.00",
+    "b8targetBalanceText": "7,200.00",
+    "b8payAmountText": "2,000.00",
+    "b8payRef": "OUT-BIN-DEMO-01",
+    "b8payBooked": false,
+    "b8payStatus": "Draft · Not recorded",
+    "b8payEvidenceText": "Attach outgoing payment evidence",
+    "b8payConfirmText": "Confirm amount, source and allocation",
+    "b8payAccountText": "Business bank A · ••2048",
+    "b8invoiceDraftText": "7,200.00",
+    "b8historyRef": "EXP-REPAIR-DEMO-01",
+    "b8historySource": "INV-REPAIR-DEMO-01",
+    "b8historyOutcome": "Original450.00 · Paid150.00 · Balance300.00",
+    "b8payRecordedAmount": 0,
+    "b8payRecordedAmountText": "0.00",
+    "b8canNextPayment": false,
+    "b8expConfirmText": "Confirm expense and payment allocation",
+    "b8orderConfirmText": "Confirm line items and classification",
+    "b8invoiceEvidenceText": "Attach supplier invoice",
+    "b8invoiceConfirmText": "Confirm invoice source and amount",
+    "b8deactivateConfirmText": "Confirm retain invoices and history",
+    "b8cancelConfirmed": false,
+    "b8cleanDueText": "300.00",
+    "b8noPurchaseDueText": "0.00",
+    "b8invoiceWrite": true,
+    "b8expenseNotPosted": true,
+    "b8expCanEdit": false,
+    "b8expDate": "17 Feb2027",
+    "b8supplierCanOrder": true,
+    "b8newInvoiceBalance": 0,
+    "b8fuelInvoiceBalance": 0,
+    "b8supplierEmail0": "orders@tema-containers.example",
+    "b8supplierEmail1": "repairs@spintex-auto.example",
+    "b8supplierEmail2": "orders@baatsona-supplies.example",
+    "b8supplierEmail3": "office@fuel-supply.example",
+    "b8supplierEmail4": "orders@accra-equipment.example",
+    "b8repairPaid": 15000,
+    "b8repairDue": 30000,
+    "b8receiptAcceptedPreview": 40,
+    "b8formAmountValid": true,
+    "b8receiptScope": 0,
+    "b8supplierBins": true,
+    "b8supplierRepair": false,
+    "b8supplierClean": false,
+    "b8supplierFuel": false,
+    "b8supplierState0": "Active",
+    "b8supplierState1": "Active",
+    "b8supplierState2": "Active",
+    "b8supplierState3": "Active",
+    "b8supplierState4": "Active",
+    "b8repairPaymentLine": "Paid150.00",
+    "b8repairBalanceLine": "300.00 outstanding",
+    "b8newPaymentLine": "Unpaid",
+    "b8newBalanceLine": "450.00 outstanding",
+    "b8basePaidLine": "0.00 paid",
+    "b8baseBalanceLine": "7,200.00 outstanding",
+    "b8newPaidLine": "0.00 paid",
+    "b8newOrderBalanceLine": "Not calculated",
+    "b8fuelPaidLine": "0.00 paid",
+    "b8fuelBalanceLine": "Not calculated",
+    "b8baseDeliveryText": "100ordered /60accepted",
+    "b8newDeliveryText": "100ordered /0received",
+    "b8fuelDeliveryText": "40L ordered /0received",
+    "b8baseStateText": "Partially received",
+    "b8newStateText": "Draft",
+    "b8fuelStateText": "Draft",
+    "b8active0": true,
+    "b8pay0Booked1": false,
+    "b8pay0Booked2": false,
+    "b8p0Amount1": 0,
+    "b8p0Amount2": 0,
+    "b8active1": true,
+    "b8pay1Booked1": false,
+    "b8pay1Booked2": false,
+    "b8p1Amount1": 0,
+    "b8p1Amount2": 0,
+    "b8active2": true,
+    "b8pay2Booked1": false,
+    "b8pay2Booked2": false,
+    "b8p2Amount1": 0,
+    "b8p2Amount2": 0,
+    "b8active3": true,
+    "b8pay3Booked1": false,
+    "b8pay3Booked2": false,
+    "b8p3Amount1": 0,
+    "b8p3Amount2": 0,
+    "b8active4": true,
+    "b8pay4Booked1": false,
+    "b8pay4Booked2": false,
+    "b8p4Amount1": 0,
+    "b8p4Amount2": 0,
+    "b8ready": false,
+    "b8loading": false,
+    "b8empty": false,
+    "b8noResults": false,
+    "b8failure": false,
+    "b8denied": false,
+    "b8stale": false,
+    "b8readOnly": false,
+    "b8showBaseExpense": false,
+    "b8showNewExpense": false,
+    "b8showPostedExpense": false,
+    "b8showDisposal": false,
+    "b8showBaseOrder": false,
+    "b8showNewOrder": false,
+    "b8showFuelOrder": false,
+    "b8showS0": false,
+    "b8showS1": false,
+    "b8showS2": false,
+    "b8showS3": false,
+    "b8showS4": false,
+    "b8expensePosted": false,
+    "b8expenseMissingReceipt": false,
+    "b8expenseDisputed": false,
+    "b8expSaving": false,
+    "b8expSaved": false,
+    "b8expFailed": false,
+    "b8expIdle": false,
+    "b8expAmountInvalid": false,
+    "b8expClassInvalid": false,
+    "b8contactSaving": false,
+    "b8contactSaved": false,
+    "b8contactIdle": false,
+    "b8orderBin": false,
+    "b8orderFuel": false,
+    "b8orderDraft": false,
+    "b8orderAwaiting": false,
+    "b8orderCanReceive": false,
+    "b8orderCanInvoice": false,
+    "b8showNewInvoice": false,
+    "b8financeRestricted": false,
+    "b8receiptIdle": false,
+    "b8receiptPending": false,
+    "b8receiptDone": false,
+    "b8receiptFailed": false,
+    "b8receiptCanSubmit": false,
+    "b8payIdle": false,
+    "b8payPending": false,
+    "b8payDone": false,
+    "b8payFailed": false,
+    "b8payInvestigation": false,
+    "b8canPaySubmit": false,
+    "b8showInvoice": false,
+    "b8noInvoice": false,
+    "b8canApprove": false,
+    "b8canSubmitOrder": false,
+    "b8hasCorrection": false,
+    "b8noPurchases": false,
+    "b8NewInvoiceAmountText": "Not recorded"
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143,
+    "b07Sidebar": 37306,
+    "b08Sidebar": 37417
+  },
+  "sidebar": 37417,
+  "launcher": 42451,
+  "names": {
+    "40": "Expenses",
+    "41": "Expense details",
+    "42": "Suppliers",
+    "43": "Supplier details and payables",
+    "44": "Purchases and orders",
+    "45": "Purchase details and goods receipt"
+  },
+  "regs": {
+    "40": "AW-15.01",
+    "41": "AW-15.02",
+    "42": "AW-15.03",
+    "43": "AW-15.04",
+    "44": "AW-15.05",
+    "45": "AW-15.06"
+  },
+  "scenarios": [
+    [
+      "A · Vehicle repair expense",
+      40,
+      {
+        "auto": 2
+      }
+    ],
+    [
+      "A · Missing amount and required fields",
+      40,
+      {
+        "formAmount": 0,
+        "formSupplier": false,
+        "formDate": false,
+        "formDescription": false,
+        "auto": 2
+      }
+    ],
+    [
+      "A · Part-paid evidence required",
+      40,
+      {
+        "formPartPaid": true,
+        "formPaymentEvidence": false,
+        "auto": 2
+      }
+    ],
+    [
+      "A · Save failure and retained draft",
+      40,
+      {
+        "expFail": true,
+        "auto": 2
+      }
+    ],
+    [
+      "A · Expense already exists",
+      40,
+      {
+        "expNewSaved": true,
+        "newExpensePaid": 15000,
+        "expCount": 4,
+        "auto": 2
+      }
+    ],
+    [
+      "B · Supplier to purchase",
+      43,
+      {
+        "supplierIdx": 0
+      }
+    ],
+    [
+      "B · New100-bin request",
+      44,
+      {
+        "auto": 9,
+        "orderIdx": 1
+      }
+    ],
+    [
+      "B · Approval pending",
+      45,
+      {
+        "orderIdx": 1,
+        "newExists": true,
+        "newStage": 1,
+        "approver": false
+      }
+    ],
+    [
+      "B ·60of100 accepted",
+      45,
+      {
+        "orderIdx": 0
+      }
+    ],
+    [
+      "B · Over-receipt blocked",
+      45,
+      {
+        "orderIdx": 1,
+        "newExists": true,
+        "newStage": 2,
+        "receiptOrder": 1,
+        "receiptSeq": 1,
+        "receiptQty": 101,
+        "auto": 11
+      }
+    ],
+    [
+      "B · Wrong receipt unit",
+      45,
+      {
+        "orderIdx": 1,
+        "newExists": true,
+        "newStage": 2,
+        "receiptOrder": 1,
+        "receiptSeq": 1,
+        "receiptQty": 60,
+        "receiptUnit": 1,
+        "auto": 11
+      }
+    ],
+    [
+      "B · Five rejected units",
+      45,
+      {
+        "orderIdx": 1,
+        "newExists": true,
+        "newStage": 2,
+        "receiptOrder": 1,
+        "receiptSeq": 1,
+        "receiptQty": 60,
+        "receiptReject": 5,
+        "auto": 11
+      }
+    ],
+    [
+      "B · Duplicate accepted receipt",
+      45,
+      {
+        "orderIdx": 0,
+        "receiptOrder": 0,
+        "receiptSeq": 1,
+        "receiptQty": 60,
+        "auto": 11
+      }
+    ],
+    [
+      "B · Receipt failure / same identity",
+      45,
+      {
+        "orderIdx": 1,
+        "newExists": true,
+        "newStage": 2,
+        "receiptOrder": 1,
+        "receiptSeq": 1,
+        "receiptQty": 60,
+        "receiptFail": true,
+        "auto": 11
+      }
+    ],
+    [
+      "C · Partial supplier payment",
+      43,
+      {
+        "supplierIdx": 0,
+        "payTarget": 0,
+        "payAmount": 200000,
+        "auto": 14
+      }
+    ],
+    [
+      "C · Fully paid invoice",
+      43,
+      {
+        "supplierIdx": 0,
+        "basePaid": 720000,
+        "p0Amount1": 720000,
+        "pay0Booked1": true,
+        "payStage": 2,
+        "payAmount": 720000,
+        "auto": 15
+      }
+    ],
+    [
+      "C · Payment failed / retry",
+      43,
+      {
+        "payTarget": 0,
+        "payFail": true,
+        "auto": 14
+      }
+    ],
+    [
+      "C · Evidence needs reconciliation",
+      43,
+      {
+        "payTarget": 0,
+        "payMismatch": true,
+        "auto": 14
+      }
+    ],
+    [
+      "C · Duplicate payment reference",
+      43,
+      {
+        "payTarget": 0,
+        "basePaid": 200000,
+        "p0Amount1": 200000,
+        "pay0Booked1": true,
+        "payStage": 0,
+        "auto": 14
+      }
+    ],
+    [
+      "C · Account unavailable",
+      43,
+      {
+        "payTarget": 0,
+        "accountAvailable": false,
+        "auto": 14
+      }
+    ],
+    [
+      "D · Office fuel40L purchase",
+      44,
+      {
+        "orderIdx": 2,
+        "orderKind": 1,
+        "orderFormQty": 40,
+        "orderFormUnit": 1,
+        "auto": 9
+      }
+    ],
+    [
+      "D · Fuel ordered, not received",
+      45,
+      {
+        "orderIdx": 2,
+        "fuelExists": true,
+        "fuelStage": 2
+      }
+    ],
+    [
+      "D · Fuel source handoff",
+      45,
+      {
+        "orderIdx": 2,
+        "fuelExists": true,
+        "fuelStage": 4,
+        "fuelReceived": 40,
+        "fuelAccepted": 40,
+        "fuelReceipt1": true,
+        "fuelInvoiceKnown": true,
+        "fuelInvoice": 60000,
+        "auto": 19
+      }
+    ],
+    [
+      "Classification · Company asset",
+      40,
+      {
+        "expClass": 2,
+        "auto": 2
+      }
+    ],
+    [
+      "Classification · Own-account transfer",
+      40,
+      {
+        "historyScope": 4,
+        "auto": 17
+      }
+    ],
+    [
+      "Supplier inactive with unpaid bill",
+      43,
+      {
+        "supplierIdx": 0,
+        "active0": false
+      }
+    ],
+    [
+      "Supplier duplicate contact",
+      42,
+      {
+        "supplierIdx": 4,
+        "contactDuplicate": true,
+        "auto": 7
+      }
+    ],
+    [
+      "Supplier with no purchases",
+      43,
+      {
+        "supplierIdx": 4,
+        "newSupplierAdded": true
+      }
+    ],
+    [
+      "Supplier contact, no financial access",
+      43,
+      {
+        "financeRead": false,
+        "payWrite": false,
+        "invoiceWrite": false
+      }
+    ],
+    [
+      "Employee expense submission only",
+      40,
+      {
+        "ownOnly": true,
+        "expenseRead": false,
+        "supplierRead": false,
+        "procRead": false,
+        "financeRead": false,
+        "payWrite": false,
+        "invoiceWrite": false,
+        "auto": 2
+      }
+    ],
+    [
+      "Posted expense and correction history",
+      41,
+      {
+        "expIdx": 2
+      }
+    ],
+    [
+      "Missing receipt / disputed source",
+      41,
+      {
+        "expIdx": 3
+      }
+    ],
+    [
+      "Correction proposal authority",
+      41,
+      {
+        "correctionWrite": true,
+        "auto": 16
+      }
+    ],
+    [
+      "Concurrent expense edit",
+      40,
+      {
+        "conflict": true,
+        "auto": 2
+      }
+    ],
+    [
+      "Read-only financial review",
+      45,
+      {
+        "expenseWrite": false,
+        "procWrite": false,
+        "supplierWrite": false,
+        "receiveWrite": false,
+        "payWrite": false,
+        "invoiceWrite": false
+      }
+    ],
+    [
+      "Loading",
+      40,
+      {
+        "load": 1
+      }
+    ],
+    [
+      "Empty supplier directory",
+      42,
+      {
+        "load": 2
+      }
+    ],
+    [
+      "No matching purchases",
+      44,
+      {
+        "load": 3
+      }
+    ],
+    [
+      "Load failure, filters retained",
+      40,
+      {
+        "load": 4,
+        "query": 1,
+        "queryText": "Vehicle repairs"
+      }
+    ],
+    [
+      "Stale purchase evidence",
+      45,
+      {
+        "fresh": false,
+        "load": 5
+      }
+    ],
+    [
+      "Forbidden direct expense link",
+      41,
+      {
+        "expenseRead": false
+      }
+    ],
+    [
+      "Unavailable record",
+      45,
+      {
+        "load": 2
+      }
+    ],
+    [
+      "Keyboard focus representation",
+      40,
+      {
+        "focus": true
+      }
+    ]
+  ],
+  "suppliers": [
+    {
+      "ref": "SUP-DEMO-01",
+      "name": "Tema Container Works",
+      "contact": "Akosua Mensimah",
+      "email": "orders@tema-containers.example",
+      "location": "Tema Industrial Area, Ghana",
+      "category": "Reusable company bins"
+    },
+    {
+      "ref": "SUP-DEMO-02",
+      "name": "Spintex Auto Workshop",
+      "contact": "Kwame Osei",
+      "email": "repairs@spintex-auto.example",
+      "location": "Spintex, Ghana",
+      "category": "Vehicle repairs"
+    },
+    {
+      "ref": "SUP-DEMO-03",
+      "name": "Baatsona Supply Store",
+      "contact": "Esi Mensah",
+      "email": "orders@baatsona-supplies.example",
+      "location": "Baatsona, Ghana",
+      "category": "Washing consumables"
+    },
+    {
+      "ref": "SUP-DEMO-04",
+      "name": "Office Fuel Supply",
+      "contact": "Yaw Owusu",
+      "email": "office@fuel-supply.example",
+      "location": "Tema, Ghana",
+      "category": "Office fuel · Litres"
+    }
+  ],
+  "classification": [
+    [
+      "Operating expense",
+      "Incurred operating cost with source evidence."
+    ],
+    [
+      "Consumable inventory",
+      "Purchased and held for later use; recognition O7 unresolved."
+    ],
+    [
+      "Company asset",
+      "Reusable equipment or company bins; not automatic consumption expense."
+    ],
+    [
+      "Supplier payment",
+      "Settles an existing obligation; not another purchase or expense."
+    ],
+    [
+      "Own-account transfer",
+      "Moves company money; no new expense or supplier credit."
+    ]
+  ],
+  "source": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft",
+  "sourceSHA256": "e6d975d1c12bdab64e133c0629f9c8831b8e9c3a739d9650f0969d963044fccb",
+  "outputPath": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+  "isolatedB08": true
+}

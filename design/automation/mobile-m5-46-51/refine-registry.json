@@ -1,0 +1,195 @@
+{
+  "location": {
+    "root": "z5refn128",
+    "body": "z5refn128",
+    "c": 342,
+    "w": 390,
+    "large": false,
+    "title": "Location access",
+    "actions": {
+      "Navigate to assigned stop": "z5refn131",
+      "Return from settings": "z5refn132"
+    }
+  },
+  "office": {
+    "root": "z5refn133",
+    "body": "z5refn133",
+    "c": 342,
+    "w": 390,
+    "large": false,
+    "title": "Contact office",
+    "actions": {
+      "Back to Today": "z5refn136"
+    }
+  },
+  "calc": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Selected != 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5refvm5JobAction"
+              },
+              "value": "View handover"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Arrived",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Started",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5refvm5JobAction"
+                              },
+                              "value": "Continue collection"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5refvm5JobAction"
+                              },
+                              "value": "Start collection"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5refvm5JobAction"
+                      },
+                      "value": "Arrive at stop"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Emptied1 && m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5refvm5ServicedSummary"
+              },
+              "value": "2 of 2 bins serviced"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Emptied1 || m5Emptied2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5refvm5ServicedSummary"
+                      },
+                      "value": "1 of 2 bins serviced · Partial"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5refvm5ServicedSummary"
+                      },
+                      "value": "0 of 2 bins serviced"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5Marker1"
+      },
+      "expression": "m5Selected == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5Marker2"
+      },
+      "expression": "m5Selected == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5Marker3"
+      },
+      "expression": "m5Selected == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5FilterAll"
+      },
+      "expression": "m5Filter == \"All assigned\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5FilterCollections"
+      },
+      "expression": "m5Filter == \"Collections\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5FilterBins"
+      },
+      "expression": "m5Filter == \"Bin movements\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5refvm5FilterCompleted"
+      },
+      "expression": "m5Filter == \"Completed\""
+    }
+  ]
+}

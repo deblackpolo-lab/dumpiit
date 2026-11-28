@@ -1,0 +1,482 @@
+{
+  "date": "2026-11-17",
+  "scope": "13–18 + BK07 layout revision v0.3; pending owner visual approval",
+  "native": {
+    "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.3.figcraft",
+    "bytes": 17809478,
+    "reopenedDocument": 13,
+    "reopenedDirty": false,
+    "pages": 16,
+    "nodes": 8605,
+    "images": 13
+  },
+  "preservation": {
+    "originalFiles": [
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.2.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.3.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.4.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.1.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.2.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.1.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.2.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-representative-v0.1.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\collection-worker.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpiit-official-logo-source.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.prompt.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.prompt.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\large.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\medium.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\pickup.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\PROMPTS.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\small.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\van.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-left.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-right.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\bell.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\calendar.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\check.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\exclamation-circle.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\home.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\LICENSE",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\mail.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\shield-lock.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\SOURCE.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\stack-2.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\user.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\x.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\approved-dumpit-concept.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\workouts-style-reference.jpg",
+        "unchanged": true
+      }
+    ],
+    "allOriginalFilesUnchanged": true,
+    "missingNodes": [],
+    "originalArtworkMasters": [
+      {
+        "id": 4872,
+        "present": true
+      },
+      {
+        "id": 4874,
+        "present": true
+      },
+      {
+        "id": 4876,
+        "present": true
+      },
+      {
+        "id": 4878,
+        "present": true
+      },
+      {
+        "id": 4880,
+        "present": true
+      }
+    ],
+    "prototypeSettingsUnchanged": true
+  },
+  "interactionAudit": {
+    "method": "Compare every original native node interaction after recursively removing only new display-variable actions and their empty conditional wrappers. Numerical pricing, eligibility, guards and navigation remain in the comparison.",
+    "actionDifferences": [],
+    "originalVariablesChanged": [],
+    "expectedAmountRebindings": [
+      {
+        "id": 4902,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      },
+      {
+        "id": 4965,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      },
+      {
+        "id": 5012,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      },
+      {
+        "id": 5053,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      },
+      {
+        "id": 5098,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      },
+      {
+        "id": 5164,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      },
+      {
+        "id": 5203,
+        "field": "characters",
+        "before": "VariableID:53",
+        "after": "VariableID:119"
+      }
+    ],
+    "unexpectedLostBindings": [],
+    "displayOnlyVariables": [
+      "VariableID:118",
+      "VariableID:119",
+      "VariableID:120"
+    ]
+  },
+  "coverage": {
+    "primary": 6,
+    "registeredScenes": 57,
+    "states": 33,
+    "compact": 9,
+    "enlarged": 9,
+    "bk07Scenes": 7,
+    "overviewCopies": 6,
+    "additionalNormalLowerStudy": 8625,
+    "totalProgrammeMain": 60,
+    "totalProgrammeSheetFamilies": 22
+  },
+  "layout": {
+    "normalMediumCard": {
+      "height": 148,
+      "priceY": 46,
+      "priceHeight": 24,
+      "stepperY": 88,
+      "stepperHeight": 44,
+      "priceToStepperGap": 18
+    },
+    "summaryBars": 63,
+    "dateScenes": [
+      {
+        "root": 5033,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 5975,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6020,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6065,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6110,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6155,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6200,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6245,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 6964,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 7263,
+        "duplicateDateHidden": true,
+        "bodyHeight": 500,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      },
+      {
+        "root": 7967,
+        "duplicateDateHidden": true,
+        "bodyHeight": 388,
+        "cardNames": [
+          "Fri 20 Nov",
+          "Sat 21 Nov",
+          "Tue 24 Nov",
+          "Fri 27 Nov"
+        ]
+      }
+    ],
+    "removedCopyStillVisible": [],
+    "enlargedMediumCard": {
+      "id": 7153,
+      "height": 172,
+      "priceY": 56,
+      "priceHeight": 26,
+      "stepperY": 104,
+      "stepperHeight": 52,
+      "priceToStepperGap": 22
+    }
+  },
+  "exports": {
+    "count": 79,
+    "files": [
+      "13-bk-02.png",
+      "14-bk-03.png",
+      "15-bk-04.png",
+      "16-bk-05.png",
+      "17-bk-06.png",
+      "18-bk-08.png",
+      "19-review-boundary.png",
+      "M2-13-18-six-screen-overview.png",
+      "M2-compact-overview.png",
+      "M2-large-overview.png",
+      "compact\\13-bk-02-bins.png",
+      "compact\\13-bk-02-compact-lower-scroll-study.png",
+      "compact\\14-bk-03-compact-lower-scroll-study.png",
+      "compact\\14-bk-03-layout-study.png",
+      "compact\\15-bk-04-layout-study.png",
+      "compact\\16-bk-05-layout-study.png",
+      "compact\\17-bk-06-compact-lower-scroll-study.png",
+      "compact\\17-bk-06-layout-study.png",
+      "compact\\18-bk-08-layout-study.png",
+      "comparisons\\13-normal-lower-scroll.png",
+      "comparisons\\after-13-medium-card.png",
+      "comparisons\\after-15-open-bed-card.png",
+      "comparisons\\after-17-medium-card.png",
+      "comparisons\\after-context.png",
+      "comparisons\\after-subtotal.png",
+      "comparisons\\before-13-medium-card.png",
+      "comparisons\\before-15-open-bed-card.png",
+      "comparisons\\before-17-medium-card.png",
+      "comparisons\\before-context.png",
+      "comparisons\\before-subtotal.png",
+      "large-text\\13-bk-02-bins.png",
+      "large-text\\13-bk-02-large-lower-scroll-study.png",
+      "large-text\\14-bk-03-large-lower-scroll-study.png",
+      "large-text\\14-bk-03-layout-study.png",
+      "large-text\\15-bk-04-layout-study.png",
+      "large-text\\16-bk-05-layout-study.png",
+      "large-text\\17-bk-06-large-lower-scroll-study.png",
+      "large-text\\17-bk-06-layout-study.png",
+      "large-text\\18-bk-08-layout-study.png",
+      "sheets\\bk-07-compact-selected.png",
+      "sheets\\bk-07-declined.png",
+      "sheets\\bk-07-enlarged-selected.png",
+      "sheets\\bk-07-optional.png",
+      "sheets\\bk-07-partial-availability.png",
+      "sheets\\bk-07-selected.png",
+      "sheets\\bk-07-unavailable.png",
+      "states\\13-bk-02-bins-and-loose.png",
+      "states\\13-bk-02-invalid-quantity.png",
+      "states\\13-bk-02-loose-only.png",
+      "states\\13-bk-02-loose.png",
+      "states\\13-bk-02-multiple-sizes.png",
+      "states\\13-bk-02-no-selection.png",
+      "states\\14-bk-03-incompatible.png",
+      "states\\14-bk-03-missing-information.png",
+      "states\\14-bk-03-mixed-contents.png",
+      "states\\14-bk-03-unbinned-notes.png",
+      "states\\14-bk-03-unsupported-load.png",
+      "states\\15-bk-04-changed-selection.png",
+      "states\\15-bk-04-included-selected.png",
+      "states\\15-bk-04-no-compatible-option.png",
+      "states\\15-bk-04-pickup-incompatible.png",
+      "states\\15-bk-04-upgrade-selected.png",
+      "states\\16-bk-05-additional-service.png",
+      "states\\16-bk-05-changed-availability.png",
+      "states\\16-bk-05-included-policy-review.png",
+      "states\\16-bk-05-no-dates.png",
+      "states\\16-bk-05-selected-custom.png",
+      "states\\16-bk-05-selected-regular.png",
+      "states\\16-bk-05-unavailable-custom.png",
+      "states\\17-bk-06-all-eligible.png",
+      "states\\17-bk-06-bins-changed.png",
+      "states\\17-bk-06-selected-subset.png",
+      "states\\17-bk-06-washing-no-replacement.png",
+      "states\\17-bk-06-washing-removed.png",
+      "states\\18-bk-08-changed-availability.png",
+      "states\\18-bk-08-no-appointments.png",
+      "states\\18-bk-08-paygo-no-future-collection.png",
+      "states\\18-bk-08-selected-return.png",
+      "states\\18-bk-08-with-temporary.png"
+    ]
+  },
+  "result": "Preservation and native interaction comparison pass. Static inspection and recorded FigCraft playback only; owner visual approval pending."
+}

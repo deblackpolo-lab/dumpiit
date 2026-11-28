@@ -1,0 +1,19 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const dir='design/automation/mobile-m3-25-30/',read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const before=read(dir+'native-before.json'),native=read(dir+'native-final.json'),r=read(dir+'screen-ids.json');
+const originals=read(dir+'preservation-before.json').map(x=>({...x,actual:crypto.createHash('sha256').update(fs.readFileSync(x.path)).digest('hex')}));
+function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):[path.join(dir,e.name)]);}
+const images=files('design/exports/mobile-M3-25-30-v0.1').filter(x=>x.endsWith('.png')).map(p=>{let b=fs.readFileSync(p);return{path:p.replaceAll('\\','/'),bytes:b.length,validPng:b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])),width:b.readUInt32BE(16),height:b.readUInt32BE(20),sha256:crypto.createHash('sha256').update(b).digest('hex')};});
+const defaults=Object.entries(r.vars).flatMap(([key,id])=>{const v=native.variables.variables.find(v=>v.id===id);const value=Object.values(v.values)[0].value;return value===r.defaults[key]?[]:[{key,expected:r.defaults[key],value}];});
+const oldVariableChanges=before.variables.variables.filter(v=>JSON.stringify(v)!==JSON.stringify(native.variables.variables.find(x=>x.id===v.id))).map(x=>x.name);
+const existingChanges=Object.values(before.nodes).filter(n=>JSON.stringify(n)!==JSON.stringify(native.nodes[n.id])).map(n=>({id:n.id,name:n.name,changedKeys:Object.keys({...n,...native.nodes[n.id]}).filter(k=>JSON.stringify(n[k])!==JSON.stringify(native.nodes[n.id]?.[k]))}));
+const missingPriorNodes=Object.keys(before.nodes).filter(id=>!native.nodes[id]);
+const primaries=r.screens.filter(s=>s.group==='main').map(s=>({number:s.number,id:s.id,root:s.root,width:native.nodes[s.root].width,height:native.nodes[s.root].height,viewportHeight:native.nodes[s.viewport].height,bodyHeight:native.nodes[s.body].height,clip:native.nodes[s.viewport].clip}));
+const parse=line=>[...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map(m=>m[1].replaceAll('""','"'));
+const register=fs.readFileSync('design/mobile-design-register.csv','utf8').trim().split(/\r?\n/).slice(1).map(parse),families=fs.readFileSync('design/mobile-sheet-register.csv','utf8').trim().split(/\r?\n/).length-1;
+const brandTexts=r.screens.filter(x=>x.group==='main').flatMap(s=>{const matches=[];function walk(id){const n=native.nodes[id];if(n?.type==='text'&&/dumpit|dumpiit/i.test(n.characters||''))matches.push({id,text:n.characters});for(const ch of n?.children||[])walk(ch);}walk(s.root);return matches;});
+const audit={date:'2026-11-18',native:'design/DumpIt-mobile-M3-25-30-v0.1.figcraft',reopenedDocumentId:20,reopenedDirty:false,primaries,additionalGroups:Object.fromEntries([...new Set(r.screens.map(s=>s.group))].map(g=>[g,r.screens.filter(s=>s.group===g).length])),lowerStudies:r.lowerStudies.length,fullScrollStudies:r.focused.length,exports:images.length,invalidPng:images.filter(x=>!x.validPng),originalFiles:originals.length,preserved:originals.every(x=>x.actual===x.sha256),changedOriginalFiles:originals.filter(x=>x.actual!==x.sha256),missingPriorNodes,existingChanges,oldVariableChanges,defaultMismatches:defaults,variables:native.variables.variables.length,brandingInMain:brandTexts,mainRegister:register.length,roleCounts:Object.fromEntries([...new Set(register.map(x=>x[3]))].map(role=>[role,register.filter(x=>x[3]===role).length])),sheetFamilies:families,ownerApproval:'25–30 pending; 31 onward held',limits:'Static native inspection/PNG review and observed FigCraft playback only; not native-runtime, OS keyboard, screen reader or provider testing.'};
+fs.writeFileSync(dir+'export-manifest.json',JSON.stringify(images,null,2));fs.writeFileSync(dir+'preservation-after.json',JSON.stringify(originals,null,2));fs.writeFileSync(dir+'final-audit.json',JSON.stringify(audit,null,2));
+console.log(JSON.stringify(audit,null,2));

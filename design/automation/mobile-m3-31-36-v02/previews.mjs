@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+const dir='design/automation/mobile-m3-31-36-v02/',r=JSON.parse(fs.readFileSync(dir+'screen-ids.json')),d=JSON.parse(fs.readFileSync(dir+'native-refined.json')),old=JSON.parse(fs.readFileSync(r.previousPath)),commands=[],requests=[],focus=[];
+const root='C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M3-31-36-v0.2/';
+commands.push({command:'page.add',params:{name:'M3 v0.2 · Full-scroll review evidence'},as:'m8FullPage'});
+for(const s of r.screens.filter(s=>s.group!=='overview'))requests.push({ids:[s.root],path:root+(s.group==='main'?s.number+'-primary.png':s.group+'/'+s.number+'-'+s.variant+'.png'),scale:2});
+requests.push({ids:[r.pages.overview],path:root+'M3-31-36-six-screen-overview.png',scale:1});
+const extra=[old.main[26],...old.screens.filter(s=>s.number==='26'&&['compact','large'].includes(s.group)),{root:r.washInProgress.root,number:'26',group:'scenario',variant:'separate-washing-in-progress',w:390,h:844,body:null,viewport:null,actions:{}}];
+for(const s of extra)requests.push({ids:[s.root],path:root+(s.group==='main'?'26-primary.png':'shared-sample/26-'+(s.variant||s.group)+'.png'),scale:2});
+let i=0;const sources=[...r.screens.filter(s=>['main','compact','large'].includes(s.group)||s.group==='state'&&['pending','failed','successful','both-returned','partial-multiple','renewal-ready-dates-reviewed','renewal-ready-review-required'].includes(s.variant)),old.main[26]];
+for(const s of sources){const as='m8Full'+i++,rr={$ref:as,field:'ids/0'},m=id=>({$ref:as,field:'map/'+id}),v=d.nodes[s.viewport],b=d.nodes[s.body],height=v.transform[5]+b.height+16+108;
+ commands.push({command:'edit.duplicate',params:{ids:[s.root],map:true,dx:0,dy:0},as},{command:'node.reparent',params:{ids:[rr],parent:{$ref:'m8FullPage'}}},{command:'node.set',params:{ids:[rr],props:{name:`${s.number} · ${s.group} · ${s.variant||'main'} · Full content v0.2`,x:(i%3)*470,y:Math.floor(i/3)*3300,height,pluginData:{'dumpit.primary':'false','dumpit.study':'Supplementary full-scroll evidence'}}}},{command:'node.set',params:{ids:[m(s.viewport)],props:{height:b.height+16}}},{command:'node.set',params:{ids:[m(s.actions.next)],props:{y:height-92}}});
+ if(s.actions.awaitDates)commands.push({command:'node.set',params:{ids:[m(s.actions.awaitDates)],props:{y:height-92}}});
+ const indicator=d.nodes[s.root].children.map(id=>d.nodes[id]).find(n=>n.name==='Gesture indicator');if(indicator)commands.push({command:'node.set',params:{ids:[m(indicator.id)],props:{y:height-14}}});
+ focus.push({number:s.number,group:s.group,variant:s.variant,id:rr});requests.push({ids:[rr],path:root+'focused/'+s.number+'-'+s.group+'-'+(s.variant||'full')+'.png',scale:2});
+}
+for(const s of r.sheets)requests.push({ids:[s.root],path:root+'sheets/'+s.name.toLowerCase().replaceAll(' ','-')+'.png',scale:2});
+requests.push({ids:[r.dateAvailability.root],path:root+'sheets/renewal-dates-unavailable.png',scale:2},{ids:[r.dateReview.root],path:root+'sheets/review-four-renewal-dates.png',scale:2});
+for(const key of ['payment','policy','held','gallery','events','renewalFixtures'])requests.push({ids:[r[key].root],path:root+'boundaries/'+key+'.png',scale:1});
+commands.push({command:'page.add',params:{name:'M3 v0.2 · Explicit bin progression scenarios'},as:'m8ProgressPage'});
+const end=r.screens.find(s=>s.number==='35'&&s.variant==='both-returned');const phases=[{id:r.washInProgress.root,label:'A · 12 Feb · Separate in-progress scenario'},{id:r.main[35].root,label:'B · 15 Feb · Shared ready / return-pending sample'},{id:end.root,label:'C · Later recorded handovers · Separate scenario'}];
+for(let j=0;j<3;j++){const as='m8Phase'+j;commands.push({command:'edit.duplicate',params:{ids:[phases[j].id],map:true,dx:0,dy:0},as},{command:'node.reparent',params:{ids:[{$ref:as,field:'ids/0'}],parent:{$ref:'m8ProgressPage'}}},{command:'node.set',params:{ids:[{$ref:as,field:'ids/0'}],props:{x:j*454,y:100,pluginData:{'dumpit.primary':'false','dumpit.scenario':phases[j].label}}}},{command:'node.create',params:{type:'text',name:'Scenario label',parent:{$ref:'m8ProgressPage'},x:j*454,y:0,width:390,height:64,props:{fontFamily:'Poppins',fontStyle:'Medium',fontSize:16,lineHeight:24,fill:r.C.Text,textAutoResize:'height'},text:phases[j].label}});}
+requests.push({ids:[{$ref:'m8ProgressPage'}],path:root+'bin-washing-return-progression.png',scale:1});
+fs.writeFileSync(dir+'preview-commands.json',JSON.stringify(commands));fs.writeFileSync(dir+'export-alias.json',JSON.stringify(requests));fs.writeFileSync(dir+'focus-alias.json',JSON.stringify(focus));console.log({commands:commands.length,exports:requests.length,fullStudies:focus.length});

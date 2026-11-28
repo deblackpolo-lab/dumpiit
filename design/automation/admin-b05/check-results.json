@@ -1,0 +1,123 @@
+{
+  "kind": "Focused compiled native FigCraft graph checks; not browser/native runtime or manual playback",
+  "checks": 29,
+  "passed": 29,
+  "results": [
+    {
+      "name": "Exactly A24–A27 and eight separate size studies",
+      "pass": true
+    },
+    {
+      "name": "Employee → linked Driver → physical vehicle → affected assignments",
+      "pass": true
+    },
+    {
+      "name": "Kwame employee identity links to his own Driver and vehicle",
+      "pass": true
+    },
+    {
+      "name": "Non-driver employee has no Driver account or salary creation",
+      "pass": true
+    },
+    {
+      "name": "Employee and vehicle filters actually restrict rows and retain Back context",
+      "pass": true
+    },
+    {
+      "name": "Search fixture and Clear restore the employee directory",
+      "pass": true
+    },
+    {
+      "name": "Restricted employee editing cannot change contact or status",
+      "pass": true
+    },
+    {
+      "name": "Pay details are separate from operational read access",
+      "pass": true
+    },
+    {
+      "name": "Future terms proposal preserves paid source history",
+      "pass": true
+    },
+    {
+      "name": "Pay-source owner remains the selected employee",
+      "pass": true
+    },
+    {
+      "name": "Missing, invalid and duplicate employee contact preserve identity",
+      "pass": true
+    },
+    {
+      "name": "Dirty employee dismissal offers Keep editing and Discard",
+      "pass": true
+    },
+    {
+      "name": "Employee and Driver contact share the linked identity",
+      "pass": true
+    },
+    {
+      "name": "Employment status failure/retry retains salary, access and duties",
+      "pass": true
+    },
+    {
+      "name": "Company invitation requires SEC scope and grants no role",
+      "pass": true
+    },
+    {
+      "name": "Vehicle and category remain distinct, capacity is not invented",
+      "pass": true
+    },
+    {
+      "name": "Vehicle restriction failure/retry retains assigned jobs and persists",
+      "pass": true
+    },
+    {
+      "name": "Kwame vehicle restriction reports one collection, leaves Yaw independent",
+      "pass": true
+    },
+    {
+      "name": "Unassigned/maintenance fleet states create no Driver or jobs",
+      "pass": true
+    },
+    {
+      "name": "Vehicle create validates registration and saves inactive draft only",
+      "pass": true
+    },
+    {
+      "name": "Fuel20L is a read-only issue; consumption/efficiency remain unrecorded",
+      "pass": true
+    },
+    {
+      "name": "Other vehicles receive no inferred issued fuel",
+      "pass": true
+    },
+    {
+      "name": "FUEL and FLEET permissions remain separate",
+      "pass": true
+    },
+    {
+      "name": "Inherited dispatch cannot bypass missing capacity or restriction",
+      "pass": true
+    },
+    {
+      "name": "Multi-area Driver sample keeps the second area unpublished",
+      "pass": true
+    },
+    {
+      "name": "Loading, empty and stale variants retain recoverable state",
+      "pass": true
+    },
+    {
+      "name": "Directory pay availability is safe, unavailable-aware and permission scoped",
+      "pass": true
+    },
+    {
+      "name": "Visible employee name links retain full-row targets at all three widths",
+      "pass": true
+    },
+    {
+      "name": "Exactly one onClick per B05 control",
+      "pass": true
+    }
+  ]
+}

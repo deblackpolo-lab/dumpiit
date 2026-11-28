@@ -1,0 +1,68 @@
+{
+  "inspected": 10,
+  "files": [
+    {
+      "file": "A02-1024.png",
+      "sha256": "C7376DCFA5C9025AE3B75C27A9169BD3DD9BC2851C75F05F83D083EB6C1B0B17",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A02-1366.png",
+      "sha256": "2329C6044ED25C265E3D9054A23A1B05B8F7F8478F1A59B2FFE5BFC052DEDAC1",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A02-1440.png",
+      "sha256": "3AEF5FCA8288F0168EF785D54CB0C09C32AA582F911FC4ACC7D8D17BC3EFFFB2",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A33-1024.png",
+      "sha256": "EFA25A9EE3A570AC7F839FE4FC742E810B6B057579A0E8FF7113E5EFD2918731",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A33-1366.png",
+      "sha256": "78FE60D1B83E99D3C2DE064696BAE9597F04EECD7DFB810B6D1F7010A04BFA56",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A33-1440.png",
+      "sha256": "E2362BCF7F4CB92D38680E1E481CF465744AAFF5DE590A441DBDF3E20732B4A9",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A49-1024.png",
+      "sha256": "B56FFEECD65B8591D9A5FA98A7C09871ECE3B050F759019F0D2BB3E77E6CE290",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A49-1366.png",
+      "sha256": "8634F0621CD8E3573811BF8AB2D2B35CFC7615654F17B916EFDEE5651E65C062",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "A49-1440.png",
+      "sha256": "9A3DF435435AEC970A4FC174D013E5F31A11F681A338624242F668FCCFB9979E",
+      "inspected": true,
+      "note": "Functional viewport, wrapping and scroll checked; contained table may be horizontally scrolled"
+    },
+    {
+      "file": "MAJ-01-route-controls.png",
+      "sha256": "E6F00AA57C60077EE217C41C30AC2424706FFD9C1966D1B0D158177B82EE2938",
+      "inspected": true,
+      "note": "Missing required route controls documented"
+    }
+  ],
+  "changedSinceInspection": [],
+  "time": "2026-11-28T03:25:51.729Z",
+  "scope": "Nine actual functional viewport captures plus one required-action gap capture; scroll/focus checks and bounded visual inspection, no screen-reader/OS-native test"
+}

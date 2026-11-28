@@ -1,0 +1,602 @@
+[
+  {
+    "path": "design/DumpIt-mobile-M1-v0.2.figcraft",
+    "sha256": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172"
+  },
+  {
+    "path": "design/DumpIt-mobile-M1-v0.3.figcraft",
+    "sha256": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435"
+  },
+  {
+    "path": "design/DumpIt-mobile-M1-v0.4.figcraft",
+    "sha256": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+    "sha256": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+    "sha256": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+    "sha256": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+    "sha256": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+    "sha256": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+    "sha256": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+    "sha256": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+    "sha256": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621"
+  },
+  {
+    "path": "design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+    "sha256": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637"
+  },
+  {
+    "path": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+    "sha256": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd"
+  },
+  {
+    "path": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+    "sha256": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5"
+  },
+  {
+    "path": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+    "sha256": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190"
+  },
+  {
+    "path": "design/DumpIt-mobile-M3-31-36-v0.2.figcraft",
+    "sha256": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754"
+  },
+  {
+    "path": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+    "sha256": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9"
+  },
+  {
+    "path": "design/DumpIt-representative-v0.1.figcraft",
+    "sha256": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425"
+  },
+  {
+    "path": "design/assets/booking-catalogue-color-v1/box-truck.png",
+    "sha256": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9"
+  },
+  {
+    "path": "design/assets/booking-catalogue-color-v1/large.png",
+    "sha256": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc"
+  },
+  {
+    "path": "design/assets/booking-catalogue-color-v1/medium.png",
+    "sha256": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2"
+  },
+  {
+    "path": "design/assets/booking-catalogue-color-v1/open-bed-truck.png",
+    "sha256": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a"
+  },
+  {
+    "path": "design/assets/booking-catalogue-color-v1/PROMPTS.md",
+    "sha256": "99b19e625722605d475ded5759a73352b134a0d8f15823df2db624138d30abf2"
+  },
+  {
+    "path": "design/assets/booking-catalogue-color-v1/small.png",
+    "sha256": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea"
+  },
+  {
+    "path": "design/assets/booking-catalogue-v1/large.png",
+    "sha256": "01e45b48dd156d71862b4cc57fee304055ea841d2938f75fe873c04fbb0c2473"
+  },
+  {
+    "path": "design/assets/booking-catalogue-v1/medium.png",
+    "sha256": "b365b9129146eeccb8a357930ebe3db1e8b9c1800bf495216bca5875157dd276"
+  },
+  {
+    "path": "design/assets/booking-catalogue-v1/pickup.png",
+    "sha256": "f65a5dd8449f19433348cc044b11655bf70983ff6240aeb6bd321f686213b383"
+  },
+  {
+    "path": "design/assets/booking-catalogue-v1/PROMPTS.md",
+    "sha256": "6dd439ae959ca759ab376504b0a34dcde09fd1f9eb65c7379b06df34fba7831f"
+  },
+  {
+    "path": "design/assets/booking-catalogue-v1/small.png",
+    "sha256": "bffba63865aad4e167581f5cfb97320c8bfb660273e87731426efe139e59acad"
+  },
+  {
+    "path": "design/assets/booking-catalogue-v1/van.png",
+    "sha256": "a4b7669ab2572128bb037a6ad6eacf4fe2d348ca0790dd764518d446ffec7df5"
+  },
+  {
+    "path": "design/assets/collection-worker.svg",
+    "sha256": "8919e4beb87e562cd1058c37794f80452335e2661272c9f39b62520323b85a4c"
+  },
+  {
+    "path": "design/assets/dumpiit-official-logo-source.png",
+    "sha256": "f1cd4ccbcfd1552309b0f44ef08042f56acc99d070c24b8b3de4939904dc03c9"
+  },
+  {
+    "path": "design/assets/dumpit-verification-character-unbranded-v1.png",
+    "sha256": "5247c883f9816dc2b87e7b3d1aea894b7dc50239be0230d82eee91d3d60e03e1"
+  },
+  {
+    "path": "design/assets/dumpit-verification-character-unbranded-v1.prompt.md",
+    "sha256": "60ebe2a152518aad65c3086eb1b16f7b93e21a8a6c3cd957bc6cc406f76063f9"
+  },
+  {
+    "path": "design/assets/dumpit-verification-character-v2.png",
+    "sha256": "6e5a9f0928f86b75f4f93e7b8fa22a259b21895853ac43a80e982df4785880b0"
+  },
+  {
+    "path": "design/assets/dumpit-verification-character-v2.prompt.md",
+    "sha256": "2c1af03980b12360fa057b4df5a304b4146f0a7fb776c785544b032550ffcca2"
+  },
+  {
+    "path": "design/assets/media-fixtures-v1/PROMPTS.md",
+    "sha256": "5130252527bb9293ae1ea2762a8d585ac1bce3215bebcb15f4466ac62bd3b0dc"
+  },
+  {
+    "path": "design/assets/media-fixtures-v1/waste-sample.png",
+    "sha256": "2101e9b97da0b9c6d35c2df5c4419c6e927395f9a0e50a5ce58ceb8ad9dca762"
+  },
+  {
+    "path": "design/assets/tabler-outline/arrow-left.svg",
+    "sha256": "12af90f1bb49b7ae62792ecf38d2fa8b39daa4753e39ebc3520d07482a90704f"
+  },
+  {
+    "path": "design/assets/tabler-outline/arrow-right.svg",
+    "sha256": "7e602a26d53e78ceb788f38cb89ec1d1091130c56d7829ca294b7ed0642277c6"
+  },
+  {
+    "path": "design/assets/tabler-outline/bell.svg",
+    "sha256": "7ef4f0c56a58fc7ea27ded1c2ee5bc753d63f8851ce85b33da48ddeefe53faf8"
+  },
+  {
+    "path": "design/assets/tabler-outline/calendar.svg",
+    "sha256": "8cf9ec1649b01832c5130ab6938012d101beed21ddca33a78f55a6bf2ef943b6"
+  },
+  {
+    "path": "design/assets/tabler-outline/check.svg",
+    "sha256": "e206067a7d570997b5b3a7d30ab287c0b15a492787649a8b96dff8fad2862fbe"
+  },
+  {
+    "path": "design/assets/tabler-outline/exclamation-circle.svg",
+    "sha256": "97915ff254653c139fbe1d5d74a298df4ebb1fb541acf19a11fa03748b120ec4"
+  },
+  {
+    "path": "design/assets/tabler-outline/home.svg",
+    "sha256": "069600f461f3e967685765723a851af7b35f24b715e03d41a2928152cf75644c"
+  },
+  {
+    "path": "design/assets/tabler-outline/LICENSE",
+    "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db"
+  },
+  {
+    "path": "design/assets/tabler-outline/mail.svg",
+    "sha256": "94ca7eed1a9b89c7d3345e7c62a622060a502645b4ae10b7ed160294583d3c33"
+  },
+  {
+    "path": "design/assets/tabler-outline/shield-lock.svg",
+    "sha256": "9fc37c3b11a297a81371652d89407b2bd19c17dfdffe0ff500d3426d96236d13"
+  },
+  {
+    "path": "design/assets/tabler-outline/SOURCE.md",
+    "sha256": "f51c05967a4bc21e3d10b26ded3628b438d632d5ee19e87d6de379539be92af3"
+  },
+  {
+    "path": "design/assets/tabler-outline/stack-2.svg",
+    "sha256": "fbe45033ef093505d88dd56cc421290aebc51a5e9dd6c49b68bda588f4d952d9"
+  },
+  {
+    "path": "design/assets/tabler-outline/user.svg",
+    "sha256": "63554429f551522ea578a9bf72d1d350bd0ffdb8ede3af92a05e92d71cab6b9c"
+  },
+  {
+    "path": "design/assets/tabler-outline/x.svg",
+    "sha256": "9350785360414c39450c3505f17d1745e55a7534edace8548e30cf49e3727d43"
+  },
+  {
+    "path": "design/references/approved-dumpit-concept.png",
+    "sha256": "167e361af25a99f0952570389019a47c349b5c17b2a7806ea4c1190d24436fb8"
+  },
+  {
+    "path": "design/references/workouts-style-reference.jpg",
+    "sha256": "a8456cfd112a11f5ac92409b8a72c1ee5a516b9cb9dc6b6b0a821493be17dfad"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/37-primary.png",
+    "sha256": "0263ae0a85b8fb25dbecb0c291590ba4fb7cc80fba76a9f53a07fbd0753bdced"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/38-primary.png",
+    "sha256": "b214363f7f1750860be011033defd3980dfb8d0b3ce0e392232d746e69df5727"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/39-primary.png",
+    "sha256": "b0ead6e1cc67afae024c8e48a9afee0e6bda03a706551c729c6ffc6fecb0729d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/40-primary.png",
+    "sha256": "6cf20c137d9bc8e7051d220d0add2646387bb533377afdcf3835d963cf8897da"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/41-primary.png",
+    "sha256": "082420c8bcce294e6f4333162a3935585e032491a978553f27d991a2316a749c"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/42-primary.png",
+    "sha256": "f70480670e300677b360f76a0517829317ee0fc989370a6aea3bd34cd282a646"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/37-42-review-journeys.png",
+    "sha256": "be85087c05b8255d1b1bf6b0c81a40b26bbd8d22aa08e8d7a7658828d23372da"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/authorised-workspace-boundary.png",
+    "sha256": "70fbc92e6edcf156a13627093e122ee430107841c6f914126d46d16409334a9a"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/device-notification-settings.png",
+    "sha256": "28877573ad1cfe7659afcc07ee749f442a3a7790406f3414f110f0538112e36f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/form-and-retrieval-recovery-fixtures.png",
+    "sha256": "2ab5f3d1434845a26c05e5df299a708c664833522a9ff253c88e0e3e8046e27f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/issue-lifecycle-separate-fixtures.png",
+    "sha256": "f9422ccecc00b515ff0c8ff4ebf744137ade42ff051478c5bd187645c6c89598"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/privacy-deletion-frames43-45-held.png",
+    "sha256": "c537dfbe534dbfc24d263b7d36aa49d7204d1e53664049e8edada614a824b982"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/prototype-input-fixture.png",
+    "sha256": "41d7c096d69a6e0539dc5745f88779df9d618cea0d61b7e859dba919805ca69e"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/response-input-fixture.png",
+    "sha256": "8b44e8485683ee1fc71292130ddc4b69d054dd3a8ff51791e23a17df0a8bd767"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/boundaries/support-channel-not-configured.png",
+    "sha256": "9b9af2b208bc46b1872b2fe9b54f74cf5227e22f60b07173cb86898d23a380e4"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/37-compact.png",
+    "sha256": "80fb48b942489ad62775c27a06ab03c67ba29b291bbed959c3c25db07166b43f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/38-compact.png",
+    "sha256": "493f95f1e888aaf8684bd241c92b00ac30ac31ca9a9888a2e9d9b9da4026429d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/39-compact.png",
+    "sha256": "03461046f2824b76465bf75efdcacc6316782abda8e4ffd50b78b65f49542f4b"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/40-compact.png",
+    "sha256": "a0d11f35d9c1a7b94392a3f9a9c8ee57f573f63d0fb027d36715e07d23162654"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/40-ime-avoidance-study.png",
+    "sha256": "09bfd35596e1981d441d60c73cd4de67b46db7552657ea23f639ffec82ff492c"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/41-compact.png",
+    "sha256": "81d791c548e8d7ed17bddf6916832aa180af9b5c30bf44e09a92574aae85a402"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/compact/42-compact.png",
+    "sha256": "dc53c78ef17c1dd1f1f89efc9f546a0832e39de57e4dddb558d543fe496b8b4f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/37-compact-full.png",
+    "sha256": "aa19279619fb91e4fa75bb618dfb3cbb2c51d7a031821a43d3629f004c77b86d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/37-large-full.png",
+    "sha256": "70f9f44a071bfb4f83b8bb00696ac82ed1990490facc2dc26d67fa57f190ae02"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/37-main-full.png",
+    "sha256": "bed0d9e35a6928561a1c4ee4212ca7a23c83df5c89baed1f55c069957a4362ef"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/38-compact-full.png",
+    "sha256": "e3c02c065b6cca00ce3d8ded88a28a5f3009ebb177866fd7350b688df5a09cb0"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/38-large-full.png",
+    "sha256": "9c4abe022fd7f2eeeb724d8151855e4d4d12cb833fa83faebe69a0b40aa1269a"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/38-main-full.png",
+    "sha256": "e1a970bec27e5ac7e9fcccf471df399d30d8199399586b5a6cc222d81d50ef42"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/39-compact-full.png",
+    "sha256": "c3bd16e9f62c1e8278837b17e7445bf814add2e32aa51ddda59a009362e51d69"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/39-large-full.png",
+    "sha256": "b86bda84a0190ca37a679029d5f8cc4c270dd4a9a182403a32e740d422b1fc5d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/39-main-full.png",
+    "sha256": "0a0b3b423133e86dd93ce8e0fc21c0d4031d1f958606c9725338ba00fcb1636c"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/40-compact-full.png",
+    "sha256": "b8456984673ed2f4cab4f9d063b48167fce07e4e2439ffc21b5f70e224ef22da"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/40-large-full.png",
+    "sha256": "ae549cf1e52c47d2551745625815d33684becd7384be182860d115d1826eb0f5"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/40-main-full.png",
+    "sha256": "db65bbc08eea2a4e4f6ae86770dfc4c36770b99ad9bea525875b4029fe048801"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/41-compact-full.png",
+    "sha256": "6fbc02524b9a669322337a27b4e5e2321b67b97f6297753240f2083287781d9b"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/41-large-full.png",
+    "sha256": "3e1f42552b48e3a54eefe4abd30da9b1ebd3f474281950eaa2a8cd1ca7038a56"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/41-main-full.png",
+    "sha256": "1336a9f39665520fcc2068bfa802347e07ea0388a21a599a848eefffd9db0fd8"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/42-compact-full.png",
+    "sha256": "d2f739046b6f1dfc11bbb13716177def7aa6248432dc7c2e8b2bc011d86519f1"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/42-large-full.png",
+    "sha256": "735cc30180a50899c4ca81ebd49c398343d25bb854c5457a9fb2e7592133a1e6"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/focused/42-main-full.png",
+    "sha256": "1efc99dc33879d87750858210f51bf5061369ca7dbef252fec68749976d0bd30"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/large/37-enlarged-text.png",
+    "sha256": "7ee1fb8d91b9a5937b46bd781a3222f78b5b91a3e30d15b6c38f467947e2ab8a"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/large/38-enlarged-text.png",
+    "sha256": "b57a48df18a87fc766253367b9bee517efca2363bd5b9a2ea0ffc60a0635e5e8"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/large/39-enlarged-text.png",
+    "sha256": "dfdffeab10f43fe25aaa8d6cd6aadc2099ddebba68c74858c193f83bb6b9a504"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/large/40-enlarged-text.png",
+    "sha256": "d7cd2d3817df667c6e855cae8229488def13fa5ec1896710abad789398075f38"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/large/41-enlarged-text.png",
+    "sha256": "5bc097bfbdfcc20cc5fc9f99ff949fb9a3eff8352bcb49c9e5b2208fee50214e"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/large/42-enlarged-text.png",
+    "sha256": "d55dc522ca33e1e7cbb700625703852fed0624160603cbfc470b44ed25adaa56"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/M4-37-42-six-screen-overview.png",
+    "sha256": "c8e9536bacfab5a839db395c5ffac09d2f4091e93932258114643aa7fe4e0ce7"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/authorised-site-context.png",
+    "sha256": "2dbe9a48ae45aaad2dbdf0307ef0f7c18a33324b30976c157c7e7630e35e75a7"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/change-email.png",
+    "sha256": "8766ce1b7d7b1c17ba758a03d61a09e20aea7d0e3e91cd983198ccd9e442ec8e"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/discard-unsaved-changes.png",
+    "sha256": "a75970c6379e222e25ef0d015e4017816abbe4e523f8df9e35c548900500e9ab"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/edit-contact-details.png",
+    "sha256": "b0bb886191b97ab7602d0917f7ea2c77af11f29830608fae21da7f53fd2bb170"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/help-topic.png",
+    "sha256": "fecceadba94c958d5859a33f3112c73ea11a8123cd310283721ed2b65d44ed9a"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/issue-category.png",
+    "sha256": "af0e6879f55f7d15125d53e354b4058f5722bf40ba13a09fe20874f850ea031d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/issue-received.png",
+    "sha256": "d147eff621291441de328b1c019226d7ce77979b58678987f11f06a2f04147b5"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/related-record.png",
+    "sha256": "4aa6421fcdcbbe82f8d9cfb95b5c07b1abe44e586c6fa29696e1d5ac2cb515f3"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/respond-to-request.png",
+    "sha256": "606afa7e15521f9ac1c5c85db942f97f6859a5e84ee4cefa899e100c56bfac5d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/show-issues.png",
+    "sha256": "289ef4ab8cad07571ab21609883d72aae85f03683d091ed505447bb4e67b180c"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/sign-out.png",
+    "sha256": "8b83f1941a1e6a94cc4938a3e00c134fb6fca67acd201d7dacd1720e6efa2ada"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/verify-new-email.png",
+    "sha256": "49540e0ef7a925483952d6539125c5cf1cc6a3b0813434deb5cbeb5ec93521fc"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/sheets/what-is-this-about.png",
+    "sha256": "e4bb8f2ca4fffac7c2faa7425cd0acbb9e4f1bd9121ba528c737ea303ea69ff1"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/37-business.png",
+    "sha256": "c850c2fcaa37b8815f8300349159040a1f6df75729fe93001150d3cd6ee264ed"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/37-contact-save-failed.png",
+    "sha256": "10ede3332b7561418ce8937653ee47f004bd7f048b318914829c4145354c584f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/37-contact-saved.png",
+    "sha256": "3899400f503166c049c4715a8a9fc696ae131bc8365dd1ed2353afea2b90de89"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/37-dual-authorised.png",
+    "sha256": "0263ae0a85b8fb25dbecb0c291590ba4fb7cc80fba76a9f53a07fbd0753bdced"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/37-household.png",
+    "sha256": "0263ae0a85b8fb25dbecb0c291590ba4fb7cc80fba76a9f53a07fbd0753bdced"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/38-allowed.png",
+    "sha256": "b214363f7f1750860be011033defd3980dfb8d0b3ce0e392232d746e69df5727"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/38-changed-in-settings.png",
+    "sha256": "a83301731bf36b160b5f6f8ddf794ec29effb8a97077e1c22075d03bfca4041e"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/38-denied.png",
+    "sha256": "57d194838dc799d264b6f064812e2ab80ec5ac49caa1b7378d9aca93c66ecc2f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/38-preference-failed.png",
+    "sha256": "8cab3ee74b4f5d33fb15e9104fcb4477dc46bbd868135e65c4ccd1af1adf8f3f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/38-preference-saved.png",
+    "sha256": "1b04c476d3c01a455510ba937ae3adb2b2aa8e3be8c05075149d5bb15ac045e6"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/38-reduced-motion.png",
+    "sha256": "e04f9047d086211e28871a53d64c39d8459b145a2074f9d49178d7f1b2a13a4b"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/39-help-centre.png",
+    "sha256": "b0ead6e1cc67afae024c8e48a9afee0e6bda03a706551c729c6ffc6fecb0729d"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-blank-description.png",
+    "sha256": "a5b8e1a365df22f6155ddb964183e675e9839013dd0939110b9ef953c8808bca"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-booking-concern.png",
+    "sha256": "074e74c507d94b024e457e4fbc3d9097c2da7686434ba93e0c8ecd0ca2dc3802"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-other-concern.png",
+    "sha256": "e0518cdbb86c0e0e5edd0b30aa660c86224fbdfc399d6db54b41a8dc4e21b208"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-payment-concern.png",
+    "sha256": "49b16f4d1dd0776f90256faa781ea098768b411c1ce903762a44d077b3e613a1"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-submission-failed.png",
+    "sha256": "6cf20c137d9bc8e7051d220d0add2646387bb533377afdcf3835d963cf8897da"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-submitting.png",
+    "sha256": "2d40cd902794d04e36d28f9b2fcef837078425a3042749ab1929512a5ee391fe"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-subscription-concern.png",
+    "sha256": "b5918b13fef64e047135f6ee7ade79deb85d2fc1e376265c21632af123eef4dc"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/40-validation.png",
+    "sha256": "a5b8e1a365df22f6155ddb964183e675e9839013dd0939110b9ef953c8808bca"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-awaiting-information.png",
+    "sha256": "c4830fb47e0424f978748f51a05d99dbcd16331ef96668cca538ecde9981acbc"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-empty.png",
+    "sha256": "300b1f3b4039757c50925a14b0521bed9e66d1a4c8f741383c8f931d0ab2434f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-loading.png",
+    "sha256": "d01184c6de7aa44815919ba0580c7e834066256ccdbe1df8cf4599b7494848dc"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-populated.png",
+    "sha256": "18269a35a5b0fc63085659c86142899033aede5429875e94664966e0b30b72a0"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-recovery-scheduled.png",
+    "sha256": "873c7ac19e7a1798839803fc0f25f91d1ad0cfb891a0f1bfda7c976ae52b8019"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-resolved.png",
+    "sha256": "4e28049e3b623ade495edec2ec099247be8cb2656a311e91504b54e59918265e"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/41-retrieval-failed.png",
+    "sha256": "b8bf6936c990f440e3e7c30615886095d5c8937efa950152aaaf600acbbce173"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-awaiting-information.png",
+    "sha256": "ad4c576152de618fc82ea0d5d0e06ce74664984bfbc9ee02232a9915bbdcfdca"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-being-reviewed.png",
+    "sha256": "7e8767a4215c79d1165b0800e221eadcd7d5a06af30ae4779e234efb5eaf661f"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-load-failed.png",
+    "sha256": "203e22abdd03c3ceeea0b747ac28a564de55639a3ed207e25085f36c573c6a2c"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-loading.png",
+    "sha256": "262dffc725d0dbd40811e356cc611c3eddb1fb5d3f8f350512a4339dfde4c22a"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-open.png",
+    "sha256": "f70480670e300677b360f76a0517829317ee0fc989370a6aea3bd34cd282a646"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-recovery-scheduled.png",
+    "sha256": "50a7d521fe199748dd3186d3020c19e02e2ad6bae1bb36905abe8e132b5d45bd"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-resolved.png",
+    "sha256": "82ef45832c3d8b6f4f13bbfbbe77663d01252148a8abb15756d9813ff1ef5a56"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-response-sent.png",
+    "sha256": "06d63c097327bf4653ac22ca197e952087ab6afc6fe0334e6c38381801686ba8"
+  },
+  {
+    "path": "design/exports/mobile-M4-37-42-v0.1/state/42-unavailable.png",
+    "sha256": "cd736783a6c59cdc3dbce1d22826ee45b2dece42f08da28791777207bfc4a81f"
+  }
+]

@@ -1,0 +1,1160 @@
+{
+  "scope": "Only the two owner-requested A33 carry-forward checks; no B06 re-audit or design change",
+  "result": [
+    {
+      "width": 1440,
+      "assignedTaskAlreadyExists": true,
+      "assignmentAloneCannotAcceptOriginalOrTemporary": true,
+      "identityAloneCannotAccept": true,
+      "originalCustody": "Office wash depot",
+      "temporaryCustody": "With Ama · Customer premises",
+      "eventCount": 0,
+      "contentHeight": 960,
+      "scrollViewportHeight": 780,
+      "bottomInset": 48,
+      "actions": [
+        {
+          "id": 29240,
+          "name": "Dashboard",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1116
+          }
+        },
+        {
+          "id": 29250,
+          "name": "Bookings",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1190
+          }
+        },
+        {
+          "id": 29260,
+          "name": "Dispatch",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1238
+          }
+        },
+        {
+          "id": 29269,
+          "name": "Routes & monitoring",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1286
+          }
+        },
+        {
+          "id": 29276,
+          "name": "Areas & calendar",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1360
+          }
+        },
+        {
+          "id": 29278,
+          "name": "Catalogue & pricing",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1408
+          }
+        },
+        {
+          "id": 29280,
+          "name": "Subscriptions",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1456
+          }
+        },
+        {
+          "id": 29283,
+          "name": "Customers",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1530
+          }
+        },
+        {
+          "id": 29287,
+          "name": "Employees",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1578
+          }
+        },
+        {
+          "id": 29289,
+          "name": "Drivers & vehicles",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1626
+          }
+        },
+        {
+          "id": 29293,
+          "name": "Vehicles",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1674
+          }
+        },
+        {
+          "id": 29295,
+          "name": "Bins & washing",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1722
+          }
+        },
+        {
+          "id": 29298,
+          "name": "Payments & reports",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1796
+          }
+        },
+        {
+          "id": 29301,
+          "name": "Support & settings",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1870
+          }
+        },
+        {
+          "id": 29305,
+          "name": "Super Admin",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3096,
+            "y": 1856
+          }
+        },
+        {
+          "id": 29308,
+          "name": "Global search",
+          "bounds": {
+            "height": 40,
+            "width": 560,
+            "x": 3353,
+            "y": 1032
+          }
+        },
+        {
+          "id": 29311,
+          "name": "Notifications",
+          "bounds": {
+            "height": 40,
+            "width": 40,
+            "x": 4251,
+            "y": 1032
+          }
+        },
+        {
+          "id": 29316,
+          "name": "Super Admin",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 4303,
+            "y": 1032
+          }
+        },
+        {
+          "id": 29325,
+          "name": "Company bins",
+          "bounds": {
+            "height": 40,
+            "width": 160,
+            "x": 3352,
+            "y": 1204
+          }
+        },
+        {
+          "id": 29329,
+          "name": "Washing",
+          "bounds": {
+            "height": 40,
+            "width": 136,
+            "x": 3524,
+            "y": 1204
+          }
+        },
+        {
+          "id": 29333,
+          "name": "Returns & retrievals",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3672,
+            "y": 1204
+          }
+        },
+        {
+          "id": 29336,
+          "name": "Review scenarios",
+          "bounds": {
+            "height": 40,
+            "width": 168,
+            "x": 3892,
+            "y": 1205
+          }
+        },
+        {
+          "id": 29342,
+          "name": "Retry loading",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3373,
+            "y": 1359
+          }
+        },
+        {
+          "id": 29347,
+          "name": "Reset filters",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3373,
+            "y": 1359
+          }
+        },
+        {
+          "id": 29352,
+          "name": "Clear search",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3373,
+            "y": 1359
+          }
+        },
+        {
+          "id": 29357,
+          "name": "Try again",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3373,
+            "y": 1359
+          }
+        },
+        {
+          "id": 29362,
+          "name": "Back to dashboard",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3373,
+            "y": 1359
+          }
+        },
+        {
+          "id": 29367,
+          "name": "Refresh history",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3373,
+            "y": 1359
+          }
+        },
+        {
+          "id": 29371,
+          "name": "Back to planner",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3352,
+            "y": 1266
+          }
+        },
+        {
+          "id": 29373,
+          "name": "Appointment / access",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 3548,
+            "y": 1266
+          }
+        },
+        {
+          "id": 29375,
+          "name": "Exception / recovery",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 3784,
+            "y": 1266
+          }
+        },
+        {
+          "id": 29392,
+          "name": "Prepare depot release",
+          "bounds": {
+            "height": 40,
+            "width": 240,
+            "x": 3352,
+            "y": 1560
+          }
+        },
+        {
+          "id": 29394,
+          "name": "Open original record",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3604,
+            "y": 1560
+          }
+        },
+        {
+          "id": 29396,
+          "name": "Open temporary record",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 3824,
+            "y": 1560
+          }
+        },
+        {
+          "id": 29403,
+          "name": "Confirm original return",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 4201,
+            "y": 1640
+          }
+        },
+        {
+          "id": 29411,
+          "name": "Confirm temporary retrieval",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 4201,
+            "y": 1770
+          }
+        },
+        {
+          "id": 29419,
+          "name": "Confirm included rubbish",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 4201,
+            "y": 1900
+          }
+        },
+        {
+          "id": 29425,
+          "name": "Open additional wash record",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3369,
+            "y": 2091
+          }
+        },
+        {
+          "id": 29428,
+          "name": "Release additional original",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3369,
+            "y": 2143
+          }
+        },
+        {
+          "id": 29430,
+          "name": "Return additional original",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3653,
+            "y": 2143
+          }
+        }
+      ],
+      "source": "Inspected B06 native graph; B06 playback log independently confirms actual physical confirmations and vertical scrolling at1440. Current narrow playback recorded separately."
+    },
+    {
+      "width": 1366,
+      "assignedTaskAlreadyExists": true,
+      "assignmentAloneCannotAcceptOriginalOrTemporary": true,
+      "identityAloneCannotAccept": true,
+      "originalCustody": "Office wash depot",
+      "temporaryCustody": "With Ama · Customer premises",
+      "eventCount": 0,
+      "contentHeight": 960,
+      "scrollViewportHeight": 780,
+      "bottomInset": 48,
+      "actions": [
+        {
+          "id": 30539,
+          "name": "Dashboard",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3156
+          }
+        },
+        {
+          "id": 30549,
+          "name": "Bookings",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3230
+          }
+        },
+        {
+          "id": 30559,
+          "name": "Dispatch",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3278
+          }
+        },
+        {
+          "id": 30568,
+          "name": "Routes & monitoring",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3326
+          }
+        },
+        {
+          "id": 30575,
+          "name": "Areas & calendar",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3400
+          }
+        },
+        {
+          "id": 30577,
+          "name": "Catalogue & pricing",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3448
+          }
+        },
+        {
+          "id": 30579,
+          "name": "Subscriptions",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3496
+          }
+        },
+        {
+          "id": 30582,
+          "name": "Customers",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3570
+          }
+        },
+        {
+          "id": 30586,
+          "name": "Employees",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3618
+          }
+        },
+        {
+          "id": 30588,
+          "name": "Drivers & vehicles",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3666
+          }
+        },
+        {
+          "id": 30592,
+          "name": "Vehicles",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3714
+          }
+        },
+        {
+          "id": 30594,
+          "name": "Bins & washing",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3762
+          }
+        },
+        {
+          "id": 30597,
+          "name": "Payments & reports",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3836
+          }
+        },
+        {
+          "id": 30600,
+          "name": "Support & settings",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3910
+          }
+        },
+        {
+          "id": 30604,
+          "name": "Super Admin",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2948,
+            "y": 3896
+          }
+        },
+        {
+          "id": 30607,
+          "name": "Global search",
+          "bounds": {
+            "height": 40,
+            "width": 560,
+            "x": 3205,
+            "y": 3072
+          }
+        },
+        {
+          "id": 30610,
+          "name": "Notifications",
+          "bounds": {
+            "height": 40,
+            "width": 40,
+            "x": 4029,
+            "y": 3072
+          }
+        },
+        {
+          "id": 30615,
+          "name": "Super Admin",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 4081,
+            "y": 3072
+          }
+        },
+        {
+          "id": 30624,
+          "name": "Company bins",
+          "bounds": {
+            "height": 40,
+            "width": 160,
+            "x": 3204,
+            "y": 3244
+          }
+        },
+        {
+          "id": 30628,
+          "name": "Washing",
+          "bounds": {
+            "height": 40,
+            "width": 136,
+            "x": 3376,
+            "y": 3244
+          }
+        },
+        {
+          "id": 30632,
+          "name": "Returns & retrievals",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3524,
+            "y": 3244
+          }
+        },
+        {
+          "id": 30635,
+          "name": "Review scenarios",
+          "bounds": {
+            "height": 40,
+            "width": 168,
+            "x": 3744,
+            "y": 3245
+          }
+        },
+        {
+          "id": 30641,
+          "name": "Retry loading",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3225,
+            "y": 3399
+          }
+        },
+        {
+          "id": 30646,
+          "name": "Reset filters",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3225,
+            "y": 3399
+          }
+        },
+        {
+          "id": 30651,
+          "name": "Clear search",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3225,
+            "y": 3399
+          }
+        },
+        {
+          "id": 30656,
+          "name": "Try again",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3225,
+            "y": 3399
+          }
+        },
+        {
+          "id": 30661,
+          "name": "Back to dashboard",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3225,
+            "y": 3399
+          }
+        },
+        {
+          "id": 30666,
+          "name": "Refresh history",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3225,
+            "y": 3399
+          }
+        },
+        {
+          "id": 30670,
+          "name": "Back to planner",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3204,
+            "y": 3306
+          }
+        },
+        {
+          "id": 30672,
+          "name": "Appointment / access",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 3400,
+            "y": 3306
+          }
+        },
+        {
+          "id": 30674,
+          "name": "Exception / recovery",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 3636,
+            "y": 3306
+          }
+        },
+        {
+          "id": 30691,
+          "name": "Prepare depot release",
+          "bounds": {
+            "height": 40,
+            "width": 240,
+            "x": 3204,
+            "y": 3600
+          }
+        },
+        {
+          "id": 30693,
+          "name": "Open original record",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 3456,
+            "y": 3600
+          }
+        },
+        {
+          "id": 30695,
+          "name": "Open temporary record",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 3676,
+            "y": 3600
+          }
+        },
+        {
+          "id": 30702,
+          "name": "Confirm original return",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3979,
+            "y": 3680
+          }
+        },
+        {
+          "id": 30710,
+          "name": "Confirm temporary retrieval",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3979,
+            "y": 3810
+          }
+        },
+        {
+          "id": 30718,
+          "name": "Confirm included rubbish",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3979,
+            "y": 3940
+          }
+        },
+        {
+          "id": 30724,
+          "name": "Open additional wash record",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3221,
+            "y": 4131
+          }
+        },
+        {
+          "id": 30727,
+          "name": "Release additional original",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3221,
+            "y": 4183
+          }
+        },
+        {
+          "id": 30729,
+          "name": "Return additional original",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 3505,
+            "y": 4183
+          }
+        }
+      ],
+      "source": "Inspected B06 native graph; B06 playback log independently confirms actual physical confirmations and vertical scrolling at1440. Current narrow playback recorded separately."
+    },
+    {
+      "width": 1024,
+      "assignedTaskAlreadyExists": true,
+      "assignmentAloneCannotAcceptOriginalOrTemporary": true,
+      "identityAloneCannotAccept": true,
+      "originalCustody": "Office wash depot",
+      "temporaryCustody": "With Ama · Customer premises",
+      "eventCount": 0,
+      "contentHeight": 960,
+      "scrollViewportHeight": 780,
+      "bottomInset": 48,
+      "actions": [
+        {
+          "id": 31660,
+          "name": "Menu",
+          "bounds": {
+            "height": 40,
+            "width": 64,
+            "x": 2252,
+            "y": 5124
+          }
+        },
+        {
+          "id": 31662,
+          "name": "Dashboard",
+          "bounds": {
+            "height": 64,
+            "width": 64,
+            "x": 2252,
+            "y": 5200
+          }
+        },
+        {
+          "id": 31669,
+          "name": "Bookings",
+          "bounds": {
+            "height": 64,
+            "width": 64,
+            "x": 2252,
+            "y": 5280
+          }
+        },
+        {
+          "id": 31677,
+          "name": "Dispatch",
+          "bounds": {
+            "height": 64,
+            "width": 64,
+            "x": 2252,
+            "y": 5360
+          }
+        },
+        {
+          "id": 31684,
+          "name": "Routes & monitoring",
+          "bounds": {
+            "height": 64,
+            "width": 64,
+            "x": 2252,
+            "y": 5440
+          }
+        },
+        {
+          "id": 31690,
+          "name": "Account",
+          "bounds": {
+            "height": 40,
+            "width": 64,
+            "x": 2252,
+            "y": 5936
+          }
+        },
+        {
+          "id": 31693,
+          "name": "Global search",
+          "bounds": {
+            "height": 40,
+            "width": 560,
+            "x": 2353,
+            "y": 5112
+          }
+        },
+        {
+          "id": 31696,
+          "name": "Notifications",
+          "bounds": {
+            "height": 40,
+            "width": 40,
+            "x": 3003,
+            "y": 5112
+          }
+        },
+        {
+          "id": 31701,
+          "name": "Super Admin",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 3055,
+            "y": 5112
+          }
+        },
+        {
+          "id": 31710,
+          "name": "Company bins",
+          "bounds": {
+            "height": 40,
+            "width": 160,
+            "x": 2352,
+            "y": 5284
+          }
+        },
+        {
+          "id": 31714,
+          "name": "Washing",
+          "bounds": {
+            "height": 40,
+            "width": 136,
+            "x": 2524,
+            "y": 5284
+          }
+        },
+        {
+          "id": 31718,
+          "name": "Returns & retrievals",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2672,
+            "y": 5284
+          }
+        },
+        {
+          "id": 31721,
+          "name": "Review scenarios",
+          "bounds": {
+            "height": 40,
+            "width": 168,
+            "x": 2892,
+            "y": 5285
+          }
+        },
+        {
+          "id": 31727,
+          "name": "Retry loading",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2373,
+            "y": 5439
+          }
+        },
+        {
+          "id": 31732,
+          "name": "Reset filters",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2373,
+            "y": 5439
+          }
+        },
+        {
+          "id": 31737,
+          "name": "Clear search",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2373,
+            "y": 5439
+          }
+        },
+        {
+          "id": 31742,
+          "name": "Try again",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2373,
+            "y": 5439
+          }
+        },
+        {
+          "id": 31747,
+          "name": "Back to dashboard",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2373,
+            "y": 5439
+          }
+        },
+        {
+          "id": 31752,
+          "name": "Refresh history",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2373,
+            "y": 5439
+          }
+        },
+        {
+          "id": 31756,
+          "name": "Back to planner",
+          "bounds": {
+            "height": 40,
+            "width": 184,
+            "x": 2352,
+            "y": 5346
+          }
+        },
+        {
+          "id": 31758,
+          "name": "Appointment / access",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 2548,
+            "y": 5346
+          }
+        },
+        {
+          "id": 31760,
+          "name": "Exception / recovery",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 2784,
+            "y": 5346
+          }
+        },
+        {
+          "id": 31777,
+          "name": "Prepare depot release",
+          "bounds": {
+            "height": 40,
+            "width": 240,
+            "x": 2352,
+            "y": 5640
+          }
+        },
+        {
+          "id": 31779,
+          "name": "Open original record",
+          "bounds": {
+            "height": 40,
+            "width": 208,
+            "x": 2604,
+            "y": 5640
+          }
+        },
+        {
+          "id": 31781,
+          "name": "Open temporary record",
+          "bounds": {
+            "height": 40,
+            "width": 224,
+            "x": 2824,
+            "y": 5640
+          }
+        },
+        {
+          "id": 31788,
+          "name": "Confirm original return",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 2953,
+            "y": 5720
+          }
+        },
+        {
+          "id": 31796,
+          "name": "Confirm temporary retrieval",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 2953,
+            "y": 5850
+          }
+        },
+        {
+          "id": 31804,
+          "name": "Confirm included rubbish",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 2953,
+            "y": 5980
+          }
+        },
+        {
+          "id": 31810,
+          "name": "Open additional wash record",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 2369,
+            "y": 6171
+          }
+        },
+        {
+          "id": 31813,
+          "name": "Release additional original",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 2369,
+            "y": 6223
+          }
+        },
+        {
+          "id": 31815,
+          "name": "Return additional original",
+          "bounds": {
+            "height": 40,
+            "width": 272,
+            "x": 2653,
+            "y": 6223
+          }
+        }
+      ],
+      "source": "Inspected B06 native graph; B06 playback log independently confirms actual physical confirmations and vertical scrolling at1440. Current narrow playback recorded separately."
+    }
+  ]
+}

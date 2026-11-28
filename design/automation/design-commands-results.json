@@ -1,0 +1,47 @@
+[
+  {
+    "content": [
+      {
+        "text": "{\n  \"colorProfile\": \"srgb\",\n  \"currentPage\": 1,\n  \"dirty\": false,\n  \"history\": {\n    \"redo\": 0,\n    \"undo\": []\n  },\n  \"id\": 1,\n  \"images\": 0,\n  \"kind\": \"design\",\n  \"name\": \"Untitled\",\n  \"pages\": [\n    {\n      \"background\": \"#1E1E1E\",\n      \"id\": 1,\n      \"name\": \"Page 1\",\n      \"type\": \"PAGE\"\n    }\n  ],\n  \"path\": null,\n  \"selection\": [],\n  \"styles\": [],\n  \"textEdit\": null,\n  \"variables\": 0\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "3 commands (id — label [menu] (shortcut) params; * = undoable):\nfile.new — New design file [File] (Cmd+N) {name?}\nfile.newBoard — New board [File] {name?}  a board: sticky notes, shapes with text, connectors, marker and stamps on a light page\nfile.newFromTemplate — New from template [File] {template (an id from `template.list`), name? (the document's name; default the template's)}  opens a new, unsaved document built from the template → {index, template}; without `template`, returns {templates} (and the app shows them to pick from)\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "8 commands (id — label [menu] (shortcut) params; * = undoable):\npage.add* — Add page {name?} (a name starting with a hyphen adds a divider)\npage.select — Go to page {id | index}\npage.rename* — Rename page {id?, name} (an empty page named with a leading hyphen becomes a divider)\npage.delete* — Delete page {id?}\npage.duplicate* — Duplicate page {id?}\npage.move* — Move page {id?, index}\npage.setBackground* — Page background {id?, color}\npage.list — List pages {}\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "1 commands (id — label [menu] (shortcut) params; * = undoable):\nedit.duplicate* — Duplicate [Edit] (Cmd+D) {ids?, dx?, dy? (page offset; default: the offset of the last duplicate when ids are its copies, still selected; else top-level frames to the right with a 100 gap, everything else in place), map? (true: also return `map`, each original layer's id, descendants included, → its copy's id)}  a main component's copy is an instance of it (a variant stays a new variant in its set)\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "8 commands (id — label [menu] (shortcut) params; * = undoable):\nview.zoomIn — Zoom in [View] (Cmd+=) {}\nview.zoomOut — Zoom out [View] (Cmd+-) {}\nview.zoom100 — Zoom to 100% [View] (Shift+0) {}\nview.zoom50 — Zoom to 50% [View] {}\nview.zoom200 — Zoom to 200% [View] {}\nview.zoomFit — Zoom to fit [View] (Shift+1) {}\nview.zoomSelection — Zoom to selection [View] (Shift+2) {}\nview.zoomAt — Zoom tool {x, y (page point kept in place), out? (zoom out a step), width?, height? (an area to fit instead)}\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+]

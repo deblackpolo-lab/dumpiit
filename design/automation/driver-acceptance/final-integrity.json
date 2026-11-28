@@ -1,0 +1,1774 @@
+{
+  "native": "design/DumpIt-mobile-M5-58-60-v0.2.figcraft",
+  "bytes": 54429341,
+  "sha256": "578922a5231d7e5a1c5812cbb183c7fad239ecd63860c4d72c54129a0063d96a",
+  "source": "design/DumpIt-mobile-M5-58-60-v0.1.figcraft",
+  "sourceHash": "7696f9eff6dc1594dff1464811d8567060f45fdaba05700ebad5d6e5f24d5d15",
+  "sourceUnchanged": true,
+  "preserved": [
+    {
+      "path": "design/DumpIt-mobile-M1-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.4.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-representative-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/assets/collection-worker.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpiit-official-logo-source.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-unbranded-v1.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-unbranded-v1.prompt.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-v2.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-v2.prompt.md",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "docs/DumpIt-Customer-Prototype-Acceptance-v0.1.md",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-52-57-v0.1.figcraft",
+      "pass": true
+    }
+  ],
+  "changedOldNodes": [
+    {
+      "id": 45963,
+      "name": "46 · Today · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 45975,
+      "name": "47 · Assigned jobs · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46005,
+      "name": "49 · Job details · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46059,
+      "name": "46 · Today · compact · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46071,
+      "name": "47 · Assigned jobs · compact · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46101,
+      "name": "49 · Job details · compact · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46155,
+      "name": "46 · Today · large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46167,
+      "name": "47 · Assigned jobs · large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46197,
+      "name": "49 · Job details · large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46251,
+      "name": "46 · Today · android · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46263,
+      "name": "47 · Assigned jobs · android · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46293,
+      "name": "49 · Job details · android · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46347,
+      "name": "46 · Today · compact-large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46359,
+      "name": "47 · Assigned jobs · compact-large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46389,
+      "name": "49 · Job details · compact-large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46443,
+      "name": "46 · Today · normal · empty",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46455,
+      "name": "46 · Today · normal · unavailable",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46467,
+      "name": "46 · Today · normal · offline-stale",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46479,
+      "name": "46 · Today · normal · revoked",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46491,
+      "name": "46 · Today · normal · loading",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46503,
+      "name": "46 · Today · normal · vehicle-unavailable",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46515,
+      "name": "47 · Assigned jobs · normal · empty",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46527,
+      "name": "47 · Assigned jobs · normal · loading",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46539,
+      "name": "47 · Assigned jobs · normal · failure",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46551,
+      "name": "47 · Assigned jobs · normal · offline-stale",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46563,
+      "name": "47 · Assigned jobs · normal · collections",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46575,
+      "name": "47 · Assigned jobs · normal · bin-movements",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46587,
+      "name": "47 · Assigned jobs · normal · completed",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46689,
+      "name": "49 · Job details · normal · washing-no-temporary",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46707,
+      "name": "49 · Job details · normal · no-washing",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46725,
+      "name": "49 · Job details · normal · original-return",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46743,
+      "name": "49 · Job details · normal · temporary-retrieval",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46761,
+      "name": "49 · Job details · normal · delivery",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46779,
+      "name": "49 · Job details · normal · combined-stop",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46797,
+      "name": "49 · Job details · normal · completed-media-unavailable",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 46815,
+      "name": "49 · Job details · normal · assignment-removed",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47278,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47280,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47281,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47284,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47285,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47286,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47306,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47325,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47337,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47349,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47393,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47455,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47519,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47521,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47522,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47525,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47526,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47527,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47547,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47566,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47578,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47590,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47634,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47696,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47760,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47762,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47763,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47766,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47767,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47768,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47788,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47807,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47819,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47831,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47875,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 47937,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48001,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48003,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48004,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48007,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48008,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48009,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48029,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48048,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48060,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48072,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48116,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48178,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48242,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48244,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48245,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48248,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48249,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48250,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48270,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48289,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48301,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48313,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48357,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48419,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48501,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48526,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48536,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48538,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48539,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48542,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48543,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48544,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48564,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48592,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48605,
+      "name": "3 remaining · 2 completed",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48607,
+      "name": "Collections · 1 remaining",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48608,
+      "name": "Bins · 1 delivery · 1 return · 1 retrieval",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48611,
+      "name": "Needs attention",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48612,
+      "name": "RET-FEB-02 · Original return due",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48613,
+      "name": "DMP-M01 · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48633,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48658,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48681,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48706,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48727,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48739,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48751,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48795,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48814,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48826,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48838,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48882,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48901,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48913,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48925,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48969,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 48988,
+      "name": "18 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49000,
+      "name": "22 Baatsona Road · 09:00–12:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49012,
+      "name": "8 Market Lane · 12:00–15:00",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49056,
+      "name": "Account",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49204,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49240,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49276,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49312,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49348,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49384,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 49418,
+      "name": "Arrival / collection",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 51968,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 52015,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 52062,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 52109,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 52156,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 52203,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 52204,
+      "name": "Outstanding assigned return",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54487,
+      "name": "M5 · 52–57 · Handover and recovery sheets",
+      "fields": [
+        "children"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54525,
+      "name": "54 · Return & retrieval · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54579,
+      "name": "57 · Day review · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54597,
+      "name": "52 · Complete pickup · compact · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54687,
+      "name": "57 · Day review · compact · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54705,
+      "name": "52 · Complete pickup · large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54795,
+      "name": "57 · Day review · large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54813,
+      "name": "52 · Complete pickup · android · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54903,
+      "name": "57 · Day review · android · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 54921,
+      "name": "52 · Complete pickup · compact-large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55011,
+      "name": "57 · Day review · compact-large · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55029,
+      "name": "52 · Complete pickup · normal · ready",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55047,
+      "name": "52 · Complete pickup · normal · missing-handover",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55065,
+      "name": "52 · Complete pickup · normal · partial",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55083,
+      "name": "52 · Complete pickup · normal · pending",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55101,
+      "name": "52 · Complete pickup · normal · accepted",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55119,
+      "name": "52 · Complete pickup · normal · failed",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55137,
+      "name": "52 · Complete pickup · normal · duplicate",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55155,
+      "name": "52 · Complete pickup · normal · offline",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55173,
+      "name": "52 · Complete pickup · normal · temporary-required",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55317,
+      "name": "54 · Return & retrieval · normal · original-only",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55407,
+      "name": "54 · Return & retrieval · normal · multiple-partial",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55461,
+      "name": "54 · Return & retrieval · normal · accepted",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55767,
+      "name": "57 · Day review · normal · all-stops-completed",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55785,
+      "name": "57 · Day review · normal · unfinished",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55803,
+      "name": "57 · Day review · normal · open-exception",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55821,
+      "name": "57 · Day review · normal · pending-sync",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55839,
+      "name": "57 · Day review · normal · vehicle-problem",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55857,
+      "name": "57 · Day review · normal · no-work",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 55875,
+      "name": "57 · Day review · normal · closed-unfinished",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 56022,
+      "name": "Confirm assigned location",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 56089,
+      "name": "Confirm assigned location",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 56852,
+      "name": "DMP-M02 · With driver\nWashing and original return outstanding",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 56889,
+      "name": "DMP-M02 · With driver\nWashing and original return outstanding",
+      "fields": [
+        "bound"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 59904,
+      "name": "M5 · 58–60 · Compact enlarged",
+      "fields": [
+        "flows"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 59906,
+      "name": "58 · Work history · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 59922,
+      "name": "Content",
+      "fields": [
+        "height"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 59940,
+      "name": "60 · Account · normal · main",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60221,
+      "name": "58 · Work history · compact-large · compact-enlarged",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60237,
+      "name": "Content",
+      "fields": [
+        "height"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60291,
+      "name": "Kofi Owusu authorised history",
+      "fields": [
+        "visible",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60299,
+      "name": "Ama Mensah authorised history",
+      "fields": [
+        "transform",
+        "visible",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60307,
+      "name": "Mensah Stores authorised history",
+      "fields": [
+        "transform",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60315,
+      "name": "Ama Mensah authorised history",
+      "fields": [
+        "transform",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60325,
+      "name": "Clear filters",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60563,
+      "name": "Kofi Owusu authorised history",
+      "fields": [
+        "visible",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60571,
+      "name": "Ama Mensah authorised history",
+      "fields": [
+        "transform",
+        "visible",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60579,
+      "name": "Mensah Stores authorised history",
+      "fields": [
+        "transform",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60587,
+      "name": "Ama Mensah authorised history",
+      "fields": [
+        "transform",
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60597,
+      "name": "Clear filters",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    },
+    {
+      "id": 60661,
+      "name": "Apply filters",
+      "fields": [
+        "interactions"
+      ],
+      "driverScope": true
+    }
+  ],
+  "unexpectedChangedNodes": [],
+  "variableChanges": [
+    {
+      "id": "VariableID:947",
+      "name": "d60Kofi",
+      "old": {
+        "VariableCollectionId:11/mode1": {
+          "type": "boolean",
+          "value": true
+        }
+      },
+      "new": {
+        "VariableCollectionId:11/mode1": {
+          "type": "boolean",
+          "value": false
+        }
+      }
+    },
+    {
+      "id": "VariableID:948",
+      "name": "d60Ama",
+      "old": {
+        "VariableCollectionId:11/mode1": {
+          "type": "boolean",
+          "value": true
+        }
+      },
+      "new": {
+        "VariableCollectionId:11/mode1": {
+          "type": "boolean",
+          "value": false
+        }
+      }
+    }
+  ],
+  "newVariables": 8,
+  "stylesUnchanged": true,
+  "imagesUnchanged": true,
+  "designMdUnchanged": true,
+  "sidecarUnchanged": true
+}

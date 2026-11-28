@@ -1,0 +1,21 @@
+{
+  "method": "Manual interaction with the installed FigCraft 0.18.1 presentation, using native Windows computer control; screenshots observed after state settled.",
+  "date": "2026-11-21",
+  "checks": [
+    "Dashboard exception counter opened A07 filtered to the single PAY-B01-06 investigation.",
+    "Opening that row displayed Kojo Addy, 3 Market Lane, receipt and unresolved collection capacity; payment was not represented as confirmed collection.",
+    "Source drawer Open daily handover reached A08.",
+    "Recording handover without a note showed required-note feedback.",
+    "Clicking the note fixture and confirming showed Saving, then review HR-20270215-01. Five scheduled/two completed/three outstanding/two unassigned and two original returns/one temporary retrieval stayed unchanged.",
+    "Areas navigation reached A09. Spintex COM-SP01 opened its community drawer, Baatsona SUB-BA01 opened A10, and Open collection calendar reached A11.",
+    "Calendar capacity fixture changed 5 to 6; reason fixture and affected-booking review disclosed five accepted records, existing prices/funding, four monthly collections and retained bin obligations.",
+    "The impact drawer scrolled to Cancel change. Discard confirmation returned to A11 with 5/5 Full and SCHED-SAMPLE-01 unchanged.",
+    "At 1024px, A11 content scrolled to the stacked Selected day panel, Edit availability, View affected work, price link and Back to area; the header and rail remained outside the scrolling content.",
+    "At 1024px, A07 table scrolled horizontally until Next action and Open were fully visible; no text compression was used."
+  ],
+  "observedCorrections": [
+    "Initial FigCraft playback had long variable-update delays. Redundant writes were guarded; several transitions still take a few seconds to settle, so no product performance claim is made.",
+    "Handover result feedback initially carried into unrelated areas/calendar navigation. Navigation now clears the transient result feedback; saved handover state remains retained."
+  ],
+  "limits": ["Not every review fixture was manually played; broader state checks use the separately reported compiled interaction-graph inspection.","Fields use clickable sample values rather than real text entry.","No React/TypeScript web frontend, native mobile runtime, browser DOM, operating-system keyboard, assistive-technology, backend, payment, dispatch, scheduling, physical custody or deletion action was tested."]
+}

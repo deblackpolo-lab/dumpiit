@@ -1,0 +1,78 @@
+{
+  "focusedChrome": {
+    "startTime": "2026-11-27T19:00:35.684Z",
+    "duration": 50903.094000000005,
+    "expected": 19,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "catalogueCopies": {
+    "changed": 0,
+    "checked": 5
+  },
+  "notRun": [
+    "Native mobile/runtime",
+    "OS keyboard",
+    "Screen reader",
+    "FigCraft playback",
+    "Real provider delivery",
+    "Personal-data deletion",
+    "Backend authorisation"
+  ],
+  "typecheck": {
+    "exitCode": 0
+  },
+  "remaining": [
+    "O1–O8",
+    "General staff/approval/publication authority",
+    "Identity/legal retention/closure",
+    "Real fuel eligibility",
+    "Final Admin logo",
+    "Existing Vite chunk-size advisory; broad optimisation deferred"
+  ],
+  "historicalFullFigCraftAcceptance": "BLOCKED",
+  "preservedOriginals": {
+    "changed": 0,
+    "checked": 2731
+  },
+  "milestone": "A65–A69",
+  "status": "Pending owner functional review; stopped at A69",
+  "build": {
+    "exitCode": 0,
+    "command": "npm run build",
+    "checkedAt": "2026-11-27T19:01:51.0014299Z"
+  },
+  "unit": {
+    "failed": 0,
+    "files": 15,
+    "total": 278,
+    "passed": 278,
+    "earlierCases": 256,
+    "newSupportCases": 22
+  },
+  "checkedAt": "2026-11-27T19:13:01.6517818Z",
+  "screenshots": {
+    "inspectedFilesChanged": 0,
+    "saved": 45,
+    "inspected": 20,
+    "uninspected": 25
+  },
+  "lint": {
+    "exitCode": 0
+  },
+  "fullChrome": {
+    "earlierCases": 163,
+    "completeSingleRun": true,
+    "newSupportCases": 19,
+    "sourceHeldFixed": true,
+    "stats": {
+      "startTime": "2026-11-27T19:01:52.877Z",
+      "duration": 592896.268,
+      "expected": 182,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  }
+}

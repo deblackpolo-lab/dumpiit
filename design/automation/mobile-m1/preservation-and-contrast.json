@@ -1,0 +1,20 @@
+{
+  "originalNativeUnchanged": true,
+  "originalNativeSHA256": "1733805BB029FFE931400817228DE7D199E2532EC08C83A604144FBA589E8425",
+  "originalAssets": {
+    "checked": 1,
+    "changed": []
+  },
+  "originalExports": {
+    "checked": 8,
+    "changed": []
+  },
+  "nominalPaletteContrast": {
+    "primaryTextOnCanvas": 18.64,
+    "supportingTextOnCanvas": 10.27,
+    "placeholderOnField": 6.97,
+    "controlOutlineOnField": 3.5,
+    "darkCheckOnSuccess": 10.9
+  },
+  "limits": "Palette calculations and file preservation checks only; not WCAG certification or runtime tests."
+}

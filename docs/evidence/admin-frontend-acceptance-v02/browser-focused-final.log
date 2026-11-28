@@ -1,0 +1,40 @@
+
+> @dumpiit/admin@0.1.0 test:browser
+> playwright test routing-workflows.spec.ts operations.spec.ts --workers=2
+
+
+Running 27 tests using 2 workers
+
+(node:12588) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:30984) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 e2e\operations.spec.ts:7:1 › an interrupted collection stays unfinished through investigation and handover (4.1s)
+  ok  3 e2e\operations.spec.ts:71:1 › source inspection and recovery retain notes with the correct record (3.4s)
+  ok  4 e2e\operations.spec.ts:162:1 › Journey A: assignment updates details, list, dashboard and history (2.7s)
+  ok  2 e2e\routing-workflows.spec.ts:183:1 › A — original MAJ-A01 reproduction now confirms retained-history reassignment across owning screens (12.7s)
+  ok  5 e2e\operations.spec.ts:192:1 › Journey B: accepted collection progress updates all projections and keeps bin work owed (4.0s)
+  ok  7 e2e\operations.spec.ts:242:1 › Journey C: unresolved paid booking cannot be assigned and its source stays unchanged (2.2s)
+  ok  6 e2e\routing-workflows.spec.ts:299:1 › D/E — original MAJ-A02 reproduction now saves keyboard-operated order through navigation and refresh (4.1s)
+  ok  8 e2e\operations.spec.ts:273:1 › Journey D: sign-in recovery preserves the dispatch destination and resource draft (2.0s)
+  ok  9 e2e\routing-workflows.spec.ts:379:3 › B — unavailable Driver is rejected without replacing the current owner (2.1s)
+  ok 11 e2e\routing-workflows.spec.ts:379:3 › B — unauthorised Driver is rejected without replacing the current owner (1.8s)
+  ok 10 e2e\operations.spec.ts:305:1 › Journey E: daily review retains owed originals, temporary retrieval and pending actions (4.4s)
+  ok 12 e2e\routing-workflows.spec.ts:379:3 › B — conflicting vehicle is rejected without replacing the current owner (1.8s)
+  ok 14 e2e\routing-workflows.spec.ts:417:1 › B/O8 — completed and uncertain work cannot be forced through reassignment (2.0s)
+  ok 13 e2e\operations.spec.ts:372:1 › conflicts and failed saves retain the draft and accepted assignments (2.3s)
+  ok 16 e2e\operations.spec.ts:426:1 › investigation updates shared history without resolving payment, capacity or custody (1.9s)
+  ok 15 e2e\routing-workflows.spec.ts:444:1 › C — repeated confirmation and same replacement cannot add another accepted event (3.0s)
+  ok 17 e2e\operations.spec.ts:460:1 › mock sign-out denies unknown staff and restores the exact record with read-only permissions (1.4s)
+  ok 18 e2e\routing-workflows.spec.ts:464:1 › F — restore/cancel retain accepted order and a competing tab cannot overwrite the saved route (4.2s)
+  ok 19 e2e\operations.spec.ts:479:1 › reset is explicit and representative new screens remain operable at 1024px (4.6s)
+  ok 20 e2e\routing-workflows.spec.ts:518:1 › G/H — transfer between canonical routes preserves unrelated order and supports later destination ordering (6.1s)
+  ok 21 e2e\routing-workflows.spec.ts:604:1 › failed reassignment save keeps its review; retry accepts the same action once (2.5s)
+  ok 22 e2e\routing-workflows.spec.ts:623:1 › failed order save retains draft; retry posts one order without changing assignments (2.5s)
+  ok 23 e2e\routing-workflows.spec.ts:651:1 › dispatch scope loss disables reassignment and route-order writes after direct load and refresh (3.2s)
+  ok 24 e2e\routing-workflows.spec.ts:675:1 › schema13 accepted history migrates without hydration writes; reassignment saves14 and reset restores canonical fixtures (1.9s)
+  ok 25 e2e\routing-workflows.spec.ts:704:1 › corrupt route history is retained for explicit recovery instead of replacing accepted records (2.5s)
+  ok 26 e2e\routing-workflows.spec.ts:729:1 › Attention and Handover use the reassigned owner for a later independently recorded collection issue (4.1s)
+  ok 27 e2e\routing-workflows.spec.ts:754:1 › stale reassignment confirmation cannot overwrite a newer accepted owner from another tab (3.7s)
+
+  27 passed (1.0m)

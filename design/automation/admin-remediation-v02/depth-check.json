@@ -1,0 +1,7 @@
+{
+  "method": "Flatten else-only conditional chains; branch order and mutation timing preserved",
+  "commands": 3826,
+  "maxBefore": 67,
+  "maxAfter": 59,
+  "bad": []
+}

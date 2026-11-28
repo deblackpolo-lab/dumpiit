@@ -1,0 +1,8 @@
+# Preserve saved bytes and historical evidence hashes; no implicit EOL rewrite.
+* -text
+*.figcraft filter=lfs diff=lfs merge=lfs -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
+*.woff2 -text

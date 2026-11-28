@@ -1,0 +1,66 @@
+{
+  "passed": 15,
+  "total": 15,
+  "checks": [
+    {
+      "name": "Recovery reason visibly binds entered value",
+      "pass": true
+    },
+    {
+      "name": "Resolution reason visibly binds entered value",
+      "pass": true
+    },
+    {
+      "name": "New case category is retained without inherited service source",
+      "pass": true
+    },
+    {
+      "name": "Owner / follow-up protects unsaved draft",
+      "pass": true
+    },
+    {
+      "name": "Review recovery protects unsaved draft",
+      "pass": true
+    },
+    {
+      "name": "Review resolution protects unsaved draft",
+      "pass": true
+    },
+    {
+      "name": "Customer update mutation visibility follows notification capability",
+      "pass": true
+    },
+    {
+      "name": "All thirteen template bodies use only their permitted variables",
+      "pass": true
+    },
+    {
+      "name": "Rendered date strings have readable word and comma spacing",
+      "pass": true
+    },
+    {
+      "name": "Template review and cancellation never duplicate draft copy",
+      "pass": true
+    },
+    {
+      "name": "Published v2 retains edited content while historical v1 is immutable",
+      "pass": true
+    },
+    {
+      "name": "Ama row follow-up and privacy statuses are scoped independently",
+      "pass": true
+    },
+    {
+      "name": "Case and recovery links retain 1440 layout",
+      "pass": true
+    },
+    {
+      "name": "Case and recovery links retain 1366 layout",
+      "pass": true
+    },
+    {
+      "name": "Case and recovery links retain 1024 layout",
+      "pass": true
+    }
+  ]
+}

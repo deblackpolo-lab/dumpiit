@@ -1,0 +1,141 @@
+{
+  "id": "A12",
+  "route": "/catalogue",
+  "heading": "Service catalogue",
+  "text": "Service catalogueMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CataloguePlansPricingPrice previewSearch catalogueCatalogue typeAll typesServiceBinWasteVehicleStatusAll statusesConfigured sampleDraftClearCreate service draftDefinition / codeType / stateAvailability / eligibilityDetailsActionStandard waste collectionSVC-COLLECTIONServiceConfigured sampleAvailableSample supportedCompany bins emptied onsite; included transport for the eligible binned fixture.Open Standard waste collectionBin washingSVC-WASHServiceConfigured sampleAvailableSample supportedSeparate selected-bin service. Return the same originals.Open Bin washingTemporary replacement binSVC-TEMPServiceConfigured sampleAvailableSample supportedOptional paid replacement; retrieval includes ANY new rubbish inside. Company property.Open Temporary replacement binSpecial-date collectionSVC-SPECIALServiceConfigured sampleAvailableSample supportedAvailable date and configured surcharge required. No availability override.Open Special-date collectionAdditional / loose-load collectionSVC-LOOSEServiceConfigured sampleAvailableSample supportedSeparate sample load branch; no subscription move/additional policy inferred.Open Additional / loose-load collectionCompatible optional vehicle serviceSVC-VEHICLEServiceConfigured sampleAvailableSample supportedA configured upgrade difference; actual fleet assignment stays internal.Open Compatible optional vehicle serviceSmall binBIN-SBinConfigured sampleAvailableSample supportedCompany property; collection / selected washing / same-size optional replacement.Open Small binMedium binBIN-MBinConfigured sampleAvailableSample supportedCompany property; collection / selected washing / same-size optional replacement.Open Medium binLarge binBIN-LBinConfigured sampleAvailableSample supportedCompany property; collection / selected washing / same-size optional replacement.Open Large binGeneral household wasteWASTE-GENWasteConfigured sampleAvailableSample supportedBinned or explicitly compatible loose sample load.Open General household wasteGarden wasteWASTE-GARDENWasteConfigured sampleAvailableSample supportedGeneral + garden may combine with one shared-load surcharge.Open Garden wasteBulky itemsWASTE-BULKYWasteConfigured sampleAvailableSample supportedLoose-load branch only; not with garden waste.Open Bulky itemsHazardous materialsWASTE-UNSUPPORTEDWasteConfigured sampleUnavailableUnsupportedUnsupported; no vehicle or licensing claim.Open Hazardous materialsRubber/plasticWASTE-DETAIL-1WasteConfigured sampleAvailableUnresolvedO4 classification / vehicle compatibility unresolved; no confirmed price.Open Rubber/plasticFood remainsWASTE-DETAIL-2WasteConfigured sampleAvailableUnresolvedO4 classification / vehicle compatibility unresolved; no confirmed price.Open Food remainsMetalsWASTE-DETAIL-3WasteConfigured sampleAvailableUnresolvedO4 classification / vehicle compatibility unresolved; no confirmed price.Open MetalsWoodWASTE-DETAIL-4WasteConfigured sampleAvailableUnresolvedO4 classification / vehicle compatibility unresolved; no confirmed price.Open WoodLiquid wasteWASTE-DETAIL-5WasteConfigured sampleAvailableUnresolvedO4 classification / vehicle compatibility unresolved; no confirmed price.Open Liquid wasteOpen-bed truckVEH-OPENVehicleConfigured sampleAvailableSample supportedB03 loose-load simulation score ≤8, not physical capacity.Open Open-bed truckBox truckVEH-BOXVehicleConfigured sampleAvailableSample supportedB03 loose-load simulation score ≤16; configured upgrade difference.Open Box truck",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Create service draft",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Standard waste collection",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Bin washing",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Temporary replacement bin",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Special-date collection",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Additional / loose-load collection",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Compatible optional vehicle service",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Small bin",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Medium bin",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Large bin",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open General household waste",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Garden waste",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Bulky items",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Hazardous materials",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Rubber/plastic",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Food remains",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Metals",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Wood",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Liquid waste",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Open-bed truck",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open Box truck",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "text": "Price preview",
+      "href": "/price-preview"
+    }
+  ],
+  "inputs": 3,
+  "rows": 20,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

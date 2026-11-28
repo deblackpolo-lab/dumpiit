@@ -1,0 +1,167 @@
+{
+  "location": {
+    "root": 50122,
+    "body": 50122,
+    "c": 342,
+    "w": 390,
+    "large": false,
+    "title": "Location access",
+    "actions": {
+      "Navigate to assigned stop": 50125,
+      "Return from settings": 50127
+    }
+  },
+  "office": {
+    "root": 50129,
+    "body": 50129,
+    "c": 342,
+    "w": 390,
+    "large": false,
+    "title": "Contact office",
+    "actions": {
+      "Back to Today": 50132
+    }
+  },
+  "calc": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Selected != 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:780",
+              "value": "View handover"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Arrived",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Started",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:780",
+                              "value": "Continue collection"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:780",
+                              "value": "Start collection"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:780",
+                      "value": "Arrive at stop"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Emptied1 && m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:781",
+              "value": "2 of 2 bins serviced"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Emptied1 || m5Emptied2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:781",
+                      "value": "1 of 2 bins serviced · Partial"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:781",
+                      "value": "0 of 2 bins serviced"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:783",
+      "expression": "m5Selected == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:784",
+      "expression": "m5Selected == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:785",
+      "expression": "m5Selected == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:786",
+      "expression": "m5Filter == \"All assigned\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:787",
+      "expression": "m5Filter == \"Collections\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:788",
+      "expression": "m5Filter == \"Bin movements\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:789",
+      "expression": "m5Filter == \"Completed\""
+    }
+  ]
+}

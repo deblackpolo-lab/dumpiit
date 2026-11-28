@@ -1,0 +1,3 @@
+import fs from'node:fs';import{readNative}from'../admin-acceptance/archive.mjs';const p='design/automation/admin-remediation-v02/',m=JSON.parse(fs.readFileSync(p+'model.json')),s=JSON.parse(fs.readFileSync(p+'payload.json')),d=readNative(m.path);
+function tree(doc,id,n=0){const x=doc.nodes[id];return{id,name:x.name,type:x.type,component:x.component,componentName:doc.nodes[x.component]?.name,source:x.source,props:x.props,prop_refs:x.prop_refs,overrides:x.overrides,bound:x.bound,children:n<3?(x.children||[]).map(i=>tree(doc,i,n+1)):(x.children||[]).length};}
+console.log(JSON.stringify({source:tree(s,66114),actual:tree(d,m.nodeMap[66114])},null,2));

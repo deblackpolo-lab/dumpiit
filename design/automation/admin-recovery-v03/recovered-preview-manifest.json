@@ -1,0 +1,128 @@
+{
+  "sourceNative": "design/DumpIt-Admin-Acceptance-v0.2.figcraft",
+  "sourceSha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded",
+  "method": "Installed FigCraft CLI, saved-action fixture state, static rendering only",
+  "inspected": 12,
+  "files": [
+    {
+      "name": "A70-saved-corrected-1440",
+      "root": 65305,
+      "path": "design/exports/admin-acceptance-v0.3/A70-saved-corrected-1440.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 234832,
+      "width": 1440,
+      "height": 900,
+      "sha256": "8870598a6d39271d8cf388c44641aaffedaee0a68117d97c1016a51cd667d1c1"
+    },
+    {
+      "name": "A01-saved-corrected-1440",
+      "root": 779,
+      "path": "design/exports/admin-acceptance-v0.3/A01-saved-corrected-1440.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 213406,
+      "width": 1440,
+      "height": 900,
+      "sha256": "36863a50dd5e8310b45759093c379cf866119449114f65e30a54a60a7d873a18"
+    },
+    {
+      "name": "A02-saved-corrected-1440",
+      "root": 959,
+      "path": "design/exports/admin-acceptance-v0.3/A02-saved-corrected-1440.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 254218,
+      "width": 1440,
+      "height": 900,
+      "sha256": "adb1006e715b235c3c012c7f8950b117d616599e13785bc67016812e50df978c"
+    },
+    {
+      "name": "A39-saved-corrected-1440",
+      "root": 33565,
+      "path": "design/exports/admin-acceptance-v0.3/A39-saved-corrected-1440.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 196618,
+      "width": 1440,
+      "height": 900,
+      "sha256": "6787917b15f1af15e5c8fa0f7cde0685c69f1d537247b1374007febaf162608c"
+    },
+    {
+      "name": "A66-saved-corrected-1440",
+      "root": 61185,
+      "path": "design/exports/admin-acceptance-v0.3/A66-saved-corrected-1440.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 221827,
+      "width": 1440,
+      "height": 900,
+      "sha256": "f7ac04e21642a5634ac8a3f0d06594ae785a4bdc40f84383e841e36fd6efd96a"
+    },
+    {
+      "name": "A70-saved-corrected-1024",
+      "root": 68289,
+      "path": "design/exports/admin-acceptance-v0.3/A70-saved-corrected-1024.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 156680,
+      "width": 1024,
+      "height": 900,
+      "sha256": "cf9e0ab7f5e7d34d3d445af9cd6bc9b6fdb068f3e2cc972a580ea935f2999f14"
+    },
+    {
+      "name": "A01-saved-corrected-1366",
+      "root": 6877,
+      "path": "design/exports/admin-acceptance-v0.3/A01-saved-corrected-1366.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 212693,
+      "width": 1366,
+      "height": 900,
+      "sha256": "6d118fc0f9153233a9ec6d5f400edddfc93bb6ea66e5820dc1a81797bdc47814"
+    },
+    {
+      "name": "Shared-workspace-drawer-corrected",
+      "root": 9398,
+      "path": "design/exports/admin-acceptance-v0.3/Shared-workspace-drawer-corrected.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 63462,
+      "width": 680,
+      "height": 716,
+      "sha256": "19ac1289e54f15112bf5e15f13ba718f1be0372951ecc76a22c099fa79032a22"
+    },
+    {
+      "name": "A21-original-with-Ama-temporary-owed",
+      "root": 20130,
+      "path": "design/exports/admin-acceptance-v0.3/A21-original-with-Ama-temporary-owed.png",
+      "stateSource": "Saved v0.2 focused-check scenario; static state, not actual GUI playback",
+      "bytes": 172242,
+      "width": 1440,
+      "height": 900,
+      "sha256": "91a0626f375a18d77c93411374b0a01f4665cb39eedc160e8f53c578b41ab138"
+    },
+    {
+      "name": "A33-accepted-original-temporary-owed",
+      "root": 29246,
+      "path": "design/exports/admin-acceptance-v0.3/A33-accepted-original-temporary-owed.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 192267,
+      "width": 1440,
+      "height": 900,
+      "sha256": "5556e9a32385d09c1d0e8bab534b03e09717b05adc3ed63f22dfb3553fcad089"
+    },
+    {
+      "name": "A49-settlement-source-account",
+      "root": 43026,
+      "path": "design/exports/admin-acceptance-v0.3/A49-settlement-source-account.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 202302,
+      "width": 1440,
+      "height": 900,
+      "sha256": "f500e01823f5596281bbab8f03f3ce8ad7deb023144b33b826b140ba5338c4d9"
+    },
+    {
+      "name": "A60-matched-settlement-overview",
+      "root": 56434,
+      "path": "design/exports/admin-acceptance-v0.3/A60-matched-settlement-overview.png",
+      "stateSource": "State selected from saved-action evaluator; rendered by installed FigCraft CLI. Static evidence only.",
+      "bytes": 195588,
+      "width": 1440,
+      "height": 900,
+      "sha256": "b0a3f71065bdba4e944e558508aaa14f134b2536ef9c5f11198d73bbf9387d9e"
+    }
+  ]
+}

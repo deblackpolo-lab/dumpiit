@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "verdict": "BLOCKED",
+  "report": "docs/DumpIt-Admin-Prototype-Acceptance-v0.1.md",
+  "reportSHA256": "6db9bf8cd3c4b347e804ea073020a22fa643e74515b0ffb20727d684d89e8b60",
+  "uniquePrimaries": 75,
+  "groups": 21,
+  "widthStudies": 225,
+  "nativeManifestMatches": 14,
+  "priorPNGHashesChecked": 534,
+  "newAssertions": 235,
+  "newAssertionsPassed": 234,
+  "newAssertionFailures": [
+    {
+      "name": "All actual action references resolve and important workflows are reachable",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert(ids.has(a.dest))\n",
+      "batch": "B14"
+    }
+  ],
+  "additionalCustodyFailure": "MAJ-03",
+  "criticalDefectsDemonstrated": 0,
+  "majorDefects": [
+    "MAJ-01",
+    "MAJ-02",
+    "MAJ-03"
+  ],
+  "newNativeFiles": 0,
+  "newPNGExports": 0,
+  "preservation": {
+    "checked": 6366,
+    "unchanged": 6366,
+    "changed": []
+  },
+  "stopped": true
+}

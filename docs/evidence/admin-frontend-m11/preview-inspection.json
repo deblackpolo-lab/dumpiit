@@ -1,0 +1,340 @@
+{
+  "milestone": "Admin A50–A55",
+  "date": "2026-11-27",
+  "captured": 40,
+  "selectedOpenedAndInspected": 28,
+  "scope": "12 main desktop/compact, four compact horizontally scrolled tables and 12 selected state previews opened with the local image viewer across the task. The other 12 saved state images have browser assertions but were not independently visually inspected.",
+  "timing": "All 40 hashes identify final saved captures. Some desktop main views were first inspected before the final local spacing/disclosure and fuel-copy refinements; compact final views and affected state/count views were inspected after their refinements. This is not a claim that every final hashed image was independently re-opened.",
+  "observedAndCorrected": [
+    "Separated adjacent action/card groups with scoped 16px vertical spacing.",
+    "Kept wide inventory tables in focusable horizontal scroll containers; removed sticky last-data-column overlap. Keyboard ArrowRight and last-cell bounds were tested.",
+    "Placed retained source notes in operable disclosures instead of repeating expanded ledger rows.",
+    "Linked pending requests/counts/incidents from item detail without moving accepted stock.",
+    "Removed duplicate editable count capture after its snapshot was saved; final count/conflict cases rerun.",
+    "Kept count-linked shortage from holding the same two units again after correction.",
+    "Replaced the future screen-number fuel label with the meaningful separate Office fuel boundary."
+  ],
+  "remaining": "Purposeful long forms/tables scroll. Broad visual polishing is deferred. No unresolved clipping or displaced-control issue was observed in the selected previews; this is bounded static inspection, not comprehensive accessibility certification.",
+  "previews": [
+    {
+      "file": "A50-1024.png",
+      "bytes": 87452,
+      "width": 1024,
+      "height": 1235,
+      "sha256": "24d5b96427ee889f14f15f60e4b882854e545f1046e773f9c76c43e2d0d766a9",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A50-390-scrolled.png",
+      "bytes": 34421,
+      "width": 390,
+      "height": 900,
+      "sha256": "b0db6c8c831af9a9f0782f8fce0c90aa1e950508117006ee2cd49dc26f2f928f",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A50-390.png",
+      "bytes": 71263,
+      "width": 390,
+      "height": 1593,
+      "sha256": "0af01f3af4b84695aa42db91f5d9db9b801a0e2fc8f100b391be2005fe7d329c",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A50-duplicate-item-rejected.png",
+      "bytes": 95340,
+      "width": 1440,
+      "height": 900,
+      "sha256": "5db03a951baebee44b2d2b508f7c22511c122c8842c251e94e5357a1a90bfcf0",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A51-1024.png",
+      "bytes": 95869,
+      "width": 1024,
+      "height": 1375,
+      "sha256": "52667c0ea5e5827eb84d6a1e3af51109458fdcaf0b171da201e863b8ac23554b",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A51-390-scrolled.png",
+      "bytes": 35169,
+      "width": 390,
+      "height": 900,
+      "sha256": "4c6195bb168857fd2e2d7d5e337e1ead9fc4dbbb439d706ad30e9936ae5476c3",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A51-390.png",
+      "bytes": 74863,
+      "width": 390,
+      "height": 1726,
+      "sha256": "19d19f1cbe3182ebd38a851db57dc5a17789490be92d61fbe913e0ab1670a658",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A51-damage-held2-no-automatic-loss.png",
+      "bytes": 132054,
+      "width": 1440,
+      "height": 1489,
+      "sha256": "b02458f85300db1d1401d9bf2217afea5aab5dab91ac890d12bb2b10b76b6a54",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A51-issued4-recorded16-available14.png",
+      "bytes": 131675,
+      "width": 1440,
+      "height": 1463,
+      "sha256": "c29cd71c518371ca5ed155bbc03cec82e6a1501767b0119d930c4af0062244ed",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A51-pending-issue-keeps20.png",
+      "bytes": 132460,
+      "width": 1440,
+      "height": 1489,
+      "sha256": "3b736c0a8db736ba89bae381c9971f1925268621102f4b5d36664657c2568481",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A51-returned2-recorded18.png",
+      "bytes": 138922,
+      "width": 1440,
+      "height": 1551,
+      "sha256": "e16efeac29e9aa74e54f774015c43b056acf2f62f467703aaab895ca8a1a3abd",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A51-transfer3-office17-depot3-total20.png",
+      "bytes": 131897,
+      "width": 1440,
+      "height": 1463,
+      "sha256": "f3b4593d624c745b7646df21cb4c521ec6907bfeed21f91bca8fba3c05238ada",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A52-1024.png",
+      "bytes": 105234,
+      "width": 1024,
+      "height": 1538,
+      "sha256": "cbb0b4c62d463d59970227e39aab07a3d8f5f3d25f242bbdf9aa822f5d79dd27",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A52-390-scrolled.png",
+      "bytes": 31260,
+      "width": 390,
+      "height": 900,
+      "sha256": "8bdd918a94d6e5757f6bf7aab12228d0b861a9a1975cc4c9a7ce1f8c408db5ed",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A52-390.png",
+      "bytes": 64297,
+      "width": 390,
+      "height": 1570,
+      "sha256": "802aaf87b5d074f0ef54f4a7d54b696c030d9df60273dc013d57be0d190a92bd",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A52-accepted55-rejected5-undelivered40.png",
+      "bytes": 94671,
+      "width": 1440,
+      "height": 924,
+      "sha256": "178883ba9636810aec18bdd84b51a3ca5dd38f36dd85b04e7107e324177b53d7",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A52-damaged-return-not-usable.png",
+      "bytes": 116400,
+      "width": 1440,
+      "height": 900,
+      "sha256": "5a56839387956e9750a13989e06c32373728690f21e508653a7b2e2256a990f0",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-duplicate-issue-rejected.png",
+      "bytes": 112550,
+      "width": 1440,
+      "height": 900,
+      "sha256": "7134033bb7c7df57c4664806b746d5235a61c8239b385317a4443b5887aeb1ae",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-duplicate-transfer-rejected.png",
+      "bytes": 117749,
+      "width": 1440,
+      "height": 900,
+      "sha256": "d619a02c138411dc5e8c728dc402fb0237cb582080d9b4a3ca1d1d052b09ba7d",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-excess-return-rejected.png",
+      "bytes": 115143,
+      "width": 1440,
+      "height": 900,
+      "sha256": "27fa70dab818212782d176882cfde155bdee6de9e088413ed98e132d01683186",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-failed-save-retains-stock20.png",
+      "bytes": 111473,
+      "width": 1440,
+      "height": 900,
+      "sha256": "3c98e19cd95c039d638966ee7701ccf5284c6f38c43e701230027d60c7ee0105",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-failed-transfer-no-movement.png",
+      "bytes": 208674,
+      "width": 1440,
+      "height": 2904,
+      "sha256": "e6272d65f23269f293332e884d8849e826639d0a052a0e9a3fb2c77d9af9fddd",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-read-only-movement-denied.png",
+      "bytes": 111419,
+      "width": 1440,
+      "height": 900,
+      "sha256": "4b3e90a4f5bae878b52526a6c2bd50badf707a377e597855bc6c97cbeccc0e85",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A52-uncertain-transfer-no-blind-retry.png",
+      "bytes": 119694,
+      "width": 1440,
+      "height": 900,
+      "sha256": "a69ae8f25c10bfd54e201d90b9af9fbc1e21e9eacff7585aca6421aee7eda2f7",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A53-1024.png",
+      "bytes": 55012,
+      "width": 1024,
+      "height": 980,
+      "sha256": "9e0e1b0aa43b76bec0fd243715a407db00cb1bf4eca6db72a86ae4d859256a03",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A53-390.png",
+      "bytes": 42044,
+      "width": 390,
+      "height": 1041,
+      "sha256": "6dae00b3a6914367647a9671e9a04fdccca88ff1488710401c79198fb6afe422",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A53-accepted-correction-recorded38.png",
+      "bytes": 146910,
+      "width": 1440,
+      "height": 2060,
+      "sha256": "871006e3f296f42b78a8b9f3eb9e7a6326d45d180e895c12b009f7cdab0de26c",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A53-count40-physical38-variance-only.png",
+      "bytes": 130924,
+      "width": 1440,
+      "height": 1853,
+      "sha256": "f33e076371fe99fe8d0fc0ff1838921fff6faff6a5c4d2c124dbd40ff20d875e",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A53-repeat-correction-rejected.png",
+      "bytes": 109824,
+      "width": 1440,
+      "height": 900,
+      "sha256": "03dbf72bad82c3cc829fdf65e57d22765dffe59d3c8b931248c06340c2d0d471",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A53-stale-count-keeps-later39.png",
+      "bytes": 103606,
+      "width": 1440,
+      "height": 900,
+      "sha256": "214a32db3d9f653c7956ea995b12adf936e4123205d12ecc81c248861241188c",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A54-1024.png",
+      "bytes": 240949,
+      "width": 1024,
+      "height": 3429,
+      "sha256": "a05f2eaa3477d2835a3488342d04569c798b2083e597486bbaedf9b293c2aa35",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A54-390-scrolled.png",
+      "bytes": 38330,
+      "width": 390,
+      "height": 900,
+      "sha256": "52c40e7b9f6238b6adbb32886e578b54d382d95a8cf081494c1f1cbcfa86a161",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A54-390.png",
+      "bytes": 190020,
+      "width": 390,
+      "height": 4248,
+      "sha256": "79a86baa17265d595eb52dad1a6bcd8b737dc1574b6dc6bedcc91a0c12e07c42",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A54-damaged-equipment-retained-custody.png",
+      "bytes": 239284,
+      "width": 1440,
+      "height": 2688,
+      "sha256": "5f18bfd0d07015b5a6ba29928d5a117cf9aef3f4292c38e6ede772d779366797",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A54-equipment-draft-not-received.png",
+      "bytes": 241606,
+      "width": 1440,
+      "height": 2740,
+      "sha256": "ac4b2f655e2ed96ba210c2b629f3997c9591c267528f79ff10f5a004a822cc3e",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A54-separate-repair-available.png",
+      "bytes": 246328,
+      "width": 1440,
+      "height": 2801,
+      "sha256": "6531e3a905406af8aee836cc80a6100b971239bf9930163eaa387168cfed3813",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A55-1024.png",
+      "bytes": 107878,
+      "width": 1024,
+      "height": 1568,
+      "sha256": "10bc9bb3b2807c121294fe27896656eaf63439823d10d214f5c72c8a9d48e563",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A55-390.png",
+      "bytes": 93710,
+      "width": 390,
+      "height": 2012,
+      "sha256": "8992420711bdc22a080fca47a2880be208b054d1842897c56512a3047782834c",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A55-count-linked-no-second-shortage.png",
+      "bytes": 251056,
+      "width": 1440,
+      "height": 3951,
+      "sha256": "4a03bf329984473e7b91e1edcade0a6b03db29fc1ff096c6fe9925fb939543ab",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A55-damage-no-payroll-or-financial-posting.png",
+      "bytes": 246441,
+      "width": 1440,
+      "height": 3930,
+      "sha256": "89df93cef92c997a5c8eee0d4acc006a4adc17b13bd5c0d739f1ee06535e12fc",
+      "selectedForVisualInspection": false
+    }
+  ]
+}

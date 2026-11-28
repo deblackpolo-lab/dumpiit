@@ -1,0 +1,72 @@
+{
+  "id": "A51",
+  "route": "/stock/DET-001",
+  "heading": "Stock item details",
+  "text": "Stock item details18 Feb · Spintex / Baatsona · Updated 10:40StockMovementsStock countAssetsLosses & damageBack to stockIssue suppliesReturn / transferStock settingsWashing detergentIdentityDET-001DescriptionWashing detergent · B10 synthetic sourceUnitcontainersCategoryWashing suppliesStatusActiveSourceB10 retained study; supplier/cost basis unclassifiedThresholdNot configuredSupplierHistorical supplier reference; not linked to a configured supplierScroll horizontally for more columns.LocationRecordedReservedHeld / intakeAvailableOffice stores20 containers2018Wash depot0 containers000Company-bin identity intake0 containers000Inspect quantity sourcesPhysical countLosses and damageScroll horizontally for more columns.Movement / itemType / sourceFrom → toQuantity / unitActor / timeOPEN-B10-DET-01DET-001OpeningConfigured B10 opening12Source detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-OF12 containersB10 retained synthetic source2027-02-17T09:00:00ZGRN-DET-HIST-01DET-001ReceiptPO-DET-DEMO-01 · retained B10 reference, not an A45 orderSource detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-OF8 containersB10 retained synthetic source2027-02-17T09:00:00ZInventory source history",
+  "buttons": [
+    {
+      "text": "Stock settings",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Movements",
+      "href": "/stock-movements"
+    },
+    {
+      "text": "Stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Assets",
+      "href": "/assets"
+    },
+    {
+      "text": "Losses & damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "Back to stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Issue supplies",
+      "href": "/stock-movements?new=Issue&item=DET-001"
+    },
+    {
+      "text": "Return / transfer",
+      "href": "/stock-movements?new=Return&item=DET-001"
+    },
+    {
+      "text": "Inspect quantity sources",
+      "href": "/stock-movements?item=DET-001"
+    },
+    {
+      "text": "Physical count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Losses and damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "DET-001",
+      "href": "/stock/DET-001"
+    },
+    {
+      "text": "DET-001",
+      "href": "/stock/DET-001"
+    }
+  ],
+  "inputs": 0,
+  "rows": 5,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "A14",
+  "route": "/plans/PLAN-MONTHLY-01",
+  "heading": "Plan definition editor",
+  "text": "Plan definition editorMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CataloguePlansPricingPrice previewBack to plansCreate plan revisionReview publicationPreview plan implicationsPlan configurationPLAN-MONTHLY-01 · Policy incompleteDefinition fieldsPlan namePlan typePay as you goMonthlyWeeklyFuture proposalPlan descriptionExactly four collections on a selected available weekday. O1/O6 publication decisions remain open.Included collectionsProposed included servicesStandard waste collectionBin washingTemporary replacement binSpecial-date collectionAdditional / loose-load collectionCompatible optional vehicle servicePlan areaSpintex / BaatsonaSelected available weekdayNot selectedFridayPlan pricing versionSAMPLE-PRICE-00 · HistoricalSAMPLE-PRICE-01 · Current sampleSAMPLE-PRICE-02 · DraftProposed effective datePublication readinessO1 / O6 and final publication authority unresolved. Saving a draft cannot activate a subscription or rewrite agreed terms.Monthly: exactly four included collections; optional extras remain separate. No billing anchor, rollover, fifth visit or weekly entitlement is inferred.Review missing decisionsFour-date illustrationIllustration month2027-03-05 · Proposed only2027-03-12 · Proposed only2027-03-19 · Proposed only2027-03-26 · Proposed onlyAn illustration does not generate entitlements or define the billing period.",
+  "buttons": [
+    {
+      "text": "Review publication",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review missing decisions",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "text": "Price preview",
+      "href": "/price-preview"
+    },
+    {
+      "text": "Back to plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Create plan revision",
+      "href": "/plans/new?source=PLAN-MONTHLY-01"
+    },
+    {
+      "text": "Preview plan implications",
+      "href": "/price-preview?plan=PLAN-MONTHLY-01"
+    }
+  ],
+  "inputs": 15,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

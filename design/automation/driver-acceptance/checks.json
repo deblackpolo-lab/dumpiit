@@ -1,0 +1,69 @@
+{
+  "method": "Saved FigCraft action graph and geometry, separate from actual FigCraft playback and unperformed native-device tests",
+  "results": [
+    {
+      "name": "15 main Driver screen IDs46–60 exist; each has required variants and contextual coverage",
+      "pass": true
+    },
+    {
+      "name": "Today and Assigned Jobs Account tabs reach60, preserving current work",
+      "pass": true
+    },
+    {
+      "name": "Kofi collection requires independent identity, emptying and first-visit custody; accepted pickup leaves washing/return open",
+      "pass": true
+    },
+    {
+      "name": "Accepted pickup media remains unavailable when Kofi is reopened from Assigned Jobs",
+      "pass": true
+    },
+    {
+      "name": "Ama return is absent from current history until all applicable handovers are accepted",
+      "pass": true
+    },
+    {
+      "name": "History entries are whole-row guarded tap targets on normal and compact layouts",
+      "pass": true
+    },
+    {
+      "name": "History filters combine and Clear recovers no matching results",
+      "pass": true
+    },
+    {
+      "name": "Assigned delivery placeholder is replaced; identify and physical delivery are distinct, repeat-safe and do not complete collection",
+      "pass": true
+    },
+    {
+      "name": "Offline assigned delivery remains locally recorded and unaccepted",
+      "pass": true
+    },
+    {
+      "name": "Depot receipt requires correct location and does not finish washing/return",
+      "pass": true
+    },
+    {
+      "name": "Wrong/partial return does not accept complete task; reporting changes no charge/payroll variables",
+      "pass": true
+    },
+    {
+      "name": "Offline/pending/failed completion and retry cannot duplicate acceptance or restore media",
+      "pass": true
+    },
+    {
+      "name": "Conflict/day closure preserve incomplete jobs and owed handovers",
+      "pass": true
+    },
+    {
+      "name": "Revocation invalidates Driver navigation, and choosing Driver entry cannot grant authorisation",
+      "pass": true
+    },
+    {
+      "name": "Depot custody persists on reopening accepted pickup without completing washing/return",
+      "pass": true
+    },
+    {
+      "name": "Delivery compact/enlarged sheets fit375-point phones and preserve touch targets",
+      "pass": true
+    }
+  ]
+}

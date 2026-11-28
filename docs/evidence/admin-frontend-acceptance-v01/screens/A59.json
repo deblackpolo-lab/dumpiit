@@ -1,0 +1,45 @@
+{
+  "id": "A59",
+  "route": "/fuel-counts",
+  "heading": "Fuel count and variances",
+  "text": "Fuel count and variances19 Feb · Spintex / Baatsona · Updated 10:40BalancesPurchases & receiptsVehicle issuesCount & variancesB11 review studyOffice opening measurements and real vehicle compatibility are unconfigured. Load the separate test study to exercise 60 L received − 12 L issued − 8 L issued = 40 L. These are synthetic records.Load B11 fuel studyPhysical measurementFuel count referenceFuel count dateCount fuel containerFC-DEMO-01 · DIESELFC-DEMO-02 · DIESELFC-UNCONFIGURED · UnconfiguredCapture fuel ledger snapshotFuel count review reasonFuel correction authorityFuel correction evidenceB11 40/38 L study only: APP-FUEL-40-38 / FUEL-COUNT-40-38-EVIDENCE. Other correction authority and O7 financial treatment remain unresolved.Office fuel follow-up0 fuel exceptions · physical stock and consumption remain separateOpen office fuelAccepted fuel movementsFind accepted fuel movementScroll horizontally for more columns.Source / movementFuel / litresFrom / toVehicle / employeeActor / timeNo matching accepted fuel movement.",
+  "buttons": [
+    {
+      "text": "Load B11 fuel study",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Capture fuel ledger snapshot",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Balances",
+      "href": "/fuel"
+    },
+    {
+      "text": "Purchases & receipts",
+      "href": "/fuel-purchases"
+    },
+    {
+      "text": "Vehicle issues",
+      "href": "/fuel-issues"
+    },
+    {
+      "text": "Count & variances",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "Open office fuel",
+      "href": "/fuel"
+    }
+  ],
+  "inputs": 7,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

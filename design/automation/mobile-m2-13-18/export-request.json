@@ -1,0 +1,4683 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 6,
+      "label": "Review fixture display values",
+      "commands": [
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:14",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:15",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:16",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:17",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:18",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:19",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:20",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:21",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:22",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:23",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:24",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:25",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:26",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:27",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:28",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:29",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:30",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:31",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:32",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:33",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:34",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:35",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:36",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:37",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:38",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:39",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:40",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:41",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:42",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:43",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:44",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:45",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:46",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:47",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:48",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:49",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:50",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:51",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:52",
+            "value": "Home · Spintex / Baatsona\nPay as you go"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:53",
+            "value": "Draft subtotal · GH₵ 20"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:54",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:55",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:56",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:57",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:58",
+            "value": "6"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:59",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:60",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:61",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:62",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:63",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:64",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:65",
+            "value": "1 medium"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:66",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:67",
+            "value": "Medium · DMP-M01"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:68",
+            "value": "No temporary replacements"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:69",
+            "value": "Washing · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:70",
+            "value": "Temporary bins · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:71",
+            "value": "Choose a collection date"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:72",
+            "value": "Choose a return appointment"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:73",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:74",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:75",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:76",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:77",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:78",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:79",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:80",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:81",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:82",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:83",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:84",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:85",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:86",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:87",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:88",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:89",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:90",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:91",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:92",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:93",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:94",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:95",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:96",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:97",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:98",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:99",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:100",
+            "value": "Available"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:101",
+            "value": "60 cm · moving boxes"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:103",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:106",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:104",
+            "value": "Included transport"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:107",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:105",
+            "value": "Upgrade · +GH₵ 24"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        4882
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/13-bk-02.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        4945
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/14-bk-03.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        4992
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/15-bk-04.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5033
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/16-bk-05.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5078
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/17-bk-06.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5183
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-loose.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5230
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-no-selection.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5293
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-multiple-sizes.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5356
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-invalid-quantity.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5419
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-loose-only.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5482
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-bins-and-loose.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5545
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-missing-information.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5592
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-mixed-contents.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5639
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-incompatible.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5686
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-unsupported-load.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5733
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-unbinned-notes.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5780
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-included-selected.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5819
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-upgrade-selected.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5858
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-pickup-incompatible.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5897
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-no-compatible-option.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5936
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-changed-selection.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5975
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-selected-regular.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6020
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-selected-custom.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6065
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-unavailable-custom.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6110
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-no-dates.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6155
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-changed-availability.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6200
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-included-policy-review.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6245
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-additional-service.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6290
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-all-eligible.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6356
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-selected-subset.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6422
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-washing-no-replacement.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6488
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-washing-removed.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6554
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-bins-changed.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6620
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-selected-return.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6659
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-with-temporary.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6698
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-no-appointments.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6737
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-changed-availability.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6776
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-paygo-no-future-collection.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6815
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/13-bk-02-bins.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6878
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/14-bk-03-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6925
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/15-bk-04-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6964
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/16-bk-05-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7009
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/17-bk-06-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7075
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/18-bk-08-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7114
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/13-bk-02-bins.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7177
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/14-bk-03-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7224
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/15-bk-04-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7263
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/16-bk-05-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7308
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/17-bk-06-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7374
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/18-bk-08-layout-study.png"
+    }
+  },
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 6,
+      "label": "Review fixture display values",
+      "commands": [
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:14",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:15",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:16",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:17",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:18",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:19",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:20",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:21",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:22",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:23",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:24",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:25",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:26",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:27",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:28",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:29",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:30",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:31",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:32",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:33",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:34",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:35",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:36",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:37",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:38",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:39",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:40",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:41",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:42",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:43",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:44",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:45",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:46",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:47",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:48",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:49",
+            "value": 7
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:50",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:51",
+            "value": 27
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:52",
+            "value": "Home · Spintex / Baatsona\nPay as you go"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:53",
+            "value": "Draft subtotal · GH₵ 27"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:54",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:55",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:56",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:57",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:58",
+            "value": "6"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:59",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:60",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:61",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:62",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:63",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:64",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:65",
+            "value": "1 medium"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:66",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:67",
+            "value": "Medium · DMP-M01"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:68",
+            "value": "No temporary replacements"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:69",
+            "value": "Washing · GH₵ 7"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:70",
+            "value": "Temporary bins · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:71",
+            "value": "Fri 20 Nov 2026"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:72",
+            "value": "Mon 30 Nov · 09:00–12:00"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:73",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:74",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:75",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:76",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:77",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:78",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:79",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:80",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:81",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:82",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:83",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:84",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:85",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:86",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:87",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:88",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:89",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:90",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:91",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:92",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:93",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:94",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:95",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:96",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:97",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:98",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:99",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:100",
+            "value": "Available"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:101",
+            "value": "60 cm · moving boxes"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:106",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:104",
+            "value": "Included transport"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:107",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:105",
+            "value": "Upgrade · +GH₵ 24"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5144
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/18-bk-08.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7413
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-optional.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7458
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-selected.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7503
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-declined.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7548
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-unavailable.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7593
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-partial-availability.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7638
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-compact-selected.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7683
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-bk-07-enlarged-selected.png"
+    }
+  },
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 6,
+      "label": "Review fixture display values",
+      "commands": [
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:14",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:15",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:16",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:17",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:18",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:19",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:20",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:21",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:22",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:23",
+            "value": "6 moving boxes; longest side 60 cm"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:24",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:25",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:26",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:27",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:28",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:29",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:30",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:31",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:32",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:33",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:34",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:35",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:36",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:37",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:38",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:39",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:40",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:41",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:42",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:43",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:44",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:45",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:46",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:47",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:48",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:49",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:50",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:51",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:52",
+            "value": "Home · Spintex / Baatsona\nPay as you go"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:53",
+            "value": "Draft subtotal · GH₵ 60"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:54",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:55",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:56",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:57",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:58",
+            "value": "6"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:59",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:60",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:61",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:62",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:63",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:64",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:65",
+            "value": "1 medium"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:66",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:67",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:68",
+            "value": "No temporary replacements"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:69",
+            "value": "Washing · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:70",
+            "value": "Temporary bins · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:71",
+            "value": "Choose a collection date"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:72",
+            "value": "Choose a return appointment"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:73",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:74",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:75",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:76",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:77",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:78",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:79",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:80",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:81",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:82",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:83",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:84",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:85",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:86",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:87",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:88",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:89",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:90",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:91",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:92",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:93",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:94",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:95",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:96",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:97",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:98",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:99",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:100",
+            "value": "Available"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:101",
+            "value": "60 cm · moving boxes"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:106",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:104",
+            "value": "Included transport"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:107",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:105",
+            "value": "Upgrade · +GH₵ 24"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        5183
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-loose.png"
+    }
+  },
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 6,
+      "label": "Review fixture display values",
+      "commands": [
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:14",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:15",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:16",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:17",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:18",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:19",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:20",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:21",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:22",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:23",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:24",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:25",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:26",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:27",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:28",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:29",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:30",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:31",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:32",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:33",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:34",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:35",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:36",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:37",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:38",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:39",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:40",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:41",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:42",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:43",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:44",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:45",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:46",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:47",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:48",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:49",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:50",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:51",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:52",
+            "value": "Home · Spintex / Baatsona\nPay as you go"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:53",
+            "value": "Draft subtotal · GH₵ 20"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:54",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:55",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:56",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:57",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:58",
+            "value": "6"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:59",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:60",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:61",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:62",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:63",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:64",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:65",
+            "value": "1 medium"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:66",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:67",
+            "value": "Medium · DMP-M01"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:68",
+            "value": "No temporary replacements"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:69",
+            "value": "Washing · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:70",
+            "value": "Temporary bins · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:71",
+            "value": "Choose a collection date"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:72",
+            "value": "Choose a return appointment"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:73",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:74",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:75",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:76",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:77",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:78",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:79",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:80",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:81",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:82",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:83",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:84",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:85",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:86",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:87",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:88",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:89",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:90",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:91",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:92",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:93",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:94",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:95",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:96",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:97",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:98",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:99",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:100",
+            "value": "Available"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:101",
+            "value": "60 cm · moving boxes"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:103",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:106",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:104",
+            "value": "Included transport"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:107",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:105",
+            "value": "Upgrade · +GH₵ 24"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 6,
+      "label": "Review fixture display values",
+      "commands": [
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:14",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:15",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:16",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:17",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:18",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:19",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:20",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:21",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:22",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:23",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:24",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:25",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:26",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:27",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:28",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:29",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:30",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:31",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:32",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:33",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:34",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:35",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:36",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:37",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:38",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:39",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:40",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:41",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:42",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:43",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:44",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:45",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:46",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:47",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:48",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:49",
+            "value": 7
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:50",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:51",
+            "value": 27
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:52",
+            "value": "Home · Spintex / Baatsona\nPay as you go"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:53",
+            "value": "Draft subtotal · GH₵ 27"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:54",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:55",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:56",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:57",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:58",
+            "value": "6"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:59",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:60",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:61",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:62",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:63",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:64",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:65",
+            "value": "1 medium"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:66",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:67",
+            "value": "Medium · DMP-M01"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:68",
+            "value": "No temporary replacements"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:69",
+            "value": "Washing · GH₵ 7"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:70",
+            "value": "Temporary bins · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:71",
+            "value": "Fri 20 Nov 2026"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:72",
+            "value": "Mon 30 Nov · 09:00–12:00"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:73",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:74",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:75",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:76",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:77",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:78",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:79",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:80",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:81",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:82",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:83",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:84",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:85",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:86",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:87",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:88",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:89",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:90",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:91",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:92",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:93",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:94",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:95",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:96",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:97",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:98",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:99",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:100",
+            "value": "Available"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:101",
+            "value": "60 cm · moving boxes"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:106",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:104",
+            "value": "Included transport"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:107",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:105",
+            "value": "Upgrade · +GH₵ 24"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        4882,
+        4945,
+        4992,
+        5033,
+        5078,
+        5144,
+        4883,
+        4946,
+        4993,
+        5034,
+        5079,
+        5145
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-13-18-six-screen-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        6815,
+        6878,
+        6925,
+        6964,
+        7009,
+        7075
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-compact-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7114,
+        7177,
+        7224,
+        7263,
+        7308,
+        7374
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-large-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 6,
+      "ids": [
+        7728
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/19-review-boundary.png"
+    }
+  },
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 6,
+      "label": "Review fixture display values",
+      "commands": [
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:14",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:15",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:16",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:17",
+            "value": 6
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:18",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:19",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:20",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:21",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:22",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:23",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:24",
+            "value": 60
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:25",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:26",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:27",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:28",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:29",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:30",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:31",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:32",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:33",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:34",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:35",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:36",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:37",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:38",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:39",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:40",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:41",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:42",
+            "value": 1
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:43",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:44",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:45",
+            "value": 2
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:46",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:47",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:48",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:49",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:50",
+            "value": 0
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:51",
+            "value": 20
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:52",
+            "value": "Home · Spintex / Baatsona\nPay as you go"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:53",
+            "value": "Draft subtotal · GH₵ 20"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:54",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:55",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:56",
+            "value": "1"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:57",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:58",
+            "value": "6"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:59",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:60",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:61",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:62",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:63",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:64",
+            "value": "0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:65",
+            "value": "1 medium"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:66",
+            "value": ""
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:67",
+            "value": "Medium · DMP-M01"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:68",
+            "value": "No temporary replacements"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:69",
+            "value": "Washing · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:70",
+            "value": "Temporary bins · GH₵ 0"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:71",
+            "value": "Choose a collection date"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:72",
+            "value": "Choose a return appointment"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:73",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:74",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:75",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:76",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:77",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:78",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:79",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:80",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:81",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:82",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:83",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:84",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:85",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:86",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:87",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:88",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:89",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:90",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:91",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:92",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:93",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:94",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:95",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:96",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:97",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:98",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:99",
+            "value": false
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:100",
+            "value": "Available"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:101",
+            "value": "60 cm · moving boxes"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:103",
+            "value": true
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:106",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:104",
+            "value": "Included transport"
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:107",
+            "value": 100
+          }
+        },
+        {
+          "command": "variable.set",
+          "params": {
+            "variable": "VariableID:105",
+            "value": "Upgrade · +GH₵ 24"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 6,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft"
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": 6,
+      "depth": 9,
+      "allPages": true,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "x",
+        "y",
+        "width",
+        "height",
+        "characters",
+        "visible",
+        "interactions"
+      ],
+      "maxBytes": 11000000
+    }
+  }
+]

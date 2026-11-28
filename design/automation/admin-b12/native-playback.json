@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-24",
+  "application": "Installed attached FigCraft 0.18.1 on native Windows",
+  "port": 7979,
+  "windowId": 1311742,
+  "document": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+  "method": "Visible native presenter operated through CUA, with an actual screenshot after each transition. No authoring-variable mutations during the final connected journeys.",
+  "journeysPassed": 6,
+  "journeys": [
+    {"id":"A","pass":true,"observed":"A60 Period and scope → This week15–21 February2027. Header changed; receipts142,refund7,proposed earned35,unrecognised100. Missing dated cost totals displayed Not calculated. Obligations remained explicitly as-of19Feb. Review profit and loss opened A63 with the same week and no fabricated profit."},
+    {"id":"B","pass":true,"observed":"A61 collection row PAY-B01-03 opened Revenue recognition with42 received/7 refunded and proposed fulfilled-service basis. Inspect settlement source opened SET-DEMO-01/BANK-DEMO-01:142gross−3fee=139net, historical payout not another sale; newer80 pending has no net/fee; later refund7 does not rewrite139. Back returned to the retained week ledger."},
+    {"id":"C","pass":true,"observed":"A63 Inspect missing inputs → Data completeness → Inspect fuel source. All six source fields updated together after the binding fix:900invoice/300paid/600due;60L received/20issued/40recorded/38measured;−2L draft physical variance, no financial loss; consumption and real fuel eligibility unresolved, Diesel test-only. No duplicated operating cost or stock posting."},
+    {"id":"D","pass":true,"observed":"A64 recorded cash report → Inspect MoMo to bank500. Existing B09 transfer retained:500out+500in, company money unchanged, no new sale/expense. Account cohort13,800+139−3,850=10,089; Bank8,339/MoMo1,150/office600. Unallocated internet180/refund funding7 explicitly outside the matched cohort. Back returned to report."},
+    {"id":"E","pass":true,"observed":"A62 Prepare correction. Review without reason showed recoverable required-source/reason/balance/policy error. Click-filled synthetic reason retained source history. Review → specific test-case review recorded → reporting-only scope confirmed → simulated submission pending with original unchanged → result posted once → correction history. History retained EXP-NET-DEMO-01,original200−20=180,reason,APR-B12-DEMO-01,actor/time and no added cash,expense,salary,stock or pricing effect."},
+    {"id":"F","pass":true,"observed":"A63 displayed Provisional·Incomplete and Not calculated profit. Data completeness listed unmeasured fuel, unapproved stock/asset/loss valuation, unallocated source costs, O7 and externally unverified account coverage. Missing data was not labelled verified zero."}
+  ],
+  "narrow": {"pass":true,"width":1024,"frame":56929,"observed":"A61 native1024×900 study. Remaining columns exposed the full recognition/source column and all three receipt rows; First columns restored their identities. Vertical scroll reached all rows and lower source/recovery actions with the shell separate. This is a fixed FigCraft layout study, not browser/CSS responsiveness."},
+  "correctionDuringPlayback": "Two literal-copy updates had removed sourceState/sourceRows character bindings, leaving old Adjoa feedback beneath a fuel source. Restored both and one read-only visibility binding, re-exported affected variants, saved/reopened and repeated the affected journeys successfully.",
+  "notRun": ["Production frontend browser runtime","React Native Android/iOS runtime","OS keyboard/IME","Screen reader or keyboard-focus behaviour","Real accounting/reconciliation validation","Backend/provider integrations","Real payments, stock or staff-authority changes"]
+}

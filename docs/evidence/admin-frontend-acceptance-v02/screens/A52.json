@@ -1,0 +1,81 @@
+{
+  "id": "A52",
+  "route": "/stock-movements",
+  "heading": "Stock movement ledger",
+  "text": "Stock movement ledger18 Feb · Spintex / Baatsona · Updated 10:40StockMovementsStock countAssetsLosses & damageFind movement or sourceLedger movement filterAll typesOpeningReceiptIssueReturnTransferCorrectionHistorical write-offNew stock movementAssociate an existing accepted receiptAccepted purchase lineSelect a received linePO-BIN-DEMO-01 · Medium reusable bins · binsReceipt stock itemDET-001 · containersLIN-001 · rollsPPE-002 · pairsCLN-003 · packsBIN-INTAKE · binsReceipt destinationOffice storesWash depotCompany-bin identity intakeReceipt association reasonReview receipt associationUses the existing accepted receipt event. No second goods receipt, invoice, payment or expense.Scroll horizontally for more columns.Movement / itemType / sourceFrom → toQuantity / unitActor / timeOPEN-B10-DET-01DET-001OpeningConfigured B10 opening12Source detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-OF12 containersB10 retained synthetic source2027-02-17T09:00:00ZGRN-DET-HIST-01DET-001ReceiptPO-DET-DEMO-01 · retained B10 reference, not an A45 orderSource detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-OF8 containersB10 retained synthetic source2027-02-17T09:00:00ZOPEN-LIN-OFFICELIN-001OpeningB10 count-study split; company total120Source detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-OF40 rollsB10 retained synthetic source2027-02-17T09:00:00ZOPEN-LIN-DEPOTLIN-001OpeningB10 company total120; depot portion80Source detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-DEP80 rollsB10 retained synthetic source2027-02-17T09:00:00ZGRN-PPE-HIST-01PPE-002ReceiptB10 retained received10Source detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-OF10 pairsB10 retained synthetic source2027-02-17T09:00:00ZISS-PPE-HIST-01PPE-002IssueB10 retained issue8Source detailsOriginal physical-unit study; no new financial postingST-OF → Issued / physical correction8 pairsB10 retained synthetic source2027-02-17T09:00:00ZWO-PPE-HIST-01PPE-002Historical write-offExisting B10 authorised physical write-off; no new financial recognitionSource detailsOriginal physical-unit study; no new financial postingST-OF → Issued / physical correction2 pairsB10 retained synthetic source2027-02-17T09:00:00ZOPEN-CLN-003CLN-003OpeningConfigured B10 opening3Source detailsOriginal physical-unit study; no new financial postingSource receipt / opening → ST-DEP3 packsB10 retained synthetic source2027-02-17T09:00:00ZA45:GR-BIN-DEMO-01:BIN-01BIN-INTAKEReceiptGR-BIN-DEMO-01 · PO-BIN-DEMO-01 · DELIVERY-BIN-01Source detailsHistorical B08 inspected receipt: 60 accepted; future inventory availability not assessedSource receipt / opening → ST-BIN60 binsRetained A45 sourceHistorical accepted receipt · time unverifiedInventory source history",
+  "buttons": [
+    {
+      "text": "New stock movement",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review receipt association",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Movements",
+      "href": "/stock-movements"
+    },
+    {
+      "text": "Stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Assets",
+      "href": "/assets"
+    },
+    {
+      "text": "Losses & damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "DET-001",
+      "href": "/stock/DET-001"
+    },
+    {
+      "text": "DET-001",
+      "href": "/stock/DET-001"
+    },
+    {
+      "text": "LIN-001",
+      "href": "/stock/LIN-001"
+    },
+    {
+      "text": "LIN-001",
+      "href": "/stock/LIN-001"
+    },
+    {
+      "text": "PPE-002",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "PPE-002",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "PPE-002",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "CLN-003",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "BIN-INTAKE",
+      "href": "/stock/BIN-INTAKE"
+    }
+  ],
+  "inputs": 6,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

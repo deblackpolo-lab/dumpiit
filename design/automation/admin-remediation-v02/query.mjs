@@ -1,0 +1,10 @@
+import fs from'node:fs';const q=JSON.parse(fs.readFileSync('design/automation/admin-remediation-v02/inspection.json')),nv=Object.fromEntries(q.variables.map(v=>[v.id,v.name]));
+if(process.argv[2]==='vars'){for(const p of process.argv.slice(3))console.log(p,JSON.stringify(q.variables.filter(v=>v.name.startsWith(p)&&((v.type==='number'&& !/Bar|Width/.test(v.name))||(/Read|read|session/.test(v.name)))).map(v=>[v.name,v.value])));}
+if(process.argv[2]==='bool'){for(const p of process.argv.slice(3))console.log(p,JSON.stringify(q.variables.filter(v=>v.name.startsWith(p)&&v.type==='boolean').map(v=>[v.name,v.value])));}
+if(process.argv[2]==='match'){const rx=new RegExp(process.argv[3],'i');console.log(JSON.stringify(q.variables.filter(v=>rx.test(v.name)).map(v=>[v.name,v.value])));}
+function expr(x){if(!x)return null;if(x.value)return x.value.type==='alias'?nv[x.value.value]:x.value.value;return[x.op.op,...x.op.args.map(expr)]}
+function actions(xs){return(xs||[]).map(a=>a.type==='setVariable'?[nv[a.variable],a.expr?expr(a.expr):a.value]:a.blocks?['if',...a.blocks.map(b=>[expr(b.condition),actions(b.actions)])]:[a.type,a.dest])}
+if(process.argv[2]==='acts'){const n=+process.argv[3],name=process.argv[4];for(const x of q.screens[n])if((name?x.name===name:x.id===q.screens[n][0].id)&&x.interactions)console.log(JSON.stringify({id:x.id,name:x.name,interactions:x.interactions.map(i=>({trigger:i.trigger,actions:actions(i.actions)}))}));}
+if(process.argv[2]==='dialog'){for(const[k,v]of Object.entries(q.dialogs))if(k.includes(process.argv[3]))console.log(k,JSON.stringify(v.filter(n=>n.interactions).map(n=>({id:n.id,name:n.name,actions:n.interactions.map(i=>actions(i.actions))}))));}
+if(process.argv[2]==='names'){for(const[k,v]of Object.entries(q.dialogs))if(k.includes(process.argv[3]))console.log(k,JSON.stringify(v.filter(n=>n.interactions).map(n=>({id:n.id,name:n.name}))));}
+if(process.argv[2]==='screen'){for(const k of process.argv.slice(3))console.log(k,JSON.stringify(q.screens[k].filter(n=>n.interactions?.some(i=>i.trigger.type==='onClick')).map(n=>({id:n.id,name:n.name}))));}

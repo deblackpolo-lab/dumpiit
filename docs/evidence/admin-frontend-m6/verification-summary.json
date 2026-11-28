@@ -1,0 +1,40 @@
+{
+  "milestone": "Admin A24-A27",
+  "date": "2026-11-27",
+  "typecheck": "PASS: npm run typecheck",
+  "lint": "PASS: npm run lint",
+  "build": "PASS: npm run build",
+  "buildAdvisory": "Main minified bundle 537.30 kB (147.42 kB gzip); Vite 500kB advisory, no build failure",
+  "unit": {
+    "failed": 0,
+    "total": 108,
+    "passed": 108
+  },
+  "chrome": {
+    "startTime": "2026-11-27T02:09:05.697Z",
+    "duration": 152113.28,
+    "expected": 62,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preservation": {
+    "changed": 0,
+    "checked": 2721
+  },
+  "artworkCopies": {
+    "changed": 0,
+    "checked": 5
+  },
+  "schema": "Browser localStorage v1/v2/v3 to v4; no database migration",
+  "scope": "A24-A27 pending owner functional review; A28 onward held",
+  "notRun": [
+    "FigCraft playback",
+    "Native mobile/runtime",
+    "OS keyboard",
+    "Screen reader",
+    "Real payroll/accounting/telemetry",
+    "Live providers",
+    "Production server security"
+  ]
+}

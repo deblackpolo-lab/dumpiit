@@ -1,0 +1,14 @@
+{
+  "scope": "Actual native node readback after selected-order approval evidence correction",
+  "expected": "VariableID:1428",
+  "pass": true,
+  "nodes": [
+    {
+      "boundVariables": {
+        "characters": "VariableID:1428"
+      },
+      "characters": "APR-PO-FUEL-01 · Synthetic case",
+      "id": 41992
+    }
+  ]
+}

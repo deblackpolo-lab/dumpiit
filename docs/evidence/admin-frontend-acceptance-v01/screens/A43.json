@@ -1,0 +1,115 @@
+{
+  "id": "A43",
+  "route": "/suppliers/SUP-DEMO-01",
+  "heading": "Supplier details and payables",
+  "text": "Supplier details and payables17 Feb · Spintex / Baatsona · Updated 10:40ExpensesSuppliersPurchasesBack to suppliersTema Container WorksStable referenceTCW-DEMOStatusActiveContactAkosua MensimahEmailorders@tema-containers.exampleLocationTema Industrial Area, GhanaCategoryReusable company binsEdit supplier profileCreate purchase orderPurchase and delivery historyPO-BIN-DEMO-01Order value GH₵12,000.00 · Partially receivedAccepted goods value GH₵7,200.00 · no inferred paymentPO-BIN-DEMO-02Order value GH₵12,000.00 · DraftAccepted goods value GH₵0.00 · no inferred paymentINV-TCW-DEMO-01Invoice referenceTCW-60-BINS-DEMOVerified invoice amountGH₵7,200.00Confirmed paidGH₵2,000.00Outstanding payableGH₵5,200.00Pending / processing / uncertain reservationsGH₵1,000.00EvidenceINVOICE-TCW-60-DEMODisputedNoOpen source purchase PO-BIN-DEMO-01SPAY-TCW-01 · ConfirmedSUPPLIER-PAY-TCW-2000 · GH₵2,000.00Confirmed source CONFIRMED-TCW-2000-DEMOSimulate processing SPAY-TCW-01Record failed result SPAY-TCW-01Record uncertain result SPAY-TCW-01Review payment confirmation SPAY-TCW-01Open supplier cashbook sourcePurchasing activity historyRetained original B08 synthetic sourceSPAY-TCW-01 · SUPPLIER-PAY-TCW-2000Original source amount GH₵2,000.00Imported payment state ConfirmedSPAY-TCW-02 · PendingSUPPLIER-PAY-TCW-1000 · GH₵1,000.00No confirmed payment sourceSimulate processing SPAY-TCW-02Record failed result SPAY-TCW-02Record uncertain result SPAY-TCW-02Review payment confirmation SPAY-TCW-02Open supplier cashbook sourcePurchasing activity historyRetained original B08 synthetic sourceSPAY-TCW-02 · SUPPLIER-PAY-TCW-1000Original source amount GH₵1,000.00Imported payment state PendingPayment review note INV-TCW-DEMO-01New pending supplier paymentNew supplier payment reference INV-TCW-DEMO-01New supplier payment amount GH₵ INV-TCW-DEMO-01Review pending payment INV-TCW-DEMO-01Purchasing activity historyRetained original B08 synthetic sourceINV-TCW-DEMO-01 · TCW-60-BINS-DEMOOriginal source amount GH₵7,200.00Record supplier invoiceInvoice referenceInvoice amount GH₵Invoice evidenceInvoice reasonReview unverified invoiceNew evidence remains unverified; no new payable approval policy is configured.Purchasing activity historyRetained original B08 synthetic sourceSUP-DEMO-01 · Tema Container WorksInvestigation / proposed correctionPurchasing investigation noteReview investigation",
+  "buttons": [
+    {
+      "text": "Edit supplier profile",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate processing SPAY-TCW-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record failed result SPAY-TCW-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record uncertain result SPAY-TCW-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review payment confirmation SPAY-TCW-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate processing SPAY-TCW-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record failed result SPAY-TCW-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record uncertain result SPAY-TCW-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review payment confirmation SPAY-TCW-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review pending payment INV-TCW-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review unverified invoice",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review investigation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "Back to suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Create purchase order",
+      "href": "/purchases/new?supplier=SUP-DEMO-01"
+    },
+    {
+      "text": "PO-BIN-DEMO-01",
+      "href": "/purchases/PO-BIN-DEMO-01"
+    },
+    {
+      "text": "PO-BIN-DEMO-02",
+      "href": "/purchases/PO-BIN-DEMO-02"
+    },
+    {
+      "text": "Open source purchase PO-BIN-DEMO-01",
+      "href": "/purchases/PO-BIN-DEMO-01"
+    },
+    {
+      "text": "Open supplier cashbook source",
+      "href": "/money-accounts?source=SPAY-TCW-01"
+    },
+    {
+      "text": "Open supplier cashbook source",
+      "href": "/money-accounts?source=SPAY-TCW-02"
+    }
+  ],
+  "inputs": 8,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

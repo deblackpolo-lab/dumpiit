@@ -1,0 +1,10 @@
+import fs from 'node:fs';const p='design/automation/mobile-m5-58-60/',m=JSON.parse(fs.readFileSync(p+'model.json')),maps=JSON.parse(fs.readFileSync(p+'refine-resolved.json')),root='C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M5-58-60-v0.1/',plans=[];
+const add=(key,id,changes={})=>{const values=Object.fromEntries(Object.entries({...m.defaults,...changes}).map(([k,v])=>[m.V[k],v]));plans.push({key,id,path:root+key+'.png',values});fs.mkdirSync(root+key.split('/').slice(0,-1).join('/'),{recursive:true})};
+for(const n of[58,59,60])add(n+'-primary',m.main[n].root);
+add('M5-58-60-three-screen-overview',m.board);add('compact-enlarged-overview',maps.d60CompactBoard.id);
+for(const k of['58-empty','58-failure','58-record-collection','58-record-return','58-record-combined','59-no-vehicle','59-fuel-not-issued','59-unavailable','59-reported','59-stale','60-unavailable-access','60-revoked-access','60-account-error'])add('states/'+k,m.states[k].root);
+add('states/58-filtered',m.main[58].root,{d60Date:1,d60Type:1,d60Outcome:1,d60DateText:'15 Feb 2027',d60TypeText:'Collection',d60OutcomeText:'Completed',d60Kofi:true,d60Ama:false,d60Stores:false,d60Combined:false});
+add('states/58-no-matches',m.main[58].root,{d60Date:2,d60Type:3,d60Outcome:2,d60DateText:'12 Feb 2027',d60TypeText:'Temporary retrieval',d60OutcomeText:'Partial',d60Kofi:false,d60Ama:false,d60Stores:false,d60Combined:false,d60NoMatch:true});
+add('states/60-dual-authorised',m.states['60-dual-authorised'].root,{d60Customer:true});
+add('sheets/history-filters',m.sh['History filters'].root);add('sheets/vehicle-problem',m.sh['Report vehicle problem'].root,{d60Fault:'Tyre problem',d60Description:'Front-left tyre loses pressure before departure.'});add('sheets/sign-out',m.sh['Sign out?'].root);
+fs.writeFileSync(p+'export-plan.json',JSON.stringify(plans));console.log(JSON.stringify({exports:plans.length}));

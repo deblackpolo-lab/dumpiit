@@ -1,0 +1,62 @@
+{
+  "commands": 3634,
+  "iconProps": 732,
+  "isolatedHistoricalSelectors": 493,
+  "maxDepth": 59,
+  "reparentedControls": [
+    {
+      "id": 71916,
+      "label": "Financial overview",
+      "reparentedFrom": 43185,
+      "to": 43174
+    },
+    {
+      "id": 71918,
+      "label": "Financial overview",
+      "reparentedFrom": 44283,
+      "to": 44272
+    },
+    {
+      "id": 71920,
+      "label": "Financial overview",
+      "reparentedFrom": 45253,
+      "to": 45242
+    },
+    {
+      "id": 71922,
+      "label": "Supplier invoice / payment",
+      "reparentedFrom": 47368,
+      "to": 47367
+    },
+    {
+      "id": 71924,
+      "label": "Supplier invoice / payment",
+      "reparentedFrom": 49090,
+      "to": 49089
+    },
+    {
+      "id": 71926,
+      "label": "Supplier invoice / payment",
+      "reparentedFrom": 50707,
+      "to": 50706
+    },
+    {
+      "id": 71928,
+      "label": "Financial reporting",
+      "reparentedFrom": 53647,
+      "to": 53633
+    },
+    {
+      "id": 71930,
+      "label": "Financial reporting",
+      "reparentedFrom": 54680,
+      "to": 54666
+    },
+    {
+      "id": 71932,
+      "label": "Financial reporting",
+      "reparentedFrom": 55585,
+      "to": 55571
+    }
+  ]
+}

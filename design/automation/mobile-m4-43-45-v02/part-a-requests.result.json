@@ -1,0 +1,41 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n  \"children\": [\n    {\n      \"height\": 20.0,\n      \"id\": 37581,\n      \"name\": \"System time\",\n      \"width\": 74.0\n    },\n    {\n      \"height\": 5.0,\n      \"id\": 37582,\n      \"name\": \"Signal\",\n      \"width\": 3.0\n    },\n    {\n      \"height\": 8.0,\n      \"id\": 37583,\n      \"name\": \"Signal\",\n      \"width\": 3.0\n    },\n    {\n      \"height\": 11.0,\n      \"id\": 37584,\n      \"name\": \"Signal\",\n      \"width\": 3.0\n    },\n    {\n      \"height\": 11.0,\n      \"id\": 37585,\n      \"name\": \"Battery\",\n      \"width\": 24.0\n    },\n    {\n      \"height\": 5.0,\n      \"id\": 37586,\n      \"name\": \"Battery fill\",\n      \"width\": 17.0\n    },\n    {\n      \"height\": 4.0,\n      \"id\": 37587,\n      \"name\": \"Gesture indicator\",\n      \"width\": 120.0\n    },\n    {\n      \"childCount\": 1,\n      \"height\": 48.0,\n      \"id\": 37588,\n      \"name\": \"Back\",\n      \"width\": 48.0\n    },\n    {\n      \"height\": 36.0,\n      \"id\": 37593,\n      \"name\": \"Heading\",\n      \"width\": 342.0\n    },\n    {\n      \"childCount\": 1,\n      \"height\": 576.0,\n      \"id\": 37594,\n      \"name\": \"Scrollable content\",\n      \"width\": 342.0\n    },\n    {\n      \"height\": 86.0,\n      \"id\": 37596,\n      \"name\": \"Fixed action backing\",\n      \"width\": 390.0\n    },\n    {\n      \"childCount\": 1,\n      \"height\": 56.0,\n      \"id\": 37597,\n      \"name\": \"Request account deletion\",\n      \"width\": 342.0\n    }\n  ],\n  \"height\": 844.0,\n  \"id\": 37578,\n  \"name\": \"44 / AC-08 · Delete account\",\n  \"width\": 390.0\n}",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "id": 3,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "[\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40613\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40614\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40615\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40616\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40617\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40618\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40619\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"id\": 40620\n  }\n]",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "id": 4,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n  \"bytes\": 34866921,\n  \"path\": \"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M4-43-45-v0.2.figcraft\"\n}",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  }
+]

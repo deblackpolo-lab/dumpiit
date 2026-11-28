@@ -1,0 +1,572 @@
+{
+  "date": "2026-11-17",
+  "stage": "Prototype, pending owner visual review",
+  "native": {
+    "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+    "bytes": 10191082,
+    "reopenedDocument": 8,
+    "reopenedDirty": false,
+    "inspectedDirty": false,
+    "pages": 16,
+    "nodes": 8394,
+    "images": 8
+  },
+  "counts": {
+    "main": 6,
+    "state": 33,
+    "compact": 9,
+    "enlarged": 9,
+    "sheets": 7,
+    "sheetFamilies": 1,
+    "overviewCopies": 6,
+    "ledgerMain": 60,
+    "ledgerSheetFamilies": 22
+  },
+  "graphAudit": {
+    "allPreexistingFilesUnchanged": true,
+    "preserved": [
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.2.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.3.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.4.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.1.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.2.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-representative-v0.1.figcraft",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\collection-worker.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpiit-official-logo-source.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.prompt.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.prompt.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-left.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-right.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\bell.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\calendar.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\check.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\exclamation-circle.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\home.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\LICENSE",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\mail.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\shield-lock.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\SOURCE.md",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\stack-2.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\user.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\x.svg",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\approved-dumpit-concept.png",
+        "unchanged": true
+      },
+      {
+        "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\workouts-style-reference.jpg",
+        "unchanged": true
+      }
+    ],
+    "allowedFrame12LinkChanges": [
+      {
+        "id": 1756,
+        "name": "12 / BK-01 · paygo/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3119,
+        "name": "12 / BK-01 · included/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3154,
+        "name": "12 / BK-01 · additional/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3189,
+        "name": "12 / BK-01 · no-entitlement/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3255,
+        "name": "12 / BK-01 · restored/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3285,
+        "name": "12 / BK-01 · shop/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3570,
+        "name": "12 / BK-01 · paygo/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 3699,
+        "name": "12 / BK-01 · included/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      },
+      {
+        "id": 4860,
+        "name": "12 / BK-01 · paygo/Choose bins",
+        "fields": [
+          "interactions"
+        ]
+      }
+    ],
+    "unexpectedOldChanges": [],
+    "allOldNodesPresent": true,
+    "newPrimaries": [
+      {
+        "id": 4882,
+        "number": "13",
+        "canonical": "BK-02"
+      },
+      {
+        "id": 4945,
+        "number": "14",
+        "canonical": "BK-03"
+      },
+      {
+        "id": 4992,
+        "number": "15",
+        "canonical": "BK-04"
+      },
+      {
+        "id": 5033,
+        "number": "16",
+        "canonical": "BK-05"
+      },
+      {
+        "id": 5078,
+        "number": "17",
+        "canonical": "BK-06"
+      },
+      {
+        "id": 5144,
+        "number": "18",
+        "canonical": "BK-08"
+      }
+    ],
+    "phoneBrandingMatches": [],
+    "temporaryInclusion": [
+      {
+        "root": 7413,
+        "found": true
+      },
+      {
+        "root": 7458,
+        "found": true
+      },
+      {
+        "root": 7503,
+        "found": true
+      },
+      {
+        "root": 7548,
+        "found": true
+      },
+      {
+        "root": 7593,
+        "found": true
+      },
+      {
+        "root": 7638,
+        "found": true
+      },
+      {
+        "root": 7683,
+        "found": true
+      }
+    ],
+    "destinationsChecked": 1401,
+    "missingDestinations": [],
+    "exports": [
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/13-bk-02.png",
+        "bytes": 196907
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/14-bk-03.png",
+        "bytes": 139942
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/15-bk-04.png",
+        "bytes": 170541
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/16-bk-05.png",
+        "bytes": 143145
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/17-bk-06.png",
+        "bytes": 141611
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/18-bk-08.png",
+        "bytes": 147975
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-loose.png",
+        "bytes": 133365
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-no-selection.png",
+        "bytes": 201295
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-multiple-sizes.png",
+        "bytes": 196295
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-invalid-quantity.png",
+        "bytes": 200623
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-loose-only.png",
+        "bytes": 196284
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/13-bk-02-bins-and-loose.png",
+        "bytes": 195296
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-missing-information.png",
+        "bytes": 148629
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-mixed-contents.png",
+        "bytes": 140366
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-incompatible.png",
+        "bytes": 166790
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-unsupported-load.png",
+        "bytes": 149296
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/14-bk-03-unbinned-notes.png",
+        "bytes": 167346
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-included-selected.png",
+        "bytes": 170651
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-upgrade-selected.png",
+        "bytes": 170351
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-pickup-incompatible.png",
+        "bytes": 181427
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-no-compatible-option.png",
+        "bytes": 175175
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/15-bk-04-changed-selection.png",
+        "bytes": 178417
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-selected-regular.png",
+        "bytes": 139952
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-selected-custom.png",
+        "bytes": 143145
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-unavailable-custom.png",
+        "bytes": 156936
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-no-dates.png",
+        "bytes": 144759
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-changed-availability.png",
+        "bytes": 159349
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-included-policy-review.png",
+        "bytes": 154556
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/16-bk-05-additional-service.png",
+        "bytes": 144302
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-all-eligible.png",
+        "bytes": 174526
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-selected-subset.png",
+        "bytes": 174384
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-washing-no-replacement.png",
+        "bytes": 169430
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-washing-removed.png",
+        "bytes": 160305
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/17-bk-06-bins-changed.png",
+        "bytes": 148695
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-selected-return.png",
+        "bytes": 147975
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-with-temporary.png",
+        "bytes": 147252
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-no-appointments.png",
+        "bytes": 170235
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-changed-availability.png",
+        "bytes": 165663
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/states/18-bk-08-paygo-no-future-collection.png",
+        "bytes": 147975
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/13-bk-02-bins.png",
+        "bytes": 127878
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/14-bk-03-layout-study.png",
+        "bytes": 105208
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/15-bk-04-layout-study.png",
+        "bytes": 134860
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/16-bk-05-layout-study.png",
+        "bytes": 106174
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/17-bk-06-layout-study.png",
+        "bytes": 128044
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/18-bk-08-layout-study.png",
+        "bytes": 115484
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/13-bk-02-bins.png",
+        "bytes": 174693
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/14-bk-03-layout-study.png",
+        "bytes": 143448
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/15-bk-04-layout-study.png",
+        "bytes": 183431
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/16-bk-05-layout-study.png",
+        "bytes": 141203
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/17-bk-06-layout-study.png",
+        "bytes": 169253
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/18-bk-08-layout-study.png",
+        "bytes": 150441
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/13-bk-02-compact-lower-scroll-study.png",
+        "bytes": 145137
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/14-bk-03-compact-lower-scroll-study.png",
+        "bytes": 110226
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/compact/17-bk-06-compact-lower-scroll-study.png",
+        "bytes": 123865
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/13-bk-02-large-lower-scroll-study.png",
+        "bytes": 187570
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/14-bk-03-large-lower-scroll-study.png",
+        "bytes": 146679
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/large-text/17-bk-06-large-lower-scroll-study.png",
+        "bytes": 162680
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-optional.png",
+        "bytes": 121446
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-selected.png",
+        "bytes": 121051
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-declined.png",
+        "bytes": 121378
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-unavailable.png",
+        "bytes": 141059
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-partial-availability.png",
+        "bytes": 134108
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-compact-selected.png",
+        "bytes": 116627
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/sheets/bk-07-enlarged-selected.png",
+        "bytes": 129120
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-13-18-six-screen-overview.png",
+        "bytes": 410485
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-compact-overview.png",
+        "bytes": 308119
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-large-overview.png",
+        "bytes": 418212
+      },
+      {
+        "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/19-review-boundary.png",
+        "bytes": 46258
+      }
+    ],
+    "allRequiredExportsExist": true,
+    "uniqueRequiredExportPaths": true
+  },
+  "review": {
+    "disposition": "ship",
+    "scope": "Static native design review only; owner visual approval pending",
+    "resolved": [
+      {
+        "finding": "Mixed-load vehicle scene omitted retained bin context",
+        "fix": "Native retained-bin text in live main, five states, compact, enlarged and overview vehicle scenes (nine nodes 8469–8477)."
+      },
+      {
+        "finding": "Vehicle recovery feedback repeated in body and footer",
+        "fix": "Redundant body feedback hidden consistently across nine live/state/layout/overview nodes; footer recovery preserved."
+      }
+    ],
+    "openMaterialFindings": []
+  },
+  "playbackEvidence": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\automation\\mobile-m2-13-18\\playback-observations.json",
+  "limits": [
+    "Not all prototype branches clicked; see playback evidence.",
+    "No native-runtime, OS-keyboard or screen-reader test.",
+    "O1–O8 unresolved. Mock configuration is proposed and not approved commercial terms.",
+    "19 onward, Driver, Admin, implementation and integrations held."
+  ]
+}

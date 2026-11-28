@@ -1,0 +1,7958 @@
+{
+  "name": "batch",
+  "arguments": {
+    "label": "DumpIt representative design and foundations",
+    "commands": [
+      {
+        "command": "page.rename",
+        "params": {
+          "name": "01 · Representative workflow check"
+        }
+      },
+      {
+        "command": "page.setBackground",
+        "params": {
+          "color": "#333333"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "CU-01 · Customer home",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "props": {
+            "fill": "#080808",
+            "cornerRadius": 32,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n0"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Time",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 14,
+          "width": 80,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "9:41",
+          "select": false
+        },
+        "as": "n1"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Signal",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 295,
+          "y": 14,
+          "width": 70,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "•••  ▰",
+          "select": false
+        },
+        "as": "n2"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "CU-01 · Customer home/Home indicator",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 132,
+          "y": 827,
+          "width": 126,
+          "height": 4,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 2
+          },
+          "select": false
+        },
+        "as": "n3"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Brand",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 56,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 38,
+            "textAutoResize": "height"
+          },
+          "text": "DumpIt",
+          "select": false
+        },
+        "as": "n4"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Customer/Notifications",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 318,
+          "y": 56,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 16,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n5"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Bell",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 331,
+          "y": 65,
+          "width": 30,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 24,
+            "lineHeight": 34,
+            "textAutoResize": "height"
+          },
+          "text": "♧",
+          "select": false
+        },
+        "as": "n6"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Greeting",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 111,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 24,
+            "lineHeight": 34,
+            "textAutoResize": "height"
+          },
+          "text": "Hello, Ama",
+          "select": false
+        },
+        "as": "n7"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Location",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 149,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Baatsona, Spintex",
+          "select": false
+        },
+        "as": "n8"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Sample label",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 260,
+          "y": 153,
+          "width": 106,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 10,
+            "lineHeight": 14,
+            "textAutoResize": "height"
+          },
+          "text": "SAMPLE DATA",
+          "select": false
+        },
+        "as": "n9"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Customer/Next collection",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 188,
+          "width": 342,
+          "height": 194,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 24,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n10"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Next label",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 208,
+          "width": 170,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Next collection",
+          "select": false
+        },
+        "as": "n11"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Date",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 241,
+          "width": 186,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 23,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "text": "Friday, 20 Nov",
+          "select": false
+        },
+        "as": "n12"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Bin count",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 281,
+          "width": 166,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "1 medium bin",
+          "select": false
+        },
+        "as": "n13"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Customer/Confirmed",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 324,
+          "width": 100,
+          "height": 28,
+          "props": {
+            "fill": "#173523",
+            "cornerRadius": 14,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n14"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Confirmed/Label",
+          "parent": {
+            "$ref": "n14"
+          },
+          "x": 10,
+          "y": 5,
+          "width": 80,
+          "height": 24,
+          "props": {
+            "fill": "#74D99C",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Confirmed",
+          "select": false
+        },
+        "as": "n15"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "CU-01 · Customer home/Illustration",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 213,
+          "y": 202,
+          "width": 146,
+          "height": 174,
+          "props": {
+            "fill": "#00000000",
+            "cornerRadius": 0,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n16"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "CU-01 · Customer home/Illustration/Ground",
+          "parent": {
+            "$ref": "n16"
+          },
+          "x": 0,
+          "y": 159,
+          "width": 145,
+          "height": 10,
+          "props": {
+            "fill": "#343434"
+          },
+          "select": false
+        },
+        "as": "n17"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Back leg",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M31 97 L48 99 L44 150 L29 151 Z",
+          "props": {
+            "fill": "#666666",
+            "stroke": "#565656",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n18"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Front leg",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M47 97 L62 96 L57 124 L68 149 L54 154 L39 125 Z",
+          "props": {
+            "fill": "#373737",
+            "stroke": "#686868",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n19"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Shoe left",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M28 147 L43 148 L45 157 L25 157 Q22 154 28 147 Z",
+          "props": {
+            "fill": "#F4F4F4",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n20"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Shoe right",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M54 149 L66 146 L78 154 Q79 158 72 159 L54 157 Z",
+          "props": {
+            "fill": "#F4F4F4",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n21"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Neck",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M43 40 L57 39 L58 54 L43 55 Z",
+          "props": {
+            "fill": "#939393"
+          },
+          "select": false
+        },
+        "as": "n22"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Shirt",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M39 48 Q31 48 27 61 L21 89 L34 93 L34 104 L65 101 L64 74 L75 77 L80 65 L61 49 L55 53 L45 52 Z",
+          "props": {
+            "fill": "#E7E7E7",
+            "stroke": "#ADADAD",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n23"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Arm left",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M23 84 L34 87 L34 107 Q33 112 28 108 L23 98 Z",
+          "props": {
+            "fill": "#959595",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n24"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Arm right",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M73 68 L87 76 L106 67 Q110 66 111 70 L91 85 Q87 86 82 84 L68 78 Z",
+          "props": {
+            "fill": "#A1A1A1",
+            "stroke": "#C3C3C3",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n25"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "CU-01 · Customer home/Illustration/Head",
+          "parent": {
+            "$ref": "n16"
+          },
+          "x": 39,
+          "y": 16,
+          "width": 24,
+          "height": 29,
+          "props": {
+            "fill": "#A0A0A0",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5
+          },
+          "select": false
+        },
+        "as": "n26"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Hair",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M39 29 Q33 18 43 12 Q58 7 65 23 L59 23 L55 18 L47 20 L44 30 Z",
+          "props": {
+            "fill": "#343434",
+            "stroke": "#686868",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n27"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Beard",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M48 33 Q56 39 62 30 L60 41 L54 46 L48 42 Z",
+          "props": {
+            "fill": "#454545"
+          },
+          "select": false
+        },
+        "as": "n28"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Face",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M52 27 L53 27 M60 27 L61 27 M56 31 L58 32",
+          "props": {
+            "fill": "none",
+            "stroke": "#343434",
+            "strokeWeight": 1.3,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n29"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Bin body",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M84 105 L133 105 L128 155 L91 155 Z",
+          "props": {
+            "fill": "#4B4B4B",
+            "stroke": "#999999",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n30"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "CU-01 · Customer home/Illustration/Lid",
+          "parent": {
+            "$ref": "n16"
+          },
+          "x": 80,
+          "y": 98,
+          "width": 58,
+          "height": 9,
+          "props": {
+            "fill": "#717171",
+            "cornerRadius": 3,
+            "stroke": "#B3B3B3",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n31"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Handle",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M87 97 L86 86 L93 83 L97 96",
+          "props": {
+            "fill": "none",
+            "stroke": "#A8A8A8",
+            "strokeWeight": 3,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n32"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "CU-01 · Customer home/Illustration/Wheel",
+          "parent": {
+            "$ref": "n16"
+          },
+          "x": 120,
+          "y": 145,
+          "width": 16,
+          "height": 19,
+          "props": {
+            "fill": "#202020",
+            "stroke": "#8F8F8F",
+            "strokeWeight": 1.5
+          },
+          "select": false
+        },
+        "as": "n33"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "CU-01 · Customer home/Illustration/Hub",
+          "parent": {
+            "$ref": "n16"
+          },
+          "x": 125,
+          "y": 150,
+          "width": 6,
+          "height": 9,
+          "props": {
+            "fill": "#747474"
+          },
+          "select": false
+        },
+        "as": "n34"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Bag",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M102 75 L108 70 L112 75 Q124 87 122 96 L98 96 Q93 88 102 75 Z",
+          "props": {
+            "fill": "#D4D4D4",
+            "stroke": "#909090",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n35"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "CU-01 · Customer home/Illustration/Bag tie",
+          "parent": {
+            "$ref": "n16"
+          },
+          "path": "M106 72 L103 67 L109 69 L115 65 L112 73",
+          "props": {
+            "fill": "none",
+            "stroke": "#E6E6E6",
+            "strokeWeight": 1.5,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        },
+        "as": "n36"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Illustration/Wordmark",
+          "parent": {
+            "$ref": "n16"
+          },
+          "x": 91,
+          "y": 116,
+          "width": 40,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 8,
+            "lineHeight": 11,
+            "textAutoResize": "height"
+          },
+          "text": "DumpIt",
+          "select": false
+        },
+        "as": "n37"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Customer/Book pickup",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 402,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 16,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n38"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Book pickup/Label",
+          "parent": {
+            "$ref": "n38"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 302,
+          "height": 24,
+          "props": {
+            "fill": "#080808",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Book a pickup                         →",
+          "select": false
+        },
+        "as": "n39"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Customer/Plan",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 478,
+          "width": 342,
+          "height": 132,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 24,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n40"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Plan title",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 494,
+          "width": 280,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Monthly plan",
+          "select": false
+        },
+        "as": "n41"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Plan balance",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 521,
+          "width": 280,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 22,
+            "lineHeight": 31,
+            "textAutoResize": "height"
+          },
+          "text": "2 collections left",
+          "select": false
+        },
+        "as": "n42"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Plan entitlement",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 554,
+          "width": 280,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "4 collections · Fridays",
+          "select": false
+        },
+        "as": "n43"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "Customer/Entitlement 0",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 44,
+          "y": 580,
+          "width": 14,
+          "height": 14,
+          "props": {
+            "fill": "#F4F4F4",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5
+          },
+          "select": false
+        },
+        "as": "n44"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Customer/Progress line 0",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 66,
+          "y": 586,
+          "width": 44,
+          "height": 1,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n45"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "Customer/Entitlement 1",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 120,
+          "y": 580,
+          "width": 14,
+          "height": 14,
+          "props": {
+            "fill": "#F4F4F4",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5
+          },
+          "select": false
+        },
+        "as": "n46"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Customer/Progress line 1",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 142,
+          "y": 586,
+          "width": 44,
+          "height": 1,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n47"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "Customer/Entitlement 2",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 196,
+          "y": 580,
+          "width": 14,
+          "height": 14,
+          "props": {
+            "fill": "none",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5
+          },
+          "select": false
+        },
+        "as": "n48"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Customer/Progress line 2",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 218,
+          "y": 586,
+          "width": 44,
+          "height": 1,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n49"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "ellipse",
+          "name": "Customer/Entitlement 3",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 272,
+          "y": 580,
+          "width": 14,
+          "height": 14,
+          "props": {
+            "fill": "none",
+            "stroke": "#BDBDBD",
+            "strokeWeight": 1.5
+          },
+          "select": false
+        },
+        "as": "n50"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Customer/Assigned bin",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 24,
+          "y": 630,
+          "width": 342,
+          "height": 80,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 22,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n51"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Bin icon",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 42,
+          "y": 648,
+          "width": 35,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 28,
+            "lineHeight": 39,
+            "textAutoResize": "height"
+          },
+          "text": "▥",
+          "select": false
+        },
+        "as": "n52"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Bin title",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 90,
+          "y": 647,
+          "width": 248,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 15,
+            "lineHeight": 21,
+            "textAutoResize": "height"
+          },
+          "text": "Your bin · DMP-0148",
+          "select": false
+        },
+        "as": "n53"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Customer/Bin ownership",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 90,
+          "y": 673,
+          "width": 248,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "Medium · DumpIt property",
+          "select": false
+        },
+        "as": "n54"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "CU-01 · Customer home/Navigation",
+          "parent": {
+            "$ref": "n0"
+          },
+          "x": 16,
+          "y": 742,
+          "width": 358,
+          "height": 74,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 24,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n55"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav icon 0",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 0,
+          "y": 9,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "⌂",
+          "select": false
+        },
+        "as": "n56"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n56"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav Home",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 0,
+          "y": 42,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Home",
+          "select": false
+        },
+        "as": "n57"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n57"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav icon 1",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 89.5,
+          "y": 9,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "▦",
+          "select": false
+        },
+        "as": "n58"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n58"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav Bookings",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 89.5,
+          "y": 42,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Bookings",
+          "select": false
+        },
+        "as": "n59"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n59"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav icon 2",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 179,
+          "y": 9,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "▱",
+          "select": false
+        },
+        "as": "n60"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n60"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav Plans",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 179,
+          "y": 42,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Plans",
+          "select": false
+        },
+        "as": "n61"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n61"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav icon 3",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 268.5,
+          "y": 9,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "○",
+          "select": false
+        },
+        "as": "n62"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n62"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "CU-01 · Customer home/Nav Account",
+          "parent": {
+            "$ref": "n55"
+          },
+          "x": 268.5,
+          "y": 42,
+          "width": 89.5,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Account",
+          "select": false
+        },
+        "as": "n63"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n63"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "DR-04 · Assigned collection task",
+          "x": 454,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "props": {
+            "fill": "#080808",
+            "cornerRadius": 32,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n64"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Time",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 14,
+          "width": 80,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "9:41",
+          "select": false
+        },
+        "as": "n65"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Signal",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 295,
+          "y": 14,
+          "width": 70,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "•••  ▰",
+          "select": false
+        },
+        "as": "n66"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "DR-04 · Assigned collection task/Home indicator",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 132,
+          "y": 827,
+          "width": 126,
+          "height": 4,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 2
+          },
+          "select": false
+        },
+        "as": "n67"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Role",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 57,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "DUMPIT DRIVER  /  SAMPLE DATA",
+          "select": false
+        },
+        "as": "n68"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Heading",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 82,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 28,
+            "lineHeight": 39,
+            "textAutoResize": "height"
+          },
+          "text": "Today's work",
+          "select": false
+        },
+        "as": "n69"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Date",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 126,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Friday, 20 November",
+          "select": false
+        },
+        "as": "n70"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Driver/Route",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 166,
+          "width": 342,
+          "height": 94,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 22,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n71"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Route name",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 183,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 18,
+            "lineHeight": 25,
+            "textAutoResize": "height"
+          },
+          "text": "Baatsona route",
+          "select": false
+        },
+        "as": "n72"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Route count",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 218,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "3 assigned stops · Vehicle DT-02",
+          "select": false
+        },
+        "as": "n73"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Driver/Task",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 280,
+          "width": 342,
+          "height": 342,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 24,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n74"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Driver/Stop",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 298,
+          "width": 102,
+          "height": 28,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 14,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n75"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Stop/Label",
+          "parent": {
+            "$ref": "n75"
+          },
+          "x": 10,
+          "y": 5,
+          "width": 82,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Stop 1 of 3",
+          "select": false
+        },
+        "as": "n76"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Reference",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 258,
+          "y": 305,
+          "width": 90,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "DI-1042",
+          "select": false
+        },
+        "as": "n77"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Customer",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 344,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 23,
+            "lineHeight": 32,
+            "textAutoResize": "height"
+          },
+          "text": "Ama Mensah",
+          "select": false
+        },
+        "as": "n78"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Address",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 384,
+          "width": 296,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 22,
+            "textAutoResize": "height"
+          },
+          "text": "Plot 12, Baatsona\nSample address · Spintex",
+          "select": false
+        },
+        "as": "n79"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Driver/Divider",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 448,
+          "width": 306,
+          "height": 1,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n80"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Service",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 468,
+          "width": 260,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "COLLECTION",
+          "select": false
+        },
+        "as": "n81"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Bin",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 494,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "1 medium bin · DMP-0148",
+          "select": false
+        },
+        "as": "n82"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Instructions",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 531,
+          "width": 296,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 15,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Empty waste onsite.\nLeave the original bin here.",
+          "select": false
+        },
+        "as": "n83"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/No washing",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 42,
+          "y": 592,
+          "width": 295,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "No washing selected",
+          "select": false
+        },
+        "as": "n84"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Driver/Navigate",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 642,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 16,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n85"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Navigate/Label",
+          "parent": {
+            "$ref": "n85"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 302,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Open directions                     ↗",
+          "select": false
+        },
+        "as": "n86"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Driver/Access note",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 24,
+          "y": 713,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Access note: bin by the front gate.",
+          "select": false
+        },
+        "as": "n87"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "DR-04 · Assigned collection task/Navigation",
+          "parent": {
+            "$ref": "n64"
+          },
+          "x": 16,
+          "y": 742,
+          "width": 358,
+          "height": 74,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 24,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n88"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Nav icon 0",
+          "parent": {
+            "$ref": "n88"
+          },
+          "x": 0,
+          "y": 9,
+          "width": 119.33333333333333,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "⌂",
+          "select": false
+        },
+        "as": "n89"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n89"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Nav Today",
+          "parent": {
+            "$ref": "n88"
+          },
+          "x": 0,
+          "y": 42,
+          "width": 119.33333333333333,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Today",
+          "select": false
+        },
+        "as": "n90"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n90"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Nav icon 1",
+          "parent": {
+            "$ref": "n88"
+          },
+          "x": 119.33333333333333,
+          "y": 9,
+          "width": 119.33333333333333,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "☷",
+          "select": false
+        },
+        "as": "n91"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n91"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Nav Tasks",
+          "parent": {
+            "$ref": "n88"
+          },
+          "x": 119.33333333333333,
+          "y": 42,
+          "width": 119.33333333333333,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Tasks",
+          "select": false
+        },
+        "as": "n92"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n92"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Nav icon 2",
+          "parent": {
+            "$ref": "n88"
+          },
+          "x": 238.66666666666666,
+          "y": 9,
+          "width": 119.33333333333333,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 21,
+            "lineHeight": 26,
+            "textAutoResize": "height"
+          },
+          "text": "○",
+          "select": false
+        },
+        "as": "n93"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n93"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "DR-04 · Assigned collection task/Nav Account",
+          "parent": {
+            "$ref": "n88"
+          },
+          "x": 238.66666666666666,
+          "y": 42,
+          "width": 119.33333333333333,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Account",
+          "select": false
+        },
+        "as": "n94"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n94"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "AW-03 · Bookings and internal assignment",
+          "x": 908,
+          "y": 0,
+          "width": 1440,
+          "height": 960,
+          "props": {
+            "fill": "#080808",
+            "cornerRadius": 24,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n95"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Sidebar",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 216,
+          "height": 960,
+          "props": {
+            "fill": "#121212",
+            "cornerRadius": 0,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n96"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Brand",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 28,
+          "y": 32,
+          "width": 160,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "text": "DumpIt",
+          "select": false
+        },
+        "as": "n97"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Workspace",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 28,
+          "y": 81,
+          "width": 160,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "SUPER ADMIN",
+          "select": false
+        },
+        "as": "n98"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Overview",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 145,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Overview",
+          "select": false
+        },
+        "as": "n99"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Active nav",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 16,
+          "y": 184,
+          "width": 184,
+          "height": 44,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n100"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Operations",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 197,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Operations",
+          "select": false
+        },
+        "as": "n101"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Customers",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 249,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Customers",
+          "select": false
+        },
+        "as": "n102"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Fleet & bins",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 301,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Fleet & bins",
+          "select": false
+        },
+        "as": "n103"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Catalogue",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 353,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Catalogue",
+          "select": false
+        },
+        "as": "n104"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Finance",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 405,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Finance",
+          "select": false
+        },
+        "as": "n105"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Stock & fuel",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 457,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Stock & fuel",
+          "select": false
+        },
+        "as": "n106"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav People",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 509,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "People",
+          "select": false
+        },
+        "as": "n107"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Reports",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 561,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Reports",
+          "select": false
+        },
+        "as": "n108"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Nav Settings",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 32,
+          "y": 613,
+          "width": 165,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Settings",
+          "select": false
+        },
+        "as": "n109"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/User",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 28,
+          "y": 878,
+          "width": 170,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Owner workspace",
+          "select": false
+        },
+        "as": "n110"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Data label",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 28,
+          "y": 906,
+          "width": 170,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "Synthetic records",
+          "select": false
+        },
+        "as": "n111"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Breadcrumb",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 36,
+          "width": 700,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "OPERATIONS / BOOKINGS",
+          "select": false
+        },
+        "as": "n112"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Sample",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1230,
+          "y": 30,
+          "width": 172,
+          "height": 28,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 14,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n113"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Sample/Label",
+          "parent": {
+            "$ref": "n113"
+          },
+          "x": 10,
+          "y": 5,
+          "width": 152,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "SAMPLE DATA",
+          "select": false
+        },
+        "as": "n114"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Heading",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 76,
+          "width": 900,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 32,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "text": "Bookings",
+          "select": false
+        },
+        "as": "n115"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Description",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 129,
+          "width": 1100,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 15,
+            "lineHeight": 21,
+            "textAutoResize": "height"
+          },
+          "text": "Confirmations, collections and bin returns stay separate.",
+          "select": false
+        },
+        "as": "n116"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Stat 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 182,
+          "width": 366,
+          "height": 108,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n117"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Stat number 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 194,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "text": "3",
+          "select": false
+        },
+        "as": "n118"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Stat label 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 246,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Confirmed bookings",
+          "select": false
+        },
+        "as": "n119"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Stat 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 634,
+          "y": 182,
+          "width": 366,
+          "height": 108,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n120"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Stat number 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 654,
+          "y": 194,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "text": "1",
+          "select": false
+        },
+        "as": "n121"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Stat label 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 654,
+          "y": 246,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Needs assignment",
+          "select": false
+        },
+        "as": "n122"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Stat 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1020,
+          "y": 182,
+          "width": 366,
+          "height": 108,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n123"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Stat number 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1040,
+          "y": 194,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "text": "1",
+          "select": false
+        },
+        "as": "n124"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Stat label 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1040,
+          "y": 246,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Bin return outstanding",
+          "select": false
+        },
+        "as": "n125"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Search",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 320,
+          "width": 422,
+          "height": 48,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n126"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Search placeholder",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 266,
+          "y": 333,
+          "width": 388,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Search booking or customer",
+          "select": false
+        },
+        "as": "n127"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Area filter",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 686,
+          "y": 320,
+          "width": 236,
+          "height": 48,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n128"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Area label",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 704,
+          "y": 333,
+          "width": 210,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Baatsona, Spintex    ▾",
+          "select": false
+        },
+        "as": "n129"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Date filter",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 938,
+          "y": 320,
+          "width": 238,
+          "height": 48,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n130"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Date label",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 956,
+          "y": 333,
+          "width": 210,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "20 Nov 2026          ▾",
+          "select": false
+        },
+        "as": "n131"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Filters",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1192,
+          "y": 320,
+          "width": 216,
+          "height": 48,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n132"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Filter label",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1210,
+          "y": 333,
+          "width": 180,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "All service states     ▾",
+          "select": false
+        },
+        "as": "n133"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Bookings table",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 392,
+          "width": 1160,
+          "height": 358,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n134"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Admin/Table header",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 249,
+          "y": 393,
+          "width": 1158,
+          "height": 52,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n135"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Column 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 410,
+          "width": 220,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Booking / customer",
+          "select": false
+        },
+        "as": "n136"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Column 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 518,
+          "y": 410,
+          "width": 170,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Collection",
+          "select": false
+        },
+        "as": "n137"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Column 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 724,
+          "y": 410,
+          "width": 118,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Payment",
+          "select": false
+        },
+        "as": "n138"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Column 3",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 874,
+          "y": 410,
+          "width": 212,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Service progress",
+          "select": false
+        },
+        "as": "n139"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Column 4",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1130,
+          "y": 410,
+          "width": 254,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Internal assignment",
+          "select": false
+        },
+        "as": "n140"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Booking 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 464,
+          "width": 234,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "DI-1042 · Ama Mensah",
+          "select": false
+        },
+        "as": "n141"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Bins 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 492,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "1 medium bin",
+          "select": false
+        },
+        "as": "n142"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Collection 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 518,
+          "y": 468,
+          "width": 178,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "20 Nov 2026",
+          "select": false
+        },
+        "as": "n143"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Paid 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 724,
+          "y": 464,
+          "width": 64,
+          "height": 28,
+          "props": {
+            "fill": "#173523",
+            "cornerRadius": 14,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n144"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Paid 0/Label",
+          "parent": {
+            "$ref": "n144"
+          },
+          "x": 10,
+          "y": 5,
+          "width": 44,
+          "height": 24,
+          "props": {
+            "fill": "#74D99C",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Paid",
+          "select": false
+        },
+        "as": "n145"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Service 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 874,
+          "y": 464,
+          "width": 236,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Confirmed",
+          "select": false
+        },
+        "as": "n146"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Assignee 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1130,
+          "y": 464,
+          "width": 240,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Kojo Asare",
+          "select": false
+        },
+        "as": "n147"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Vehicle 0",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1130,
+          "y": 492,
+          "width": 100,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "DT-02",
+          "select": false
+        },
+        "as": "n148"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Admin/Row line 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 542,
+          "width": 1120,
+          "height": 1,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n149"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Booking 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 560,
+          "width": 234,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "DI-1043 · Esi Owusu",
+          "select": false
+        },
+        "as": "n150"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Bins 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 588,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "1 medium bin",
+          "select": false
+        },
+        "as": "n151"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Collection 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 518,
+          "y": 564,
+          "width": 178,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "20 Nov 2026",
+          "select": false
+        },
+        "as": "n152"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Paid 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 724,
+          "y": 560,
+          "width": 64,
+          "height": 28,
+          "props": {
+            "fill": "#173523",
+            "cornerRadius": 14,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n153"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Paid 1/Label",
+          "parent": {
+            "$ref": "n153"
+          },
+          "x": 10,
+          "y": 5,
+          "width": 44,
+          "height": 24,
+          "props": {
+            "fill": "#74D99C",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Paid",
+          "select": false
+        },
+        "as": "n154"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Service 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 874,
+          "y": 560,
+          "width": 236,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Confirmed",
+          "select": false
+        },
+        "as": "n155"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Assignee 1",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1130,
+          "y": 560,
+          "width": 240,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Unassigned",
+          "select": false
+        },
+        "as": "n156"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Admin/Row line 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 638,
+          "width": 1120,
+          "height": 1,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "n157"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Booking 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 656,
+          "width": 234,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "DI-1044 · Kofi Adu",
+          "select": false
+        },
+        "as": "n158"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Bins 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 684,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "2 medium bins",
+          "select": false
+        },
+        "as": "n159"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Collection 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 518,
+          "y": 660,
+          "width": 178,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "13 Nov 2026",
+          "select": false
+        },
+        "as": "n160"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Paid 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 724,
+          "y": 656,
+          "width": 64,
+          "height": 28,
+          "props": {
+            "fill": "#173523",
+            "cornerRadius": 14,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n161"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Paid 2/Label",
+          "parent": {
+            "$ref": "n161"
+          },
+          "x": 10,
+          "y": 5,
+          "width": 44,
+          "height": 24,
+          "props": {
+            "fill": "#74D99C",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Paid",
+          "select": false
+        },
+        "as": "n162"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Service 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 874,
+          "y": 656,
+          "width": 236,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Collection complete",
+          "select": false
+        },
+        "as": "n163"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Washing 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 874,
+          "y": 684,
+          "width": 236,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 16,
+            "textAutoResize": "height"
+          },
+          "text": "Bin taken · washing pending",
+          "select": false
+        },
+        "as": "n164"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Assignee 2",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1130,
+          "y": 656,
+          "width": 240,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Return owed",
+          "select": false
+        },
+        "as": "n165"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Assign button",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 1248,
+          "y": 582,
+          "width": 132,
+          "height": 40,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 10,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n166"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Assign label",
+          "parent": {
+            "$ref": "n166"
+          },
+          "x": 16,
+          "y": 10,
+          "width": 108,
+          "height": 24,
+          "props": {
+            "fill": "#080808",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Assign  →",
+          "select": false
+        },
+        "as": "n167"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Record count",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 718,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "3 sample records",
+          "select": false
+        },
+        "as": "n168"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Admin/Internal note",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 778,
+          "width": 1160,
+          "height": 94,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 18,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n169"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Internal heading",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 796,
+          "width": 1100,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 15,
+            "lineHeight": 21,
+            "textAutoResize": "height"
+          },
+          "text": "Assignment is internal",
+          "select": false
+        },
+        "as": "n170"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Internal copy",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 268,
+          "y": 829,
+          "width": 1100,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "A paid booking is already confirmed for the customer. Assigning a driver does not complete the collection.",
+          "select": false
+        },
+        "as": "n171"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Policy note",
+          "parent": {
+            "$ref": "n95"
+          },
+          "x": 248,
+          "y": 901,
+          "width": 1150,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "Review note: prices, limits, returns and scheduling policies O1–O8 remain open. No live operations are connected.",
+          "select": false
+        },
+        "as": "n172"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "BK-01 · Start pickup — representative destination",
+          "x": 0,
+          "y": 1080,
+          "width": 390,
+          "height": 844,
+          "props": {
+            "fill": "#080808",
+            "cornerRadius": 32,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n173"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "BK-01 · Start pickup — representative destination/Time",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 14,
+          "width": 80,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "9:41",
+          "select": false
+        },
+        "as": "n174"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "BK-01 · Start pickup — representative destination/Signal",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 295,
+          "y": 14,
+          "width": 70,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "•••  ▰",
+          "select": false
+        },
+        "as": "n175"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "BK-01 · Start pickup — representative destination/Home indicator",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 132,
+          "y": 827,
+          "width": 126,
+          "height": 4,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 2
+          },
+          "select": false
+        },
+        "as": "n176"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Booking/Back",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 56,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 16,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n177"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Back/Label",
+          "parent": {
+            "$ref": "n177"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 302,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "←  Back to Home",
+          "select": false
+        },
+        "as": "n178"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Sample",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 140,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "SAMPLE DATA",
+          "select": false
+        },
+        "as": "n179"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Heading",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 173,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 28,
+            "lineHeight": 39,
+            "textAutoResize": "height"
+          },
+          "text": "Plan your pickup",
+          "select": false
+        },
+        "as": "n180"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Intro",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 223,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 16,
+            "lineHeight": 22,
+            "textAutoResize": "height"
+          },
+          "text": "Choose how to arrange collection.",
+          "select": false
+        },
+        "as": "n181"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Booking/Location card",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 279,
+          "width": 342,
+          "height": 92,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n182"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Location label",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 44,
+          "y": 297,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "PICKUP LOCATION",
+          "select": false
+        },
+        "as": "n183"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Location",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 44,
+          "y": 325,
+          "width": 300,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 18,
+            "lineHeight": 25,
+            "textAutoResize": "height"
+          },
+          "text": "Baatsona, Spintex",
+          "select": false
+        },
+        "as": "n184"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Booking/Paygo",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 395,
+          "width": 342,
+          "height": 100,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n185"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Paygo title",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 44,
+          "y": 412,
+          "width": 290,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "textAutoResize": "height"
+          },
+          "text": "Pay as you go",
+          "select": false
+        },
+        "as": "n186"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Paygo detail",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 44,
+          "y": 451,
+          "width": 290,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "A single collection, priced automatically.",
+          "select": false
+        },
+        "as": "n187"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Booking/Plan choice",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 515,
+          "width": 342,
+          "height": 110,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 20,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n188"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Plan title",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 44,
+          "y": 534,
+          "width": 290,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "textAutoResize": "height"
+          },
+          "text": "Use your plan",
+          "select": false
+        },
+        "as": "n189"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Plan detail",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 44,
+          "y": 571,
+          "width": 290,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "2 of 4 monthly collections remaining.\nSelect an available Friday.",
+          "select": false
+        },
+        "as": "n190"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Booking/Representative notice",
+          "parent": {
+            "$ref": "n173"
+          },
+          "x": 24,
+          "y": 672,
+          "width": 342,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 23,
+            "textAutoResize": "height"
+          },
+          "text": "Design check: this destination verifies navigation.\nThe complete booking flow follows in the\nprototype stage.",
+          "select": false
+        },
+        "as": "n191"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "AW-04 · Assign booking dialog",
+          "x": 454,
+          "y": 1080,
+          "width": 480,
+          "height": 508,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 24,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n192"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Eyebrow",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 28,
+          "width": 420,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "INTERNAL DISPATCH / SAMPLE DATA",
+          "select": false
+        },
+        "as": "n193"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Heading",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 65,
+          "width": 420,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 28,
+            "lineHeight": 39,
+            "textAutoResize": "height"
+          },
+          "text": "Assign DI-1043",
+          "select": false
+        },
+        "as": "n194"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Customer",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 113,
+          "width": 420,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Esi Owusu · Baatsona · 20 Nov 2026",
+          "select": false
+        },
+        "as": "n195"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Driver label",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 165,
+          "width": 420,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Company driver",
+          "select": false
+        },
+        "as": "n196"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Assignment/Driver field",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 195,
+          "width": 424,
+          "height": 56,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n197"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Driver value",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 44,
+          "y": 212,
+          "width": 398,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Kojo Asare · authorised                      ▾",
+          "select": false
+        },
+        "as": "n198"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Vehicle label",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 275,
+          "width": 420,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Company vehicle",
+          "select": false
+        },
+        "as": "n199"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Assignment/Vehicle field",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 305,
+          "width": 424,
+          "height": 56,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 12,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n200"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Vehicle value",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 44,
+          "y": 322,
+          "width": 398,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "DT-02 · available in this sample           ▾",
+          "select": false
+        },
+        "as": "n201"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Note",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 383,
+          "width": 424,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 13,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "text": "Customer confirmation stays unchanged.",
+          "select": false
+        },
+        "as": "n202"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Assignment/Cancel",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 28,
+          "y": 426,
+          "width": 132,
+          "height": 56,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 16,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n203"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Cancel/Label",
+          "parent": {
+            "$ref": "n203"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 92,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Cancel",
+          "select": false
+        },
+        "as": "n204"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Assignment/Confirm",
+          "parent": {
+            "$ref": "n192"
+          },
+          "x": 176,
+          "y": 426,
+          "width": 276,
+          "height": 56,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 16,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n205"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Assignment/Confirm/Label",
+          "parent": {
+            "$ref": "n205"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 236,
+          "height": 24,
+          "props": {
+            "fill": "#080808",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Assign Kojo  →",
+          "select": false
+        },
+        "as": "n206"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Foundations · Review tokens and reusable controls",
+          "x": 0,
+          "y": 2100,
+          "width": 934,
+          "height": 660,
+          "props": {
+            "fill": "#080808",
+            "cornerRadius": 24,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n207"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Title",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 28,
+          "width": 850,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "text": "DumpIt / Design foundations",
+          "select": false
+        },
+        "as": "n208"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Subtitle",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 78,
+          "width": 850,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Representative check · proposed measurements · approved visual language",
+          "select": false
+        },
+        "as": "n209"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch canvas",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#080808",
+            "cornerRadius": 12,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n210"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color canvas",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "canvas",
+          "select": false
+        },
+        "as": "n211"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex canvas",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#080808",
+          "select": false
+        },
+        "as": "n212"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch panel",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 158,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#1C1C1C",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "n213"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color panel",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 158,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "panel",
+          "select": false
+        },
+        "as": "n214"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex panel",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 158,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#1C1C1C",
+          "select": false
+        },
+        "as": "n215"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch raised",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 284,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "n216"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color raised",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 284,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "raised",
+          "select": false
+        },
+        "as": "n217"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex raised",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 284,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#292929",
+          "select": false
+        },
+        "as": "n218"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch outline",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 410,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#565656",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "n219"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color outline",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 410,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "outline",
+          "select": false
+        },
+        "as": "n220"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex outline",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 410,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#565656",
+          "select": false
+        },
+        "as": "n221"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch white",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 536,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "n222"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color white",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 536,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "white",
+          "select": false
+        },
+        "as": "n223"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex white",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 536,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#F4F4F4",
+          "select": false
+        },
+        "as": "n224"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch muted",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 662,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#BDBDBD",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "n225"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color muted",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 662,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "muted",
+          "select": false
+        },
+        "as": "n226"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex muted",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 662,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#BDBDBD",
+          "select": false
+        },
+        "as": "n227"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Foundations/Swatch green",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 788,
+          "y": 134,
+          "width": 106,
+          "height": 64,
+          "props": {
+            "fill": "#74D99C",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "n228"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Color green",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 788,
+          "y": 212,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 12,
+            "lineHeight": 17,
+            "textAutoResize": "height"
+          },
+          "text": "green",
+          "select": false
+        },
+        "as": "n229"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Hex green",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 788,
+          "y": 236,
+          "width": 112,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 11,
+            "lineHeight": 15,
+            "textAutoResize": "height"
+          },
+          "text": "#74D99C",
+          "select": false
+        },
+        "as": "n230"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Type",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 292,
+          "width": 850,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 24,
+            "lineHeight": 34,
+            "textAutoResize": "height"
+          },
+          "text": "Inter / clear hierarchy",
+          "select": false
+        },
+        "as": "n231"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Type detail",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 338,
+          "width": 860,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "32–30 / web title     28–24 / mobile title     17–16 / action and body     14–12 / supporting",
+          "select": false
+        },
+        "as": "n232"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Foundations/Primary control",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 390,
+          "width": 270,
+          "height": 56,
+          "props": {
+            "fill": "#F4F4F4",
+            "cornerRadius": 16,
+            "clip": true
+          },
+          "select": false
+        },
+        "as": "n233"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Primary control/Label",
+          "parent": {
+            "$ref": "n233"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#080808",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Primary action  →",
+          "select": false
+        },
+        "as": "n234"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "Foundations/Secondary control",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 326,
+          "y": 390,
+          "width": 270,
+          "height": 56,
+          "props": {
+            "fill": "#292929",
+            "cornerRadius": 16,
+            "clip": true,
+            "stroke": "#565656",
+            "strokeWeight": 1,
+            "strokeAlign": "inside"
+          },
+          "select": false
+        },
+        "as": "n235"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Secondary control/Label",
+          "parent": {
+            "$ref": "n235"
+          },
+          "x": 20,
+          "y": 16,
+          "width": 230,
+          "height": 24,
+          "props": {
+            "fill": "#F4F4F4",
+            "fontFamily": "Inter",
+            "fontStyle": "Bold",
+            "fontSize": 17,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Secondary action",
+          "select": false
+        },
+        "as": "n236"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Spacing",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 478,
+          "width": 860,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "text": "Spacing  8 / 16 / 24 / 32     ·     Panel radius  20–24     ·     Main actions  56 high",
+          "select": false
+        },
+        "as": "n237"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Foundations/Review boundaries",
+          "parent": {
+            "$ref": "n207"
+          },
+          "x": 32,
+          "y": 526,
+          "width": 860,
+          "height": 24,
+          "props": {
+            "fill": "#BDBDBD",
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "text": "Mobile: 390 × 844, top and bottom safe areas reserved. Native platform, larger-text and\nresponsive variants follow in the complete prototypes. Reduced motion uses instant transitions.\nNo billing dates, prices, refund terms or return windows are approved by these sample scenes.",
+          "select": false
+        },
+        "as": "n238"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/canvas",
+          "from": {
+            "$ref": "n0"
+          }
+        },
+        "as": "color_canvas"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n0"
+            },
+            {
+              "$ref": "n39"
+            },
+            {
+              "$ref": "n64"
+            },
+            {
+              "$ref": "n95"
+            },
+            {
+              "$ref": "n167"
+            },
+            {
+              "$ref": "n173"
+            },
+            {
+              "$ref": "n206"
+            },
+            {
+              "$ref": "n207"
+            },
+            {
+              "$ref": "n210"
+            },
+            {
+              "$ref": "n234"
+            }
+          ],
+          "style": {
+            "$ref": "color_canvas"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/panel",
+          "from": {
+            "$ref": "n5"
+          }
+        },
+        "as": "color_panel"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n5"
+            },
+            {
+              "$ref": "n10"
+            },
+            {
+              "$ref": "n40"
+            },
+            {
+              "$ref": "n51"
+            },
+            {
+              "$ref": "n55"
+            },
+            {
+              "$ref": "n71"
+            },
+            {
+              "$ref": "n74"
+            },
+            {
+              "$ref": "n88"
+            },
+            {
+              "$ref": "n117"
+            },
+            {
+              "$ref": "n120"
+            },
+            {
+              "$ref": "n123"
+            },
+            {
+              "$ref": "n126"
+            },
+            {
+              "$ref": "n128"
+            },
+            {
+              "$ref": "n130"
+            },
+            {
+              "$ref": "n132"
+            },
+            {
+              "$ref": "n134"
+            },
+            {
+              "$ref": "n169"
+            },
+            {
+              "$ref": "n182"
+            },
+            {
+              "$ref": "n185"
+            },
+            {
+              "$ref": "n188"
+            },
+            {
+              "$ref": "n192"
+            },
+            {
+              "$ref": "n213"
+            }
+          ],
+          "style": {
+            "$ref": "color_panel"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/raised",
+          "from": {
+            "$ref": "n75"
+          }
+        },
+        "as": "color_raised"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n75"
+            },
+            {
+              "$ref": "n85"
+            },
+            {
+              "$ref": "n100"
+            },
+            {
+              "$ref": "n113"
+            },
+            {
+              "$ref": "n135"
+            },
+            {
+              "$ref": "n177"
+            },
+            {
+              "$ref": "n197"
+            },
+            {
+              "$ref": "n200"
+            },
+            {
+              "$ref": "n203"
+            },
+            {
+              "$ref": "n216"
+            },
+            {
+              "$ref": "n235"
+            }
+          ],
+          "style": {
+            "$ref": "color_raised"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/outline",
+          "from": {
+            "$ref": "n45"
+          }
+        },
+        "as": "color_outline"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n45"
+            },
+            {
+              "$ref": "n47"
+            },
+            {
+              "$ref": "n49"
+            },
+            {
+              "$ref": "n80"
+            },
+            {
+              "$ref": "n149"
+            },
+            {
+              "$ref": "n157"
+            },
+            {
+              "$ref": "n219"
+            }
+          ],
+          "style": {
+            "$ref": "color_outline"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/white",
+          "from": {
+            "$ref": "n1"
+          }
+        },
+        "as": "color_white"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n1"
+            },
+            {
+              "$ref": "n2"
+            },
+            {
+              "$ref": "n3"
+            },
+            {
+              "$ref": "n4"
+            },
+            {
+              "$ref": "n6"
+            },
+            {
+              "$ref": "n7"
+            },
+            {
+              "$ref": "n12"
+            },
+            {
+              "$ref": "n37"
+            },
+            {
+              "$ref": "n38"
+            },
+            {
+              "$ref": "n42"
+            },
+            {
+              "$ref": "n44"
+            },
+            {
+              "$ref": "n46"
+            },
+            {
+              "$ref": "n52"
+            },
+            {
+              "$ref": "n53"
+            },
+            {
+              "$ref": "n56"
+            },
+            {
+              "$ref": "n57"
+            },
+            {
+              "$ref": "n65"
+            },
+            {
+              "$ref": "n66"
+            },
+            {
+              "$ref": "n67"
+            },
+            {
+              "$ref": "n69"
+            },
+            {
+              "$ref": "n72"
+            },
+            {
+              "$ref": "n76"
+            },
+            {
+              "$ref": "n78"
+            },
+            {
+              "$ref": "n82"
+            },
+            {
+              "$ref": "n83"
+            },
+            {
+              "$ref": "n86"
+            },
+            {
+              "$ref": "n89"
+            },
+            {
+              "$ref": "n90"
+            },
+            {
+              "$ref": "n97"
+            },
+            {
+              "$ref": "n101"
+            },
+            {
+              "$ref": "n110"
+            },
+            {
+              "$ref": "n114"
+            },
+            {
+              "$ref": "n115"
+            },
+            {
+              "$ref": "n118"
+            },
+            {
+              "$ref": "n121"
+            },
+            {
+              "$ref": "n124"
+            },
+            {
+              "$ref": "n129"
+            },
+            {
+              "$ref": "n131"
+            },
+            {
+              "$ref": "n133"
+            },
+            {
+              "$ref": "n141"
+            },
+            {
+              "$ref": "n143"
+            },
+            {
+              "$ref": "n146"
+            },
+            {
+              "$ref": "n147"
+            },
+            {
+              "$ref": "n150"
+            },
+            {
+              "$ref": "n152"
+            },
+            {
+              "$ref": "n155"
+            },
+            {
+              "$ref": "n158"
+            },
+            {
+              "$ref": "n160"
+            },
+            {
+              "$ref": "n163"
+            },
+            {
+              "$ref": "n165"
+            },
+            {
+              "$ref": "n166"
+            },
+            {
+              "$ref": "n170"
+            },
+            {
+              "$ref": "n174"
+            },
+            {
+              "$ref": "n175"
+            },
+            {
+              "$ref": "n176"
+            },
+            {
+              "$ref": "n178"
+            },
+            {
+              "$ref": "n180"
+            },
+            {
+              "$ref": "n184"
+            },
+            {
+              "$ref": "n186"
+            },
+            {
+              "$ref": "n189"
+            },
+            {
+              "$ref": "n194"
+            },
+            {
+              "$ref": "n196"
+            },
+            {
+              "$ref": "n198"
+            },
+            {
+              "$ref": "n199"
+            },
+            {
+              "$ref": "n201"
+            },
+            {
+              "$ref": "n204"
+            },
+            {
+              "$ref": "n205"
+            },
+            {
+              "$ref": "n208"
+            },
+            {
+              "$ref": "n211"
+            },
+            {
+              "$ref": "n214"
+            },
+            {
+              "$ref": "n217"
+            },
+            {
+              "$ref": "n220"
+            },
+            {
+              "$ref": "n222"
+            },
+            {
+              "$ref": "n223"
+            },
+            {
+              "$ref": "n226"
+            },
+            {
+              "$ref": "n229"
+            },
+            {
+              "$ref": "n231"
+            },
+            {
+              "$ref": "n233"
+            },
+            {
+              "$ref": "n236"
+            }
+          ],
+          "style": {
+            "$ref": "color_white"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/muted",
+          "from": {
+            "$ref": "n8"
+          }
+        },
+        "as": "color_muted"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n8"
+            },
+            {
+              "$ref": "n9"
+            },
+            {
+              "$ref": "n11"
+            },
+            {
+              "$ref": "n13"
+            },
+            {
+              "$ref": "n41"
+            },
+            {
+              "$ref": "n43"
+            },
+            {
+              "$ref": "n54"
+            },
+            {
+              "$ref": "n58"
+            },
+            {
+              "$ref": "n59"
+            },
+            {
+              "$ref": "n60"
+            },
+            {
+              "$ref": "n61"
+            },
+            {
+              "$ref": "n62"
+            },
+            {
+              "$ref": "n63"
+            },
+            {
+              "$ref": "n68"
+            },
+            {
+              "$ref": "n70"
+            },
+            {
+              "$ref": "n73"
+            },
+            {
+              "$ref": "n77"
+            },
+            {
+              "$ref": "n79"
+            },
+            {
+              "$ref": "n81"
+            },
+            {
+              "$ref": "n84"
+            },
+            {
+              "$ref": "n87"
+            },
+            {
+              "$ref": "n91"
+            },
+            {
+              "$ref": "n92"
+            },
+            {
+              "$ref": "n93"
+            },
+            {
+              "$ref": "n94"
+            },
+            {
+              "$ref": "n98"
+            },
+            {
+              "$ref": "n99"
+            },
+            {
+              "$ref": "n102"
+            },
+            {
+              "$ref": "n103"
+            },
+            {
+              "$ref": "n104"
+            },
+            {
+              "$ref": "n105"
+            },
+            {
+              "$ref": "n106"
+            },
+            {
+              "$ref": "n107"
+            },
+            {
+              "$ref": "n108"
+            },
+            {
+              "$ref": "n109"
+            },
+            {
+              "$ref": "n111"
+            },
+            {
+              "$ref": "n112"
+            },
+            {
+              "$ref": "n116"
+            },
+            {
+              "$ref": "n119"
+            },
+            {
+              "$ref": "n122"
+            },
+            {
+              "$ref": "n125"
+            },
+            {
+              "$ref": "n127"
+            },
+            {
+              "$ref": "n136"
+            },
+            {
+              "$ref": "n137"
+            },
+            {
+              "$ref": "n138"
+            },
+            {
+              "$ref": "n139"
+            },
+            {
+              "$ref": "n140"
+            },
+            {
+              "$ref": "n142"
+            },
+            {
+              "$ref": "n148"
+            },
+            {
+              "$ref": "n151"
+            },
+            {
+              "$ref": "n156"
+            },
+            {
+              "$ref": "n159"
+            },
+            {
+              "$ref": "n164"
+            },
+            {
+              "$ref": "n168"
+            },
+            {
+              "$ref": "n171"
+            },
+            {
+              "$ref": "n172"
+            },
+            {
+              "$ref": "n179"
+            },
+            {
+              "$ref": "n181"
+            },
+            {
+              "$ref": "n183"
+            },
+            {
+              "$ref": "n187"
+            },
+            {
+              "$ref": "n190"
+            },
+            {
+              "$ref": "n191"
+            },
+            {
+              "$ref": "n193"
+            },
+            {
+              "$ref": "n195"
+            },
+            {
+              "$ref": "n202"
+            },
+            {
+              "$ref": "n209"
+            },
+            {
+              "$ref": "n212"
+            },
+            {
+              "$ref": "n215"
+            },
+            {
+              "$ref": "n218"
+            },
+            {
+              "$ref": "n221"
+            },
+            {
+              "$ref": "n224"
+            },
+            {
+              "$ref": "n225"
+            },
+            {
+              "$ref": "n227"
+            },
+            {
+              "$ref": "n230"
+            },
+            {
+              "$ref": "n232"
+            },
+            {
+              "$ref": "n237"
+            },
+            {
+              "$ref": "n238"
+            }
+          ],
+          "style": {
+            "$ref": "color_muted"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "DumpIt/green",
+          "from": {
+            "$ref": "n15"
+          }
+        },
+        "as": "color_green"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n15"
+            },
+            {
+              "$ref": "n145"
+            },
+            {
+              "$ref": "n154"
+            },
+            {
+              "$ref": "n162"
+            },
+            {
+              "$ref": "n228"
+            }
+          ],
+          "style": {
+            "$ref": "color_green"
+          },
+          "target": "fill"
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/13-Bold-18",
+          "from": {
+            "$ref": "n1"
+          }
+        },
+        "as": "type_13_Bold_18"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n1"
+            },
+            {
+              "$ref": "n2"
+            },
+            {
+              "$ref": "n65"
+            },
+            {
+              "$ref": "n66"
+            },
+            {
+              "$ref": "n146"
+            },
+            {
+              "$ref": "n155"
+            },
+            {
+              "$ref": "n163"
+            },
+            {
+              "$ref": "n174"
+            },
+            {
+              "$ref": "n175"
+            },
+            {
+              "$ref": "n196"
+            },
+            {
+              "$ref": "n199"
+            }
+          ],
+          "style": {
+            "$ref": "type_13_Bold_18"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/30-Bold-38",
+          "from": {
+            "$ref": "n4"
+          }
+        },
+        "as": "type_30_Bold_38"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n4"
+            }
+          ],
+          "style": {
+            "$ref": "type_30_Bold_38"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/24-Regular-34",
+          "from": {
+            "$ref": "n6"
+          }
+        },
+        "as": "type_24_Regular_34"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n6"
+            }
+          ],
+          "style": {
+            "$ref": "type_24_Regular_34"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/24-Bold-34",
+          "from": {
+            "$ref": "n7"
+          }
+        },
+        "as": "type_24_Bold_34"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n7"
+            },
+            {
+              "$ref": "n231"
+            }
+          ],
+          "style": {
+            "$ref": "type_24_Bold_34"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/14-Regular-20",
+          "from": {
+            "$ref": "n8"
+          }
+        },
+        "as": "type_14_Regular_20"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n8"
+            },
+            {
+              "$ref": "n11"
+            },
+            {
+              "$ref": "n13"
+            },
+            {
+              "$ref": "n41"
+            },
+            {
+              "$ref": "n70"
+            },
+            {
+              "$ref": "n99"
+            },
+            {
+              "$ref": "n102"
+            },
+            {
+              "$ref": "n103"
+            },
+            {
+              "$ref": "n104"
+            },
+            {
+              "$ref": "n105"
+            },
+            {
+              "$ref": "n106"
+            },
+            {
+              "$ref": "n107"
+            },
+            {
+              "$ref": "n108"
+            },
+            {
+              "$ref": "n109"
+            },
+            {
+              "$ref": "n127"
+            },
+            {
+              "$ref": "n129"
+            },
+            {
+              "$ref": "n131"
+            },
+            {
+              "$ref": "n156"
+            },
+            {
+              "$ref": "n171"
+            },
+            {
+              "$ref": "n195"
+            },
+            {
+              "$ref": "n198"
+            },
+            {
+              "$ref": "n201"
+            },
+            {
+              "$ref": "n209"
+            },
+            {
+              "$ref": "n232"
+            },
+            {
+              "$ref": "n237"
+            }
+          ],
+          "style": {
+            "$ref": "type_14_Regular_20"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/10-Bold-14",
+          "from": {
+            "$ref": "n9"
+          }
+        },
+        "as": "type_10_Bold_14"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n9"
+            }
+          ],
+          "style": {
+            "$ref": "type_10_Bold_14"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/23-Bold-30",
+          "from": {
+            "$ref": "n12"
+          }
+        },
+        "as": "type_23_Bold_30"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n12"
+            }
+          ],
+          "style": {
+            "$ref": "type_23_Bold_30"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/12-Regular-18",
+          "from": {
+            "$ref": "n15"
+          }
+        },
+        "as": "type_12_Regular_18"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n15"
+            },
+            {
+              "$ref": "n76"
+            },
+            {
+              "$ref": "n84"
+            },
+            {
+              "$ref": "n87"
+            },
+            {
+              "$ref": "n114"
+            },
+            {
+              "$ref": "n145"
+            },
+            {
+              "$ref": "n154"
+            },
+            {
+              "$ref": "n162"
+            }
+          ],
+          "style": {
+            "$ref": "type_12_Regular_18"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/8-Bold-11",
+          "from": {
+            "$ref": "n37"
+          }
+        },
+        "as": "type_8_Bold_11"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n37"
+            }
+          ],
+          "style": {
+            "$ref": "type_8_Bold_11"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/17-Bold-24",
+          "from": {
+            "$ref": "n39"
+          }
+        },
+        "as": "type_17_Bold_24"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n39"
+            },
+            {
+              "$ref": "n82"
+            },
+            {
+              "$ref": "n86"
+            },
+            {
+              "$ref": "n178"
+            },
+            {
+              "$ref": "n204"
+            },
+            {
+              "$ref": "n206"
+            },
+            {
+              "$ref": "n234"
+            },
+            {
+              "$ref": "n236"
+            }
+          ],
+          "style": {
+            "$ref": "type_17_Bold_24"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/22-Bold-31",
+          "from": {
+            "$ref": "n42"
+          }
+        },
+        "as": "type_22_Bold_31"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n42"
+            }
+          ],
+          "style": {
+            "$ref": "type_22_Bold_31"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/13-Regular-18",
+          "from": {
+            "$ref": "n43"
+          }
+        },
+        "as": "type_13_Regular_18"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n43"
+            },
+            {
+              "$ref": "n73"
+            },
+            {
+              "$ref": "n119"
+            },
+            {
+              "$ref": "n122"
+            },
+            {
+              "$ref": "n125"
+            },
+            {
+              "$ref": "n133"
+            },
+            {
+              "$ref": "n143"
+            },
+            {
+              "$ref": "n152"
+            },
+            {
+              "$ref": "n160"
+            },
+            {
+              "$ref": "n187"
+            },
+            {
+              "$ref": "n202"
+            }
+          ],
+          "style": {
+            "$ref": "type_13_Regular_18"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/28-Regular-39",
+          "from": {
+            "$ref": "n52"
+          }
+        },
+        "as": "type_28_Regular_39"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n52"
+            }
+          ],
+          "style": {
+            "$ref": "type_28_Regular_39"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/15-Bold-21",
+          "from": {
+            "$ref": "n53"
+          }
+        },
+        "as": "type_15_Bold_21"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n53"
+            },
+            {
+              "$ref": "n170"
+            }
+          ],
+          "style": {
+            "$ref": "type_15_Bold_21"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/12-Regular-17",
+          "from": {
+            "$ref": "n54"
+          }
+        },
+        "as": "type_12_Regular_17"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n54"
+            },
+            {
+              "$ref": "n77"
+            },
+            {
+              "$ref": "n111"
+            },
+            {
+              "$ref": "n142"
+            },
+            {
+              "$ref": "n148"
+            },
+            {
+              "$ref": "n151"
+            },
+            {
+              "$ref": "n159"
+            },
+            {
+              "$ref": "n168"
+            },
+            {
+              "$ref": "n172"
+            }
+          ],
+          "style": {
+            "$ref": "type_12_Regular_17"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/21-Regular-26",
+          "from": {
+            "$ref": "n56"
+          }
+        },
+        "as": "type_21_Regular_26"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n56"
+            },
+            {
+              "$ref": "n58"
+            },
+            {
+              "$ref": "n60"
+            },
+            {
+              "$ref": "n62"
+            },
+            {
+              "$ref": "n89"
+            },
+            {
+              "$ref": "n91"
+            },
+            {
+              "$ref": "n93"
+            }
+          ],
+          "style": {
+            "$ref": "type_21_Regular_26"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/11-Bold-16",
+          "from": {
+            "$ref": "n57"
+          }
+        },
+        "as": "type_11_Bold_16"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n57"
+            },
+            {
+              "$ref": "n68"
+            },
+            {
+              "$ref": "n81"
+            },
+            {
+              "$ref": "n90"
+            },
+            {
+              "$ref": "n98"
+            },
+            {
+              "$ref": "n112"
+            }
+          ],
+          "style": {
+            "$ref": "type_11_Bold_16"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/11-Regular-16",
+          "from": {
+            "$ref": "n59"
+          }
+        },
+        "as": "type_11_Regular_16"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n59"
+            },
+            {
+              "$ref": "n61"
+            },
+            {
+              "$ref": "n63"
+            },
+            {
+              "$ref": "n92"
+            },
+            {
+              "$ref": "n94"
+            },
+            {
+              "$ref": "n164"
+            }
+          ],
+          "style": {
+            "$ref": "type_11_Regular_16"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/28-Bold-39",
+          "from": {
+            "$ref": "n69"
+          }
+        },
+        "as": "type_28_Bold_39"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n69"
+            },
+            {
+              "$ref": "n180"
+            },
+            {
+              "$ref": "n194"
+            }
+          ],
+          "style": {
+            "$ref": "type_28_Bold_39"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/18-Bold-25",
+          "from": {
+            "$ref": "n72"
+          }
+        },
+        "as": "type_18_Bold_25"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n72"
+            },
+            {
+              "$ref": "n184"
+            }
+          ],
+          "style": {
+            "$ref": "type_18_Bold_25"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/23-Bold-32",
+          "from": {
+            "$ref": "n78"
+          }
+        },
+        "as": "type_23_Bold_32"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n78"
+            }
+          ],
+          "style": {
+            "$ref": "type_23_Bold_32"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/14-Regular-22",
+          "from": {
+            "$ref": "n79"
+          }
+        },
+        "as": "type_14_Regular_22"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n79"
+            }
+          ],
+          "style": {
+            "$ref": "type_14_Regular_22"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/15-Regular-24",
+          "from": {
+            "$ref": "n83"
+          }
+        },
+        "as": "type_15_Regular_24"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n83"
+            }
+          ],
+          "style": {
+            "$ref": "type_15_Regular_24"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/30-Bold-42",
+          "from": {
+            "$ref": "n97"
+          }
+        },
+        "as": "type_30_Bold_42"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n97"
+            },
+            {
+              "$ref": "n118"
+            },
+            {
+              "$ref": "n121"
+            },
+            {
+              "$ref": "n124"
+            },
+            {
+              "$ref": "n208"
+            }
+          ],
+          "style": {
+            "$ref": "type_30_Bold_42"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/14-Bold-20",
+          "from": {
+            "$ref": "n101"
+          }
+        },
+        "as": "type_14_Bold_20"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n101"
+            },
+            {
+              "$ref": "n110"
+            },
+            {
+              "$ref": "n141"
+            },
+            {
+              "$ref": "n147"
+            },
+            {
+              "$ref": "n150"
+            },
+            {
+              "$ref": "n158"
+            },
+            {
+              "$ref": "n165"
+            },
+            {
+              "$ref": "n167"
+            }
+          ],
+          "style": {
+            "$ref": "type_14_Bold_20"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/32-Bold-42",
+          "from": {
+            "$ref": "n115"
+          }
+        },
+        "as": "type_32_Bold_42"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n115"
+            }
+          ],
+          "style": {
+            "$ref": "type_32_Bold_42"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/15-Regular-21",
+          "from": {
+            "$ref": "n116"
+          }
+        },
+        "as": "type_15_Regular_21"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n116"
+            }
+          ],
+          "style": {
+            "$ref": "type_15_Regular_21"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/12-Bold-18",
+          "from": {
+            "$ref": "n136"
+          }
+        },
+        "as": "type_12_Bold_18"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n136"
+            },
+            {
+              "$ref": "n137"
+            },
+            {
+              "$ref": "n138"
+            },
+            {
+              "$ref": "n139"
+            },
+            {
+              "$ref": "n140"
+            }
+          ],
+          "style": {
+            "$ref": "type_12_Bold_18"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/11-Bold-15",
+          "from": {
+            "$ref": "n179"
+          }
+        },
+        "as": "type_11_Bold_15"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n179"
+            },
+            {
+              "$ref": "n183"
+            },
+            {
+              "$ref": "n193"
+            }
+          ],
+          "style": {
+            "$ref": "type_11_Bold_15"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/16-Regular-22",
+          "from": {
+            "$ref": "n181"
+          }
+        },
+        "as": "type_16_Regular_22"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n181"
+            }
+          ],
+          "style": {
+            "$ref": "type_16_Regular_22"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/20-Bold-28",
+          "from": {
+            "$ref": "n186"
+          }
+        },
+        "as": "type_20_Bold_28"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n186"
+            },
+            {
+              "$ref": "n189"
+            }
+          ],
+          "style": {
+            "$ref": "type_20_Bold_28"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/13-Regular-20",
+          "from": {
+            "$ref": "n190"
+          }
+        },
+        "as": "type_13_Regular_20"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n190"
+            }
+          ],
+          "style": {
+            "$ref": "type_13_Regular_20"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/14-Regular-23",
+          "from": {
+            "$ref": "n191"
+          }
+        },
+        "as": "type_14_Regular_23"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n191"
+            }
+          ],
+          "style": {
+            "$ref": "type_14_Regular_23"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/12-Bold-17",
+          "from": {
+            "$ref": "n211"
+          }
+        },
+        "as": "type_12_Bold_17"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n211"
+            },
+            {
+              "$ref": "n214"
+            },
+            {
+              "$ref": "n217"
+            },
+            {
+              "$ref": "n220"
+            },
+            {
+              "$ref": "n223"
+            },
+            {
+              "$ref": "n226"
+            },
+            {
+              "$ref": "n229"
+            }
+          ],
+          "style": {
+            "$ref": "type_12_Bold_17"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/11-Regular-15",
+          "from": {
+            "$ref": "n212"
+          }
+        },
+        "as": "type_11_Regular_15"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n212"
+            },
+            {
+              "$ref": "n215"
+            },
+            {
+              "$ref": "n218"
+            },
+            {
+              "$ref": "n221"
+            },
+            {
+              "$ref": "n224"
+            },
+            {
+              "$ref": "n227"
+            },
+            {
+              "$ref": "n230"
+            }
+          ],
+          "style": {
+            "$ref": "type_11_Regular_15"
+          }
+        }
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "DumpIt/Inter/14-Regular-24",
+          "from": {
+            "$ref": "n238"
+          }
+        },
+        "as": "type_14_Regular_24"
+      },
+      {
+        "command": "style.apply",
+        "params": {
+          "ids": [
+            {
+              "$ref": "n238"
+            }
+          ],
+          "style": {
+            "$ref": "type_14_Regular_24"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "n38"
+          },
+          "dest": {
+            "$ref": "n173"
+          },
+          "transition": {
+            "type": "instant"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "n177"
+          },
+          "dest": {
+            "$ref": "n0"
+          },
+          "transition": {
+            "type": "instant"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "n166"
+          },
+          "action": {
+            "type": "openOverlay",
+            "dest": {
+              "$ref": "n192"
+            },
+            "position": "center",
+            "background": "#00000099",
+            "close_on_outside": true
+          },
+          "transition": {
+            "type": "instant"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "n203"
+          },
+          "action": {
+            "type": "closeOverlay"
+          },
+          "transition": {
+            "type": "instant"
+          }
+        }
+      },
+      {
+        "command": "proto.flow.add",
+        "params": {
+          "start": {
+            "$ref": "n0"
+          },
+          "name": "Customer · booking entry"
+        }
+      },
+      {
+        "command": "proto.flow.add",
+        "params": {
+          "start": {
+            "$ref": "n64"
+          },
+          "name": "Driver · assigned task"
+        }
+      },
+      {
+        "command": "proto.flow.add",
+        "params": {
+          "start": {
+            "$ref": "n95"
+          },
+          "name": "Admin · internal assignment"
+        }
+      },
+      {
+        "command": "proto.settings",
+        "params": {
+          "device": "None",
+          "background": "#161616"
+        }
+      }
+    ]
+  }
+}

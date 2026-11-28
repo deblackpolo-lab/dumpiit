@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-27",
+  "milestone": "Admin A40-A45",
+  "status": "Implemented; pending owner functional review",
+  "checks": {
+    "typescript": "PASS",
+    "eslint": "PASS",
+    "productionBuild": "PASS",
+    "unit": {
+      "total": 168,
+      "passed": 168,
+      "failed": 0,
+      "source": "unit-results.json"
+    },
+    "chromeFullRegression": {
+      "stats": {
+        "startTime": "2026-11-27T08:39:57.798Z",
+        "duration": 286957.542,
+        "expected": 102,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "source": "browser-full-regression-results.json"
+    },
+    "chromePurchasingFinal": {
+      "stats": {
+        "startTime": "2026-11-27T08:50:08.07Z",
+        "duration": 36243.2,
+        "expected": 13,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "source": "browser-final-purchasing-results.json"
+    },
+    "chromeReceiptCaptionFinal": {
+      "stats": {
+        "startTime": "2026-11-27T08:51:18.538Z",
+        "duration": 6118.703,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "source": "browser-results.json"
+    },
+    "inspectedCaptures": 30
+  },
+  "ordering": "102 unique full-suite cases passed. The same13 purchasing cases were rerun after the scoped table, review/history, source-proof and link fixes. After the final zero-rejection caption fix, the two affected receipt journeys passed again. These are repeated checks, not117 unique cases. Existing A01-A39 regressions were not rerun after the final purchasing-only fixes.",
+  "buildAdvisory": {
+    "javascriptKB": 696.93,
+    "gzipKB": 183.69,
+    "message": "Successful build; Vite main chunk exceeds500kB. Performance profiling/splitting not claimed."
+  },
+  "preservation": {
+    "checked": 2721,
+    "changed": 0,
+    "source": "preservation.json",
+    "artworkCopies": 5,
+    "artworkChanged": 0,
+    "artworkSource": "artwork-copy-hashes.json"
+  },
+  "persistence": "Browser-local schema1-6 upgrade to7; no hydration write; accepted action/refresh/confirmed reset verified. No database migration.",
+  "policies": "O1-O8 unresolved, especially O6 methods/authorities/limits and O7 recognition, cost/asset valuation and accounting basis. Only labelled B08 cases can approve/confirm; new unconfigured records stay draft/unverified/pending.",
+  "notRun": [
+    "FigCraft playback",
+    "Native product runtime",
+    "OS keyboard",
+    "Screen reader",
+    "Real stock receipt",
+    "Real supplier payment",
+    "Bank/MoMo settlement",
+    "Verified accounting treatment or compliance",
+    "Provider authentication",
+    "Server-side security",
+    "Backend/database/live providers"
+  ],
+  "stop": "Stopped at A45 for owner functional review. A46 onward and later stages remain held. Historical full FigCraft acceptance stays BLOCKED."
+}

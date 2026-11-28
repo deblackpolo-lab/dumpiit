@@ -1,0 +1,150 @@
+{
+  "method": "Read-only evaluation of saved native action AST and layout properties; not FigCraft UI playback, native device, OS keyboard, screen-reader, GPS, real camera or backend testing.",
+  "results": [
+    {
+      "name": "Exactly six Driver mains46–51,45 Customer roots; new scanner states are non-primary",
+      "result": "PASS",
+      "detail": {
+        "customer": 45,
+        "driver": 6,
+        "states": 46
+      }
+    },
+    {
+      "name": "Today enters only its five ordered assigned stops with whole-entry targets",
+      "result": "PASS",
+      "detail": [
+        {
+          "name": "Stop 1 · Kofi Owusu",
+          "height": 194
+        },
+        {
+          "name": "Stop 2 · Ama Mensah",
+          "height": 194
+        },
+        {
+          "name": "Stop 3 · Mensah Stores",
+          "height": 194
+        },
+        {
+          "name": "Stop 4 · Baatsona Clinic",
+          "height": 194
+        },
+        {
+          "name": "Stop 5 · Esi Addo",
+          "height": 194
+        }
+      ]
+    },
+    {
+      "name": "Needs attention opens the actual Ama return assignment, not unrelated work",
+      "result": "PASS",
+      "detail": "22 Baatsona Road"
+    },
+    {
+      "name": "List filters preserve internal order and assigned counts",
+      "result": "PASS",
+      "detail": "2 collection /3 movement records; completed included only in relevant filters"
+    },
+    {
+      "name": "Job details exposes per-bin collection/custody requirements before the location group",
+      "result": "PASS",
+      "detail": "Existing category, quantity, access, media and vehicle preserved; no replacement invented"
+    },
+    {
+      "name": "Job -> route -> navigation carries Kofi address; Back returns to correct source",
+      "result": "PASS",
+      "detail": "COL-M5-01"
+    },
+    {
+      "name": "Map opened from list returns to list, not stale Job Details",
+      "result": "PASS",
+      "detail": 45975
+    },
+    {
+      "name": "Arrival and start are required before bin-work actions",
+      "result": "PASS",
+      "detail": "Arrived -> Start collection -> checklist"
+    },
+    {
+      "name": "Scanning has a distinct simulated state and does not identify or empty without confirmation",
+      "result": "PASS",
+      "detail": "1 of 2 bins identified"
+    },
+    {
+      "name": "Identify second bin first targets DMP-M03 independently",
+      "result": "PASS",
+      "detail": "1 of 2 bins identified"
+    },
+    {
+      "name": "Full connected two-bin journey saves draft without Customer or completion effects",
+      "result": "PASS",
+      "detail": "Both empty outcomes saved; completion and M02 washing handover remain outstanding"
+    },
+    {
+      "name": "Back/reopen retains both identified and emptied bin selections",
+      "result": "PASS",
+      "detail": "1 of 2 bins emptied"
+    },
+    {
+      "name": "Manual matching confirms identity separately from QR and service",
+      "result": "PASS",
+      "detail": "Manual"
+    },
+    {
+      "name": "Wrong, unknown and duplicate manual identities cannot add service or substitute bins",
+      "result": "PASS",
+      "detail": "All three guards preserved"
+    },
+    {
+      "name": "Each exception requires explicit assigned-bin confirmation and affects only that bin",
+      "result": "PASS",
+      "detail": "7 reasons; no implicit identity, emptying, new price or completion"
+    },
+    {
+      "name": "Partial outcome retains one emptied bin and one explicit missing-bin exception",
+      "result": "PASS",
+      "detail": "1 of 2 bins emptied"
+    },
+    {
+      "name": "Offline Save Progress is local/unsubmitted and does not mutate Customer state",
+      "result": "PASS",
+      "detail": "Not submitted; job still open"
+    },
+    {
+      "name": "Save failure Retry keeps the bin outcome and recovers",
+      "result": "PASS",
+      "detail": "No lost draft or automatic completion"
+    },
+    {
+      "name": "Camera denied has manual fallback; empty manual field stays disabled",
+      "result": "PASS",
+      "detail": "No OS camera or keyboard tested"
+    },
+    {
+      "name": "No-work, map-failure Retry and location-denied address navigation remain available",
+      "result": "PASS",
+      "detail": "Assigned destination remains usable without current GPS"
+    },
+    {
+      "name": "All checklist viewports end above fixed controls at normal/compact/enlarged/Android sizes",
+      "result": "PASS",
+      "detail": 15
+    },
+    {
+      "name": "Next step remains held52 authoring boundary, not completed work",
+      "result": "PASS",
+      "detail": "No52 main or completion shortcut"
+    },
+    {
+      "name": "Welcome role selection cannot grant Driver permission; revoked access denies work",
+      "result": "PASS",
+      "detail": "Prototype guard; no real authorisation claim"
+    },
+    {
+      "name": "All prototype destination IDs remain valid",
+      "result": "PASS",
+      "detail": 0
+    }
+  ]
+}

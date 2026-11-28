@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const dir='design/automation/admin-b02/',commands=JSON.parse(fs.readFileSync(dir+'build-commands.json','utf8')),result=JSON.parse(fs.readFileSync(dir+'build-result.json','utf8'));
+if(result.isError)throw Error('Native batch did not complete');const values=JSON.parse(result.content.find(x=>x.type==='text').text),aliases={};commands.forEach((c,i)=>{if(c.as){if(values[i]?.id===undefined)throw Error('No id for '+c.as+' at '+i);aliases[c.as]=values[i].id;}});
+function resolve(x){if(typeof x==='string'&&aliases[x]!==undefined)return aliases[x];if(Array.isArray(x))return x.map(resolve);if(x&&typeof x==='object'){if(Object.keys(x).length===1&&'$ref'in x)return resolve(x.$ref);return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)]));}return x;}
+fs.writeFileSync(dir+'aliases.json',JSON.stringify(aliases));fs.writeFileSync(dir+'model.json',JSON.stringify(resolve(JSON.parse(fs.readFileSync(dir+'model-aliases.json','utf8'))),null,2));console.log(JSON.stringify({main:resolve(JSON.parse(fs.readFileSync(dir+'model-aliases.json','utf8'))).main,pages:resolve(JSON.parse(fs.readFileSync(dir+'model-aliases.json','utf8'))).pages}));

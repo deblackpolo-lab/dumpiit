@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-24",
+  "application": "Installed FigCraft 0.18.1, existing attached control 7979",
+  "document": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+  "method": "Visible native presenter driven via CUA after owner restored B14; screenshots inspected at each meaningful outcome. No web or product runtime.",
+  "journeys": [
+    {"id":"A","observed":"Yaw existing access, reason/consequence review and cancellation; Driver authorised retained","scopeNote":"Visible run preceded immutable-audit refinement; appended cancellation and original event preservation subsequently checked against native callback AST, not a second manual replay"},
+    {"id":"B","observed":"Driver revocation reason, review, existing-SA re-auth simulation, confirm, pending/result, unavailable Driver workspace and distinct AUD-B14-ACCESS-REVOKE-01; employment and unfinished obligations retained"},
+    {"id":"C","observed":"Company-bin source/mapping, validation, full invalid row reached by scrolling, explicit partial acknowledgement, confirm/pending/result: 1 accepted, 1 duplicate skipped, 1 invalid rejected"},
+    {"id":"D","observed":"Failed scheduling job and source four-slot plan/existing 26 February reservation, retry reason/review/confirm, pending/processing/ACK, existing reservation reused and separate AUD-B14-SCHED-RETRY-01"},
+    {"id":"E","observed":"Failed derivative cleanup, accepted pickup source without media, reason/review, queued not deleted, processing, storage acknowledgement with device cache pending; overall incomplete"},
+    {"id":"F","observed":"Support-contact draft, impact/scoped review, confirm/result, distinct AUD-B14-CONTACT-V2-01; original v1 retained"}
+  ],
+  "completed":6,
+  "notManuallyReplayedAfterFinalAddition":["Existing-grant proposal held for unresolved authority","Explicit four-file mapping labels"],
+  "notRun":["Browser frontend","Native product runtime","OS keyboard/arbitrary text entry","Screen reader","Server security/permissions","Live provider, job, import, financial or media deletion operations"]
+}

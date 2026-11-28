@@ -1,0 +1,364 @@
+{
+  "date": "2026-11-20",
+  "document": "design/DumpIt-mobile-M5-52-57-v0.1.figcraft",
+  "status": "Authoring checks completed; owner visual approval pending",
+  "connection": "Existing installed FigCraft 0.18.1 attached to port7979",
+  "journeys": {
+    "A": "Full assigned Kofi collection, both simulated identities/emptying, first-visit handovers, accepted pickup with washing/return open",
+    "B": "Purchased-temporary branch begins with recorded collection52; unverified delivery blocked, identify/deliverTMP-M02, accepted pickup",
+    "C": "Ama identity/physical return and temporary identity/retrieval/rubbish independent; accepted without new charge; counts5/3/2. Captures predate completed-action visibility fix and support transitions/counts only",
+    "D": "Wrong bin, customer unavailable, validation/report without completion, partial return retention, failure/recovery, offline queue/manual retry/repeat without duplicate, conflict contextual reporting, unfinished day closure",
+    "D2": "Final reloaded native replay: network restored remains unsent until manual Retry; accepted effect only once; Back summary and re-entered checklist retain actual handovers"
+  },
+  "authoringControls": "Review-only fixture launcher and keys; N restores mock network, S opens sync. These are not product UI, real scanning, OS keyboard or connectivity tests.",
+  "exclusions": "Earlier non-FINAL captures and the two superseded D captures are not final pass evidence. No capture files were deleted.",
+  "limits": [
+    "Native runtime: not run",
+    "OS keyboard/IME: not run",
+    "system text scaling: not run",
+    "screen reader: not run",
+    "physical-device outdoor readability: not run",
+    "camera/scan/GPS/permissions: not run",
+    "real offline persistence: not run",
+    "real media deletion: not run",
+    "backend/provider integration: not run"
+  ],
+  "records": [
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-01-assigned.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 72341,
+      "sha256": "f1f88b9b2051a3c302ce2be935f05f99793d4b8deeda760c7e04fe7191ca5559"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-02-checklist.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 67637,
+      "sha256": "ad9b04bf3cfa8a7cb7ceaa9d094af982945db76f7adff9865462fc3e158c00d7"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-03-collected-both.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 69057,
+      "sha256": "20686a4d6bfc4d2141a94b11c8adb757a97fb3964ab844fe4ea8b7030f8d24cd"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-04-required-handovers.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 69405,
+      "sha256": "983a2304c062fd082173089eda4705de864025893c48746befc048ef57e62760"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-05-taking-sheet.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 64964,
+      "sha256": "8b431a2224a78891d121b8c70a1afeed2ae82a918a732d1a9ea1a1e7f3a77593"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-06-ready.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65321,
+      "sha256": "06d0ca2d83c2a9f3fb342bd416aba71762661787b543e73a5b52480a40f5edb4"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-A-07-accepted.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65854,
+      "sha256": "c3a2a284ed6fb67e5087f4c6594e723612353485cec83dabac7d00632b6fc51d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-B-01-purchased.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 70679,
+      "sha256": "e4afa512b71938c18ea94893ca678dd8c34c9590b19b57dabefb89b73c49c43d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-B-02-delivery-required.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 67908,
+      "sha256": "c0e3227c93432c320f3fd09245d55c4dd28bbb9a0e50ad5605efade185ab0e1f"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-B-03-temporary-sheet.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 62259,
+      "sha256": "124d3bb61d1802e071baa0d59e4185335d24251a614509e69fc5a6ccb94ff850"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-B-04-unverified-blocked.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65586,
+      "sha256": "a4e1daf56d82192ec8ce62351de7b2b4038ffb4b92f3686df1566a8559609012"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-B-05-delivered-ready.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65355,
+      "sha256": "36eea648c0ebf7ec3e3b52433ffd6cd45cc971027b5e88056150c7c4071b2cb5"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-B-06-accepted.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65854,
+      "sha256": "c3a2a284ed6fb67e5087f4c6594e723612353485cec83dabac7d00632b6fc51d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-01-identified-not-returned.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 70486,
+      "sha256": "56ff9afe819dc4e32f82c20bcf675338749f9592e1f4127ba0d17387384c5215"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-02-original-returned.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 70320,
+      "sha256": "b143e56f2e9094a8f08366ee0d86cd242c64fabd3362b8d892ca5b48f3b81113"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-03-temporary-identified.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 71007,
+      "sha256": "58092b1b40ba2aea524bb0b0357ca38e1fbbdfcce0c098cce27eba1f5baac0b0"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-04-retrieved-rubbish-open.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 70970,
+      "sha256": "d84030fe3dfb79a230948a8bcca8ffb09369dfae1c4bac8df0e1d3e5423d83b2"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-05-required-handover-recorded.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 70110,
+      "sha256": "5917c92db7736607e26a33dae71715c974ed81829328b0f5434cb495081d45bc"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-06-return-accepted.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 58408,
+      "sha256": "32fd920aedb757bd0d6640b144652160609f57dd3534638ce735284b019d96a3"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-C-07-day-counts.jpg",
+      "scope": "Actual transition/count evidence before later control-visibility fix",
+      "included": true,
+      "bytes": 71176,
+      "sha256": "5c8968076b4761fe7f825a3efa243d16f97d5e893501abe83fe02b7357184b6f"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-01-wrong-bin.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 71519,
+      "sha256": "40f2b7672df664a22b104ba3f8574805ead66a75acdd9496701ea8f200aaac4b"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-02-wrong-bin-report-context.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 61222,
+      "sha256": "561f97ea28561e6824c11ab596f7816ecaa888a72dd5e95727b1d594fce26376"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-03-customer-unavailable.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 72638,
+      "sha256": "0b6254a555d7964ad0fb63c3d9b73eef895cbe123cf0a3e11a9a5c9d47daf8b4"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-04-report-validation.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 64382,
+      "sha256": "61f7634600df22e2eaf23a6d568e23e91101e4df3a08ffd6763bc54a42b2bce5"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-05-report-entered.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 63541,
+      "sha256": "3bb3dd1648e19d24174f5d23674f0ec939c5390b131db6a6527158597723bf26"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-06-report-submitted-work-open.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 57553,
+      "sha256": "a26ca60455c9bab802e29bb27aefafc64e3bf544308b5f727e57e838a17fd84c"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-07-day-still-unfinished.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 71136,
+      "sha256": "60dca83c7a527e32e63ebaba801b132f3a52d8fd764b628e3d95c0890b5f014e"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-08-day-closed-work-open.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 71896,
+      "sha256": "21b1fc5324ee86b1a4b1af8648534b0f4449faf471a8ce72451055cdd79efa09"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-09-partial-return.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 64648,
+      "sha256": "810a7148d2d3007836c9b0ac4b5d38aa1ae03a75251709c80163c56fc26011fa"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-10-partial-retained.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 64371,
+      "sha256": "8e4f64af8f87f875247edff53c440c2255e2c749d2e9c49db73f34d47899f7bf"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-11-update-failed.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 67522,
+      "sha256": "33b2e2ba0db40cfb063db6560ec6abb93d54038d4509b0801c9469cb295ccf0b"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-12-failure-recovered.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65854,
+      "sha256": "c3a2a284ed6fb67e5087f4c6594e723612353485cec83dabac7d00632b6fc51d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-13-saved-not-accepted.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 57465,
+      "sha256": "02203f7a6c4f2423262def3da97b4aa700f125cbd1cf141912639c6b2d0c9cdf"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-14-waiting-to-sync.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 58871,
+      "sha256": "ef1f7f36beec28d62313c14f995f330a2f639079dacfe988c6f9e29686f31e84"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-15-network-restored-pre-retry.jpg",
+      "scope": "Superseded observed issue; not final pass evidence",
+      "included": false,
+      "bytes": 58558,
+      "sha256": "813fca4e4e808e1de38972485cd1451b40a72e7f9e8865b03cee26a282b0ccde"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-16-offline-recovered.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65854,
+      "sha256": "c3a2a284ed6fb67e5087f4c6594e723612353485cec83dabac7d00632b6fc51d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-17-repeat-no-duplicate.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 59364,
+      "sha256": "92383a3244d1c6afc11e24cf18651189f7f87f0e8236b8d32254c866a0304b7d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-18-conflict.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 61516,
+      "sha256": "dbbe4dfcc0cdf4abf06fed6ff1dcff1f52454c402c3f3c94ede4ac4463494490"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-19-conflict-context.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 61587,
+      "sha256": "84ec85556c4b580a765251eed930e29e3d92c625b1b0e4adfdee323c0ad9cb0a"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-20-compact-enlarged-top.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 69767,
+      "sha256": "0ca67dbc4b21346053412255a804a12b8084cc2c1e7d6c14d597c072d349a52a"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-21-compact-enlarged-scrolled.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 69164,
+      "sha256": "daddab131869617045eaa52443c2a23b2b2f991b8b8da754dc1d42da0996cc36"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D-22-back-retained-progress.jpg",
+      "scope": "Superseded observed issue; not final pass evidence",
+      "included": false,
+      "bytes": 71499,
+      "sha256": "b9ea3fd25ff97ffb3f34aed75801f5c247b39cd6fb1870092e9ddccd71235915"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D2-01-waiting-to-sync.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 58871,
+      "sha256": "ef1f7f36beec28d62313c14f995f330a2f639079dacfe988c6f9e29686f31e84"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D2-02-network-restored-still-unsent.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 58871,
+      "sha256": "ef1f7f36beec28d62313c14f995f330a2f639079dacfe988c6f9e29686f31e84"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D2-03-retry-accepted.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 65854,
+      "sha256": "c3a2a284ed6fb67e5087f4c6594e723612353485cec83dabac7d00632b6fc51d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D2-04-repeat-single-action.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 59364,
+      "sha256": "92383a3244d1c6afc11e24cf18651189f7f87f0e8236b8d32254c866a0304b7d"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D2-05-back-summary-corrected.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 71113,
+      "sha256": "4a1b2a555651180571e1086620a6b08dab879262dc64e01107ff05460cdec4f8"
+    },
+    {
+      "path": "design/automation/mobile-m5-52-57/playback/FINAL-D2-06-checklist-retained.jpg",
+      "scope": "Actual FigCraft playback",
+      "included": true,
+      "bytes": 67655,
+      "sha256": "36539ef8fe0fae629c7403ae9f6eca411772c480aba590f9659fbe355575ff41"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+import fs from 'node:fs';const d=JSON.parse(fs.readFileSync('design/automation/admin-b01/saved.json','utf8'));const m=JSON.parse(fs.readFileSync('design/automation/admin-b01/model.json','utf8'));const n=d.nodes,cs=[];const set=(id,props)=>cs.push({command:'node.set',params:{ids:[id],props}});function desc(id){return[n[id],...(n[id].children||[]).flatMap(desc)]}
+for(const s of m.screens){const ns=desc(s.root);
+ if(s.num===2&&s.table){const outer=n[s.table.root],inner=n[outer.children[0]],widths=[176,160,124,116,106,112,112,150,80],tw=1136;set(inner.id,{width:tw});for(const r of inner.children){set(r,{width:tw});n[r].children.forEach((c,i)=>set(c,{width:widths[i]}))}}
+ for(const z of ns){if(z.name==='Booking identity')set(z.children[0],{width:z.width-316});if(z.name==='Activity and custody'){for(const k of z.children)set(k,{gap:12})}if(z.name==='Date and area')set(z.id,{characters:z.characters.replace('Updated10','Updated 10')});if(z.type==='text'&&/Recorded08|Completed08/.test(z.characters||''))set(z.id,{characters:z.characters.replace('Recorded08','Recorded 08').replace('Completed08','Completed 08')});
+ if(s.num===4&&z.name==='Assignment needs attention'||s.num===4&&z.name==='1 assigned ·1 needs review'){cs.push({command:'node.reparent',params:{ids:[z.id],parent:s.body,index:1}})}
+ }
+ if(s.num===5){const stops=ns.find(x=>x.name==='Ordered stops'),table=ns.find(x=>x.name==='Structured table'),esi=n[table.children[5]],added=ns.find(x=>x.name==='Added collection');if(esi&&added){cs.push({command:'variable.bind',params:{ids:[esi.id],field:'visible',variable:m.V.adNotMoved}});cs.push({command:'edit.duplicate',params:{ids:[esi.id],map:true},as:'esi'+s.root});cs.push({command:'node.reparent',params:{ids:[{$ref:'esi'+s.root,field:'ids/0'}],parent:stops.id,index:2}});cs.push({command:'variable.bind',params:{ids:[{$ref:'esi'+s.root,field:'ids/0'}],field:'visible',variable:m.V.adMoved}})}}
+}
+// Shorter chart measure labels; the bars are count comparisons, not a financial series.
+for(const z of Object.values(n)){if(z.type==='text'&&(z.characters||'').startsWith('Count of collections'))set(z.id,{characters:'Confirmed collections · selected day'})}
+fs.writeFileSync('design/automation/admin-b01/fixes.json',JSON.stringify(cs));console.log(JSON.stringify({commands:cs.length}));

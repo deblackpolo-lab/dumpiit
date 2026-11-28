@@ -1,0 +1,8 @@
+[
+  {"name":"inspect_ui","arguments":{}},
+  {"name":"list_commands","arguments":{"filter":"doc."}},
+  {"name":"list_commands","arguments":{"filter":"node.set"}},
+  {"name":"list_commands","arguments":{"filter":"proto"}},
+  {"name":"list_commands","arguments":{"filter":"image"}},
+  {"name":"list_commands","arguments":{"filter":"style"}}
+]

@@ -1,0 +1,69 @@
+{
+  "id": "A55",
+  "route": "/incidents",
+  "heading": "Losses and damage",
+  "text": "Losses and damage18 Feb · Spintex / Baatsona · Updated 10:40StockMovementsStock countAssetsLosses & damageFind incident or physical identityIncident status filterAll recordsInvestigation / remedy pendingReport incidentAll incidentsINC-TOOL-DEMO-01Affected propertyTOOL-004Incident typeSuspected missingDate / location2027-02-18 · Last recorded: office storesRecorded quantity1 assetReported custodianEMP-DEMO-012Facts / evidenceTool not found; recorded custody retained pending investigation · B10 retained investigation referenceInvestigation statusInvestigation openFinancial decisionGH₵80.00 · estimate only; no loss postedInvestigation status INC-TOOL-DEMO-01InvestigatingRemedy proposedPhysical shortage confirmedIncident remedy INC-TOOL-DEMO-01Investigation evidence INC-TOOL-DEMO-01Investigation reason INC-TOOL-DEMO-01Review investigation INC-TOOL-DEMO-01No automatic salary deduction, customer charge, refund, financial loss, asset deletion or bin custody movement.Inventory source historyStock and property follow-up3 inventory exceptions · no automatic financial loss or operational completionDisposable work gloves · 0 pairs available · threshold 10Cleaning cloths · 3 packs available · threshold 5INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains openOpen stock and assets",
+  "buttons": [
+    {
+      "text": "Report incident",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review investigation INC-TOOL-DEMO-01",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Movements",
+      "href": "/stock-movements"
+    },
+    {
+      "text": "Stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Assets",
+      "href": "/assets"
+    },
+    {
+      "text": "Losses & damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "All incidents",
+      "href": "/incidents"
+    },
+    {
+      "text": "TOOL-004",
+      "href": "/assets?asset=TOOL-004"
+    },
+    {
+      "text": "Disposable work gloves · 0 pairs available · threshold 10",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "Cleaning cloths · 3 packs available · threshold 5",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains open",
+      "href": "/incidents?incident=INC-TOOL-DEMO-01"
+    },
+    {
+      "text": "Open stock and assets",
+      "href": "/stock"
+    }
+  ],
+  "inputs": 6,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

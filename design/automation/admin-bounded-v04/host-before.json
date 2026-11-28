@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-26T11:34:18.7624949Z",
+  "processes": [
+    {
+      "Id": 2328,
+      "Responding": true,
+      "CPU": 18.171875,
+      "WorkingSet64": 192212992,
+      "PrivateMemorySize64": 499793920
+    },
+    {
+      "Id": 16332,
+      "Responding": true,
+      "CPU": 2143.484375,
+      "WorkingSet64": 1602695168,
+      "PrivateMemorySize64": 2861219840
+    }
+  ],
+  "listener": [
+    {
+      "LocalPort": 7979,
+      "OwningProcess": 2328
+    }
+  ],
+  "memory": [
+    {
+      "FreePhysicalMemory": 791496,
+      "TotalVisibleMemorySize": 16585300
+    }
+  ]
+}

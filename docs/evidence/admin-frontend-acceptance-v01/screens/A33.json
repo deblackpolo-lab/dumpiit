@@ -1,0 +1,95 @@
+{
+  "id": "A33",
+  "route": "/returns/RET-FEB-02",
+  "heading": "Return task details",
+  "text": "Return task detailsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Company binsWashingReturns & retrievalsBack to plannerPropose appointment / resourcesOpen customer custodyInspect Dispatch contextRET-FEB-02 · Ama MensahPlanned handover22 Baatsona Road · Spintex / Baatsona2027-02-15 · 09:00–12:00 · Imported appointmentOutstandingDriver DRV-007Vehicle GA-2418-24DMP-M01 — OriginalReady at depot · return owedReady for returnOpen original binPrepare depot releaseConfirm original handoverTMP-M01 — TemporaryWith Ama MensahRetrieval owed · Included rubbish owedOpen temporary binConfirm temporary retrievalRecord included rubbishReceive temporary at depotAppointment proposalsNo unconfirmed proposals.Observations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01Observations and recovery — TMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation TMP-M01Accepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported accepted temporary-bin outcome; retrieval is not proof of depot intake.Customer · With customer · Serviceable ",
+  "buttons": [
+    {
+      "text": "Propose appointment / resources",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Prepare depot release",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm original handover",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm temporary retrieval",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record included rubbish",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Receive temporary at depot",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record observation DMP-M01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record observation TMP-M01",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Company bins",
+      "href": "/bins"
+    },
+    {
+      "text": "Washing",
+      "href": "/washing"
+    },
+    {
+      "text": "Returns & retrievals",
+      "href": "/returns"
+    },
+    {
+      "text": "Back to planner",
+      "href": "/returns"
+    },
+    {
+      "text": "Open customer custody",
+      "href": "/customers/CUS-AMA?tab=Bins"
+    },
+    {
+      "text": "Inspect Dispatch context",
+      "href": "/dispatch?return=RET-FEB-02"
+    },
+    {
+      "text": "Driver DRV-007",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "Vehicle GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "Open original bin",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "Open temporary bin",
+      "href": "/bins/TMP-M01"
+    }
+  ],
+  "inputs": 4,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

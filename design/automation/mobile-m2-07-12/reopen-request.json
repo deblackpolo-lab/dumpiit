@@ -1,0 +1,34 @@
+[
+  {
+    "name": "open_file",
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "reload": true
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "depth": 2,
+      "allPages": true,
+      "maxBytes": 180000
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "ids": [
+        1553,
+        1577,
+        1602,
+        1635,
+        1678,
+        1728
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/automation/mobile-m2-07-12/reopened-main-frames.png"
+    }
+  }
+]

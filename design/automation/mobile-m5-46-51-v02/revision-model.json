@@ -1,0 +1,1654 @@
+{
+  "derived": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Matched1 && m5Matched2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5IdentifiedSummary"
+              },
+              "value": "2 of 2 bins identified"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Matched1 || m5Matched2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5IdentifiedSummary"
+                      },
+                      "value": "1 of 2 bins identified"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5IdentifiedSummary"
+                      },
+                      "value": "0 of 2 bins identified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Emptied1 && m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5EmptiedSummary"
+              },
+              "value": "2 of 2 bins emptied"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Emptied1 || m5Emptied2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5EmptiedSummary"
+                      },
+                      "value": "1 of 2 bins emptied"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5EmptiedSummary"
+                      },
+                      "value": "0 of 2 bins emptied"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5IdentifyTarget == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExpectedId"
+              },
+              "expression": "m5Bin2"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExpectedId"
+              },
+              "expression": "m5Bin1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5ExceptionTarget == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExceptionTargetId"
+              },
+              "expression": "m5Bin2"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExceptionTargetId"
+              },
+              "expression": "m5Bin1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5HasException1"
+      },
+      "expression": "m5Recorded1 && !m5Emptied1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin1NeedsAction"
+      },
+      "expression": "!m5Emptied1"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Recorded1 && !m5Emptied1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1State"
+              },
+              "expression": "m5Outcome1"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Matched1",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Emptied1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin1State"
+                              },
+                              "value": "Identified · Emptied onsite"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin1State"
+                              },
+                              "value": "Identified · Not emptied"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5Bin1State"
+                      },
+                      "value": "Not identified · Not emptied"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Matched1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Action"
+              },
+              "value": "Confirm emptied onsite"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Action"
+              },
+              "value": "Identify bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5HasException2"
+      },
+      "expression": "m5Recorded2 && !m5Emptied2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin2NeedsAction"
+      },
+      "expression": "!m5Emptied2"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Recorded2 && !m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin2State"
+              },
+              "expression": "m5Outcome2"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Matched2",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Emptied2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin2State"
+                              },
+                              "value": "Identified · Emptied onsite"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin2State"
+                              },
+                              "value": "Identified · Not emptied"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5Bin2State"
+                      },
+                      "value": "Not identified · Not emptied"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Matched2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin2Action"
+              },
+              "value": "Confirm emptied onsite"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin2Action"
+              },
+              "value": "Identify bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5NeedsWash",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Role"
+              },
+              "value": "Washing handover pending"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Work"
+              },
+              "value": "DMP-M02 · Medium\nEmpty onsite · Take for washing later"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Role"
+              },
+              "value": "Leave at premises"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Work"
+              },
+              "value": "DMP-M02 · Medium\nEmpty onsite · Leave at premises"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin2Role"
+      },
+      "value": "Leave at premises"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin2Work"
+      },
+      "value": "DMP-M03 · Medium\nEmpty onsite · Leave at premises"
+    }
+  ],
+  "refresh": [
+    {
+      "type": "setVariable",
+      "variable": "VariableID:752",
+      "expression": "m5Recorded1 && (!m5HasSecond || m5Recorded2)"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:756",
+      "expression": "m5Issue != \"\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Recorded1 && m5Recorded2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:753",
+              "value": "2 of 2 bins recorded"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Recorded1 || m5Recorded2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:753",
+                      "value": "1 of 2 bins recorded"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:753",
+                      "value": "0 of 2 bins recorded"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Selected != 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:754",
+              "expression": "m5JobStatus"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Saved",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:754",
+                      "value": "Progress saved"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Started",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:754",
+                              "value": "In progress"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "m5Arrived",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:754",
+                                      "value": "Arrived"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:754",
+                                      "value": "Assigned"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:733",
+      "expression": "m5Filter != \"Completed\" && m5Filter != \"Bin movements\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:734",
+      "expression": "m5Filter != \"Completed\" && m5Filter != \"Collections\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:735",
+      "expression": "m5Filter != \"Completed\" && m5Filter != \"Collections\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:736",
+      "expression": "m5Filter == \"All assigned\" || m5Filter == \"Completed\" || m5Filter == \"Collections\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:737",
+      "expression": "m5Filter == \"All assigned\" || m5Filter == \"Completed\" || m5Filter == \"Bin movements\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Selected != 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:780",
+              "value": "View handover"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Arrived",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Started",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:780",
+                              "value": "Continue collection"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:780",
+                              "value": "Start collection"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:780",
+                      "value": "Arrive at stop"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Emptied1 && m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:781",
+              "value": "2 of 2 bins serviced"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Emptied1 || m5Emptied2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:781",
+                      "value": "1 of 2 bins serviced · Partial"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:781",
+                      "value": "0 of 2 bins serviced"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:783",
+      "expression": "m5Selected == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:784",
+      "expression": "m5Selected == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:785",
+      "expression": "m5Selected == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:786",
+      "expression": "m5Filter == \"All assigned\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:787",
+      "expression": "m5Filter == \"Collections\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:788",
+      "expression": "m5Filter == \"Bin movements\""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:789",
+      "expression": "m5Filter == \"Completed\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Matched1 && m5Matched2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5IdentifiedSummary"
+              },
+              "value": "2 of 2 bins identified"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Matched1 || m5Matched2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5IdentifiedSummary"
+                      },
+                      "value": "1 of 2 bins identified"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5IdentifiedSummary"
+                      },
+                      "value": "0 of 2 bins identified"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Emptied1 && m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5EmptiedSummary"
+              },
+              "value": "2 of 2 bins emptied"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Emptied1 || m5Emptied2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5EmptiedSummary"
+                      },
+                      "value": "1 of 2 bins emptied"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5EmptiedSummary"
+                      },
+                      "value": "0 of 2 bins emptied"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5IdentifyTarget == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExpectedId"
+              },
+              "expression": "m5Bin2"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExpectedId"
+              },
+              "expression": "m5Bin1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5ExceptionTarget == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExceptionTargetId"
+              },
+              "expression": "m5Bin2"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5ExceptionTargetId"
+              },
+              "expression": "m5Bin1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5HasException1"
+      },
+      "expression": "m5Recorded1 && !m5Emptied1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin1NeedsAction"
+      },
+      "expression": "!m5Emptied1"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Recorded1 && !m5Emptied1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1State"
+              },
+              "expression": "m5Outcome1"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Matched1",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Emptied1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin1State"
+                              },
+                              "value": "Identified · Emptied onsite"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin1State"
+                              },
+                              "value": "Identified · Not emptied"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5Bin1State"
+                      },
+                      "value": "Not identified · Not emptied"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Matched1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Action"
+              },
+              "value": "Confirm emptied onsite"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Action"
+              },
+              "value": "Identify bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5HasException2"
+      },
+      "expression": "m5Recorded2 && !m5Emptied2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin2NeedsAction"
+      },
+      "expression": "!m5Emptied2"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Recorded2 && !m5Emptied2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin2State"
+              },
+              "expression": "m5Outcome2"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m5Matched2",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m5Emptied2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin2State"
+                              },
+                              "value": "Identified · Emptied onsite"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "z5v02vm5Bin2State"
+                              },
+                              "value": "Identified · Not emptied"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "z5v02vm5Bin2State"
+                      },
+                      "value": "Not identified · Not emptied"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5Matched2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin2Action"
+              },
+              "value": "Confirm emptied onsite"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin2Action"
+              },
+              "value": "Identify bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m5NeedsWash",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Role"
+              },
+              "value": "Washing handover pending"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Work"
+              },
+              "value": "DMP-M02 · Medium\nEmpty onsite · Take for washing later"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Role"
+              },
+              "value": "Leave at premises"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "z5v02vm5Bin1Work"
+              },
+              "value": "DMP-M02 · Medium\nEmpty onsite · Leave at premises"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin2Role"
+      },
+      "value": "Leave at premises"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z5v02vm5Bin2Work"
+      },
+      "value": "DMP-M03 · Medium\nEmpty onsite · Leave at premises"
+    }
+  ],
+  "scanning": {
+    "root": "z5v02n0",
+    "body": "z5v02n12",
+    "view": "z5v02n11",
+    "back": "z5v02n9",
+    "footer": "z5v02n13",
+    "w": 390,
+    "h": 844,
+    "g": 24,
+    "c": 342,
+    "size": "normal",
+    "large": false,
+    "compact": false,
+    "android": false,
+    "num": 50,
+    "state": "scanning",
+    "label": "50 · Identify bin · normal · scanning",
+    "tabs": false,
+    "actions": {
+      "Cancel scan": "z5v02n33"
+    }
+  },
+  "manual": {
+    "root": "z5v02n14",
+    "body": "z5v02n26",
+    "view": "z5v02n25",
+    "back": "z5v02n23",
+    "footer": "z5v02n27",
+    "w": 390,
+    "h": 844,
+    "g": 24,
+    "c": 342,
+    "size": "normal",
+    "large": false,
+    "compact": false,
+    "android": false,
+    "num": 50,
+    "state": "manual-confirmed",
+    "label": "50 · Identify bin · normal · manual-confirmed",
+    "tabs": false,
+    "actions": {
+      "Use this bin": "z5v02n38"
+    }
+  },
+  "reasons": {
+    "root": "z5v02n39",
+    "body": "z5v02n39",
+    "c": 342,
+    "w": 390,
+    "large": false,
+    "title": "Bin exception",
+    "actions": {
+      "Bin missing": "z5v02n44",
+      "Incorrect bin": "z5v02n45",
+      "Partial collection": "z5v02n46",
+      "Quantity mismatch": "z5v02n47",
+      "Unsafe contents": "z5v02n48",
+      "Cannot access bin": "z5v02n49",
+      "Contents changed": "z5v02n50",
+      "Cancel": "z5v02n52"
+    }
+  },
+  "confirm": {
+    "root": "z5v02n41",
+    "body": "z5v02n41",
+    "c": 342,
+    "w": 390,
+    "large": false,
+    "title": "Confirm bin exception",
+    "actions": {
+      "Record exception": "z5v02n56",
+      "Back": "z5v02n57"
+    }
+  },
+  "updated": [
+    {
+      "root": 46041,
+      "body": 46057,
+      "view": 46056,
+      "back": 46050,
+      "footer": 46058,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "main",
+      "label": "51 · Collection checklist · normal · main",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n75",
+        "Bin 1 next action": "z5v02n82",
+        "Report issue 2": "z5v02n89",
+        "Bin 2 next action": "z5v02n96",
+        "Review next steps": "z5v02n98",
+        "Save progress": 47514
+      }
+    },
+    {
+      "root": 46137,
+      "body": 46153,
+      "view": 46152,
+      "back": 46146,
+      "footer": 46154,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact",
+      "large": false,
+      "compact": true,
+      "android": false,
+      "num": 51,
+      "state": "main",
+      "label": "51 · Collection checklist · compact · main",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n116",
+        "Bin 1 next action": "z5v02n123",
+        "Report issue 2": "z5v02n130",
+        "Bin 2 next action": "z5v02n137",
+        "Review next steps": "z5v02n139",
+        "Save progress": 47755
+      }
+    },
+    {
+      "root": 46233,
+      "body": 46249,
+      "view": 46248,
+      "back": 46242,
+      "footer": 46250,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "large",
+      "large": true,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "main",
+      "label": "51 · Collection checklist · large · main",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n157",
+        "Bin 1 next action": "z5v02n164",
+        "Report issue 2": "z5v02n171",
+        "Bin 2 next action": "z5v02n178",
+        "Review next steps": "z5v02n180",
+        "Save progress": 47996
+      }
+    },
+    {
+      "root": 46329,
+      "body": 46345,
+      "view": 46344,
+      "back": 46338,
+      "footer": 46346,
+      "w": 412,
+      "h": 915,
+      "g": 24,
+      "c": 364,
+      "size": "android",
+      "large": false,
+      "compact": false,
+      "android": true,
+      "num": 51,
+      "state": "main",
+      "label": "51 · Collection checklist · android · main",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n198",
+        "Bin 1 next action": "z5v02n205",
+        "Report issue 2": "z5v02n212",
+        "Bin 2 next action": "z5v02n219",
+        "Review next steps": "z5v02n221",
+        "Save progress": 48237
+      }
+    },
+    {
+      "root": 46425,
+      "body": 46441,
+      "view": 46440,
+      "back": 46434,
+      "footer": 46442,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 51,
+      "state": "main",
+      "label": "51 · Collection checklist · compact-large · main",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n239",
+        "Bin 1 next action": "z5v02n246",
+        "Report issue 2": "z5v02n253",
+        "Bin 2 next action": "z5v02n260",
+        "Review next steps": "z5v02n262",
+        "Save progress": 48478
+      }
+    },
+    {
+      "root": 46977,
+      "body": 46993,
+      "view": 46992,
+      "back": 46986,
+      "footer": 46994,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "all-recorded",
+      "label": "51 · Collection checklist · normal · all-recorded",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n301",
+        "Bin 1 next action": "z5v02n308",
+        "Report issue 2": "z5v02n315",
+        "Bin 2 next action": "z5v02n322",
+        "Review next steps": "z5v02n324",
+        "Save progress": 49552
+      }
+    },
+    {
+      "root": 46995,
+      "body": 47011,
+      "view": 47010,
+      "back": 47004,
+      "footer": 47012,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "partial",
+      "label": "51 · Collection checklist · normal · partial",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n337",
+        "Bin 1 next action": "z5v02n344",
+        "Report issue 2": "z5v02n351",
+        "Bin 2 next action": "z5v02n358",
+        "Review next steps": "z5v02n360",
+        "Save progress": 49591
+      }
+    },
+    {
+      "root": 47013,
+      "body": 47029,
+      "view": 47028,
+      "back": 47022,
+      "footer": 47030,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "incorrect-quantity",
+      "label": "51 · Collection checklist · normal · incorrect-quantity",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n373",
+        "Bin 1 next action": "z5v02n380",
+        "Report issue 2": "z5v02n387",
+        "Bin 2 next action": "z5v02n394",
+        "Review next steps": "z5v02n396",
+        "Save progress": 49632
+      }
+    },
+    {
+      "root": 47031,
+      "body": 47047,
+      "view": 47046,
+      "back": 47040,
+      "footer": 47048,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "changed-contents",
+      "label": "51 · Collection checklist · normal · changed-contents",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n409",
+        "Bin 1 next action": "z5v02n416",
+        "Report issue 2": "z5v02n423",
+        "Bin 2 next action": "z5v02n430",
+        "Review next steps": "z5v02n432",
+        "Save progress": 49673
+      }
+    },
+    {
+      "root": 47049,
+      "body": 47065,
+      "view": 47064,
+      "back": 47058,
+      "footer": 47066,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "unsafe-load",
+      "label": "51 · Collection checklist · normal · unsafe-load",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n445",
+        "Bin 1 next action": "z5v02n452",
+        "Report issue 2": "z5v02n459",
+        "Bin 2 next action": "z5v02n466",
+        "Review next steps": "z5v02n468",
+        "Save progress": 49714
+      }
+    },
+    {
+      "root": 47067,
+      "body": 47083,
+      "view": 47082,
+      "back": 47076,
+      "footer": 47084,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "access-problem",
+      "label": "51 · Collection checklist · normal · access-problem",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n481",
+        "Bin 1 next action": "z5v02n488",
+        "Report issue 2": "z5v02n495",
+        "Bin 2 next action": "z5v02n502",
+        "Review next steps": "z5v02n504",
+        "Save progress": 49755
+      }
+    },
+    {
+      "root": 47085,
+      "body": 47101,
+      "view": 47100,
+      "back": 47094,
+      "footer": 47102,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "saved",
+      "label": "51 · Collection checklist · normal · saved",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n518",
+        "Bin 1 next action": "z5v02n525",
+        "Report issue 2": "z5v02n532",
+        "Bin 2 next action": "z5v02n539",
+        "Review next steps": "z5v02n541",
+        "Save progress": 49796
+      }
+    },
+    {
+      "root": 47103,
+      "body": 47119,
+      "view": 47118,
+      "back": 47112,
+      "footer": 47120,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "offline-saved",
+      "label": "51 · Collection checklist · normal · offline-saved",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n555",
+        "Bin 1 next action": "z5v02n562",
+        "Report issue 2": "z5v02n569",
+        "Bin 2 next action": "z5v02n576",
+        "Review next steps": "z5v02n578",
+        "Save progress": 49837
+      }
+    },
+    {
+      "root": 47121,
+      "body": 47137,
+      "view": 47136,
+      "back": 47130,
+      "footer": 47138,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "save-failure",
+      "label": "51 · Collection checklist · normal · save-failure",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n592",
+        "Bin 1 next action": "z5v02n599",
+        "Report issue 2": "z5v02n606",
+        "Bin 2 next action": "z5v02n613",
+        "Review next steps": "z5v02n615",
+        "Retry save": 49878
+      }
+    },
+    {
+      "root": 47139,
+      "body": 47155,
+      "view": 47154,
+      "back": 47148,
+      "footer": 47156,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 51,
+      "state": "validation",
+      "label": "51 · Collection checklist · normal · validation",
+      "tabs": false,
+      "actions": {
+        "Report issue 1": "z5v02n629",
+        "Bin 1 next action": "z5v02n636",
+        "Report issue 2": "z5v02n643",
+        "Bin 2 next action": "z5v02n650",
+        "Review next steps": "z5v02n652",
+        "Save progress": 49919
+      }
+    }
+  ]
+}

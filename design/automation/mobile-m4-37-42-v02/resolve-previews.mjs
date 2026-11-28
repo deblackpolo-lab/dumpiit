@@ -1,0 +1,3 @@
+import fs from 'node:fs';const p='design/automation/mobile-m4-37-42-v02/',a=JSON.parse(fs.readFileSync(p+'preview-aliases.json'));
+function resolve(x){if(Array.isArray(x))return x.map(resolve);if(x&&typeof x==='object'){if(x.$ref){let z=a[x.$ref];for(const k of(x.field||'id').split('/'))z=z[k];return z;}return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)]));}return x;}
+fs.writeFileSync(p+'screen-ids.json',JSON.stringify(resolve(JSON.parse(fs.readFileSync(p+'preview-registry-alias.json')))));fs.writeFileSync(p+'export-request.json',JSON.stringify(resolve(JSON.parse(fs.readFileSync(p+'export-alias.json')))));

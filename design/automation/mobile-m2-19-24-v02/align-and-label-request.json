@@ -1,0 +1,645 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "label": "Restore centered enlarged text actions and truthful external scenario labels",
+      "commands": [
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11787
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11789
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11794
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11796
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11777
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11850
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11833
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11839
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11845
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11855
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11859
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11865
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11908
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11936
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11966
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12001
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12009
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12017
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12025
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13951
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13026
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13028
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13033
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13035
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13048
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13087
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13070
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13076
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13082
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13092
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13096
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13102
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13155
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13186
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13205
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13240
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13248
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13256
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13264
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14022
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14299
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14306
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14312
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14319
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14327
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14332
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14342
+            ],
+            "props": {
+              "textAlign": "center"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12640
+            ],
+            "props": {
+              "characters": "Synthetic B:20 +15 +7 =42. Paystack is simulated.22–24 retain DEMO-0042; later service outcomes are separate variants."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13693
+            ],
+            "props": {
+              "characters": "Confirmed scenario · DEMO-0042. Empty account is a separate variant."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13816
+            ],
+            "props": {
+              "characters": "Synthetic history variant · empty."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13819
+            ],
+            "props": {
+              "characters": "Synthetic history variant · upcoming."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13822
+            ],
+            "props": {
+              "characters": "Synthetic history variant · completed."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13825
+            ],
+            "props": {
+              "characters": "Synthetic history variant · cancelled."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13828
+            ],
+            "props": {
+              "characters": "Synthetic history variant · payment-pending."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13918
+            ],
+            "props": {
+              "characters": "Layout study · synthetic booking history."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13944
+            ],
+            "props": {
+              "characters": "Layout study · synthetic booking history."
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13970
+            ],
+            "props": {
+              "characters": "Confirmed scenario · DEMO-0042. Empty account is a separate variant."
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft"
+    }
+  }
+]

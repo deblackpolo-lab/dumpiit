@@ -1,0 +1,2165 @@
+[
+  {
+    "key": "location",
+    "root": 1678,
+    "actions": {
+      "back": 1688,
+      "map": 1698,
+      "manual": 1699,
+      "pin": 1700,
+      "useDevice": 1715,
+      "area": 1718,
+      "access": 1722,
+      "save": 1726
+    },
+    "nodes": [
+      {
+        "id": 1694,
+        "name": "11 / CU-04 · map/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 1698,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 1699,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 1700,
+        "name": "11 / CU-04 · map/Pickup map",
+        "props": {},
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 192,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "conditional",
+                "blocks": [
+                  {
+                    "condition": {
+                      "value": {
+                        "type": "alias",
+                        "value": "VariableID:7"
+                      }
+                    },
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 2633
+                      }
+                    ]
+                  },
+                  {
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 1678
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 1718,
+        "name": "Area selector",
+        "xy": [
+          24,
+          520
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 1725,
+        "name": "11 / CU-04 · map/Coverage",
+        "text": "In service area",
+        "xy": [
+          24,
+          680
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "location_manual",
+    "root": 2519,
+    "actions": {
+      "back": 2529,
+      "map": 2539,
+      "manual": 2540,
+      "address": 2541,
+      "area": 2546,
+      "access": 2550,
+      "save": 2553
+    },
+    "nodes": [
+      {
+        "id": 2535,
+        "name": "11 / CU-04 · manual/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 2539,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2540,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2541,
+        "name": "11 / CU-04 · manual/Street address",
+        "props": {
+          "Label": "Street address",
+          "Value": " "
+        },
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 84,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2555
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2546,
+        "name": "Area selector",
+        "xy": [
+          24,
+          376
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "location_manual_filled",
+    "root": 2555,
+    "actions": {
+      "back": 2565,
+      "map": 2575,
+      "manual": 2576,
+      "address": 2577,
+      "area": 2582,
+      "access": 2586,
+      "save": 2590
+    },
+    "nodes": [
+      {
+        "id": 2571,
+        "name": "11 / CU-04 · manual-filled/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 2575,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2576,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2577,
+        "name": "11 / CU-04 · manual-filled/Street address",
+        "props": {
+          "Label": "Street address",
+          "Value": "22 Baatsona Road"
+        },
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 84,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2555
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2582,
+        "name": "Area selector",
+        "xy": [
+          24,
+          376
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2589,
+        "name": "11 / CU-04 · manual-filled/Coverage",
+        "text": "In service area",
+        "xy": [
+          24,
+          536
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "location_ready",
+    "root": 2633,
+    "actions": {
+      "back": 2643,
+      "map": 2653,
+      "manual": 2654,
+      "pin": 2655,
+      "useDevice": 2670,
+      "area": 2673,
+      "access": 2677,
+      "save": 2681
+    },
+    "nodes": [
+      {
+        "id": 2649,
+        "name": "11 / CU-04 · ready/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 2653,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2654,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2655,
+        "name": "11 / CU-04 · ready/Pickup map",
+        "props": {},
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 192,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "conditional",
+                "blocks": [
+                  {
+                    "condition": {
+                      "value": {
+                        "type": "alias",
+                        "value": "VariableID:7"
+                      }
+                    },
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 2633
+                      }
+                    ]
+                  },
+                  {
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 1678
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2673,
+        "name": "Area selector",
+        "xy": [
+          24,
+          520
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2680,
+        "name": "11 / CU-04 · ready/Coverage",
+        "text": "In service area",
+        "xy": [
+          24,
+          680
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "location_edit",
+    "root": 2683,
+    "actions": {
+      "back": 2693,
+      "map": 2703,
+      "manual": 2704,
+      "pin": 2705,
+      "useDevice": 2720,
+      "area": 2723,
+      "access": 2727,
+      "save": 2731
+    },
+    "nodes": [
+      {
+        "id": 2699,
+        "name": "11 / CU-04 · edit/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 2703,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2704,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2705,
+        "name": "11 / CU-04 · edit/Pickup map",
+        "props": {},
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 192,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "conditional",
+                "blocks": [
+                  {
+                    "condition": {
+                      "value": {
+                        "type": "alias",
+                        "value": "VariableID:7"
+                      }
+                    },
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 2633
+                      }
+                    ]
+                  },
+                  {
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 1678
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2723,
+        "name": "Area selector",
+        "xy": [
+          24,
+          520
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2730,
+        "name": "11 / CU-04 · edit/Coverage",
+        "text": "In service area",
+        "xy": [
+          24,
+          680
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "location_outside",
+    "root": 2733,
+    "actions": {
+      "back": 2743,
+      "map": 2753,
+      "manual": 2754,
+      "pin": 2755,
+      "useDevice": 2770,
+      "area": 2773,
+      "access": 2777,
+      "save": 2785
+    },
+    "nodes": [
+      {
+        "id": 2749,
+        "name": "11 / CU-04 · outside/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 2753,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2754,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2755,
+        "name": "11 / CU-04 · outside/Pickup map",
+        "props": {},
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 192,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "conditional",
+                "blocks": [
+                  {
+                    "condition": {
+                      "value": {
+                        "type": "alias",
+                        "value": "VariableID:7"
+                      }
+                    },
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 2633
+                      }
+                    ]
+                  },
+                  {
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 1678
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2773,
+        "name": "Area selector",
+        "xy": [
+          24,
+          520
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "location_ambiguous",
+    "root": 2787,
+    "actions": {
+      "back": 2797,
+      "map": 2807,
+      "manual": 2808,
+      "pin": 2809,
+      "useDevice": 2824,
+      "area": 2827,
+      "access": 2831,
+      "save": 2839
+    },
+    "nodes": [
+      {
+        "id": 2803,
+        "name": "11 / CU-04 · ambiguous/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          24,
+          176
+        ],
+        "w": 342,
+        "h": 48
+      },
+      {
+        "id": 2807,
+        "name": "Address method first target",
+        "xy": [
+          24,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2808,
+        "name": "Address method second target",
+        "xy": [
+          195,
+          176
+        ],
+        "w": 171,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2809,
+        "name": "11 / CU-04 · ambiguous/Pickup map",
+        "props": {},
+        "xy": [
+          24,
+          240
+        ],
+        "w": 342,
+        "h": 192,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "conditional",
+                "blocks": [
+                  {
+                    "condition": {
+                      "value": {
+                        "type": "alias",
+                        "value": "VariableID:7"
+                      }
+                    },
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 2633
+                      }
+                    ]
+                  },
+                  {
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 1678
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 2827,
+        "name": "Area selector",
+        "xy": [
+          24,
+          520
+        ],
+        "w": 342,
+        "h": 56,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "openOverlay",
+                "dest": 3701,
+                "position": "center",
+                "close_on_outside": true,
+                "background": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.6
+                }
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "pickup",
+    "root": 1728,
+    "actions": {
+      "back": 1738,
+      "change": 1748,
+      "paygo": 1751,
+      "next": 1756
+    },
+    "nodes": [
+      {
+        "id": 1750,
+        "name": "12 / BK-01 · paygo/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 1751,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 64,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 1755,
+        "name": "12 / BK-01 · paygo/Payment context",
+        "text": "Price not calculated yet",
+        "xy": [
+          24,
+          498
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_included",
+    "root": 3086,
+    "actions": {
+      "back": 3096,
+      "change": 3106,
+      "included": 3109,
+      "paygo": 3114,
+      "next": 3119
+    },
+    "nodes": [
+      {
+        "id": 3108,
+        "name": "12 / BK-01 · included/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3109,
+        "name": "Included collection",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 1
+              },
+              {
+                "type": "navigate",
+                "dest": 3086
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3114,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          502
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 2
+              },
+              {
+                "type": "navigate",
+                "dest": 3121
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3118,
+        "name": "12 / BK-01 · included/Payment context",
+        "text": "Collection covered · extras separate",
+        "xy": [
+          24,
+          606
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_additional",
+    "root": 3121,
+    "actions": {
+      "back": 3131,
+      "change": 3141,
+      "included": 3144,
+      "paygo": 3148,
+      "next": 3154
+    },
+    "nodes": [
+      {
+        "id": 3143,
+        "name": "12 / BK-01 · additional/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3144,
+        "name": "Included collection",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 1
+              },
+              {
+                "type": "navigate",
+                "dest": 3086
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3148,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          502
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3153,
+        "name": "12 / BK-01 · additional/Payment context",
+        "text": "Price not calculated yet",
+        "xy": [
+          24,
+          606
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_no_entitlement",
+    "root": 3156,
+    "actions": {
+      "back": 3166,
+      "change": 3176,
+      "included": 3179,
+      "paygo": 3183,
+      "next": 3189
+    },
+    "nodes": [
+      {
+        "id": 3178,
+        "name": "12 / BK-01 · no-entitlement/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3179,
+        "name": "Included collection",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 80
+      },
+      {
+        "id": 3183,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          502
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3188,
+        "name": "12 / BK-01 · no-entitlement/Payment context",
+        "text": "0 available · 2 reserved · 2 completed",
+        "xy": [
+          24,
+          606
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_weekly",
+    "root": 3191,
+    "actions": {
+      "back": 3201,
+      "change": 3211,
+      "included": 3214,
+      "paygo": 3218,
+      "next": 3224
+    },
+    "nodes": [
+      {
+        "id": 3213,
+        "name": "12 / BK-01 · weekly/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3214,
+        "name": "Included collection",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 80
+      },
+      {
+        "id": 3218,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          502
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3223,
+        "name": "12 / BK-01 · weekly/Payment context",
+        "text": "Eligibility unavailable",
+        "xy": [
+          24,
+          606
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_restored",
+    "root": 3226,
+    "actions": {
+      "back": 3236,
+      "change": 3246,
+      "paygo": 3249,
+      "next": 3255
+    },
+    "nodes": [
+      {
+        "id": 3248,
+        "name": "12 / BK-01 · restored/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3249,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 64,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3253,
+        "name": "12 / BK-01 · restored/Payment context",
+        "text": "Price not calculated yet",
+        "xy": [
+          24,
+          498
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_shop",
+    "root": 3257,
+    "actions": {
+      "back": 3267,
+      "change": 3277,
+      "paygo": 3280,
+      "next": 3285
+    },
+    "nodes": [
+      {
+        "id": 3279,
+        "name": "12 / BK-01 · shop/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3280,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 64,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3284,
+        "name": "12 / BK-01 · shop/Payment context",
+        "text": "Price not calculated yet",
+        "xy": [
+          24,
+          498
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "pickup_loading",
+    "root": 3287,
+    "actions": {
+      "back": 3297,
+      "change": 3307,
+      "paygo": 3310,
+      "next": 3316
+    },
+    "nodes": [
+      {
+        "id": 3309,
+        "name": "12 / BK-01 · loading/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3310,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 64,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3314,
+        "name": "12 / BK-01 · loading/Payment context",
+        "text": "Price not calculated yet",
+        "xy": [
+          24,
+          498
+        ],
+        "w": 342,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "c11",
+    "root": 3492,
+    "actions": {
+      "back": 3502,
+      "map": 3512,
+      "manual": 3513,
+      "pin": 3514,
+      "useDevice": 3529,
+      "area": 3531,
+      "access": 3536,
+      "save": 3540
+    },
+    "nodes": [
+      {
+        "id": 3508,
+        "name": "11 / CU-04 · map/Address method",
+        "props": {
+          "First": "Map pin",
+          "Second": "Manual address"
+        },
+        "xy": [
+          20,
+          176
+        ],
+        "w": 335,
+        "h": 48
+      },
+      {
+        "id": 3512,
+        "name": "Address method first target",
+        "xy": [
+          20,
+          176
+        ],
+        "w": 167.5,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 1678
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3513,
+        "name": "Address method second target",
+        "xy": [
+          187.5,
+          176
+        ],
+        "w": 167.5,
+        "h": 48,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "navigate",
+                "dest": 2519
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3514,
+        "name": "11 / CU-04 · map/Pickup map",
+        "props": {},
+        "xy": [
+          20,
+          240
+        ],
+        "w": 335,
+        "h": 120,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "conditional",
+                "blocks": [
+                  {
+                    "condition": {
+                      "value": {
+                        "type": "alias",
+                        "value": "VariableID:7"
+                      }
+                    },
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 2633
+                      }
+                    ]
+                  },
+                  {
+                    "actions": [
+                      {
+                        "type": "navigate",
+                        "dest": 1678
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3539,
+        "name": "11 / CU-04 · map/Coverage",
+        "text": "In service area",
+        "xy": [
+          20,
+          528
+        ],
+        "w": 335,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "c12",
+    "root": 3542,
+    "actions": {
+      "back": 3552,
+      "change": 3562,
+      "paygo": 3565,
+      "next": 3570
+    },
+    "nodes": [
+      {
+        "id": 3564,
+        "name": "12 / BK-01 · paygo/Service label",
+        "text": "Collection",
+        "xy": [
+          20,
+          352
+        ],
+        "w": 335,
+        "h": 26
+      },
+      {
+        "id": 3565,
+        "name": "Pay as you go",
+        "xy": [
+          20,
+          394
+        ],
+        "w": 335,
+        "h": 64,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 0
+              },
+              {
+                "type": "navigate",
+                "dest": 1728
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3569,
+        "name": "12 / BK-01 · paygo/Payment context",
+        "text": "Price not calculated yet",
+        "xy": [
+          20,
+          482
+        ],
+        "w": 335,
+        "h": 20
+      }
+    ]
+  },
+  {
+    "key": "l12",
+    "root": 3666,
+    "actions": {
+      "back": 3676,
+      "change": 3686,
+      "included": 3689,
+      "paygo": 3694,
+      "next": 3699
+    },
+    "nodes": [
+      {
+        "id": 3688,
+        "name": "12 / BK-01 · included/Service label",
+        "text": "Collection",
+        "xy": [
+          24,
+          368
+        ],
+        "w": 342,
+        "h": 26
+      },
+      {
+        "id": 3689,
+        "name": "Included collection",
+        "xy": [
+          24,
+          410
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 1
+              },
+              {
+                "type": "navigate",
+                "dest": 3086
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3694,
+        "name": "Pay as you go",
+        "xy": [
+          24,
+          502
+        ],
+        "w": 342,
+        "h": 80,
+        "interactions": [
+          {
+            "trigger": {
+              "type": "onClick"
+            },
+            "actions": [
+              {
+                "type": "setVariable",
+                "variable": "VariableID:6",
+                "value": 2
+              },
+              {
+                "type": "navigate",
+                "dest": 3121
+              }
+            ],
+            "transition": {
+              "type": "dissolve"
+            },
+            "duration_ms": 160,
+            "easing": "easeOut"
+          }
+        ]
+      },
+      {
+        "id": 3698,
+        "name": "12 / BK-01 · included/Payment context",
+        "text": "Collection covered · extras separate",
+        "xy": [
+          24,
+          606
+        ],
+        "w": 342,
+        "h": 26
+      }
+    ]
+  }
+]

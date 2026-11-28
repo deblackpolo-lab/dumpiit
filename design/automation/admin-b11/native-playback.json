@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-24",
+  "surface": "Existing attached FigCraft 0.18.1 Windows presenter",
+  "postCallbackRefinement": true,
+  "scope": "Static native prototype playback; no product frontend or live operations",
+  "journeys": [
+    {
+      "id": "A",
+      "pass": true,
+      "observed": "Paid purchase awaiting receipt0 L. Attached fixture, confirmed60 L, reviewed. Pending unchanged; accepted once60 L. Movement FR-B11-DEMO-01 source PO/INV/PAY retained; office60 L."
+    },
+    {
+      "id": "B",
+      "pass": true,
+      "observed": "Same session, no authoring reset. Yaw GA-2418-24,12 L, purpose and evidence confirmed. Pending60 L; accepted48 L. Vehicle history12 L and issue movement FI-B11-DEMO-01; consumption Not measured."
+    },
+    {
+      "id": "C",
+      "pass": true,
+      "observed": "Same session. Picker chose existing GA-3260-24/Kwame,8 L. Pending48 L; accepted40 L. Second vehicle history8 L; original12 retained. A58 shows both rows20 L issued,40 L office."
+    },
+    {
+      "id": "D",
+      "pass": true,
+      "observed": "Native Review scenarios selected Insufficient fuel41 L request (separate fixture,40 L office and no priorYaw issue). Form showed41requested/40available. Review rejected with exact requested/available and recovery;office remained40 L, no negative stock or newYaw movement. Scrolled error form to lower controls and back."
+    },
+    {
+      "id": "E",
+      "pass": true,
+      "observed": "Native baseline40 fixture selected; entered count reason, submitted40expected/38measured/−2. Awaiting review and pending unchanged. Specific APR-FUEL-COUNT-DEMO-01 recorded; accepted correction. History original40,measured38,adjustment−2,current38,reason/actor retained,no expense or employee deduction."
+    },
+    {
+      "id": "F",
+      "pass": true,
+      "observed": "Continued after E without authoring reset. ExistingYaw reference re-reviewed; duplicate rejected. Scrolled to Open original vehicle issue; same FI-B11-DEMO-01 12 L and currentoffice38 L. No repeated accepted issue."
+    }
+  ],
+  "pending": [],
+  "fixtureBoundary": "A–C continuous. D uses explicit native insufficient scenario; subsequent count/duplicate use baseline40 native fixture, not an unbroken continuation.",
+  "narrow": {
+    "pass": true,
+    "width": 1024,
+    "observed": "A56 narrow native presenter. Remaining columns exposes Minimum/latest count and current quantities; First columns restores fuel/container identity. Vertical scroll exposes combined40 L,Not measured consumption and allthree movementrows60/12/8 above bottom. Fixedtopbar/rail remain separate. Errorform earlier scrolled lower controls and back. These are fixed native viewport studies,not real CSS/browser responsiveness."
+  },
+  "journeysPassed": 6,
+  "finalCaptionCorrection": {
+    "afterPlayback": true,
+    "scope": "Only three A59 table captions bound to existing countStatus; no action logic or geometry changed.",
+    "verification": "Actual three bindings retained after final reopen; draft and accepted main/narrow PNGs inspected. Native journeys not repeated for this binding-only correction."
+  }
+}

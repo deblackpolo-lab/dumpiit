@@ -1,0 +1,242 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "label": "Align single-Medium selected washing/return variants with A/B/C custom-date examples",
+      "commands": [
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              6442
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 42"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              6508
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 35"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              6640
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 42"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              6679
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 50"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              6718
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 42"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              6796
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 42"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              7095
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 42"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              7394
+            ],
+            "props": {
+              "characters": "Subtotal · GH₵ 42"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6422
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/states/17-bk-06-washing-no-replacement.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6488
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/states/17-bk-06-washing-removed.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6620
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/states/18-bk-08-selected-return.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6659
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/states/18-bk-08-with-temporary.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6698
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/states/18-bk-08-no-appointments.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6776
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/states/18-bk-08-paygo-no-future-collection.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        7075
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/compact/18-bk-08-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        7374
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/large-text/18-bk-08-layout-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        6815,
+        6878,
+        6925,
+        6964,
+        7009,
+        7075
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/M2-compact-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        7114,
+        7177,
+        7224,
+        7263,
+        7308,
+        7374
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/M2-large-overview.png"
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft"
+    }
+  },
+  {
+    "name": "open_file",
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "reload": true
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "depth": 2,
+      "allPages": true,
+      "maxBytes": 600000
+    }
+  }
+]

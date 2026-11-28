@@ -1,0 +1,12 @@
+
+> @dumpiit/admin@0.1.0 test
+> vitest run src/test/routing.test.ts --reporter=json --outputFile=../../docs/evidence/admin-frontend-acceptance-v02/unit-routing-focused.json
+
+JSON report written to C:/Users/Nana Kwadwo/Documents/DumpiiT/docs/evidence/admin-frontend-acceptance-v02/unit-routing-focused.json
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path C:\Users\Nana Kwadwo\Documents\DumpiiT\apps\admin
+npm error workspace @dumpiit/admin@0.1.0
+npm error location C:\Users\Nana Kwadwo\Documents\DumpiiT\apps\admin
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vitest run src/test/routing.test.ts --reporter=json --outputFile=../../docs/evidence/admin-frontend-acceptance-v02/unit-routing-focused.json

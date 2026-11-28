@@ -1,0 +1,40 @@
+{
+  "id": "A22",
+  "route": "/drivers",
+  "heading": "Drivers",
+  "text": "DriversMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40SubscriptionsCustomersDriversSearch driver or employeeOperational accessAll accessAuthorisedRevokedBase availabilityAll availabilityAvailable fixtureUnavailable fixtureClearCompany driver / identityAccess / base availabilityAssignments / handoversActionYaw OwusuDRV-007 · EMP-007 · PERSON-007AuthorisedEmployment: Active sample · Employment eligibleAvailable fixture · 0 dated restrictions0 active collection assignments2 outstanding physical tasksOpen Yaw OwusuKwame AduDRV-008 · EMP-008 · PERSON-008AuthorisedEmployment: Active sample · Employment eligibleAvailable fixture · 0 dated restrictions1 active collection assignments0 outstanding physical tasksOpen Kwame Adu",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Open Yaw Owusu",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "Open Kwame Adu",
+      "href": "/drivers/DRV-008"
+    }
+  ],
+  "inputs": 3,
+  "rows": 2,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

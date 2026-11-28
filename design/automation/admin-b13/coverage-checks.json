@@ -1,0 +1,46 @@
+{
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "F1 overdue follow-up list and linked case at 1440",
+      "pass": true
+    },
+    {
+      "name": "F1 overdue follow-up list and linked case at 1366",
+      "pass": true
+    },
+    {
+      "name": "F1 overdue follow-up list and linked case at 1024",
+      "pass": true
+    },
+    {
+      "name": "F1 fixture is reachable and baseline resets its flag",
+      "pass": true
+    },
+    {
+      "name": "F2 failed access retains source, reason and still-owed service",
+      "pass": true
+    },
+    {
+      "name": "F2 appointment conflict blocks proposal while retaining source and reason",
+      "pass": true
+    },
+    {
+      "name": "F2 conflict rechecks at confirmation and result boundaries",
+      "pass": true
+    },
+    {
+      "name": "F2 existing partial recovery still owes temporary bin and rubbish",
+      "pass": true
+    },
+    {
+      "name": "Baseline scenario clears both recovery exception flags",
+      "pass": true
+    },
+    {
+      "name": "F2 unavailable source keeps exception evidence masked",
+      "pass": true
+    }
+  ]
+}

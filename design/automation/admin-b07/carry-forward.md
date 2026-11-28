@@ -1,0 +1,8 @@
+# Focused B06 carry-forward — 23 November 2026
+
+Only the owner's two requested checks were performed; no repeated full B06 audit or design edit.
+
+1. The assigned RET-FEB-02 fixture still has no accepted original return or temporary retrieval. Focused compiled native graph checks at1440/1366/1024 verified that clicking submit without identification/physical evidence, or identifying alone, accepts no movement/event and leaves both outcomes owed. Authorised correction is separately scoped; assignment grants no custody authority. Previous actual B06 playback already demonstrated the independent physical confirmations.
+2. Reused prior actual1440 scroll evidence and checked current visible FigCraft playback at1366 and1024: original return, temporary retrieval and included-rubbish controls all become fully visible with bottom clearance. Read top navigation, appointment/access, exception/recovery, depot release and source-record actions before scrolling. Main content is an unclipped hug-height body inside a clipped vertical viewport with48px bottom inset. Conditional multiple-original actions share that growing content region; their structure is covered by the focused graph inspection, not a new manual playback claim.
+
+See carry-forward-checks.json and preserved design/automation/admin-b06/playback.md. B06 native/source assets unchanged. Existing connection was recovered after the restored window proved to be a fresh empty instance without port7979: normally closed that empty copy, relaunched the same installed FigCraft0.18.1 with --control7979 and reopened the saved approved B06. No reinstall or Codex settings change.

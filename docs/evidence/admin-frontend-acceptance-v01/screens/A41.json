@@ -1,0 +1,54 @@
+{
+  "id": "A41",
+  "route": "/expenses/EXP-NET-DEMO-01",
+  "heading": "Expense details",
+  "text": "Expense details17 Feb · Spintex / Baatsona · Updated 10:40ExpensesSuppliersPurchasesBack to expensesEXP-NET-DEMO-01DescriptionOffice internet · original source retainedCategoryCommunication and softwareClassificationPending O7 · provisional source costOriginal amountGH₵200.00Current source costGH₵180.00Confirmed paymentGH₵180.00Invoice outstandingNo invoice balance recordedSource date2027-02-16Recorded date2027-02-17Review statusAccepted provisionalSupporting evidenceinternet-receipt-demo.pdfSupplierNo supplier recordedSource invoiceNo invoice linkedOpen cashbook relationshipReview supporting sourceReporting classificationOriginal expense categoryCommunication and softwareCurrent report mappingCommunication and softwareInspect linked reporting adjustmentsPropose source correctionOriginal evidence remains retained. Corrected cost does not change the invoice or record a payment.Corrected expense amount GH₵Expense correction caseNo configured authorityTest repair source corrected to 430.00Test disputed disposal source reversed to zeroCorrection reasonReview expense correctionPurchasing activity historyRetained original B08 synthetic sourceEXP-NET-DEMO-01 · Office internet · original source retainedOriginal source amount GH₵200.00expense adjust2027-02-17T09:00:00Z · Imported B08 synthetic sourceOriginal 200.00 less 20.00 source correction; existing 180.00 synthetic payment source retainedGH₵180.00 · APR-NET-180Investigation / proposed correctionPurchasing investigation noteReview investigation",
+  "buttons": [
+    {
+      "text": "Review supporting source",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review expense correction",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review investigation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "Back to expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Open cashbook relationship",
+      "href": "/money-accounts?source=EXP-NET-DEMO-01"
+    },
+    {
+      "text": "Inspect linked reporting adjustments",
+      "href": "/financial-adjustments?source=EXP-NET-DEMO-01"
+    }
+  ],
+  "inputs": 4,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

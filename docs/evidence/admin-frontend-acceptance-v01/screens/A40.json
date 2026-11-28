@@ -1,0 +1,53 @@
+{
+  "id": "A40",
+  "route": "/expenses",
+  "heading": "Expenses",
+  "text": "Expenses17 Feb · Spintex / Baatsona · Updated 10:40ExpensesSuppliersPurchasesFind purchasing recordsRecord statusAll statusesDraftAccepted provisionalDisputedExpense category filterAll categoriesWaste disposalVehicle maintenanceFuel-related expenditureWashing suppliesEmployee-related operating costsUtilitiesRentEquipment or consumablesCommunication and softwareMarketingOther configured expensesSource date filterClear filtersAdd expenseExpense / payeeCategory / sourceCurrent amountPayment / source balanceDate / reviewEXP-REPAIR-DEMO-01Brake-pad replacement · SPF-01 historical study referenceVehicle maintenancerepair-receipt-demo.pdfGH₵450.00Pending O7 · provisional source costGH₵150.00 confirmed paidGH₵300.00 invoice outstanding2027-02-17Accepted provisionalEXP-NET-DEMO-01Office internet · original source retainedCommunication and softwareinternet-receipt-demo.pdfGH₵180.00Pending O7 · provisional source costGH₵180.00 confirmed paidNo linked invoice balance2027-02-16Accepted provisionalEXP-DISPOSAL-DEMO-01Disposal Services · disputed synthetic obligationWaste disposalDisputed source; receipt not suppliedGH₵200.00Pending O7 · provisional source costGH₵0.00 confirmed paidNo linked invoice balance2027-02-17DisputedEXP-FLOAT-120B09 supported driver operational spendingWaste disposalB09-SPEND-120GH₵120.00Pending O7 · provisional source costGH₵0.00 confirmed paidNo linked invoice balance2027-02-17Accepted provisional",
+  "buttons": [
+    {
+      "text": "Clear filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Add expense",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "EXP-REPAIR-DEMO-01",
+      "href": "/expenses/EXP-REPAIR-DEMO-01"
+    },
+    {
+      "text": "EXP-NET-DEMO-01",
+      "href": "/expenses/EXP-NET-DEMO-01"
+    },
+    {
+      "text": "EXP-DISPOSAL-DEMO-01",
+      "href": "/expenses/EXP-DISPOSAL-DEMO-01"
+    },
+    {
+      "text": "EXP-FLOAT-120",
+      "href": "/expenses/EXP-FLOAT-120"
+    }
+  ],
+  "inputs": 4,
+  "rows": 4,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

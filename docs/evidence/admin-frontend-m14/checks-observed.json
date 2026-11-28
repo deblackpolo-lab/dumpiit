@@ -1,0 +1,22 @@
+{
+  "typecheck": {
+    "exitCode": 0,
+    "command": "npm run typecheck"
+  },
+  "observedAt": "2026-11-27T19:07:36.5291275Z",
+  "focusedChrome": {
+    "exitCode": 0,
+    "skipped": 0,
+    "passed": 19,
+    "expected": 19
+  },
+  "unit": {
+    "exitCode": 0,
+    "command": "npm run test --workspace @dumpiit/admin -- --reporter=json --outputFile=../../docs/evidence/admin-frontend-m14/unit-results.json"
+  },
+  "lint": {
+    "exitCode": 0,
+    "command": "npm run lint"
+  },
+  "inspectionCount": 20
+}

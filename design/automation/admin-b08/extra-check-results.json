@@ -1,0 +1,34 @@
+{
+  "checks": 7,
+  "passed": 7,
+  "results": [
+    {
+      "name": "Concurrent-edit recovery preserves the entered draft",
+      "pass": true
+    },
+    {
+      "name": "Rejected-unit invoice uses6600consistently in supplier details",
+      "pass": true
+    },
+    {
+      "name": "Confirmed-purchase filter retains approved base and excludes new pending request",
+      "pass": true
+    },
+    {
+      "name": "Duplicate-receipt reference explains rejection and opens retained history",
+      "pass": true
+    },
+    {
+      "name": "Supplier directory contact text binds to saved source at every width",
+      "pass": true
+    },
+    {
+      "name": "Posted history retains200less20and current/paid180with zero outstanding",
+      "pass": true
+    },
+    {
+      "name": "Restored source bindings reflect updated paid and delivery quantities",
+      "pass": true
+    }
+  ]
+}

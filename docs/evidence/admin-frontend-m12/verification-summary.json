@@ -1,0 +1,218 @@
+{
+  "date": "2026-11-27",
+  "milestone": "Admin A56–A59",
+  "ownerStatus": "Pending functional review",
+  "routes": [
+    "/fuel",
+    "/fuel-purchases",
+    "/fuel-issues",
+    "/fuel-counts"
+  ],
+  "commands": {
+    "typecheck": {
+      "command": "npm run typecheck",
+      "result": "PASS"
+    },
+    "lint": {
+      "command": "npm run lint",
+      "result": "PASS"
+    },
+    "build": {
+      "command": "npm run build",
+      "result": "PASS",
+      "viteReportedJavaScriptKB": 864.8,
+      "viteReportedJavaScriptGzipKB": 225.29,
+      "viteReportedCssKB": 20.18,
+      "advisory": "Existing Vite500kB chunk advisory remains; no profiling or broad optimisation claimed."
+    },
+    "unit": {
+      "file": "unit-results.json",
+      "total": 232,
+      "passed": 232,
+      "failed": 0,
+      "newFuelCases": 20,
+      "priorCases": 212
+    }
+  },
+  "installedChrome": {
+    "executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "full": {
+      "file": "browser-final-full-results.json",
+      "startTime": "2026-11-27T12:24:43.613Z",
+      "duration": 619548.139,
+      "expected": 148,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "focusedFuelAndWorkforce": {
+      "file": "browser-final-fuel-workforce-results.json",
+      "startTime": "2026-11-27T12:21:43.040Z",
+      "duration": 141709.04700000002,
+      "expected": 27,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "finalLedgerLabelAndCapture": {
+      "file": "browser-final-ledger-label-results.json",
+      "startTime": "2026-11-27T12:36:02.764Z",
+      "duration": 103480.13,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "interpretation": "Final148 distinct full-suite cases =132 prior +16 fuel cases. The focused27 cases repeat16 fuel +11 workforce cases; they are not additional distinct tests. After the full suite, a final presentation-only source-label/sign correction was verified with three repeated fuel cases; domain/state transitions were unchanged.",
+    "earlierRuns": [
+      {
+        "file": "browser-initial-fuel-results.json",
+        "startTime": "2026-11-27T12:05:11.475Z",
+        "duration": 186913.21699999998,
+        "expected": 13,
+        "skipped": 0,
+        "unexpected": 2,
+        "flaky": 0,
+        "explanation": "13/15. Harness tried settings behind an open dialog and used obsolete settings/reset labels; corrected."
+      },
+      {
+        "file": "browser-initial-full-results.json",
+        "startTime": "2026-11-27T12:11:06.387Z",
+        "duration": 472425.537,
+        "expected": 146,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0,
+        "explanation": "146/147. Real regression: read-only profile inadvertently gained fuel-read. Original scope restored; affected workforce and new fuel access checks passed, then clean full suite rerun."
+      }
+    ]
+  },
+  "invariants": [
+    "Exact integer millilitres;0.001 L; extra precision rejected without rounding",
+    "One shared physical A45/A57 receipt identity and one fuel-stock effect",
+    "Separate B11 invoice900/payment300/payable600; earlier40 L/600 source retained",
+    "Independent12 L and8 L issues;40 L ledger; consumption unmeasured",
+    "Unknown real compatibility blocked; explicit isolated test fixture does not alter GA vehicle configuration",
+    "40/38 discrepancy stays unadjusted until one specific correction; stale/duplicate corrections rejected",
+    "Fuel movements do not create another expense/cash payment/payroll deduction/customer charge/bin custody movement"
+  ],
+  "persistence": {
+    "key": "dumpiit.admin.synthetic.v1",
+    "fromVersion": 9,
+    "version": 10,
+    "noHydrationWrite": true,
+    "emptyNewJournal": true,
+    "studyOptIn": true,
+    "corruptRawRetained": true,
+    "confirmedReset": true
+  },
+  "preservation": {
+    "checked": 2731,
+    "changed": [],
+    "time": "2026-11-27T12:24:26.034Z",
+    "scope": "Original native FigCraft documents, reusable assets, references and all existing exports; no design or installation changes."
+  },
+  "artworkCopies": [
+    {
+      "name": "small.png",
+      "sha256": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea",
+      "identical": true
+    },
+    {
+      "name": "medium.png",
+      "sha256": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2",
+      "identical": true
+    },
+    {
+      "name": "large.png",
+      "sha256": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc",
+      "identical": true
+    },
+    {
+      "name": "open-bed-truck.png",
+      "sha256": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a",
+      "identical": true
+    },
+    {
+      "name": "box-truck.png",
+      "sha256": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9",
+      "identical": true
+    }
+  ],
+  "previews": {
+    "index": "preview-inspection.json",
+    "captured": 35,
+    "selectedOpenedAndInspected": 21
+  },
+  "policies": {
+    "unresolved": [
+      "O1",
+      "O2",
+      "O3",
+      "O4",
+      "O5",
+      "O6",
+      "O7",
+      "O8"
+    ],
+    "emphasis": [
+      "O4",
+      "O7",
+      "O8"
+    ],
+    "realVehicleFuelEligibility": "UNRESOLVED",
+    "historicalFullFigcraftAcceptance": "BLOCKED"
+  },
+  "limits": [
+    "Synthetic browser-local records only",
+    "No real refuelling, hardware-meter measurement, supplier payment processing, telemetry, accounting compliance, payroll enforcement or backend authorisation",
+    "No native mobile, OS-keyboard, screen-reader or FigCraft playback tests"
+  ],
+  "stop": "A59 for owner functional review. A60 onward, broad polish, mobile/public, backend/database/providers, real operations and production remain held.",
+  "sourceFiles": [
+    {
+      "file": "packages/domain/src/fuel.ts",
+      "sha256": "243015cc6bbe49bb03e810210258ab92c7223c99c081c2e9d1eddfcabcafe46d"
+    },
+    {
+      "file": "packages/domain/src/fuelSources.ts",
+      "sha256": "61568c1f77e26861a2022739cf4311166bc3fc46b5de77ce57754728717fbc2e"
+    },
+    {
+      "file": "packages/domain/src/business.ts",
+      "sha256": "7f70452e55a337b6fc71ff37a66e1b0b0d88144c71322822a8ba7d65c2f5365e"
+    },
+    {
+      "file": "packages/domain/src/purchasing.ts",
+      "sha256": "32da6a72e01d821fcd7e405577b783d3f72e7064511e065130e2ad7cbd6d0fb2"
+    },
+    {
+      "file": "packages/domain/src/treasury.ts",
+      "sha256": "f2a5c77b26d59578409c14b9807e2a26b8b7d756be1759dbf9a9c7c0665bff56"
+    },
+    {
+      "file": "apps/admin/src/data/persistence.ts",
+      "sha256": "b8f69b06399d286ae45bee3b04d4835bff69178db1a663a47eb80cbd714b9512"
+    },
+    {
+      "file": "apps/admin/src/data/seed.ts",
+      "sha256": "2de0e1802239b35cbac09f0e0ca279ea16927fca93c1b079a7aa3c3ae0a14228"
+    },
+    {
+      "file": "apps/admin/src/data/store.ts",
+      "sha256": "67b6b5ca51e8cfcc2c7dd0f69f410f6dc4aa6032772aa7605c5bafb2334a8cc5"
+    },
+    {
+      "file": "apps/admin/src/pages/Fuel.tsx",
+      "sha256": "2125667060d62147a0c8485ca6c38dc66cb3d958d9fe2ffbd93ab99fdae65f9d"
+    },
+    {
+      "file": "apps/admin/src/test/fuel.test.ts",
+      "sha256": "8449809356a3465588ea4c6af9ef7e236598a1e7ea2e0aae32b0066938ee1a3e"
+    },
+    {
+      "file": "apps/admin/e2e/fuel.spec.ts",
+      "sha256": "9d45bedbf16cd8c1df7c68850f41e2a2f097094dfaefd876130d93900e5d44a9"
+    }
+  ]
+}

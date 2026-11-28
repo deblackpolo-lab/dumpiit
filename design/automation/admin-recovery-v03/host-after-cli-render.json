@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-25T09:14:20.3479789Z",
+  "processes": [
+    {
+      "Id": 16332,
+      "Responding": true,
+      "CPU": 1254.59375,
+      "WorkingSet64": 1017511936,
+      "PrivateMemorySize64": 2861121536
+    },
+    {
+      "Id": 20980,
+      "Responding": true,
+      "CPU": 195.03125,
+      "WorkingSet64": 2033037312,
+      "PrivateMemorySize64": 2380902400
+    }
+  ],
+  "freeMemory": [
+    {
+      "FreePhysicalMemory": 4126580
+    }
+  ]
+}

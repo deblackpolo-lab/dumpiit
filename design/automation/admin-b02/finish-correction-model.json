@@ -1,0 +1,2960 @@
+{
+  "V": {
+    "adAuthorised": "VariableID:1",
+    "adStaffAllowed": "VariableID:2",
+    "adFinanceAllowed": "VariableID:3",
+    "adPage": "VariableID:4",
+    "adAssigned": "VariableID:5",
+    "adOtherAssigned": "VariableID:6",
+    "adSel1": "VariableID:7",
+    "adSel2": "VariableID:8",
+    "adDriver": "VariableID:9",
+    "adVehicle": "VariableID:10",
+    "adVehicleAvailable": "VariableID:11",
+    "adStale": "VariableID:12",
+    "adFailAssign": "VariableID:13",
+    "adPartial": "VariableID:14",
+    "adGrouped": "VariableID:15",
+    "adAssignError": "VariableID:16",
+    "adAssignMessage": "VariableID:17",
+    "adDriverLabel": "VariableID:18",
+    "adVehicleLabel": "VariableID:19",
+    "adSelectedLabel": "VariableID:20",
+    "adUnassignedLabel": "VariableID:21",
+    "adRouteLabel": "VariableID:22",
+    "adAssignmentLabel": "VariableID:23",
+    "adOtherLabel": "VariableID:24",
+    "adPlate": "VariableID:25",
+    "adOtherPlate": "VariableID:26",
+    "adOutcome": "VariableID:27",
+    "adShowOutcome": "VariableID:28",
+    "adFilter": "VariableID:29",
+    "adFilterLabel": "VariableID:30",
+    "adQuery": "VariableID:31",
+    "adSearchLabel": "VariableID:32",
+    "adShow1": "VariableID:33",
+    "adShow2": "VariableID:34",
+    "adShow3": "VariableID:35",
+    "adShow4": "VariableID:36",
+    "adShow5": "VariableID:37",
+    "adShow6": "VariableID:38",
+    "adNoResults": "VariableID:39",
+    "adTab": "VariableID:40",
+    "adServiceTab": "VariableID:41",
+    "adPaymentTab": "VariableID:42",
+    "adHistoryTab": "VariableID:43",
+    "adRouteView": "VariableID:44",
+    "adStopsView": "VariableID:45",
+    "adBinsView": "VariableID:46",
+    "adMapView": "VariableID:47",
+    "adMoved": "VariableID:48",
+    "adNotMoved": "VariableID:49",
+    "adAmendDraft": "VariableID:50",
+    "adAmendError": "VariableID:51",
+    "adAuthStep": "VariableID:52",
+    "adEmail": "VariableID:53",
+    "adCode": "VariableID:54",
+    "adCodeLabel": "VariableID:55",
+    "adAdjoaPending": "VariableID:56",
+    "adAbenaPending": "VariableID:57",
+    "adAdjoaOrder": "VariableID:58",
+    "adEsiOrder": "VariableID:59",
+    "adStopTitle": "VariableID:60",
+    "adStopAddress": "VariableID:61",
+    "adStopOriginal": "VariableID:62",
+    "adStopTemporary": "VariableID:63",
+    "adStopOutcome": "VariableID:64",
+    "adEmailLabel": "VariableID:65",
+    "adEmailStep": "VariableID:66",
+    "adCodeStep": "VariableID:67",
+    "adAuthError": "VariableID:68",
+    "adReturnTo": "VariableID:69",
+    "adKeyboardFocus": "VariableID:70",
+    "adNav1": "VariableID:71",
+    "adNav2": "VariableID:72",
+    "adNav4": "VariableID:73",
+    "adNav5": "VariableID:74",
+    "adRowChecked1": "VariableID:75",
+    "adRowChecked2": "VariableID:76",
+    "adSorted": "VariableID:77",
+    "adNotSorted": "VariableID:78",
+    "adServiceHeader": "VariableID:79",
+    "adChangeReason": "VariableID:80",
+    "adChangeReasonText": "VariableID:81",
+    "adReassignReason": "VariableID:82",
+    "adReassignText": "VariableID:83",
+    "adReassignError": "VariableID:84",
+    "adReassignDraft": "VariableID:85",
+    "adCellP0": "VariableID:86",
+    "adCellS0": "VariableID:87",
+    "adCellP1": "VariableID:88",
+    "adCellS1": "VariableID:89",
+    "adCellP2": "VariableID:90",
+    "adCellS2": "VariableID:91",
+    "adCellP3": "VariableID:92",
+    "adCellS3": "VariableID:93",
+    "adCellP4": "VariableID:94",
+    "adCellS4": "VariableID:95",
+    "adCellP5": "VariableID:96",
+    "adCellS5": "VariableID:97",
+    "adMapAdjoa": "VariableID:98",
+    "adDateContext": "VariableID:99",
+    "adDriverEligible": "VariableID:100",
+    "adSortLabel": "VariableID:101",
+    "v02AbenaStop": "VariableID:102",
+    "b2Page": "VariableID:103",
+    "b2Load": "VariableID:104",
+    "b2Loaded": "VariableID:105",
+    "b2ShowLoading": "VariableID:106",
+    "b2ShowEmpty": "VariableID:107",
+    "b2ShowFailure": "VariableID:108",
+    "b2ShowDenied": "VariableID:109",
+    "b2ShowStale": "VariableID:110",
+    "b2Read": "VariableID:111",
+    "b2Write": "VariableID:112",
+    "b2Close": "VariableID:113",
+    "b2Areas": "VariableID:114",
+    "b2Calendar": "VariableID:115",
+    "b2SystemRead": "VariableID:116",
+    "b2ReadOnly": "VariableID:117",
+    "b2Scope": "VariableID:118",
+    "b2ScopeLabel": "VariableID:119",
+    "b2Query": "VariableID:120",
+    "b2QueryLabel": "VariableID:121",
+    "b2AreaQueryLabel": "VariableID:122",
+    "b2ShowException": "VariableID:123",
+    "b2ShowCustody": "VariableID:124",
+    "b2Case": "VariableID:125",
+    "b2CaseRef": "VariableID:126",
+    "b2CaseTitle": "VariableID:127",
+    "b2SourceRef": "VariableID:128",
+    "b2Customer": "VariableID:129",
+    "b2Address": "VariableID:130",
+    "b2Category": "VariableID:131",
+    "b2CaseState": "VariableID:132",
+    "b2Deadline": "VariableID:133",
+    "b2Recorded": "VariableID:134",
+    "b2Obligation": "VariableID:135",
+    "b2SourceMedia": "VariableID:136",
+    "b2IsPayment": "VariableID:137",
+    "b2IsSystem": "VariableID:138",
+    "b2SourceMissing": "VariableID:139",
+    "b2SourceReady": "VariableID:140",
+    "b2SourceBlocked": "VariableID:141",
+    "b2Owner0": "VariableID:142",
+    "b2Next0": "VariableID:143",
+    "b2Owner10": "VariableID:144",
+    "b2Next10": "VariableID:145",
+    "b2Owner11": "VariableID:146",
+    "b2Next11": "VariableID:147",
+    "b2SelectedOwner": "VariableID:148",
+    "b2SelectedNext": "VariableID:149",
+    "b2DraftOwner": "VariableID:150",
+    "b2OwnerReady": "VariableID:151",
+    "b2DraftNext": "VariableID:152",
+    "b2NextReady": "VariableID:153",
+    "b2DraftReason": "VariableID:154",
+    "b2ReasonReady": "VariableID:155",
+    "b2FollowUpSaved": "VariableID:156",
+    "b2DraftDirty": "VariableID:157",
+    "b2DiscardDepth": "VariableID:158",
+    "b2EditorKind": "VariableID:159",
+    "b2Error": "VariableID:160",
+    "b2ErrorText": "VariableID:161",
+    "b2Fail": "VariableID:162",
+    "b2Conflict": "VariableID:163",
+    "b2Info": "VariableID:164",
+    "b2InfoText": "VariableID:165",
+    "b2Notes": "VariableID:166",
+    "b2NotesReady": "VariableID:167",
+    "b2HandoverSaved": "VariableID:168",
+    "b2HandoverState": "VariableID:169",
+    "b2PendingSync": "VariableID:170",
+    "b2PendingCount": "VariableID:171",
+    "b2CommunityDraft": "VariableID:172",
+    "b2SubareaDraft": "VariableID:173",
+    "b2HierarchySaved": "VariableID:174",
+    "b2AreaName": "VariableID:175",
+    "b2AreaNameReady": "VariableID:176",
+    "b2AreaDuplicate": "VariableID:177",
+    "b2AreaKind": "VariableID:178",
+    "b2AreaTitle": "VariableID:179",
+    "b2AreaParent": "VariableID:180",
+    "b2AreaID": "VariableID:181",
+    "b2AreaNote": "VariableID:182",
+    "b2AreaNoteReady": "VariableID:183",
+    "b2MapReady": "VariableID:184",
+    "b2MapFailure": "VariableID:185",
+    "b2CoverageMissing": "VariableID:186",
+    "b2ClassConflict": "VariableID:187",
+    "b2PublishedAreaStatus": "VariableID:188",
+    "b2DraftAreaStatus": "VariableID:189",
+    "b2CoverageValid": "VariableID:190",
+    "b2BoundaryLabel": "VariableID:191",
+    "b2CoverageState": "VariableID:192",
+    "b2AreaPublished": "VariableID:193",
+    "b2SelectedDate": "VariableID:194",
+    "b2SelectedDateLabel": "VariableID:195",
+    "b2DayState": "VariableID:196",
+    "b2DayDescription": "VariableID:197",
+    "b2Capacity": "VariableID:198",
+    "b2CapacityLabel": "VariableID:199",
+    "b2DraftCapacity": "VariableID:200",
+    "b2DraftCapacityLabel": "VariableID:201",
+    "b2DraftDayState": "VariableID:202",
+    "b2DraftDayStateLabel": "VariableID:203",
+    "b2DraftDateLabel": "VariableID:204",
+    "b2DraftDate": "VariableID:205",
+    "b2ScheduleVersion": "VariableID:206",
+    "b2Published": "VariableID:207",
+    "b2CalendarConfigured": "VariableID:208",
+    "b2UnsetCapacity": "VariableID:209",
+    "b2SpecialUnavailable": "VariableID:210",
+    "b2HasImpact": "VariableID:211",
+    "b2ImpactKind": "VariableID:212",
+    "b2ImpactTitle": "VariableID:213",
+    "b2NewCapacityLabel": "VariableID:214",
+    "b2CalendarFull": "VariableID:215",
+    "b2CalendarAvailable": "VariableID:216",
+    "b2Date15State": "VariableID:217",
+    "b2Date15Capacity": "VariableID:218",
+    "b2MonthlyCount": "VariableID:219",
+    "b2NoResultTitle": "VariableID:220",
+    "b2HasNotes": "VariableID:221",
+    "b2AutoDialog": "VariableID:222",
+    "b2Scenario": "VariableID:223",
+    "b2QueueRef": "VariableID:224",
+    "b2QueueSource": "VariableID:225",
+    "b2QueueCustomer": "VariableID:226",
+    "b2QueueAddress": "VariableID:227",
+    "b2QueueCategory": "VariableID:228",
+    "b2QueueState": "VariableID:229",
+    "b2QueueDeadline": "VariableID:230",
+    "b2QueueOwner": "VariableID:231",
+    "b2QueueNext": "VariableID:232",
+    "b2AltOwner": "VariableID:233",
+    "b2AltNext": "VariableID:234",
+    "b2ShowNoResults": "VariableID:235",
+    "b2ShowPayment": "VariableID:236",
+    "b2RestrictedPayment": "VariableID:237",
+    "b2Cap16": "VariableID:238",
+    "b2Cap19": "VariableID:239",
+    "b2Avail15": "VariableID:240",
+    "b2Avail16": "VariableID:241",
+    "b2Avail19": "VariableID:242",
+    "b2DraftAcceptNew": "VariableID:243",
+    "b2DraftReserved": "VariableID:244",
+    "b2DayCollection": "VariableID:245",
+    "b2DayWashing": "VariableID:246",
+    "b2DayReturns": "VariableID:247",
+    "b2Date16State": "VariableID:248",
+    "b2Date16Capacity": "VariableID:249",
+    "b2Date19State": "VariableID:250",
+    "b2Date19Capacity": "VariableID:251",
+    "b2ImpactOn15": "VariableID:252",
+    "b2ImpactOn19": "VariableID:253",
+    "b2ImpactNoRecords": "VariableID:254",
+    "b2HasProposal": "VariableID:255",
+    "b2NoProposal": "VariableID:256",
+    "b2IsCalendarImpact": "VariableID:257",
+    "b2IsAreaImpact": "VariableID:258",
+    "b2ImpactDateLabel": "VariableID:259",
+    "b2DateEditable": "VariableID:260",
+    "b2CanWrite": "VariableID:261",
+    "b2NoWrite": "VariableID:262",
+    "b2CanClose": "VariableID:263",
+    "b2NoClose": "VariableID:264",
+    "b2CanAreas": "VariableID:265",
+    "b2NoAreas": "VariableID:266",
+    "b2CanCalendar": "VariableID:267",
+    "b2NoCalendar": "VariableID:268",
+    "b2AttentionRowHeight": "VariableID:269",
+    "b2QueueSummary": "VariableID:270",
+    "b2CustodySource": "VariableID:271",
+    "b2SelectedDay1": "VariableID:272",
+    "b2SelectedDay2": "VariableID:273",
+    "b2SelectedDay3": "VariableID:274",
+    "b2SelectedDay4": "VariableID:275",
+    "b2SelectedDay5": "VariableID:276",
+    "b2SelectedDay6": "VariableID:277",
+    "b2SelectedDay7": "VariableID:278",
+    "b2SelectedDay8": "VariableID:279",
+    "b2SelectedDay9": "VariableID:280",
+    "b2SelectedDay10": "VariableID:281",
+    "b2SelectedDay11": "VariableID:282",
+    "b2SelectedDay12": "VariableID:283",
+    "b2SelectedDay13": "VariableID:284",
+    "b2SelectedDay14": "VariableID:285",
+    "b2SelectedDay15": "VariableID:286",
+    "b2SelectedDay16": "VariableID:287",
+    "b2SelectedDay17": "VariableID:288",
+    "b2SelectedDay18": "VariableID:289",
+    "b2SelectedDay19": "VariableID:290",
+    "b2SelectedDay20": "VariableID:291",
+    "b2SelectedDay21": "VariableID:292",
+    "b2SelectedDay22": "VariableID:293",
+    "b2SelectedDay23": "VariableID:294",
+    "b2SelectedDay24": "VariableID:295",
+    "b2SelectedDay25": "VariableID:296",
+    "b2SelectedDay26": "VariableID:297",
+    "b2SelectedDay27": "VariableID:298",
+    "b2SelectedDay28": "VariableID:299",
+    "b2RegularMode": "bqfixvb2RegularMode",
+    "b2RegularPublished": "bqfixvb2RegularPublished",
+    "b2RegularDays": "bqfixvb2RegularDays",
+    "b2RegularWindow": "bqfixvb2RegularWindow",
+    "b2RegularCapacity": "bqfixvb2RegularCapacity",
+    "b2RegularAvail": "bqfixvb2RegularAvail",
+    "b2RegularType": "bqfixvb2RegularType",
+    "b2RegularWash": "bqfixvb2RegularWash",
+    "b2RegularReturn": "bqfixvb2RegularReturn",
+    "b2DraftWeekdays": "bqfixvb2DraftWeekdays",
+    "b2DraftWindow": "bqfixvb2DraftWindow",
+    "b2WindowReady": "bqfixvb2WindowReady",
+    "b2DraftWash": "bqfixvb2DraftWash",
+    "b2DraftReturn": "bqfixvb2DraftReturn",
+    "b2WashReady": "bqfixvb2WashReady",
+    "b2ReturnReady": "bqfixvb2ReturnReady",
+    "b2DraftWashLabel": "bqfixvb2DraftWashLabel",
+    "b2DraftReturnLabel": "bqfixvb2DraftReturnLabel",
+    "b2ReservedWash": "bqfixvb2ReservedWash",
+    "b2ReservedReturn": "bqfixvb2ReservedReturn",
+    "b2DraftType": "bqfixvb2DraftType",
+    "b2DraftResourceSummary": "bqfixvb2DraftResourceSummary",
+    "b2SelectedWindow": "bqfixvb2SelectedWindow",
+    "b2RegularSummary": "bqfixvb2RegularSummary",
+    "b2Date17State": "bqfixvb2Date17State",
+    "b2Date17Capacity": "bqfixvb2Date17Capacity",
+    "b2Date18State": "bqfixvb2Date18State",
+    "b2Date18Capacity": "bqfixvb2Date18Capacity",
+    "b2Date23State": "bqfixvb2Date23State",
+    "b2Date23Capacity": "bqfixvb2Date23Capacity",
+    "b2Date26State": "bqfixvb2Date26State",
+    "b2Date26Capacity": "bqfixvb2Date26Capacity",
+    "b2Cap17": "bqfixvb2Cap17",
+    "b2Cap18": "bqfixvb2Cap18",
+    "b2Avail17": "bqfixvb2Avail17",
+    "b2Avail18": "bqfixvb2Avail18",
+    "b2Window15": "bqfixvb2Window15",
+    "b2Wash15": "bqfixvb2Wash15",
+    "b2Return15": "bqfixvb2Return15",
+    "b2Type15": "bqfixvb2Type15",
+    "b2Window16": "bqfixvb2Window16",
+    "b2Wash16": "bqfixvb2Wash16",
+    "b2Return16": "bqfixvb2Return16",
+    "b2Type16": "bqfixvb2Type16",
+    "b2Window17": "bqfixvb2Window17",
+    "b2Wash17": "bqfixvb2Wash17",
+    "b2Return17": "bqfixvb2Return17",
+    "b2Type17": "bqfixvb2Type17",
+    "b2Window18": "bqfixvb2Window18",
+    "b2Wash18": "bqfixvb2Wash18",
+    "b2Return18": "bqfixvb2Return18",
+    "b2Type18": "bqfixvb2Type18",
+    "b2Window19": "bqfixvb2Window19",
+    "b2Wash19": "bqfixvb2Wash19",
+    "b2Return19": "bqfixvb2Return19",
+    "b2Type19": "bqfixvb2Type19"
+  },
+  "defaults": {
+    "b2RegularMode": false,
+    "b2RegularPublished": false,
+    "b2RegularDays": "Friday",
+    "b2RegularWindow": "09:00–12:00",
+    "b2RegularCapacity": 2,
+    "b2RegularAvail": true,
+    "b2RegularType": "Available",
+    "b2RegularWash": 1,
+    "b2RegularReturn": 1,
+    "b2DraftWeekdays": "Friday",
+    "b2DraftWindow": "09:00–12:00",
+    "b2WindowReady": true,
+    "b2DraftWash": 2,
+    "b2DraftReturn": 2,
+    "b2WashReady": true,
+    "b2ReturnReady": true,
+    "b2DraftWashLabel": "2",
+    "b2DraftReturnLabel": "2",
+    "b2ReservedWash": 2,
+    "b2ReservedReturn": 1,
+    "b2DraftType": "Available",
+    "b2DraftResourceSummary": "2 bins / 2 visits",
+    "b2SelectedWindow": "09:00–12:00",
+    "b2RegularSummary": "Friday · 09:00–12:00",
+    "b2Date17State": "Unavailable",
+    "b2Date17Capacity": "Not set",
+    "b2Date18State": "Closure",
+    "b2Date18Capacity": "Office closed",
+    "b2Date23State": "Unavailable",
+    "b2Date23Capacity": "Not set",
+    "b2Date26State": "Available",
+    "b2Date26Capacity": "0 / 2 slots",
+    "b2Cap17": 0,
+    "b2Cap18": 0,
+    "b2Avail17": false,
+    "b2Avail18": false,
+    "b2Window15": "09:00–12:00",
+    "b2Wash15": 2,
+    "b2Return15": 2,
+    "b2Type15": "Available",
+    "b2Window16": "09:00–12:00",
+    "b2Wash16": 1,
+    "b2Return16": 1,
+    "b2Type16": "Special date",
+    "b2Window17": "Not set",
+    "b2Wash17": 0,
+    "b2Return17": 0,
+    "b2Type17": "Unavailable",
+    "b2Window18": "Not set",
+    "b2Wash18": 0,
+    "b2Return18": 0,
+    "b2Type18": "Closure",
+    "b2Window19": "09:00–12:00",
+    "b2Wash19": 1,
+    "b2Return19": 2,
+    "b2Type19": "Available"
+  },
+  "derive": [
+    {
+      "type": "setVariable",
+      "variable": "VariableID:272",
+      "expression": "b2SelectedDate == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:273",
+      "expression": "b2SelectedDate == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:274",
+      "expression": "b2SelectedDate == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:275",
+      "expression": "b2SelectedDate == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:276",
+      "expression": "b2SelectedDate == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:277",
+      "expression": "b2SelectedDate == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:278",
+      "expression": "b2SelectedDate == 7"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:279",
+      "expression": "b2SelectedDate == 8"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:280",
+      "expression": "b2SelectedDate == 9"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:281",
+      "expression": "b2SelectedDate == 10"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:282",
+      "expression": "b2SelectedDate == 11"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:283",
+      "expression": "b2SelectedDate == 12"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:284",
+      "expression": "b2SelectedDate == 13"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:285",
+      "expression": "b2SelectedDate == 14"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:286",
+      "expression": "b2SelectedDate == 15"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:287",
+      "expression": "b2SelectedDate == 16"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:288",
+      "expression": "b2SelectedDate == 17"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:289",
+      "expression": "b2SelectedDate == 18"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:290",
+      "expression": "b2SelectedDate == 19"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:291",
+      "expression": "b2SelectedDate == 20"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:292",
+      "expression": "b2SelectedDate == 21"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:293",
+      "expression": "b2SelectedDate == 22"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:294",
+      "expression": "b2SelectedDate == 23"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:295",
+      "expression": "b2SelectedDate == 24"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:296",
+      "expression": "b2SelectedDate == 25"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:297",
+      "expression": "b2SelectedDate == 26"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:298",
+      "expression": "b2SelectedDate == 27"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:299",
+      "expression": "b2SelectedDate == 28"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "1 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "2 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "3 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 4",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "4 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 5",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "5 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 6",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "6 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 7",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "7 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 8",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "8 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 9",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "9 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 10",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "10 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 11",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "11 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 12",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "12 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 13",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "13 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 14",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "14 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 15",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "15 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 16",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "16 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 17",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "17 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 18",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "18 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 19",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "19 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 20",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "20 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 21",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "21 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 22",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "22 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 23",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "23 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 24",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "24 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 25",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "25 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 26",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "26 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 27",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "27 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 28",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:195",
+              "value": "28 February 2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Capacity == 5",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:199",
+              "value": "5 / 5 slots reserved"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:218",
+              "value": "5 / 5 slots"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:199",
+              "value": "5 / 6 slots reserved"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:218",
+              "value": "5 / 6 slots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Avail15",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Capacity == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:217",
+                      "value": "Full"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:217",
+                      "value": "Available"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:217",
+              "expression": "b2Type15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Cap16 == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:249",
+              "value": "Not set"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Cap16 == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:249",
+                      "value": "0 / 2 slots"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Cap16 == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:249",
+                              "value": "0 / 3 slots"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:249",
+                              "value": "0 / 6 slots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Cap17 == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2Date17Capacity"
+              },
+              "value": "Not set"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Cap17 == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date17Capacity"
+                      },
+                      "value": "0 / 2 slots"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Cap17 == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date17Capacity"
+                              },
+                              "value": "0 / 3 slots"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date17Capacity"
+                              },
+                              "value": "0 / 6 slots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Cap18 == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2Date18Capacity"
+              },
+              "value": "Not set"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Cap18 == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date18Capacity"
+                      },
+                      "value": "0 / 2 slots"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Cap18 == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date18Capacity"
+                              },
+                              "value": "0 / 3 slots"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date18Capacity"
+                              },
+                              "value": "0 / 6 slots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Cap19 == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:251",
+              "value": "Not set"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Cap19 == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:251",
+                      "value": "0 / 2 slots"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Cap19 == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:251",
+                              "value": "0 / 3 slots"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:251",
+                              "value": "0 / 6 slots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Avail16",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:248",
+              "value": "Special date"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:248",
+              "expression": "b2Type16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Avail17",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2Date17State"
+              },
+              "value": "Available"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2Date17State"
+              },
+              "expression": "b2Type17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Avail18",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2Date18State"
+              },
+              "value": "Available"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2Date18State"
+              },
+              "expression": "b2Type18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Avail19",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:250",
+              "value": "Available"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:250",
+              "expression": "b2Type19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2RegularDays == \"Tuesday and Friday\"",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularWindow == \"12:00–15:00\"",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2RegularSummary"
+                      },
+                      "value": "Tuesday + Friday · 12:00–15:00"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2RegularSummary"
+                      },
+                      "value": "Tuesday + Friday · 09:00–12:00"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularWindow == \"12:00–15:00\"",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2RegularSummary"
+                      },
+                      "value": "Friday · 12:00–15:00"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2RegularSummary"
+                      },
+                      "value": "Friday · 09:00–12:00"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2RegularPublished",
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularDays == \"Tuesday and Friday\"",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2RegularAvail",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date23State"
+                              },
+                              "value": "Available"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date23State"
+                              },
+                              "expression": "b2RegularType"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2RegularCapacity == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date23Capacity"
+                              },
+                              "value": "0 / 3 slots"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2Date23Capacity"
+                              },
+                              "value": "0 / 2 slots"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date23State"
+                      },
+                      "value": "Unavailable"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date23Capacity"
+                      },
+                      "value": "Not set"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularAvail",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date26State"
+                      },
+                      "value": "Available"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date26State"
+                      },
+                      "expression": "b2RegularType"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularCapacity == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date26Capacity"
+                      },
+                      "value": "0 / 3 slots"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2Date26Capacity"
+                      },
+                      "value": "0 / 2 slots"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:196",
+      "value": "Unavailable"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:197",
+      "value": "Existing workload not loaded · Read-only date"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:245",
+      "value": "Not loaded"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:246",
+      "value": "Not loaded"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:247",
+      "value": "Not loaded"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqfixvb2SelectedWindow"
+      },
+      "value": "Not loaded"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:260",
+      "value": false
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 15",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date15State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2CapacityLabel"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2Window15"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "5 accepted collection reservations"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Wash15 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Wash15 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:246",
+                              "value": "0 / 1 bins reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Wash15 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "2 / 2 bins reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "2 / 3 bins reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Return15 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Return15 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:247",
+                              "value": "0 / 1 visits reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Return15 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "1 / 2 visits reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "1 / 3 visits reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 16",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date16State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2Date16Capacity"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2Window16"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "Linked special-date rule · Capacity checked separately"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Wash16 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Wash16 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:246",
+                              "value": "0 / 1 bins reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Wash16 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 2 bins reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 3 bins reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Return16 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Return16 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:247",
+                              "value": "0 / 1 visits reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Return16 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "0 / 2 visits reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "0 / 3 visits reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 17",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date17State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2Date17Capacity"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2Window17"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "Explicit capacity and window required"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Wash17 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Wash17 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:246",
+                              "value": "0 / 1 bins reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Wash17 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 2 bins reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 3 bins reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Return17 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Return17 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:247",
+                              "value": "0 / 1 visits reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Return17 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "0 / 2 visits reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "0 / 3 visits reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 18",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date18State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2Date18Capacity"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2Window18"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "Temporary closure · Configured sample"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Wash18 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Wash18 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:246",
+                              "value": "0 / 1 bins reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Wash18 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 2 bins reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 3 bins reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Return18 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Return18 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:247",
+                              "value": "0 / 1 visits reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Return18 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "0 / 2 visits reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "0 / 3 visits reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 19",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date19State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2Date19Capacity"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2Window19"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "Adjoa original-return appointment retained"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Wash19 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Wash19 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:246",
+                              "value": "0 / 1 bins reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Wash19 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 2 bins reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:246",
+                                      "value": "0 / 3 bins reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2Return19 == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "Not configured"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2Return19 == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:247",
+                              "value": "0 / 1 visits reserved"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2Return19 == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "1 / 2 visits reserved"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:247",
+                                      "value": "1 / 3 visits reserved"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 23",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date23State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2Date23Capacity"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "Unreserved future-date review fixture · From 22 Feb"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2RegularWindow"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularWash == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "0 / 2 bins reserved"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "0 / 1 bins reserved"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularReturn == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "0 / 2 visits reserved"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "0 / 1 visits reserved"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2SelectedDate == 26",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:260",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "b2Date26State"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:245",
+              "expression": "b2Date26Capacity"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "value": "Unreserved future-date review fixture · From 22 Feb"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2SelectedWindow"
+              },
+              "expression": "b2RegularWindow"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularWash == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "0 / 2 bins reserved"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:246",
+                      "value": "0 / 1 bins reserved"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2RegularReturn == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "0 / 2 visits reserved"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:247",
+                      "value": "0 / 1 visits reserved"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "draftCalc": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2DraftWash == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2DraftWashLabel"
+              },
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2DraftWash == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2DraftWashLabel"
+                      },
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2DraftWash == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2DraftWashLabel"
+                              },
+                              "value": "1"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2DraftWashLabel"
+                              },
+                              "value": "Not set"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2DraftReturn == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2DraftReturnLabel"
+              },
+              "value": "3"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2DraftReturn == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqfixvb2DraftReturnLabel"
+                      },
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2DraftReturn == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2DraftReturnLabel"
+                              },
+                              "value": "1"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqfixvb2DraftReturnLabel"
+                              },
+                              "value": "Not set"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2DraftWash == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2DraftResourceSummary"
+              },
+              "value": "Washing 3 bins · Returns 3 visits"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqfixvb2DraftResourceSummary"
+              },
+              "value": "Washing 2 bins · Returns 2 visits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2DraftCapacity == 6",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:201",
+              "value": "6"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:214",
+              "value": "6 collection slots"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2DraftCapacity == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:201",
+                      "value": "3"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:214",
+                      "value": "3 collection slots"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "b2DraftCapacity == 4",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:201",
+                              "value": "4"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:214",
+                              "value": "4 collection slots"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "b2DraftCapacity == 2",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:201",
+                                      "value": "2"
+                                    },
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:214",
+                                      "value": "2 collection slots"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "conditional",
+                                      "blocks": [
+                                        {
+                                          "expression": "b2DraftCapacity == 5",
+                                          "actions": [
+                                            {
+                                              "type": "setVariable",
+                                              "variable": "VariableID:201",
+                                              "value": "5"
+                                            },
+                                            {
+                                              "type": "setVariable",
+                                              "variable": "VariableID:214",
+                                              "value": "5 collection slots"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "actions": [
+                                            {
+                                              "type": "setVariable",
+                                              "variable": "VariableID:201",
+                                              "value": "Not set"
+                                            },
+                                            {
+                                              "type": "setVariable",
+                                              "variable": "VariableID:214",
+                                              "value": "Not set"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "invalid": "(!b2RegularMode && (b2DraftDate < 15 || b2DraftDate > 19)) || b2DraftCapacity < b2DraftReserved || b2DraftWash < b2ReservedWash || b2DraftReturn < b2ReservedReturn || (b2DraftAcceptNew && (b2UnsetCapacity || b2DraftCapacity <= 0 || !b2WindowReady || !b2WashReady || !b2ReturnReady))",
+  "editor": 9335,
+  "impact": 9330,
+  "entry": "bqn51"
+}

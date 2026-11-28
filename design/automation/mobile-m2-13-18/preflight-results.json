@@ -1,0 +1,29 @@
+[
+  {
+    "content": [
+      {
+        "text": "{\n  \"text\": \"\\\"GH₵ \\\" + ((m2Location * 12) + 8)\",\n  \"type\": \"string\",\n  \"value\": {\n    \"type\": \"string\",\n    \"value\": \"GH₵ 20\"\n  }\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "{\n  \"text\": \"(m2Location == 1) and (m2ServiceMode == 0)\",\n  \"type\": \"boolean\",\n  \"value\": {\n    \"type\": \"boolean\",\n    \"value\": true\n  }\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "{\n  \"bytes\": 2843152,\n  \"path\": \"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft\"\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+]

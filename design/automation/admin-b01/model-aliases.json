@@ -1,0 +1,1920 @@
+{
+  "main": {
+    "1": {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn28",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn239",
+      "body": "bqn240"
+    },
+    "2": {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn30",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn247",
+      "body": "bqn248",
+      "table": {
+        "root": "bqn622",
+        "rows": [
+          "bqn634",
+          "bqn644",
+          "bqn654",
+          "bqn664",
+          "bqn674",
+          "bqn684"
+        ],
+        "inner": "bqn623",
+        "tw": 1036
+      }
+    },
+    "3": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn32",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn255",
+      "body": "bqn256"
+    },
+    "4": {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn34",
+      "state": "main",
+      "actions": {
+        "Select Adjoa Asare": "bqn817",
+        "Select Abena Addo": "bqn825",
+        "review": "bqn848"
+      },
+      "c": 1136,
+      "view": "bqn263",
+      "body": "bqn264"
+    },
+    "5": {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn36",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn271",
+      "body": "bqn272"
+    },
+    "6": {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn38",
+      "state": "main",
+      "actions": {
+        "email": "bqn951",
+        "code": "bqn957",
+        "verify": "bqn958"
+      }
+    }
+  },
+  "layouts": {
+    "1-1366": {
+      "num": 1,
+      "w": 1366,
+      "root": "bqn40",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn279",
+      "body": "bqn280"
+    },
+    "2-1366": {
+      "num": 2,
+      "w": 1366,
+      "root": "bqn42",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn287",
+      "body": "bqn288",
+      "table": {
+        "root": "bqn1036",
+        "rows": [
+          "bqn1048",
+          "bqn1058",
+          "bqn1068",
+          "bqn1078",
+          "bqn1088",
+          "bqn1098"
+        ],
+        "inner": "bqn1037",
+        "tw": 968.5140845070423
+      }
+    },
+    "3-1366": {
+      "num": 3,
+      "w": 1366,
+      "root": "bqn44",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn295",
+      "body": "bqn296"
+    },
+    "4-1366": {
+      "num": 4,
+      "w": 1366,
+      "root": "bqn46",
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": "bqn1231",
+        "Select Abena Addo": "bqn1239",
+        "review": "bqn1262"
+      },
+      "c": 1062,
+      "view": "bqn303",
+      "body": "bqn304"
+    },
+    "5-1366": {
+      "num": 5,
+      "w": 1366,
+      "root": "bqn48",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn311",
+      "body": "bqn312"
+    },
+    "6-1366": {
+      "num": 6,
+      "w": 1366,
+      "root": "bqn50",
+      "state": "layout-study",
+      "actions": {
+        "email": "bqn1365",
+        "code": "bqn1371",
+        "verify": "bqn1372"
+      }
+    },
+    "1-1024": {
+      "num": 1,
+      "w": 1024,
+      "root": "bqn52",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn319",
+      "body": "bqn320"
+    },
+    "2-1024": {
+      "num": 2,
+      "w": 1024,
+      "root": "bqn54",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn327",
+      "body": "bqn328",
+      "table": {
+        "root": "bqn1450",
+        "rows": [
+          "bqn1462",
+          "bqn1472",
+          "bqn1482",
+          "bqn1492",
+          "bqn1502",
+          "bqn1512"
+        ],
+        "inner": "bqn1451",
+        "tw": 968.5140845070423
+      }
+    },
+    "3-1024": {
+      "num": 3,
+      "w": 1024,
+      "root": "bqn56",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn335",
+      "body": "bqn336"
+    },
+    "4-1024": {
+      "num": 4,
+      "w": 1024,
+      "root": "bqn58",
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": "bqn1645",
+        "Select Abena Addo": "bqn1653",
+        "review": "bqn1676"
+      },
+      "c": 888,
+      "view": "bqn343",
+      "body": "bqn344"
+    },
+    "5-1024": {
+      "num": 5,
+      "w": 1024,
+      "root": "bqn60",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn351",
+      "body": "bqn352"
+    },
+    "6-1024": {
+      "num": 6,
+      "w": 1024,
+      "root": "bqn62",
+      "state": "layout-study",
+      "actions": {
+        "email": "bqn1779",
+        "code": "bqn1785",
+        "verify": "bqn1786"
+      }
+    }
+  },
+  "states": {
+    "1-loading": {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn64",
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn359",
+      "body": "bqn360"
+    },
+    "1-empty": {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn66",
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn367",
+      "body": "bqn368"
+    },
+    "1-failure": {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn68",
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn375",
+      "body": "bqn376"
+    },
+    "1-partial-data": {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn70",
+      "state": "partial-data",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn383",
+      "body": "bqn384"
+    },
+    "2-loading": {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn72",
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn391",
+      "body": "bqn392"
+    },
+    "2-empty": {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn74",
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn399",
+      "body": "bqn400"
+    },
+    "2-no-results": {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn76",
+      "state": "no-results",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn407",
+      "body": "bqn408"
+    },
+    "2-failure": {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn78",
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn415",
+      "body": "bqn416"
+    },
+    "3-clinic": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn80",
+      "state": "clinic",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn423",
+      "body": "bqn424"
+    },
+    "3-kwesi": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn82",
+      "state": "kwesi",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn431",
+      "body": "bqn432"
+    },
+    "3-abena": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn84",
+      "state": "abena",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn439",
+      "body": "bqn440"
+    },
+    "3-kofi-completed": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn86",
+      "state": "kofi-completed",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn447",
+      "body": "bqn448"
+    },
+    "3-partial-collection": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn88",
+      "state": "partial-collection",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn455",
+      "body": "bqn456"
+    },
+    "3-paid-resolution": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn90",
+      "state": "paid-resolution",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn463",
+      "body": "bqn464"
+    },
+    "3-load-failure": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn92",
+      "state": "load-failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn471",
+      "body": "bqn472"
+    },
+    "3-amendment-failure": {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn94",
+      "state": "amendment-failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn479",
+      "body": "bqn480"
+    },
+    "4-resource-unavailable": {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn96",
+      "state": "resource-unavailable",
+      "actions": {
+        "Select Adjoa Asare": "bqn2436",
+        "Select Abena Addo": "bqn2444",
+        "review": "bqn2467"
+      },
+      "c": 1136,
+      "view": "bqn487",
+      "body": "bqn488"
+    },
+    "4-incomplete": {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn98",
+      "state": "incomplete",
+      "actions": {
+        "Select Adjoa Asare": "bqn2482",
+        "Select Abena Addo": "bqn2490",
+        "review": "bqn2513"
+      },
+      "c": 1136,
+      "view": "bqn495",
+      "body": "bqn496"
+    },
+    "4-stale-assignment": {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn100",
+      "state": "stale-assignment",
+      "actions": {
+        "Select Adjoa Asare": "bqn2528",
+        "Select Abena Addo": "bqn2536",
+        "review": "bqn2559"
+      },
+      "c": 1136,
+      "view": "bqn503",
+      "body": "bqn504"
+    },
+    "4-partial-bulk": {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn102",
+      "state": "partial-bulk",
+      "actions": {
+        "Select Adjoa Asare": "bqn2574",
+        "Select Abena Addo": "bqn2582",
+        "review": "bqn2605"
+      },
+      "c": 1136,
+      "view": "bqn511",
+      "body": "bqn512"
+    },
+    "4-save-failure": {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn104",
+      "state": "save-failure",
+      "actions": {
+        "Select Adjoa Asare": "bqn2620",
+        "Select Abena Addo": "bqn2628",
+        "review": "bqn2651"
+      },
+      "c": 1136,
+      "view": "bqn519",
+      "body": "bqn520"
+    },
+    "5-map-failure": {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn106",
+      "state": "map-failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn527",
+      "body": "bqn528"
+    },
+    "5-location-denied": {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn108",
+      "state": "location-denied",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn535",
+      "body": "bqn536"
+    },
+    "5-stale-updates": {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn110",
+      "state": "stale-updates",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn543",
+      "body": "bqn544"
+    },
+    "6-invalid-code": {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn112",
+      "state": "invalid-code",
+      "actions": {
+        "email": "bqn2924",
+        "code": "bqn2930",
+        "verify": "bqn2931"
+      }
+    },
+    "6-expired-session": {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn114",
+      "state": "expired-session",
+      "actions": {
+        "email": "bqn2943",
+        "code": "bqn2949",
+        "verify": "bqn2950"
+      }
+    },
+    "6-unavailable": {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn116",
+      "state": "unavailable",
+      "actions": {}
+    },
+    "6-revoked": {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn118",
+      "state": "revoked",
+      "actions": {}
+    },
+    "6-unauthorised-link": {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn120",
+      "state": "unauthorised-link",
+      "actions": {}
+    }
+  },
+  "dialogs": {
+    "Search workspace": {
+      "root": "bqn122",
+      "body": "bqn122",
+      "w": 632,
+      "drawer": false,
+      "actions": {}
+    },
+    "Date and service area": {
+      "root": "bqn126",
+      "body": "bqn126",
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Notifications": {
+      "root": "bqn130",
+      "body": "bqn130",
+      "w": 432,
+      "drawer": true,
+      "actions": {}
+    },
+    "Account": {
+      "root": "bqn134",
+      "body": "bqn134",
+      "w": 352,
+      "drawer": false,
+      "actions": {}
+    },
+    "Select company driver": {
+      "root": "bqn138",
+      "body": "bqn138",
+      "w": 432,
+      "drawer": true,
+      "actions": {}
+    },
+    "Select company vehicle": {
+      "root": "bqn142",
+      "body": "bqn142",
+      "w": 432,
+      "drawer": true,
+      "actions": {}
+    },
+    "Review assignment": {
+      "root": "bqn146",
+      "body": "bqn146",
+      "w": 532,
+      "drawer": false,
+      "actions": {
+        "confirm": "bqn3015"
+      }
+    },
+    "Stop details": {
+      "root": "bqn150",
+      "body": "bqn150",
+      "w": 472,
+      "drawer": true,
+      "actions": {}
+    },
+    "Change booking": {
+      "root": "bqn154",
+      "body": "bqn154",
+      "w": 532,
+      "drawer": true,
+      "actions": {}
+    },
+    "Review cancellation": {
+      "root": "bqn158",
+      "body": "bqn158",
+      "w": 532,
+      "drawer": false,
+      "actions": {}
+    },
+    "Retained receipt": {
+      "root": "bqn162",
+      "body": "bqn162",
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Filter bookings": {
+      "root": "bqn166",
+      "body": "bqn166",
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Review bulk work": {
+      "root": "bqn170",
+      "body": "bqn170",
+      "w": 532,
+      "drawer": false,
+      "actions": {}
+    },
+    "Session expired": {
+      "root": "bqn174",
+      "body": "bqn174",
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Sign out": {
+      "root": "bqn178",
+      "body": "bqn178",
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "B01 review boundary": {
+      "root": "bqn182",
+      "body": "bqn182",
+      "w": 672,
+      "drawer": false,
+      "actions": {}
+    }
+  },
+  "launcher": "bqn3083",
+  "calc": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adAssigned && adOtherAssigned",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadUnassignedLabel"
+              },
+              "value": "0"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadRouteLabel"
+              },
+              "value": "7 stops · 3 recorded · 4 remaining"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "adAssigned || adOtherAssigned",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqvadUnassignedLabel"
+                      },
+                      "value": "1"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqvadRouteLabel"
+                      },
+                      "value": "6 stops · 3 recorded · 3 remaining"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqvadUnassignedLabel"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqvadRouteLabel"
+                      },
+                      "value": "5 stops · 3 recorded · 2 remaining"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adAssigned",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadAssignmentLabel"
+              },
+              "value": "Yaw Owusu"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadPlate"
+              },
+              "value": "GA-2418-24"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadAssignmentLabel"
+              },
+              "value": "Unassigned"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadPlate"
+              },
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adOtherAssigned",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadOtherLabel"
+              },
+              "value": "Yaw Owusu"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadOtherPlate"
+              },
+              "value": "GA-2418-24"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadOtherLabel"
+              },
+              "value": "Unassigned"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadOtherPlate"
+              },
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adSel1 && adSel2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadSelectedLabel"
+              },
+              "value": "2 jobs selected · Adjoa and Abena"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "adSel1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "bqvadSelectedLabel"
+                      },
+                      "value": "1 job selected · Adjoa Asare"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "adSel2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqvadSelectedLabel"
+                              },
+                              "value": "1 job selected · Abena Addo"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "bqvadSelectedLabel"
+                              },
+                              "value": "No jobs selected"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadAdjoaPending"
+      },
+      "expression": "!adAssigned"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadAbenaPending"
+      },
+      "expression": "!adOtherAssigned"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adMoved",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadAdjoaOrder"
+              },
+              "value": "5 · Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadEsiOrder"
+              },
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadAdjoaOrder"
+              },
+              "value": "6 · Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvadEsiOrder"
+              },
+              "value": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadRowChecked1"
+      },
+      "expression": "adSel1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadRowChecked2"
+      },
+      "expression": "adSel2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNoResults"
+      },
+      "expression": "false"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadServiceTab"
+      },
+      "expression": "adTab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadPaymentTab"
+      },
+      "expression": "adTab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadHistoryTab"
+      },
+      "expression": "adTab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadStopsView"
+      },
+      "expression": "adRouteView == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadBinsView"
+      },
+      "expression": "adRouteView == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadMapView"
+      },
+      "expression": "adRouteView == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNotMoved"
+      },
+      "expression": "!adMoved"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadEmailStep"
+      },
+      "expression": "adAuthStep == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadCodeStep"
+      },
+      "expression": "adAuthStep == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNav1"
+      },
+      "expression": "adPage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNav2"
+      },
+      "expression": "adPage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNav4"
+      },
+      "expression": "adPage == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNav5"
+      },
+      "expression": "adPage == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadShow1"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 2)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadShow2"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 2)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadShow3"
+      },
+      "expression": "(!adQuery || true) && (adFilter == 0 || adFilter == 4 || (adFilter == 1 && !adAssigned))"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadShow4"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 5)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadShow5"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 4 || (adFilter == 1 && !adOtherAssigned))"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadShow6"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 3)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvadNoResults"
+      },
+      "expression": "!adShow1 && !adShow2 && !adShow3 && !adShow4 && !adShow5 && !adShow6"
+    }
+  ],
+  "defaults": {
+    "adAuthorised": true,
+    "adStaffAllowed": true,
+    "adFinanceAllowed": true,
+    "adPage": 1,
+    "adAssigned": false,
+    "adOtherAssigned": false,
+    "adSel1": false,
+    "adSel2": false,
+    "adDriver": false,
+    "adVehicle": false,
+    "adVehicleAvailable": true,
+    "adStale": false,
+    "adFailAssign": false,
+    "adPartial": false,
+    "adGrouped": false,
+    "adAssignError": false,
+    "adAssignMessage": "",
+    "adDriverLabel": "Select company driver",
+    "adVehicleLabel": "Select company vehicle",
+    "adSelectedLabel": "No jobs selected",
+    "adUnassignedLabel": "2",
+    "adRouteLabel": "5 stops · 3 recorded · 2 remaining",
+    "adAssignmentLabel": "Unassigned",
+    "adOtherLabel": "Unassigned",
+    "adPlate": "",
+    "adOtherPlate": "",
+    "adOutcome": "",
+    "adShowOutcome": false,
+    "adFilter": 0,
+    "adFilterLabel": "All bookings",
+    "adQuery": false,
+    "adSearchLabel": "Search name or reference",
+    "adShow1": true,
+    "adShow2": true,
+    "adShow3": true,
+    "adShow4": true,
+    "adShow5": true,
+    "adShow6": true,
+    "adNoResults": false,
+    "adTab": 0,
+    "adServiceTab": true,
+    "adPaymentTab": false,
+    "adHistoryTab": false,
+    "adRouteView": 0,
+    "adStopsView": true,
+    "adBinsView": false,
+    "adMapView": false,
+    "adMoved": false,
+    "adNotMoved": true,
+    "adAmendDraft": false,
+    "adAmendError": false,
+    "adAuthStep": 0,
+    "adEmail": false,
+    "adCode": false,
+    "adCodeLabel": "Enter code",
+    "adAdjoaPending": true,
+    "adAbenaPending": true,
+    "adAdjoaOrder": "6 · Not started",
+    "adEsiOrder": "5",
+    "adStopTitle": "Ama Mensah · RET-FEB-02",
+    "adStopAddress": "22 Baatsona Road · Spintex / Baatsona",
+    "adStopOriginal": "DMP-M01 · Ready to return",
+    "adStopTemporary": "TMP-M01 · Retrieval outstanding",
+    "adStopOutcome": "Original handback, physical temporary retrieval and included rubbish remain separate outcomes.",
+    "adEmailLabel": "staff@example.test",
+    "adEmailStep": true,
+    "adCodeStep": false,
+    "adAuthError": false,
+    "adReturnTo": 1,
+    "adKeyboardFocus": false,
+    "adNav1": true,
+    "adNav2": false,
+    "adNav4": false,
+    "adNav5": false,
+    "adRowChecked1": false,
+    "adRowChecked2": false
+  },
+  "records": [
+    [
+      "Kofi Owusu",
+      "COL-M5-01",
+      "18 Baatsona Road",
+      "Spintex / Baatsona",
+      "Collection + wash",
+      "2 medium",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Verified",
+      "Completed",
+      "Yaw Owusu",
+      "GA-2418-24"
+    ],
+    [
+      "Baatsona Clinic",
+      "COL-M5-04",
+      "4 Clinic Road",
+      "Spintex / Baatsona",
+      "Collection",
+      "1 medium",
+      "Completed08:10",
+      "15 Feb 2027",
+      "Confirmed",
+      "Covered",
+      "Completed",
+      "Yaw Owusu",
+      "GA-2418-24"
+    ],
+    [
+      "Adjoa Asare",
+      "COL-B01-03",
+      "16 Community Road",
+      "Spintex / Baatsona",
+      "Collection + wash",
+      "1 medium",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Paid GH₵42.00",
+      "Not started",
+      "Unassigned",
+      ""
+    ],
+    [
+      "Kwesi Appiah",
+      "COL-B01-04",
+      "6 Community Road",
+      "Spintex / Baatsona",
+      "Collection",
+      "1 medium",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Paid GH₵20.00",
+      "In progress",
+      "Kwame Adu",
+      "GA-3260-24"
+    ],
+    [
+      "Abena Addo",
+      "COL-B01-05",
+      "10 Baatsona Road",
+      "Spintex / Baatsona",
+      "Collection",
+      "Monthly included",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Covered",
+      "Not started",
+      "Unassigned",
+      ""
+    ],
+    [
+      "Kojo Addy",
+      "PAY-B01-06",
+      "3 Market Lane",
+      "Spintex / Baatsona",
+      "Collection",
+      "Capacity unresolved",
+      "Requested11:00",
+      "15 Feb 2027",
+      "Needs resolution",
+      "Paid GH₵20.00",
+      "Not confirmed",
+      "Not eligible",
+      ""
+    ]
+  ],
+  "guardKind": "Already authorised staff; synthetic fixtures only",
+  "firstViewport": "1440 desktop; 1366 and1024 authored studies",
+  "V": {
+    "adAuthorised": "bqvadAuthorised",
+    "adStaffAllowed": "bqvadStaffAllowed",
+    "adFinanceAllowed": "bqvadFinanceAllowed",
+    "adPage": "bqvadPage",
+    "adAssigned": "bqvadAssigned",
+    "adOtherAssigned": "bqvadOtherAssigned",
+    "adSel1": "bqvadSel1",
+    "adSel2": "bqvadSel2",
+    "adDriver": "bqvadDriver",
+    "adVehicle": "bqvadVehicle",
+    "adVehicleAvailable": "bqvadVehicleAvailable",
+    "adStale": "bqvadStale",
+    "adFailAssign": "bqvadFailAssign",
+    "adPartial": "bqvadPartial",
+    "adGrouped": "bqvadGrouped",
+    "adAssignError": "bqvadAssignError",
+    "adAssignMessage": "bqvadAssignMessage",
+    "adDriverLabel": "bqvadDriverLabel",
+    "adVehicleLabel": "bqvadVehicleLabel",
+    "adSelectedLabel": "bqvadSelectedLabel",
+    "adUnassignedLabel": "bqvadUnassignedLabel",
+    "adRouteLabel": "bqvadRouteLabel",
+    "adAssignmentLabel": "bqvadAssignmentLabel",
+    "adOtherLabel": "bqvadOtherLabel",
+    "adPlate": "bqvadPlate",
+    "adOtherPlate": "bqvadOtherPlate",
+    "adOutcome": "bqvadOutcome",
+    "adShowOutcome": "bqvadShowOutcome",
+    "adFilter": "bqvadFilter",
+    "adFilterLabel": "bqvadFilterLabel",
+    "adQuery": "bqvadQuery",
+    "adSearchLabel": "bqvadSearchLabel",
+    "adShow1": "bqvadShow1",
+    "adShow2": "bqvadShow2",
+    "adShow3": "bqvadShow3",
+    "adShow4": "bqvadShow4",
+    "adShow5": "bqvadShow5",
+    "adShow6": "bqvadShow6",
+    "adNoResults": "bqvadNoResults",
+    "adTab": "bqvadTab",
+    "adServiceTab": "bqvadServiceTab",
+    "adPaymentTab": "bqvadPaymentTab",
+    "adHistoryTab": "bqvadHistoryTab",
+    "adRouteView": "bqvadRouteView",
+    "adStopsView": "bqvadStopsView",
+    "adBinsView": "bqvadBinsView",
+    "adMapView": "bqvadMapView",
+    "adMoved": "bqvadMoved",
+    "adNotMoved": "bqvadNotMoved",
+    "adAmendDraft": "bqvadAmendDraft",
+    "adAmendError": "bqvadAmendError",
+    "adAuthStep": "bqvadAuthStep",
+    "adEmail": "bqvadEmail",
+    "adCode": "bqvadCode",
+    "adCodeLabel": "bqvadCodeLabel",
+    "adAdjoaPending": "bqvadAdjoaPending",
+    "adAbenaPending": "bqvadAbenaPending",
+    "adAdjoaOrder": "bqvadAdjoaOrder",
+    "adEsiOrder": "bqvadEsiOrder",
+    "adStopTitle": "bqvadStopTitle",
+    "adStopAddress": "bqvadStopAddress",
+    "adStopOriginal": "bqvadStopOriginal",
+    "adStopTemporary": "bqvadStopTemporary",
+    "adStopOutcome": "bqvadStopOutcome",
+    "adEmailLabel": "bqvadEmailLabel",
+    "adEmailStep": "bqvadEmailStep",
+    "adCodeStep": "bqvadCodeStep",
+    "adAuthError": "bqvadAuthError",
+    "adReturnTo": "bqvadReturnTo",
+    "adKeyboardFocus": "bqvadKeyboardFocus",
+    "adNav1": "bqvadNav1",
+    "adNav2": "bqvadNav2",
+    "adNav4": "bqvadNav4",
+    "adNav5": "bqvadNav5",
+    "adRowChecked1": "bqvadRowChecked1",
+    "adRowChecked2": "bqvadRowChecked2"
+  },
+  "components": {
+    "primary": "bqn0",
+    "secondary": "bqn2",
+    "quiet": "bqn4",
+    "disabled": "bqn6",
+    "focus": "bqn8",
+    "loading": "bqn10",
+    "field": "bqn12",
+    "status": "bqn14",
+    "KPI": "bqn16",
+    "kpi": "bqn16",
+    "Table header": "bqn19",
+    "th": "bqn19",
+    "Table cell": "bqn21",
+    "tc": "bqn21",
+    "Separator": "bqn24",
+    "separator": "bqn24",
+    "Nav item": "bqn25",
+    "nav": "bqn25",
+    "Sidebar": "bqn186",
+    "sidebar": "bqn186",
+    "Navigation rail": "bqn216",
+    "rail": "bqn216",
+    "Top navigation": "bqn231",
+    "topbar": "bqn231"
+  },
+  "screens": [
+    {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn28",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn239",
+      "body": "bqn240"
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn30",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn247",
+      "body": "bqn248",
+      "table": {
+        "root": "bqn622",
+        "rows": [
+          "bqn634",
+          "bqn644",
+          "bqn654",
+          "bqn664",
+          "bqn674",
+          "bqn684"
+        ],
+        "inner": "bqn623",
+        "tw": 1036
+      }
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn32",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn255",
+      "body": "bqn256"
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn34",
+      "state": "main",
+      "actions": {
+        "Select Adjoa Asare": "bqn817",
+        "Select Abena Addo": "bqn825",
+        "review": "bqn848"
+      },
+      "c": 1136,
+      "view": "bqn263",
+      "body": "bqn264"
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn36",
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn271",
+      "body": "bqn272"
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn38",
+      "state": "main",
+      "actions": {
+        "email": "bqn951",
+        "code": "bqn957",
+        "verify": "bqn958"
+      }
+    },
+    {
+      "num": 1,
+      "w": 1366,
+      "root": "bqn40",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn279",
+      "body": "bqn280"
+    },
+    {
+      "num": 2,
+      "w": 1366,
+      "root": "bqn42",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn287",
+      "body": "bqn288",
+      "table": {
+        "root": "bqn1036",
+        "rows": [
+          "bqn1048",
+          "bqn1058",
+          "bqn1068",
+          "bqn1078",
+          "bqn1088",
+          "bqn1098"
+        ],
+        "inner": "bqn1037",
+        "tw": 968.5140845070423
+      }
+    },
+    {
+      "num": 3,
+      "w": 1366,
+      "root": "bqn44",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn295",
+      "body": "bqn296"
+    },
+    {
+      "num": 4,
+      "w": 1366,
+      "root": "bqn46",
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": "bqn1231",
+        "Select Abena Addo": "bqn1239",
+        "review": "bqn1262"
+      },
+      "c": 1062,
+      "view": "bqn303",
+      "body": "bqn304"
+    },
+    {
+      "num": 5,
+      "w": 1366,
+      "root": "bqn48",
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": "bqn311",
+      "body": "bqn312"
+    },
+    {
+      "num": 6,
+      "w": 1366,
+      "root": "bqn50",
+      "state": "layout-study",
+      "actions": {
+        "email": "bqn1365",
+        "code": "bqn1371",
+        "verify": "bqn1372"
+      }
+    },
+    {
+      "num": 1,
+      "w": 1024,
+      "root": "bqn52",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn319",
+      "body": "bqn320"
+    },
+    {
+      "num": 2,
+      "w": 1024,
+      "root": "bqn54",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn327",
+      "body": "bqn328",
+      "table": {
+        "root": "bqn1450",
+        "rows": [
+          "bqn1462",
+          "bqn1472",
+          "bqn1482",
+          "bqn1492",
+          "bqn1502",
+          "bqn1512"
+        ],
+        "inner": "bqn1451",
+        "tw": 968.5140845070423
+      }
+    },
+    {
+      "num": 3,
+      "w": 1024,
+      "root": "bqn56",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn335",
+      "body": "bqn336"
+    },
+    {
+      "num": 4,
+      "w": 1024,
+      "root": "bqn58",
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": "bqn1645",
+        "Select Abena Addo": "bqn1653",
+        "review": "bqn1676"
+      },
+      "c": 888,
+      "view": "bqn343",
+      "body": "bqn344"
+    },
+    {
+      "num": 5,
+      "w": 1024,
+      "root": "bqn60",
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": "bqn351",
+      "body": "bqn352"
+    },
+    {
+      "num": 6,
+      "w": 1024,
+      "root": "bqn62",
+      "state": "layout-study",
+      "actions": {
+        "email": "bqn1779",
+        "code": "bqn1785",
+        "verify": "bqn1786"
+      }
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn64",
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn359",
+      "body": "bqn360"
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn66",
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn367",
+      "body": "bqn368"
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn68",
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn375",
+      "body": "bqn376"
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": "bqn70",
+      "state": "partial-data",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn383",
+      "body": "bqn384"
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn72",
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn391",
+      "body": "bqn392"
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn74",
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn399",
+      "body": "bqn400"
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn76",
+      "state": "no-results",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn407",
+      "body": "bqn408"
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": "bqn78",
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn415",
+      "body": "bqn416"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn80",
+      "state": "clinic",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn423",
+      "body": "bqn424"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn82",
+      "state": "kwesi",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn431",
+      "body": "bqn432"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn84",
+      "state": "abena",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn439",
+      "body": "bqn440"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn86",
+      "state": "kofi-completed",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn447",
+      "body": "bqn448"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn88",
+      "state": "partial-collection",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn455",
+      "body": "bqn456"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn90",
+      "state": "paid-resolution",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn463",
+      "body": "bqn464"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn92",
+      "state": "load-failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn471",
+      "body": "bqn472"
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": "bqn94",
+      "state": "amendment-failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn479",
+      "body": "bqn480"
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn96",
+      "state": "resource-unavailable",
+      "actions": {
+        "Select Adjoa Asare": "bqn2436",
+        "Select Abena Addo": "bqn2444",
+        "review": "bqn2467"
+      },
+      "c": 1136,
+      "view": "bqn487",
+      "body": "bqn488"
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn98",
+      "state": "incomplete",
+      "actions": {
+        "Select Adjoa Asare": "bqn2482",
+        "Select Abena Addo": "bqn2490",
+        "review": "bqn2513"
+      },
+      "c": 1136,
+      "view": "bqn495",
+      "body": "bqn496"
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn100",
+      "state": "stale-assignment",
+      "actions": {
+        "Select Adjoa Asare": "bqn2528",
+        "Select Abena Addo": "bqn2536",
+        "review": "bqn2559"
+      },
+      "c": 1136,
+      "view": "bqn503",
+      "body": "bqn504"
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn102",
+      "state": "partial-bulk",
+      "actions": {
+        "Select Adjoa Asare": "bqn2574",
+        "Select Abena Addo": "bqn2582",
+        "review": "bqn2605"
+      },
+      "c": 1136,
+      "view": "bqn511",
+      "body": "bqn512"
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": "bqn104",
+      "state": "save-failure",
+      "actions": {
+        "Select Adjoa Asare": "bqn2620",
+        "Select Abena Addo": "bqn2628",
+        "review": "bqn2651"
+      },
+      "c": 1136,
+      "view": "bqn519",
+      "body": "bqn520"
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn106",
+      "state": "map-failure",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn527",
+      "body": "bqn528"
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn108",
+      "state": "location-denied",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn535",
+      "body": "bqn536"
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": "bqn110",
+      "state": "stale-updates",
+      "actions": {},
+      "c": 1136,
+      "view": "bqn543",
+      "body": "bqn544"
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn112",
+      "state": "invalid-code",
+      "actions": {
+        "email": "bqn2924",
+        "code": "bqn2930",
+        "verify": "bqn2931"
+      }
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn114",
+      "state": "expired-session",
+      "actions": {
+        "email": "bqn2943",
+        "code": "bqn2949",
+        "verify": "bqn2950"
+      }
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn116",
+      "state": "unavailable",
+      "actions": {}
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn118",
+      "state": "revoked",
+      "actions": {}
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": "bqn120",
+      "state": "unauthorised-link",
+      "actions": {}
+    }
+  ]
+}

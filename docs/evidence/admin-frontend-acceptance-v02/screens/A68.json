@@ -1,0 +1,69 @@
+{
+  "id": "A68",
+  "route": "/notifications",
+  "heading": "Notifications and templates",
+  "text": "Notifications and templates19 Feb · Spintex / Baatsona · Updated 10:40CasesRecoveryNotificationsDeletion requestsSynthetic fixture clock: 19 February 2027 · 13:30 UTC. Communications and coordination are mock records.Notification historyTemplate libraryFind notification or recipientNotification state filterAll statesDraftQueuedProcessingSentDelivery unknownDelivery confirmedFailedRetry pendingCancelledClear notification filtersNew notification draftScroll horizontally for more columns.Notification / recipientSource / triggerTemplate / channelAttempt / deliveryNOT-SUP-DEMO-02ama.mensah@example.testBooking · COL-SUB-AMA03B13-RETAINED-TEST-NOT-SUP-DEMO-02TPL-COLLECTION-REMINDER-v1Email · mock transportFailedNo confirmed deliveryNOT-SUP-DEMO-03TEST-PUSH:CUS-AMAReturn · RET-FEB-02B13-RETAINED-TEST-NOT-SUP-DEMO-03TPL-BIN-READY-FOR-RETURN-v1Push · mock transportSentDelivery unknown",
+  "buttons": [
+    {
+      "text": "Notification history",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Template library",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Clear notification filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "New notification draft",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "NOT-SUP-DEMO-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "NOT-SUP-DEMO-03",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Cases",
+      "href": "/support"
+    },
+    {
+      "text": "Recovery",
+      "href": "/service-recovery"
+    },
+    {
+      "text": "Notifications",
+      "href": "/notifications"
+    },
+    {
+      "text": "Deletion requests",
+      "href": "/deletion-requests"
+    },
+    {
+      "text": "Booking · COL-SUB-AMA03",
+      "href": "/bookings/COL-SUB-AMA03"
+    },
+    {
+      "text": "Return · RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    }
+  ],
+  "inputs": 2,
+  "rows": 2,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

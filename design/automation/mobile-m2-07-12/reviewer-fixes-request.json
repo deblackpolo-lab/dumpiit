@@ -1,0 +1,3229 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 4,
+    "label": "M2 finish-review fixes · record-preserving fallbacks and export identities",
+    "commands": [
+      {
+        "command": "variable.create",
+        "as": "shopStatus",
+        "params": {
+          "collection": "VariableCollectionId:1",
+          "name": "m2ShopValidation",
+          "type": "number",
+          "value": 0,
+          "description": "Prototype only: 0 valid, 1 location permission off, 2 coverage mismatch, 3 outside coverage. Never authorisation."
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "as": "shopDenied",
+        "params": {
+          "ids": [
+            4349
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "11 · CU-04 · Shop permission denied",
+            "x": 908,
+            "y": 11328,
+            "pluginData": {
+              "dumpit.number": "11",
+              "dumpit.canonicalId": "CU-04",
+              "dumpit.primary": "false",
+              "dumpit.variant": "Shop permission denied",
+              "dumpit.fixture": "Shop at 8 Market Lane; preserve record through denial/coverage recovery."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4395"
+            }
+          ],
+          "props": {
+            "characters": "Location access is off. Use a pin or address.",
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": 384,
+          "parent": {
+            "$ref": "shopDenied",
+            "field": "ids/0"
+          },
+          "x": 24,
+          "y": 680
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "as": "shopAmbiguous",
+        "params": {
+          "ids": [
+            4349
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "11 · CU-04 · Shop coverage mismatch",
+            "x": 1362,
+            "y": 11328,
+            "pluginData": {
+              "dumpit.number": "11",
+              "dumpit.canonicalId": "CU-04",
+              "dumpit.primary": "false",
+              "dumpit.variant": "Shop coverage mismatch",
+              "dumpit.fixture": "Shop at 8 Market Lane; preserve record through denial/coverage recovery."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4395"
+            }
+          ],
+          "props": {
+            "characters": "Pickup point and subarea do not match.",
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": 384,
+          "parent": {
+            "$ref": "shopAmbiguous",
+            "field": "ids/0"
+          },
+          "x": 24,
+          "y": 680
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4396"
+            }
+          ],
+          "component": 400
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4396"
+            }
+          ],
+          "properties": {
+            "Label": "Save changes"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4396"
+            }
+          ]
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4389"
+            }
+          ],
+          "props": {
+            "characters": "Baatsona / Sector C"
+          }
+        }
+      },
+      {
+        "command": "edit.duplicate",
+        "as": "shopOutside",
+        "params": {
+          "ids": [
+            4349
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "11 · CU-04 · Shop outside coverage",
+            "x": 0,
+            "y": 12272,
+            "pluginData": {
+              "dumpit.number": "11",
+              "dumpit.canonicalId": "CU-04",
+              "dumpit.primary": "false",
+              "dumpit.variant": "Shop outside coverage",
+              "dumpit.fixture": "Shop at 8 Market Lane; preserve record through denial/coverage recovery."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4395"
+            }
+          ],
+          "props": {
+            "characters": "Outside the service area.",
+            "x": 56,
+            "width": 310
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": 384,
+          "parent": {
+            "$ref": "shopOutside",
+            "field": "ids/0"
+          },
+          "x": 24,
+          "y": 680
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4396"
+            }
+          ],
+          "component": 400
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4396"
+            }
+          ],
+          "properties": {
+            "Label": "Save changes"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4396"
+            }
+          ]
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4389"
+            }
+          ],
+          "props": {
+            "characters": "Other area"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4358"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4358"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 2434
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4369"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4369"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4368"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4368"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopDenied",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4370"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4370"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4392"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4392"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 4398,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4388"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4388"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3701,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4385"
+            }
+          ],
+          "properties": {
+            "Label": "Open settings"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4385"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4385"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 3973
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopDenied",
+              "field": "map/4396"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopDenied",
+            "field": "map/4396"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3777,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4358"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4358"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 2434
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4369"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4369"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4368"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4368"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopAmbiguous",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4370"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4370"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4392"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4392"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 4398,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4388"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4388"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3701,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopAmbiguous",
+              "field": "map/4385"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopAmbiguous",
+            "field": "map/4385"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3727,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4358"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4358"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 2434
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4369"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4369"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4482
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4368"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4368"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopOutside",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4370"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4370"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4392"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4392"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 4398,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4388"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4388"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3701,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopOutside",
+              "field": "map/4385"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopOutside",
+            "field": "map/4385"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3727,
+              "position": "center",
+              "close_on_outside": true,
+              "background": "#00000099"
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3738
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3738,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 0
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": 4482
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2519
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3971
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3971,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 1
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopDenied",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2841
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3969
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3969,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 0
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": 4349
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3977
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3977,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 1
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopDenied",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2841
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3713
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3713,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 2
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopAmbiguous",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2787
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3725
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3725,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 3
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopOutside",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2733
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3711
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3711,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "shopStatus"
+                      },
+                      "value": 0
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": 4349
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            4430
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4430,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ShopValidation == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopDenied",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ShopValidation == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopAmbiguous",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ShopValidation == 3",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopOutside",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 4349
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            4466
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4466,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ShopValidation == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopDenied",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ShopValidation == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopAmbiguous",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ShopValidation == 3",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": {
+                        "$ref": "shopOutside",
+                        "field": "ids/0"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 4349
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1675
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1675,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2474
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2474,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            2516
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2516,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3489
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3489,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:7",
+              "value": true
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 0
+            },
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1738
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1738,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3096
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3096,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3131
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3131,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3166
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3166,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3201
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3201,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3236
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3236,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3267
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3267,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3297
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3297,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3552
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3552,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3676
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3676,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3802
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3802,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3762
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3762,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2ListKind == 0",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2291
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2ListKind == 1",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2310
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2434
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1635
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            593
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 593,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2HasProfile",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m2ListKind == 0",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2291
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "m2ListKind == 1",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2310
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "m2Location == 2",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2434
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 1635
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1602
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1373
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1373,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2HasProfile",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m2ListKind == 0",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2291
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "m2ListKind == 1",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2310
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "m2Location == 2",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2434
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 1635
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1602
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            1451
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 1451,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2HasProfile",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m2ListKind == 0",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2291
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "m2ListKind == 1",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2310
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "m2Location == 2",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 2434
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 1635
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1602
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3296
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3303
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3304
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3309
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3310
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3314
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3315
+          ],
+          "props": {
+            "x": 24,
+            "y": 268,
+            "width": 342,
+            "fontSize": 16,
+            "lineHeight": 24,
+            "height": 24
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3316
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2434
+          ],
+          "props": {
+            "name": "10 · CU-03 · multiple · Shop selected",
+            "pluginData": {
+              "dumpit.number": "10",
+              "dumpit.canonicalId": "CU-03",
+              "dumpit.primary": "false",
+              "dumpit.variant": "multiple · Shop selected"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2477
+          ],
+          "props": {
+            "name": "10 · CU-03 · multiple · no selection",
+            "pluginData": {
+              "dumpit.number": "10",
+              "dumpit.canonicalId": "CU-03",
+              "dumpit.primary": "false",
+              "dumpit.variant": "multiple · no selection"
+            }
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "shopReview0",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 1302,
+          "y": 1048
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview0"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview0"
+            }
+          ],
+          "properties": {
+            "Label": "11 · Shop permission denied"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview0"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopReview0"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 1
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopDenied",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "shopReview1",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 24,
+          "y": 1112
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview1"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview1"
+            }
+          ],
+          "properties": {
+            "Label": "11 · Shop coverage mismatch"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview1"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopReview1"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 2
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopAmbiguous",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "shopReview2",
+        "params": {
+          "component": 404,
+          "parent": 4114,
+          "x": 450,
+          "y": 1112
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview2"
+            }
+          ],
+          "props": {
+            "width": 402,
+            "height": 48
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview2"
+            }
+          ],
+          "properties": {
+            "Label": "11 · Shop outside coverage"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopReview2"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopReview2"
+          },
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "shopStatus"
+              },
+              "value": 3
+            },
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopOutside",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "A56",
+  "route": "/fuel",
+  "heading": "Office fuel balances",
+  "text": "Office fuel balances19 Feb · Spintex / Baatsona · Updated 10:40BalancesPurchases & receiptsVehicle issuesCount & variancesB11 review studyOffice opening measurements and real vehicle compatibility are unconfigured. Load the separate test study to exercise 60 L received − 12 L issued − 8 L issued = 40 L. These are synthetic records.Load B11 fuel studyFind fuel containerFuel product filterAll productsDieselPetrolFuel location filterAll locationsOffice storesFuel container filterAll containersFC-DEMO-01FC-DEMO-02FC-UNCONFIGUREDRecord fuel receiptIssue to vehicleStart physical countTransfer between containersScroll horizontally for more columns.Fuel / containerLocation / measured capacityRecorded / availablePending / reservedThreshold / sourceDIESEL · FC-DEMO-01B11 measured study can AOffice stores60 L · measured study capacityUnconfiguredAvailable Unconfigured0 L pending0 L reservedThreshold unconfiguredB11 study opening0 L, only after opt-inCount / varianceDIESEL · FC-DEMO-02B11 measured study can BOffice stores20 L · measured study capacityUnconfiguredAvailable Unconfigured0 L pending0 L reservedThreshold unconfiguredB11 study opening0 L, only after opt-inCount / varianceFuel type unconfigured · FC-UNCONFIGUREDUnconfigured office containerOffice storesUnconfigured UnconfiguredAvailable Unconfigured0 L pending0 L reservedThreshold unconfiguredActual opening unresolvedCount / varianceMeasured quantitiesReceived0 LIssued to vehicles0 LReturned usable fuel0 LActual consumptionNot measuredPending movementsNot deducted or reserved; balance rechecked on confirmationCosting / loss allocationUnresolved under O7Office fuel follow-up0 fuel exceptions · physical stock and consumption remain separateOpen office fuelAccepted fuel movementsFind accepted fuel movementScroll horizontally for more columns.Source / movementFuel / litresFrom / toVehicle / employeeActor / timeNo matching accepted fuel movement.",
+  "buttons": [
+    {
+      "text": "Load B11 fuel study",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Transfer between containers",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Balances",
+      "href": "/fuel"
+    },
+    {
+      "text": "Purchases & receipts",
+      "href": "/fuel-purchases"
+    },
+    {
+      "text": "Vehicle issues",
+      "href": "/fuel-issues"
+    },
+    {
+      "text": "Count & variances",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "Record fuel receipt",
+      "href": "/fuel-purchases?new=1"
+    },
+    {
+      "text": "Issue to vehicle",
+      "href": "/fuel-issues?new=1"
+    },
+    {
+      "text": "Start physical count",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "Count / variance",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "Count / variance",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "Count / variance",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "Open office fuel",
+      "href": "/fuel"
+    }
+  ],
+  "inputs": 5,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

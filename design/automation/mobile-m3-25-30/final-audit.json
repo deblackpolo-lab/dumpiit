@@ -1,0 +1,127 @@
+{
+  "date": "2026-11-18",
+  "native": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+  "reopenedDocumentId": 20,
+  "reopenedDirty": false,
+  "primaries": [
+    {
+      "number": "25",
+      "id": "HI-03",
+      "root": 14924,
+      "width": 390,
+      "height": 844,
+      "viewportHeight": 584,
+      "bodyHeight": 453,
+      "clip": true
+    },
+    {
+      "number": "26",
+      "id": "HI-04",
+      "root": 14990,
+      "width": 390,
+      "height": 844,
+      "viewportHeight": 584,
+      "bodyHeight": 894,
+      "clip": true
+    },
+    {
+      "number": "27",
+      "id": "BK-14",
+      "root": 15059,
+      "width": 390,
+      "height": 844,
+      "viewportHeight": 524,
+      "bodyHeight": 527,
+      "clip": true
+    },
+    {
+      "number": "28",
+      "id": "PL-01",
+      "root": 15114,
+      "width": 390,
+      "height": 844,
+      "viewportHeight": 568,
+      "bodyHeight": 525,
+      "clip": true
+    },
+    {
+      "number": "29",
+      "id": "PL-02",
+      "root": 15186,
+      "width": 390,
+      "height": 844,
+      "viewportHeight": 514,
+      "bodyHeight": 1076,
+      "clip": true
+    },
+    {
+      "number": "30",
+      "id": "PL-03",
+      "root": 15280,
+      "width": 390,
+      "height": 844,
+      "viewportHeight": 514,
+      "bodyHeight": 660,
+      "clip": true
+    }
+  ],
+  "additionalGroups": {
+    "main": 6,
+    "state": 43,
+    "compact": 6,
+    "large": 6,
+    "overview": 6
+  },
+  "lowerStudies": 12,
+  "fullScrollStudies": 7,
+  "exports": 98,
+  "invalidPng": [],
+  "originalFiles": 49,
+  "preserved": true,
+  "changedOriginalFiles": [],
+  "missingPriorNodes": [],
+  "existingChanges": [
+    {
+      "id": 8987,
+      "name": "Plans",
+      "changedKeys": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 9015,
+      "name": "Content",
+      "changedKeys": [
+        "children",
+        "height"
+      ]
+    },
+    {
+      "id": 9035,
+      "name": "Bin washing group",
+      "changedKeys": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 9052,
+      "name": "Receipt and payment details",
+      "changedKeys": [
+        "interactions"
+      ]
+    }
+  ],
+  "oldVariableChanges": [],
+  "defaultMismatches": [],
+  "variables": 409,
+  "brandingInMain": [],
+  "mainRegister": 60,
+  "roleCounts": {
+    "Shared": 7,
+    "Customer": 38,
+    "Driver": 15
+  },
+  "sheetFamilies": 22,
+  "ownerApproval": "25–30 pending; 31 onward held",
+  "limits": "Static native inspection/PNG review and observed FigCraft playback only; not native-runtime, OS keyboard, screen reader or provider testing."
+}

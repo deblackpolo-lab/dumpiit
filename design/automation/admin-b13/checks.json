@@ -1,0 +1,222 @@
+{
+  "passed": 54,
+  "total": 54,
+  "checks": [
+    {
+      "name": "Exactly five registered primaries and ten width studies",
+      "pass": true
+    },
+    {
+      "name": "Ama source retains original and temporary obligations independently",
+      "pass": true
+    },
+    {
+      "name": "Owner assignment does not resolve or complete service",
+      "pass": true
+    },
+    {
+      "name": "Concurrent ownership blocks source update",
+      "pass": true
+    },
+    {
+      "name": "Support follow-up records next action, not a new appointment",
+      "pass": true
+    },
+    {
+      "name": "Internal note remains separate from public message",
+      "pass": true
+    },
+    {
+      "name": "Customer update pending is not sent or delivered",
+      "pass": true
+    },
+    {
+      "name": "Customer update sent keeps case open and delivery unknown",
+      "pass": true
+    },
+    {
+      "name": "Failed customer update retains message and retries once",
+      "pass": true
+    },
+    {
+      "name": "Private customer message is blocked at preview",
+      "pass": true
+    },
+    {
+      "name": "Washing complete and internal driver assignment do not close return case",
+      "pass": true
+    },
+    {
+      "name": "Partial original return leaves temporary retrieval and rubbish outstanding",
+      "pass": true
+    },
+    {
+      "name": "Source-complete fixture resolves support only and can reopen",
+      "pass": true
+    },
+    {
+      "name": "Restricted custody source remains unavailable without substitute",
+      "pass": true
+    },
+    {
+      "name": "Lost owning record keeps case and reference",
+      "pass": true
+    },
+    {
+      "name": "Recovery proposal requires reason and source",
+      "pass": true
+    },
+    {
+      "name": "Recovery review exposes separate appointment and commercial effects",
+      "pass": true
+    },
+    {
+      "name": "Saving recovery proposal creates no charge, credit debit or booked visit",
+      "pass": true
+    },
+    {
+      "name": "Recovery failure retries same source and effect once",
+      "pass": true
+    },
+    {
+      "name": "Failed reminder keeps valid original booking and v1 snapshot",
+      "pass": true
+    },
+    {
+      "name": "Permitted retry progresses pending to processing to sent, never inferred delivered",
+      "pass": true
+    },
+    {
+      "name": "Duplicate initial retry cannot create another attempt",
+      "pass": true
+    },
+    {
+      "name": "Retry failure retains R1 and repeats no booking or payment effect",
+      "pass": true
+    },
+    {
+      "name": "Retry rejects unconfigured channel",
+      "pass": true
+    },
+    {
+      "name": "Retry rejects invalid recipient",
+      "pass": true
+    },
+    {
+      "name": "Retry rejects non-retryable failure",
+      "pass": true
+    },
+    {
+      "name": "Sent push remains delivery unknown without device evidence",
+      "pass": true
+    },
+    {
+      "name": "Explicit acknowledgement fixture supports delivered, not mere attempt",
+      "pass": true
+    },
+    {
+      "name": "Suppressed assignment has no customer retry or template",
+      "pass": true
+    },
+    {
+      "name": "Template preview uses synthetic resolved data and permitted variables",
+      "pass": true
+    },
+    {
+      "name": "Cancel publication preserves draft and published/history versions",
+      "pass": true
+    },
+    {
+      "name": "Publication requires scoped review",
+      "pass": true
+    },
+    {
+      "name": "Publication pending then v2 preserves all previous message evidence",
+      "pass": true
+    },
+    {
+      "name": "Publication failed retry keeps same draft then increments once",
+      "pass": true
+    },
+    {
+      "name": "Template blocks private variable",
+      "pass": true
+    },
+    {
+      "name": "Template blocks missing required content",
+      "pass": true
+    },
+    {
+      "name": "Privacy-denied workspace does not reveal deletion rows",
+      "pass": true
+    },
+    {
+      "name": "DEL-027 received is not deleted and keeps paid services/bin obligations",
+      "pass": true
+    },
+    {
+      "name": "Deletion coordination preserves request and services, not erasure",
+      "pass": true
+    },
+    {
+      "name": "Deletion coordination failure retains source/note and retries once",
+      "pass": true
+    },
+    {
+      "name": "Identity-needed request remains received without blanket services block",
+      "pass": true
+    },
+    {
+      "name": "Final legal/retention outcome unconfigured blocks false completion",
+      "pass": true
+    },
+    {
+      "name": "Completed deletion is an isolated read-only test account, not Ama",
+      "pass": true
+    },
+    {
+      "name": "No-service identity fixture opens its own empty source",
+      "pass": true
+    },
+    {
+      "name": "New-account support case inherits no unrelated service/bin data",
+      "pass": true
+    },
+    {
+      "name": "Read-only support exposes records but not mutation controls",
+      "pass": true
+    },
+    {
+      "name": "Read-only notifications cannot retry or publish",
+      "pass": true
+    },
+    {
+      "name": "Workspace loading state and safe retry",
+      "pass": true
+    },
+    {
+      "name": "Workspace empty state and safe retry",
+      "pass": true
+    },
+    {
+      "name": "Workspace failed state and safe retry",
+      "pass": true
+    },
+    {
+      "name": "No-results clear retains legitimate selected case",
+      "pass": true
+    },
+    {
+      "name": "Dirty template draft has Keep editing/Discard recovery",
+      "pass": true
+    },
+    {
+      "name": "Long business-name fixture retains source and width study",
+      "pass": true
+    },
+    {
+      "name": "All actual callback variables/destinations resolve",
+      "pass": true
+    }
+  ]
+}

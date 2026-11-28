@@ -1,0 +1,1 @@
+import fs from'node:fs';const p='design/automation/admin-b03/refine-job.json',j=JSON.parse(fs.readFileSync(p));for(const c of j.arguments.commands){if(c.command==='node.move')c.command='node.reparent';if(c.command==='node.set')c.params.ids=c.params.ids.map(x=>typeof x==='object'&&x.id?x.id:x);}fs.writeFileSync(p,JSON.stringify(j));

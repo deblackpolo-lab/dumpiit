@@ -1,0 +1,1425 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-22T15:38:26.191Z",
+  "kind": "Static native FigCraft ordinary-extension system-preservation comparison; not a product-runtime test",
+  "scope": {
+    "register": "B04 A18-A23",
+    "artifact": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft",
+    "document": 12,
+    "ownerApproval": "pending",
+    "systemRewrite": false,
+    "laterWork": "A24+, public companion construction, coded frontends and backend/provider integration held",
+    "writeBoundary": [
+      "design/automation/admin-b04/system-preservation.md",
+      "design/automation/admin-b04/system-preservation-evidence.json"
+    ]
+  },
+  "guidance": {
+    "name": "impeccable",
+    "version": "4.10.0",
+    "base": "C:/Users/Nana Kwadwo/.agents/skills/impeccable/",
+    "read": [
+      "SKILL.md",
+      "agents/impeccable_documenter.toml",
+      "reference/document.md",
+      "reference/new-work.md (ordinary-extension/finish sections)"
+    ],
+    "existingChoiceOwed": false,
+    "reason": "Preservation comparison only; no DESIGN.md or sidecar regeneration"
+  },
+  "sourceHashes": [
+    {
+      "path": "PRODUCT.md",
+      "sha256": "28aee29b378d4969b6b15e6a15a179af09cbf4a171aec59a0f2b52915af20c88"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f"
+    },
+    {
+      "path": ".impeccable/design.json",
+      "sha256": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4"
+    },
+    {
+      "path": "design/automation/admin-b04/surface-brief.md",
+      "sha256": "48de60a1abc9326a7c9b799a0b2de7e323c8a2a68d30530cf62baeede351da1c"
+    },
+    {
+      "path": "design/automation/admin-b04/review-packet.md",
+      "sha256": "7e39344446519c0b7c764cb22905b858f58b9abe02c7fc10cc7a1e73eebc995a"
+    },
+    {
+      "path": ".impeccable/review/admin-b04/fix-response.md",
+      "sha256": "eccb3b7d2d37cc298ef74a8436f7af9b27cbdb5a2b3d48a5dedfb062b932d6c7"
+    },
+    {
+      "path": "design/automation/admin-b04/model.json",
+      "sha256": "35d337a8b549974e1b79a4eec6eb0eff76b29df1c999ce74a248d3ad171af938"
+    },
+    {
+      "path": "design/automation/admin-b04/native-trees.json",
+      "sha256": "1d8e74ea48f3da765c18ade13df069db9e958da7b03e31ee45603c2628da9026"
+    },
+    {
+      "path": "design/automation/admin-b04/native-vars.json",
+      "sha256": "0fcf03a635dd37f8bc66184f817665f009d58b7e9d9f9e0e860175a247c6d575"
+    },
+    {
+      "path": "design/automation/admin-b04/master-comparison.json",
+      "sha256": "694bfe045069ed07ae3d686c118478b16f3d43b62d5e2371da21941189fdac6c"
+    },
+    {
+      "path": "design/automation/admin-b04/masters-approvedB03.json",
+      "sha256": "043ad18d9e1df630f45d26fc2dc5ac12a6bd77cff1bd3087d01315f5ea27c0b6"
+    },
+    {
+      "path": "design/automation/admin-b04/masters-currentB04.json",
+      "sha256": "043ad18d9e1df630f45d26fc2dc5ac12a6bd77cff1bd3087d01315f5ea27c0b6"
+    },
+    {
+      "path": "design/automation/admin-b04/build.mjs",
+      "sha256": "a1058880f6ff04a5fa04631e8778a65b6a2a24a047e14747464369307c169ca5"
+    },
+    {
+      "path": "design/automation/admin-b04/collect.mjs",
+      "sha256": "73208136f8db5aec049bbd319bf33825d3b7d25c01dbbd8a12d1ee56e4167e08"
+    },
+    {
+      "path": "design/automation/admin-b04/check-results.json",
+      "sha256": "297b14b424fc9e7040b9f7d1ef25bee635c35e36ef72df40fc78ca3064156121"
+    },
+    {
+      "path": "design/automation/admin-b04/preservation-before.json",
+      "sha256": "534420601ca5096cdde9960e54a972f919d769232f6fc198aaf5f6dec9d3f404"
+    },
+    {
+      "path": "design/automation/admin-b04/preservation-after.json",
+      "sha256": "2998ff68f995e16363c61b36cf08ec5c0f47e1f4395af75c6c8eb226bf712504"
+    },
+    {
+      "path": "design/automation/admin-b04/reopen-evidence.json",
+      "sha256": "542bfde8539d2a15b4814227ff439e93d9d6788797ecdbab9a4d659419c99479"
+    },
+    {
+      "path": ".impeccable/review/admin-b04/finish-review.md",
+      "sha256": "12fc07d376dd22a19f28bed3eff560376c8a7b0eb4a3e73d467d5f3e38bc9023"
+    }
+  ],
+  "artifact": {
+    "bytes": 80972525,
+    "sha256": "008673963062040e97a6dbde5ad0862b0676ba8c6d8d772af53d928e9b657355"
+  },
+  "preservation": {
+    "method": "Independently recomputed SHA-256 for every entry of preservation-before.json",
+    "checked": 2330,
+    "unchanged": 2330,
+    "changed": [],
+    "baselineManifestSha256": "534420601ca5096cdde9960e54a972f919d769232f6fc198aaf5f6dec9d3f404",
+    "comparisonRowsSha256": "154b25e34678eb0537030907bea78b18d08c4e1157b7e86197449247bb015853",
+    "systemFiles": [
+      {
+        "path": "DESIGN.md",
+        "expected": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f",
+        "actual": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f",
+        "match": true
+      },
+      {
+        "path": ".impeccable/design.json",
+        "expected": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4",
+        "actual": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4",
+        "match": true
+      }
+    ]
+  },
+  "masters": {
+    "scope": "Authored visual/component properties in supplied complete component-page dumps; excludes prototype interactions, bound resolved visibility, x/y, text characters and other fields not requested by master-evidence.mjs",
+    "fields": [
+      "name",
+      "type",
+      "width",
+      "height",
+      "fills",
+      "strokes",
+      "strokeWeight",
+      "cornerRadius",
+      "layout",
+      "sizing",
+      "fontFamily",
+      "fontSize",
+      "fontStyle",
+      "lineHeight",
+      "textAlign",
+      "componentProperties",
+      "componentPropertyDefinitions",
+      "mainComponent"
+    ],
+    "baseline": 30,
+    "current": 30,
+    "identical": 30,
+    "results": [
+      {
+        "id": 7,
+        "name": "B01/Icon/home",
+        "identical": true
+      },
+      {
+        "id": 18,
+        "name": "B01/Icon/calendar",
+        "identical": true
+      },
+      {
+        "id": 32,
+        "name": "B01/Icon/stack",
+        "identical": true
+      },
+      {
+        "id": 43,
+        "name": "B01/Icon/user",
+        "identical": true
+      },
+      {
+        "id": 51,
+        "name": "B01/Icon/bell",
+        "identical": true
+      },
+      {
+        "id": 59,
+        "name": "B01/Icon/back",
+        "identical": true
+      },
+      {
+        "id": 70,
+        "name": "B01/Icon/forward",
+        "identical": true
+      },
+      {
+        "id": 81,
+        "name": "B01/Icon/shield",
+        "identical": true
+      },
+      {
+        "id": 92,
+        "name": "B01/Icon/check",
+        "identical": true
+      },
+      {
+        "id": 97,
+        "name": "B01/Icon/alert",
+        "identical": true
+      },
+      {
+        "id": 108,
+        "name": "B01/Icon/close",
+        "identical": true
+      },
+      {
+        "id": 116,
+        "name": "B01/Icon/pin",
+        "identical": true
+      },
+      {
+        "id": 124,
+        "name": "B01/Icon/chevron",
+        "identical": true
+      },
+      {
+        "id": 129,
+        "name": "B01/Button/primary",
+        "identical": true
+      },
+      {
+        "id": 131,
+        "name": "B01/Button/secondary",
+        "identical": true
+      },
+      {
+        "id": 133,
+        "name": "B01/Button/quiet",
+        "identical": true
+      },
+      {
+        "id": 135,
+        "name": "B01/Button/disabled",
+        "identical": true
+      },
+      {
+        "id": 137,
+        "name": "B01/Button/focus",
+        "identical": true
+      },
+      {
+        "id": 139,
+        "name": "B01/Button/loading",
+        "identical": true
+      },
+      {
+        "id": 141,
+        "name": "B01/field",
+        "identical": true
+      },
+      {
+        "id": 143,
+        "name": "B01/status",
+        "identical": true
+      },
+      {
+        "id": 145,
+        "name": "B01/KPI",
+        "identical": true
+      },
+      {
+        "id": 148,
+        "name": "B01/Table header",
+        "identical": true
+      },
+      {
+        "id": 150,
+        "name": "B01/Table cell",
+        "identical": true
+      },
+      {
+        "id": 153,
+        "name": "B01/Separator",
+        "identical": true
+      },
+      {
+        "id": 154,
+        "name": "B01/Nav item",
+        "identical": true
+      },
+      {
+        "id": 335,
+        "name": "B01/Sidebar",
+        "identical": true
+      },
+      {
+        "id": 403,
+        "name": "B01/Navigation rail",
+        "identical": true
+      },
+      {
+        "id": 436,
+        "name": "B01/Top navigation",
+        "identical": true
+      },
+      {
+        "id": 11457,
+        "name": "B02/Calendar day",
+        "identical": true
+      }
+    ],
+    "sampledPrimitives": [
+      {
+        "id": 129,
+        "name": "B01/Button/primary",
+        "width": 160,
+        "height": 40,
+        "cornerRadius": 8,
+        "fills": [
+          {
+            "color": "#F5F5F5",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#F5F5F5",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          10,
+          16,
+          10,
+          16
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 131,
+        "name": "B01/Button/secondary",
+        "width": 160,
+        "height": 40,
+        "cornerRadius": 8,
+        "fills": [
+          {
+            "color": "#141414",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#737373",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          10,
+          16,
+          10,
+          16
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "name": "B01/Button/quiet",
+        "width": 160,
+        "height": 40,
+        "cornerRadius": 8,
+        "padding": [
+          10,
+          16,
+          10,
+          16
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 135,
+        "name": "B01/Button/disabled",
+        "width": 160,
+        "height": 40,
+        "cornerRadius": 8,
+        "fills": [
+          {
+            "color": "#1C1C1C",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          10,
+          16,
+          10,
+          16
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 137,
+        "name": "B01/Button/focus",
+        "width": 160,
+        "height": 40,
+        "cornerRadius": 8,
+        "fills": [
+          {
+            "color": "#141414",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#FFFFFF",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 2,
+        "padding": [
+          10,
+          16,
+          10,
+          16
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 139,
+        "name": "B01/Button/loading",
+        "width": 160,
+        "height": 40,
+        "cornerRadius": 8,
+        "fills": [
+          {
+            "color": "#1C1C1C",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#737373",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          10,
+          16,
+          10,
+          16
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 141,
+        "name": "B01/field",
+        "width": 320,
+        "height": 40,
+        "cornerRadius": 8,
+        "fills": [
+          {
+            "color": "#121212",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#737373",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          10,
+          12,
+          10,
+          12
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Regular",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 143,
+        "name": "B01/status",
+        "width": 126,
+        "height": 28,
+        "cornerRadius": 6,
+        "fills": [
+          {
+            "color": "#1C1C1C",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          4,
+          8,
+          4,
+          8
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontStyle": "Semibold",
+            "lineHeight": "18"
+          }
+        ]
+      },
+      {
+        "id": 145,
+        "name": "B01/KPI",
+        "width": 214,
+        "height": 128,
+        "cornerRadius": 12,
+        "fills": [
+          {
+            "color": "#121212",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#414141",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "gap": 8,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          },
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 40,
+            "fontStyle": "Bold",
+            "lineHeight": "48"
+          }
+        ]
+      },
+      {
+        "id": 148,
+        "name": "B01/Table header",
+        "width": 160,
+        "height": 44,
+        "fills": [
+          {
+            "color": "#1C1C1C",
+            "type": "solid"
+          }
+        ],
+        "padding": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "gap": 0,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontStyle": "Semibold",
+            "lineHeight": "18"
+          }
+        ]
+      },
+      {
+        "id": 150,
+        "name": "B01/Table cell",
+        "width": 160,
+        "height": 72,
+        "padding": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "gap": 4,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Regular",
+            "lineHeight": "20"
+          },
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontStyle": "Regular",
+            "lineHeight": "18"
+          }
+        ]
+      },
+      {
+        "id": 153,
+        "name": "B01/Separator",
+        "width": 160,
+        "height": 1,
+        "fills": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "typography": []
+      },
+      {
+        "id": 154,
+        "name": "B01/Nav item",
+        "width": 208,
+        "height": 40,
+        "cornerRadius": 8,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 14,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          }
+        ]
+      },
+      {
+        "id": 335,
+        "name": "B01/Sidebar",
+        "width": 240,
+        "height": 900,
+        "fills": [
+          {
+            "color": "#141414",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 24,
+            "fontStyle": "Semibold",
+            "lineHeight": "32"
+          }
+        ]
+      },
+      {
+        "id": 403,
+        "name": "B01/Navigation rail",
+        "width": 72,
+        "height": 900,
+        "fills": [
+          {
+            "color": "#141414",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "typography": []
+      },
+      {
+        "id": 436,
+        "name": "B01/Top navigation",
+        "width": 1200,
+        "height": 64,
+        "fills": [
+          {
+            "color": "#080808",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          12,
+          32,
+          12,
+          32
+        ],
+        "gap": 0,
+        "typography": []
+      },
+      {
+        "id": 11457,
+        "name": "B02/Calendar day",
+        "width": 104,
+        "height": 88,
+        "fills": [
+          {
+            "color": "#121212",
+            "type": "solid"
+          }
+        ],
+        "strokes": [
+          {
+            "color": "#303030",
+            "type": "solid"
+          }
+        ],
+        "strokeWeight": 1,
+        "padding": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "gap": 4,
+        "typography": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 16,
+            "fontStyle": "Semibold",
+            "lineHeight": "20"
+          },
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontStyle": "Regular",
+            "lineHeight": "18"
+          },
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontStyle": "Regular",
+            "lineHeight": "18"
+          }
+        ]
+      }
+    ],
+    "aliases": 24,
+    "uniqueAliasedIds": [
+      129,
+      131,
+      133,
+      135,
+      137,
+      139,
+      141,
+      143,
+      145,
+      148,
+      150,
+      153,
+      154,
+      335,
+      403,
+      436
+    ]
+  },
+  "graph": {
+    "trees": 36,
+    "roots": [
+      "18-1440",
+      "19-1440",
+      "20-1440",
+      "21-1440",
+      "22-1440",
+      "23-1440",
+      "18-1366",
+      "19-1366",
+      "20-1366",
+      "21-1366",
+      "22-1366",
+      "23-1366",
+      "18-1024",
+      "19-1024",
+      "20-1024",
+      "21-1024",
+      "22-1024",
+      "23-1024",
+      "Filter records",
+      "Scheduled visit",
+      "Original-bin handover",
+      "Payment record",
+      "Subscription change review",
+      "Edit contact",
+      "Edit service location",
+      "Discard changes?",
+      "Create account draft",
+      "Invite company driver",
+      "Driver access review",
+      "Coverage and availability",
+      "Employee reference",
+      "Action unavailable",
+      "B04 scenarios",
+      "Assigned delivery task",
+      "Edit driver contact",
+      "launcher"
+    ],
+    "uniqueNodes": 5281,
+    "textNodes": 2424,
+    "fonts": [
+      "Segoe UI"
+    ],
+    "palette": [
+      "#080808",
+      "#121212",
+      "#141414",
+      "#1C1C1C",
+      "#303030",
+      "#3D3D3D",
+      "#969696",
+      "#B8B8B8",
+      "#F5F5F5"
+    ],
+    "paletteAddedVsB03": [],
+    "pageHeadings": {
+      "current": {
+        "fontFamily": "Segoe UI",
+        "fontSize": 28,
+        "fontStyle": "Bold",
+        "textBoxHeight": 40,
+        "count": 18
+      },
+      "B03": {
+        "fontSize": 32,
+        "fontStyle": "Bold",
+        "textBoxHeight": 40
+      },
+      "authoredSourceLineHeight": 40,
+      "interpretation": "Local B04 long-register-heading choice across six screens and their size studies; not an identical-B03-title claim or replacement global token"
+    },
+    "rows": {
+      "namedCount": 81,
+      "observedHeight": 80,
+      "inheritedCellMasterHeight": 72,
+      "interpretation": "Scoped two-line people/ledger row instance sizing; master remains unchanged"
+    },
+    "variables": {
+      "count": 719,
+      "b04": 143,
+      "types": [
+        "boolean",
+        "number",
+        "string"
+      ],
+      "collections": [
+        "B01 synthetic workspace",
+        "B02 synthetic workspace",
+        "B03 synthetic configuration",
+        "B04 synthetic people and entitlements"
+      ],
+      "interpretation": "Synthetic state/record variables, not visual tokens"
+    },
+    "screens": [
+      {
+        "screen": 18,
+        "width": 1440,
+        "root": 19189,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 19,
+        "width": 1440,
+        "root": 19190,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 20,
+        "width": 1440,
+        "root": 19191,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 21,
+        "width": 1440,
+        "root": 19192,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 22,
+        "width": 1440,
+        "root": 19193,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 23,
+        "width": 1440,
+        "root": 19194,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 18,
+        "width": 1366,
+        "root": 19195,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 19,
+        "width": 1366,
+        "root": 19196,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 20,
+        "width": 1366,
+        "root": 19197,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 21,
+        "width": 1366,
+        "root": 19198,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 22,
+        "width": 1366,
+        "root": 19199,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 23,
+        "width": 1366,
+        "root": 19200,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 18,
+        "width": 1024,
+        "root": 19201,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 19,
+        "width": 1024,
+        "root": 19202,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 20,
+        "width": 1024,
+        "root": 19203,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 21,
+        "width": 1024,
+        "root": 19204,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 22,
+        "width": 1024,
+        "root": 19205,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "screen": 23,
+        "width": 1024,
+        "root": 19206,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      }
+    ]
+  },
+  "authoredSourceOnly": {
+    "source": "design/automation/admin-b04/build.mjs",
+    "observations": [
+      "B04 page headings are authored 28/40 Bold.",
+      "Panels are authored 12px radius, #121212 fill, 1px #414141 outline, 20px padding and 16px internal gaps.",
+      "Dialog shells are authored 12px radius, #141414 fill, #414141 outline and 24px padding.",
+      "Table wrapper is authored clipped with horizontal overflow; inner table minimum width 1062. 1024 study adds First columns and Show actions controls.",
+      "Main workspace is authored with vertical overflow."
+    ],
+    "limit": "General native-trees.json intentionally omits lineHeight, cornerRadius, strokes/strokeWeight and overflow. Those values are not represented as independently queried current properties; master dumps contain their own actual shape/stroke/line-height properties."
+  },
+  "visibleEvidence": {
+    "method": "Each listed local PNG opened through view_image; sampled comparison, not all 58 exports",
+    "count": 17,
+    "files": [
+      {
+        "path": "design/references/Dumpiit Waste Services Dashboard.png",
+        "sha256": "b37663fa39c367d174076caf527ea785a319cd59bcad1ef5f134b29206095397"
+      },
+      {
+        "path": "design/exports/admin-B03-v0.1/A16.png",
+        "sha256": "c8034eda272eb8b7e4ee814d921123f330a524cffc725373c570d81c2113acd3"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A18.png",
+        "sha256": "d513fd4e4cc9252151edb9ce7c4023b0f8900ca895a3f5b850005832b067a0b2"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A19.png",
+        "sha256": "eb0f9038d7cfe19c392066f4c051457c8e3c07b2f6b3c7e6b62e7c20aa2f9225"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A20.png",
+        "sha256": "24132d5f0802574aa34eada2c621f0a0cff1bf0ebbe04a18441cabffff52279c"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A21.png",
+        "sha256": "05a4d69cad1a03123800d370e075f15bad9b9b2537289cdd9547cc994cdd555f"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A22.png",
+        "sha256": "dfe3c7401aec7721e17e4ae8e25377d1b204c80fbba22ad479e53665a8b770d8"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A23.png",
+        "sha256": "dc20f42591e95e7a69ce116c9f6ea7429e67559c20c05da1d7a6370ae38d076f"
+      },
+      {
+        "path": ".impeccable/review/admin-b04/A19-1024.png",
+        "sha256": "7fe63c2d8b665f0a75ef157ac77d34299e0c509f6bce7d0c64b682d8e0e1271a"
+      },
+      {
+        "path": ".impeccable/review/admin-b04/A21-1024.png",
+        "sha256": "1cd9532f629d7170d9a16c876a64e8c24c3bb517f6261bff889d3f86ac09ebd5"
+      },
+      {
+        "path": ".impeccable/review/admin-b04/A23-1024.png",
+        "sha256": "1e8f43f06832ae169b617c99732e19a314cf71be784d9c535cc28127e22fbd42"
+      },
+      {
+        "path": ".impeccable/review/admin-b04/A18-1366.png",
+        "sha256": "a47bec2efc9a4b3451639fda60964cb98f522b376b846a2e0b07a7d08695f1e3"
+      },
+      {
+        "path": ".impeccable/review/admin-b04/A23-1366.png",
+        "sha256": "997b1ef548df3940f46c8d87a017a102b5b901dae3fdca5e417854fb9635014b"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A21-Kofi-payment-source.png",
+        "sha256": "4f505f394a02d65232e13b2cdba9dd2ae28be30c3b1f4f8bffc29e4e0aa9ba9d"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A19-pending-renewal-payment.png",
+        "sha256": "5bd4f0fafe33e4bb46b768044101a3378de6adafe13264d03b39c42545b3cbbb"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A23-Kwame-revocation-one-collection.png",
+        "sha256": "8e286fc2c6c96a293004507408c4313b0a88427e62299de840b3d5c2be8290d1"
+      },
+      {
+        "path": "design/exports/admin-B04-v0.1/A22-Kwame-revoked-in-list.png",
+        "sha256": "19bafac3a152c1c83ad1ac73df26d1bb8a8172ad0d662e7e29c1c3b6fa5d4947"
+      }
+    ],
+    "observations": [
+      "Same neutral shell, white primary actions, grey selected navigation and outlined controls.",
+      "All six main screens preserve purpose-first table/detail structure.",
+      "1366 samples keep full sidebar; 1024 samples use rail and stacked account/driver detail panels.",
+      "Narrow A19 shows a bounded table clip rather than type shrinking; actual horizontal interaction behaviour is outside this visual check.",
+      "Kofi payment shows COL-M5-01 and Back to customer account; pending renewal explicitly shows PAY-REN-AMA01 and no new period/entitlements.",
+      "Kwame revocation shows one collection retained; list shows access revoked, while Yaw retains two handovers."
+    ]
+  },
+  "finish": {
+    "review": ".impeccable/review/admin-b04/finish-review.md",
+    "disposition": "ship",
+    "scope": "Same reviewer scored the two material fixes resolved; this is not a fresh whole-surface verdict or owner approval",
+    "graphCheckReport": "design/automation/admin-b04/check-results.json",
+    "checks": 34,
+    "passed": 34,
+    "graphEvaluationExecutedByDocumenter": false,
+    "reopenEvidence": {
+      "reloadedDocument": 12,
+      "clean": true,
+      "pages": 18,
+      "variables": 719,
+      "reopenRepairs": [],
+      "comparison": [
+        {
+          "path": "design/exports/admin-B04-v0.1/A19.png",
+          "width": 1440,
+          "height": 900,
+          "imageDataSha256": "6bab66d785c12e23da579f6e984229abace74f6b688f5dd39a101b0f1a9aa613"
+        },
+        {
+          "path": ".impeccable/review/admin-b04/reopen-A19.png",
+          "width": 1440,
+          "height": 900,
+          "imageDataSha256": "6bab66d785c12e23da579f6e984229abace74f6b688f5dd39a101b0f1a9aa613"
+        }
+      ],
+      "pixelsIdentical": true
+    },
+    "reopenExecutedByDocumenter": false
+  },
+  "driftNotCanonized": [
+    "DESIGN.md has mobile frontmatter and historical acceptance/stage text; its Admin section still says planning/proposed.",
+    "PRODUCT.md current B04 authority precedes older B01-pending/A07-held wording.",
+    ".impeccable/design.json is generated for earlier mobile-stage context (2026-11-18); existing context reports stale sidecar/dead relative paths/unset build-path metadata.",
+    "Older Admin proposed28/36 Semibold, B03 observed32/40 Bold and local B04 observed28px Bold do not establish one updated global heading token.",
+    "Inherited temporary monochrome Dumpiit text identifier is not final Admin-logo approval; identity, retention/legal, staff capabilities and O1-O8 remain unresolved."
+  ],
+  "notRun": [
+    "FigCraft mutations or playback by this documenter",
+    "doctor or metadata repair",
+    "detector",
+    "browser/DOM/runtime checker",
+    "frontend scaffolding",
+    "native-device, OS keyboard, screen-reader or accessibility certification",
+    "backend/provider effects"
+  ],
+  "correctionsByDocumenter": []
+}

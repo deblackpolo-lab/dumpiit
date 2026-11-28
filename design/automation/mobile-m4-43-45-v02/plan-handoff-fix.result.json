@@ -1,0 +1,28 @@
+[
+  {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "[\n  {\n    \"ok\": true\n  },\n  {\n    \"index\": 0\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"index\": 0\n  },\n  {\n    \"ok\": true\n  },\n  {\n    \"ok\": true\n  }\n]",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  },
+  {
+    "id": 3,
+    "jsonrpc": "2.0",
+    "result": {
+      "content": [
+        {
+          "text": "{\n  \"bytes\": 35284985,\n  \"path\": \"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M4-43-45-v0.2.figcraft\"\n}",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    }
+  }
+]

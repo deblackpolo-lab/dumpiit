@@ -1,0 +1,191 @@
+{
+  "milestone": "Admin A50–A55",
+  "date": "2026-11-27",
+  "ownerStatus": "Pending functional review",
+  "scope": [
+    "A50 Consumable stock",
+    "A51 Stock item details",
+    "A52 Stock movement ledger",
+    "A53 Physical stock count",
+    "A54 Company equipment/assets",
+    "A55 Losses/damage"
+  ],
+  "routes": [
+    "/stock",
+    "/stock/:id",
+    "/stock-movements",
+    "/stock-counts",
+    "/assets",
+    "/incidents"
+  ],
+  "commands": {
+    "typecheck": {
+      "command": "npm run typecheck",
+      "result": "PASS"
+    },
+    "lint": {
+      "command": "npm run lint",
+      "result": "PASS"
+    },
+    "build": {
+      "command": "npm run build",
+      "result": "PASS",
+      "viteReportedJavaScriptKB": 819.59,
+      "viteReportedJavaScriptGzipKB": 213.91,
+      "viteReportedCssKB": 20.18,
+      "advisory": "Existing Vite 500kB chunk advisory remains; bundle splitting/profiling is deferred.",
+      "files": [
+        {
+          "name": "index-BnmxUB3t.css",
+          "bytes": 20182
+        },
+        {
+          "name": "index-DLHLT4Jw.js",
+          "bytes": 819590
+        }
+      ]
+    },
+    "unit": {
+      "file": "unit-results.json",
+      "total": 212,
+      "passed": 212,
+      "failed": 0,
+      "success": true,
+      "newInventoryCases": 22,
+      "priorCases": 190
+    }
+  },
+  "installedChrome": {
+    "executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "fullRegression": {
+      "file": "browser-full-regression-results.json",
+      "startTime": "2026-11-27T11:14:07.044Z",
+      "duration": 341010.724,
+      "expected": 132,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "finalInventory": {
+      "file": "browser-final-inventory-results.json",
+      "startTime": "2026-11-27T11:21:37.514Z",
+      "duration": 50765.630000000005,
+      "expected": 16,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "finalCapture": {
+      "file": "browser-final-capture-results.json",
+      "startTime": "2026-11-27T11:25:17.119Z",
+      "duration": 7644.819,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "finalSavedCountEditorAndStaleConflict": {
+      "file": "browser-final-count-results.json",
+      "startTime": "2026-11-27T11:28:08.051Z",
+      "duration": 7411.215,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "interpretation": "132 distinct full-suite cases (116 prior +16 inventory). The final16, capture1 and count2 are focused repeats/refinements, not additional distinct cases. Earlier modules were not rerun after final local inventory UI/copy refinements; affected checks were repeated.",
+    "initialFailure": "Initial inventory run15/16: the test selected readonly instead of the existing read-only option. Test selector corrected; all later runs passed. Original initial report/artifacts preserved."
+  },
+  "persistence": {
+    "key": "dumpiit.admin.synthetic.v1",
+    "fromVersion": 8,
+    "version": 9,
+    "noHydrationWrite": true,
+    "validatedLegacyRecoveryAndConfirmedReset": true
+  },
+  "sourcePreservation": {
+    "checked": 2721,
+    "changed": [],
+    "time": "2026-11-27T11:16:22.152Z",
+    "scope": "Original native documents, references, assets and exports from the preserved baseline; new frontend evidence is separate."
+  },
+  "artworkCopies": [
+    {
+      "name": "small.png",
+      "sha256": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea",
+      "identical": true
+    },
+    {
+      "name": "medium.png",
+      "sha256": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2",
+      "identical": true
+    },
+    {
+      "name": "large.png",
+      "sha256": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc",
+      "identical": true
+    },
+    {
+      "name": "open-bed-truck.png",
+      "sha256": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a",
+      "identical": true
+    },
+    {
+      "name": "box-truck.png",
+      "sha256": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9",
+      "identical": true
+    }
+  ],
+  "previews": {
+    "index": "preview-inspection.json",
+    "captured": 40,
+    "selectedOpenedAndInspected": 28
+  },
+  "policies": {
+    "unresolved": [
+      "O1",
+      "O2",
+      "O3",
+      "O4",
+      "O5",
+      "O6",
+      "O7",
+      "O8"
+    ],
+    "emphasis": [
+      "O2",
+      "O7",
+      "O8"
+    ],
+    "figcraftHistoricalAcceptance": "BLOCKED"
+  },
+  "limits": [
+    "Synthetic browser-local records only",
+    "No native mobile, OS-keyboard, screen-reader or FigCraft playback claim",
+    "No real warehouse/physical measurement, accounting compliance, payroll enforcement or backend-authorisation testing",
+    "No new financial posting or provider integration"
+  ],
+  "stop": "A55 for owner functional review. A56 onward, broad visual polish, mobile/public, backend/database/providers, real operations and deployment remain held.",
+  "sourceFiles": [
+    {
+      "file": "packages/domain/src/inventory.ts",
+      "sha256": "cb87f336e05a21493e84160d25ddd4d787b6720b605cac706f69aba37af9847c"
+    },
+    {
+      "file": "apps/admin/src/pages/Inventory.tsx",
+      "sha256": "e2e57dfdb69e4ac2f64534acc3a76594916b259d7aa9e5f43eec46a4c02c7431"
+    },
+    {
+      "file": "apps/admin/src/data/persistence.ts",
+      "sha256": "6564af825a1b8ee2d4c6ee3bac575281d1d82073841f7a5312e0fbd473e82164"
+    },
+    {
+      "file": "apps/admin/src/test/inventory.test.ts",
+      "sha256": "891a2f773860164eb4a8d8c434b82313854caf562d3a047327e775338a0e462e"
+    },
+    {
+      "file": "apps/admin/e2e/inventory.spec.ts",
+      "sha256": "c76dabbc8d5492e4dc90927eece6e310ec2a131c42a4749801d8987c051b6d4d"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 15,
+      "label": "Prepare clean primary fixtures and full-scroll review studies",
+      "commands": [
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12137
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12144
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12151
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12155
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12158
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13955
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13954
+            ],
+            "props": {
+              "visible": true
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13956
+            ],
+            "props": {
+              "visible": true
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12345
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12357
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12365
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12373
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12668
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12717
+            ],
+            "props": {
+              "y": -455
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12797
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12824
+            ],
+            "props": {
+              "y": -84
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12855
+            ],
+            "props": {
+              "y": -637
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12960
+            ],
+            "props": {
+              "y": -359
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13016
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13065
+            ],
+            "props": {
+              "y": -370
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13145
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13172
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13203
+            ],
+            "props": {
+              "y": -592
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13308
+            ],
+            "props": {
+              "y": -318
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13364
+            ],
+            "props": {
+              "y": -278
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13444
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13493
+            ],
+            "props": {
+              "y": -182
+            }
+          }
+        },
+        {
+          "command": "edit.duplicate",
+          "params": {
+            "ids": [
+              12160
+            ],
+            "dx": 0,
+            "dy": 0,
+            "map": true
+          },
+          "as": "fullReview_overview"
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "ids/0"
+              }
+            ],
+            "parent": 8694
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "ids/0"
+              }
+            ],
+            "props": {
+              "x": 0,
+              "y": 4900,
+              "width": 390,
+              "height": 1124,
+              "name": "20 / BK-10 · full scroll audit · overview",
+              "pluginData": {
+                "dumpit.primary": "false",
+                "dumpit.number": "20",
+                "dumpit.variant": "Full scroll audit; not an initial phone viewport"
+              }
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "map/12176"
+              }
+            ],
+            "props": {
+              "y": 152,
+              "height": 792
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "map/12177"
+              }
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "map/12178"
+              }
+            ],
+            "props": {
+              "y": 960
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "map/12181"
+              }
+            ],
+            "props": {
+              "y": 1032
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_overview",
+                "field": "map/12169"
+              }
+            ],
+            "props": {
+              "y": 1110
+            }
+          }
+        },
+        {
+          "command": "edit.duplicate",
+          "params": {
+            "ids": [
+              11452
+            ],
+            "dx": 0,
+            "dy": 0,
+            "map": true
+          },
+          "as": "fullReview_compact"
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "ids/0"
+              }
+            ],
+            "parent": 8694
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "ids/0"
+              }
+            ],
+            "props": {
+              "x": 454,
+              "y": 4900,
+              "width": 375,
+              "height": 1124,
+              "name": "20 / BK-10 · full scroll audit · compact",
+              "pluginData": {
+                "dumpit.primary": "false",
+                "dumpit.number": "20",
+                "dumpit.variant": "Full scroll audit; not an initial phone viewport"
+              }
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "map/11468"
+              }
+            ],
+            "props": {
+              "y": 152,
+              "height": 792
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "map/11469"
+              }
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "map/11470"
+              }
+            ],
+            "props": {
+              "y": 960
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "map/11473"
+              }
+            ],
+            "props": {
+              "y": 1032
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_compact",
+                "field": "map/11461"
+              }
+            ],
+            "props": {
+              "y": 1110
+            }
+          }
+        },
+        {
+          "command": "edit.duplicate",
+          "params": {
+            "ids": [
+              11806
+            ],
+            "dx": 0,
+            "dy": 0,
+            "map": true
+          },
+          "as": "fullReview_large"
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "ids/0"
+              }
+            ],
+            "parent": 8694
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "ids/0"
+              }
+            ],
+            "props": {
+              "x": 908,
+              "y": 4900,
+              "width": 390,
+              "height": 1216,
+              "name": "20 / BK-10 · full scroll audit · large",
+              "pluginData": {
+                "dumpit.primary": "false",
+                "dumpit.number": "20",
+                "dumpit.variant": "Full scroll audit; not an initial phone viewport"
+              }
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "map/11822"
+              }
+            ],
+            "props": {
+              "y": 164,
+              "height": 872
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "map/11823"
+              }
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "map/11824"
+              }
+            ],
+            "props": {
+              "y": 1052
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "map/11827"
+              }
+            ],
+            "props": {
+              "y": 1124
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullReview_large",
+                "field": "map/11815"
+              }
+            ],
+            "props": {
+              "y": 1202
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 15,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft"
+    }
+  }
+]

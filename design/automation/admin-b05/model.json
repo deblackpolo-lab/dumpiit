@@ -1,0 +1,2071 @@
+{
+  "document": 15,
+  "pages": {
+    "main": 24485,
+    "layouts": 24486,
+    "dialogs": 24487,
+    "review": 24488
+  },
+  "main": {
+    "24": {
+      "num": 24,
+      "w": 1440,
+      "root": 24489,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 24571,
+      "view": 24646,
+      "body": 24647,
+      "content": 24695,
+      "table": {
+        "root": 24706,
+        "inner": 24707,
+        "rows": [
+          24719,
+          24735,
+          24751,
+          24767,
+          24783,
+          24799,
+          24815
+        ]
+      }
+    },
+    "25": {
+      "num": 25,
+      "w": 1440,
+      "root": 24490,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 24834,
+      "view": 24909,
+      "body": 24910,
+      "content": 24958
+    },
+    "26": {
+      "num": 26,
+      "w": 1440,
+      "root": 24491,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 25115,
+      "view": 25190,
+      "body": 25191,
+      "content": 25239,
+      "table": {
+        "root": 25250,
+        "inner": 25251,
+        "rows": [
+          25263,
+          25279,
+          25295,
+          25311
+        ]
+      }
+    },
+    "27": {
+      "num": 27,
+      "w": 1440,
+      "root": 24492,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 25331,
+      "view": 25406,
+      "body": 25407,
+      "content": 25455
+    }
+  },
+  "layouts": {
+    "24-1366": {
+      "num": 24,
+      "w": 1366,
+      "root": 24493,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 25609,
+      "view": 25684,
+      "body": 25685,
+      "content": 25733,
+      "table": {
+        "root": 25744,
+        "inner": 25745,
+        "rows": [
+          25757,
+          25773,
+          25789,
+          25805,
+          25821,
+          25837,
+          25853
+        ]
+      }
+    },
+    "25-1366": {
+      "num": 25,
+      "w": 1366,
+      "root": 24494,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 25872,
+      "view": 25947,
+      "body": 25948,
+      "content": 25996
+    },
+    "26-1366": {
+      "num": 26,
+      "w": 1366,
+      "root": 24495,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 26153,
+      "view": 26228,
+      "body": 26229,
+      "content": 26277,
+      "table": {
+        "root": 26288,
+        "inner": 26289,
+        "rows": [
+          26301,
+          26317,
+          26333,
+          26349
+        ]
+      }
+    },
+    "27-1366": {
+      "num": 27,
+      "w": 1366,
+      "root": 24496,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 26369,
+      "view": 26444,
+      "body": 26445,
+      "content": 26493
+    },
+    "24-1024": {
+      "num": 24,
+      "w": 1024,
+      "root": 24497,
+      "side": 72,
+      "c": 888,
+      "sidebar": 26647,
+      "view": 26691,
+      "body": 26692,
+      "content": 26740,
+      "table": {
+        "root": 26751,
+        "inner": 26752,
+        "rows": [
+          26764,
+          26780,
+          26796,
+          26812,
+          26828,
+          26844,
+          26860
+        ]
+      }
+    },
+    "25-1024": {
+      "num": 25,
+      "w": 1024,
+      "root": 24498,
+      "side": 72,
+      "c": 888,
+      "sidebar": 26886,
+      "view": 26930,
+      "body": 26931,
+      "content": 26979
+    },
+    "26-1024": {
+      "num": 26,
+      "w": 1024,
+      "root": 24499,
+      "side": 72,
+      "c": 888,
+      "sidebar": 27143,
+      "view": 27187,
+      "body": 27188,
+      "content": 27236,
+      "table": {
+        "root": 27247,
+        "inner": 27248,
+        "rows": [
+          27260,
+          27276,
+          27292,
+          27308
+        ]
+      }
+    },
+    "27-1024": {
+      "num": 27,
+      "w": 1024,
+      "root": 24500,
+      "side": 72,
+      "c": 888,
+      "sidebar": 27335,
+      "view": 27379,
+      "body": 27380,
+      "content": 27428
+    }
+  },
+  "screens": [
+    {
+      "num": 24,
+      "w": 1440,
+      "root": 24489,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 24571,
+      "view": 24646,
+      "body": 24647,
+      "content": 24695,
+      "table": {
+        "root": 24706,
+        "inner": 24707,
+        "rows": [
+          24719,
+          24735,
+          24751,
+          24767,
+          24783,
+          24799,
+          24815
+        ]
+      }
+    },
+    {
+      "num": 25,
+      "w": 1440,
+      "root": 24490,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 24834,
+      "view": 24909,
+      "body": 24910,
+      "content": 24958
+    },
+    {
+      "num": 26,
+      "w": 1440,
+      "root": 24491,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 25115,
+      "view": 25190,
+      "body": 25191,
+      "content": 25239,
+      "table": {
+        "root": 25250,
+        "inner": 25251,
+        "rows": [
+          25263,
+          25279,
+          25295,
+          25311
+        ]
+      }
+    },
+    {
+      "num": 27,
+      "w": 1440,
+      "root": 24492,
+      "side": 240,
+      "c": 1136,
+      "sidebar": 25331,
+      "view": 25406,
+      "body": 25407,
+      "content": 25455
+    },
+    {
+      "num": 24,
+      "w": 1366,
+      "root": 24493,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 25609,
+      "view": 25684,
+      "body": 25685,
+      "content": 25733,
+      "table": {
+        "root": 25744,
+        "inner": 25745,
+        "rows": [
+          25757,
+          25773,
+          25789,
+          25805,
+          25821,
+          25837,
+          25853
+        ]
+      }
+    },
+    {
+      "num": 25,
+      "w": 1366,
+      "root": 24494,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 25872,
+      "view": 25947,
+      "body": 25948,
+      "content": 25996
+    },
+    {
+      "num": 26,
+      "w": 1366,
+      "root": 24495,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 26153,
+      "view": 26228,
+      "body": 26229,
+      "content": 26277,
+      "table": {
+        "root": 26288,
+        "inner": 26289,
+        "rows": [
+          26301,
+          26317,
+          26333,
+          26349
+        ]
+      }
+    },
+    {
+      "num": 27,
+      "w": 1366,
+      "root": 24496,
+      "side": 240,
+      "c": 1062,
+      "sidebar": 26369,
+      "view": 26444,
+      "body": 26445,
+      "content": 26493
+    },
+    {
+      "num": 24,
+      "w": 1024,
+      "root": 24497,
+      "side": 72,
+      "c": 888,
+      "sidebar": 26647,
+      "view": 26691,
+      "body": 26692,
+      "content": 26740,
+      "table": {
+        "root": 26751,
+        "inner": 26752,
+        "rows": [
+          26764,
+          26780,
+          26796,
+          26812,
+          26828,
+          26844,
+          26860
+        ]
+      }
+    },
+    {
+      "num": 25,
+      "w": 1024,
+      "root": 24498,
+      "side": 72,
+      "c": 888,
+      "sidebar": 26886,
+      "view": 26930,
+      "body": 26931,
+      "content": 26979
+    },
+    {
+      "num": 26,
+      "w": 1024,
+      "root": 24499,
+      "side": 72,
+      "c": 888,
+      "sidebar": 27143,
+      "view": 27187,
+      "body": 27188,
+      "content": 27236,
+      "table": {
+        "root": 27247,
+        "inner": 27248,
+        "rows": [
+          27260,
+          27276,
+          27292,
+          27308
+        ]
+      }
+    },
+    {
+      "num": 27,
+      "w": 1024,
+      "root": 24500,
+      "side": 72,
+      "c": 888,
+      "sidebar": 27335,
+      "view": 27379,
+      "body": 27380,
+      "content": 27428
+    }
+  ],
+  "dialogs": {
+    "Employee editor": {
+      "root": 24501,
+      "w": 632,
+      "close": 24504
+    },
+    "Employee status review": {
+      "root": 24506,
+      "w": 672,
+      "close": 24509
+    },
+    "Staff invitation review": {
+      "root": 24511,
+      "w": 592,
+      "close": 24514
+    },
+    "Effective terms proposal": {
+      "root": 24516,
+      "w": 632,
+      "close": 24519
+    },
+    "Pay source summary": {
+      "root": 24521,
+      "w": 632,
+      "close": 24524
+    },
+    "Vehicle editor": {
+      "root": 24526,
+      "w": 632,
+      "close": 24529
+    },
+    "Maintenance proposal": {
+      "root": 24531,
+      "w": 672,
+      "close": 24534
+    },
+    "Affected assignments": {
+      "root": 24536,
+      "w": 712,
+      "close": 24539
+    },
+    "Fuel issue record": {
+      "root": 24541,
+      "w": 632,
+      "close": 24544
+    },
+    "Access unavailable": {
+      "root": 24546,
+      "w": 512,
+      "close": 24549
+    },
+    "Discard changes?": {
+      "root": 24551,
+      "w": 492,
+      "close": 24554
+    },
+    "Filter employees": {
+      "root": 24556,
+      "w": 512,
+      "close": 24559
+    },
+    "Filter vehicles": {
+      "root": 24561,
+      "w": 512,
+      "close": 24564
+    },
+    "B05 scenarios": {
+      "root": 24566,
+      "w": 712,
+      "close": 24569
+    },
+    "Vehicle unavailable for dispatch": {
+      "root": 28035,
+      "w": 552
+    }
+  },
+  "V": {
+    "b5Read": "VariableID:720",
+    "b5EmpRead": "VariableID:721",
+    "b5EmpWrite": "VariableID:722",
+    "b5PayRead": "VariableID:723",
+    "b5PayWrite": "VariableID:724",
+    "b5AccessWrite": "VariableID:725",
+    "b5FleetRead": "VariableID:726",
+    "b5FleetWrite": "VariableID:727",
+    "b5FuelRead": "VariableID:728",
+    "b5Module": "VariableID:729",
+    "b5Load": "VariableID:730",
+    "b5Ready": "VariableID:731",
+    "b5Loading": "VariableID:732",
+    "b5Empty": "VariableID:733",
+    "b5NoResults": "VariableID:734",
+    "b5Failure": "VariableID:735",
+    "b5Denied": "VariableID:736",
+    "b5Stale": "VariableID:737",
+    "b5Emp": "VariableID:738",
+    "b5EmpID": "VariableID:739",
+    "b5EmpName": "VariableID:740",
+    "b5EmpEmail": "VariableID:741",
+    "b5EmpRole": "VariableID:742",
+    "b5EmpTeam": "VariableID:743",
+    "b5EmpStart": "VariableID:744",
+    "b5EmpArea": "VariableID:745",
+    "b5EmpAccess": "VariableID:746",
+    "b5EmpResponsibility": "VariableID:747",
+    "b5EmpStatus": "VariableID:748",
+    "b5LinkedDriver": "VariableID:749",
+    "b5NoDriver": "VariableID:750",
+    "b5EmployeeTab": "VariableID:751",
+    "b5Employment": "VariableID:752",
+    "b5Pay": "VariableID:753",
+    "b5History": "VariableID:754",
+    "b5PayVisible": "VariableID:755",
+    "b5PayRestricted": "VariableID:756",
+    "b5PayHasRecords": "VariableID:757",
+    "b5NoPayRecords": "VariableID:758",
+    "b5FutureDate": "VariableID:759",
+    "b5Query": "VariableID:760",
+    "b5EmpSearch": "VariableID:761",
+    "b5EmpFilter": "VariableID:762",
+    "b5EmpFilterLabel": "VariableID:763",
+    "b5FleetQuery": "VariableID:764",
+    "b5FleetSearch": "VariableID:765",
+    "b5FleetFilter": "VariableID:766",
+    "b5FleetFilterLabel": "VariableID:767",
+    "b5Info": "VariableID:768",
+    "b5InfoShow": "VariableID:769",
+    "b5Dirty": "VariableID:770",
+    "b5Error": "VariableID:771",
+    "b5ErrorText": "VariableID:772",
+    "b5Create": "VariableID:773",
+    "b5DraftName": "VariableID:774",
+    "b5DraftEmail": "VariableID:775",
+    "b5DraftRole": "VariableID:776",
+    "b5DraftID": "VariableID:777",
+    "b5DraftLocation": "VariableID:778",
+    "b5Duplicate": "VariableID:779",
+    "b5NewSaved": "VariableID:780",
+    "b5InvitationState": "VariableID:781",
+    "b5Reason": "VariableID:782",
+    "b5ReasonError": "VariableID:783",
+    "b5StaffStage": "VariableID:784",
+    "b5StaffReview": "VariableID:785",
+    "b5StaffPending": "VariableID:786",
+    "b5StaffFailed": "VariableID:787",
+    "b5StaffSaved": "VariableID:788",
+    "b5StaffFail": "VariableID:789",
+    "b5StatusTarget": "VariableID:790",
+    "b5PaySource": "VariableID:791",
+    "b5PaySourceState": "VariableID:792",
+    "b5PaySourceOwner": "VariableID:793",
+    "b5TermsDate": "VariableID:794",
+    "b5TermsSaved": "VariableID:795",
+    "b5Vehicle": "VariableID:796",
+    "b5Reg": "VariableID:797",
+    "b5Category": "VariableID:798",
+    "b5CategoryID": "VariableID:799",
+    "b5VehicleDriver": "VariableID:800",
+    "b5VehicleRoute": "VariableID:801",
+    "b5VehicleWork": "VariableID:802",
+    "b5AffectedCount": "VariableID:803",
+    "b5VehicleState": "VariableID:804",
+    "b5Condition": "VariableID:805",
+    "b5Restricted": "VariableID:806",
+    "b5VYaw": "VariableID:807",
+    "b5VKwame": "VariableID:808",
+    "b5VUnassigned": "VariableID:809",
+    "b5VMaintenance": "VariableID:810",
+    "b5HasDriver": "VariableID:811",
+    "b5NoVehicleDriver": "VariableID:812",
+    "b5VehicleTab": "VariableID:813",
+    "b5VehicleOverview": "VariableID:814",
+    "b5Maintenance": "VariableID:815",
+    "b5Assignments": "VariableID:816",
+    "b5Fuel": "VariableID:817",
+    "b5FuelVisible": "VariableID:818",
+    "b5FuelRestricted": "VariableID:819",
+    "b5FuelHasIssue": "VariableID:820",
+    "b5NoFuelIssue": "VariableID:821",
+    "b5ProposalStatus": "VariableID:822",
+    "b5ProposalStart": "VariableID:823",
+    "b5ProposalEnd": "VariableID:824",
+    "b5ProposalReason": "VariableID:825",
+    "b5ProposalDirty": "VariableID:826",
+    "b5ProposalSaved": "VariableID:827",
+    "b5ImpactStage": "VariableID:828",
+    "b5ImpactReview": "VariableID:829",
+    "b5ImpactPending": "VariableID:830",
+    "b5ImpactFailed": "VariableID:831",
+    "b5ImpactSaved": "VariableID:832",
+    "b5ImpactFail": "VariableID:833",
+    "b5ImpactResult": "VariableID:834",
+    "b5VehicleCreate": "VariableID:835",
+    "b5DraftReg": "VariableID:836",
+    "b5DraftCategory": "VariableID:837",
+    "b5VehicleDraftSaved": "VariableID:838",
+    "b5MultiArea": "VariableID:839",
+    "b5AutoDialog": "VariableID:840",
+    "b5FutureTerms": "VariableID:841",
+    "b5E0Status": "VariableID:842",
+    "b5E0Contact": "VariableID:843",
+    "b5E0Future": "VariableID:844",
+    "b5ShowE0": "VariableID:845",
+    "b5E1Status": "VariableID:846",
+    "b5E1Contact": "VariableID:847",
+    "b5E1Future": "VariableID:848",
+    "b5ShowE1": "VariableID:849",
+    "b5E2Status": "VariableID:850",
+    "b5E2Contact": "VariableID:851",
+    "b5E2Future": "VariableID:852",
+    "b5ShowE2": "VariableID:853",
+    "b5E3Status": "VariableID:854",
+    "b5E3Contact": "VariableID:855",
+    "b5E3Future": "VariableID:856",
+    "b5ShowE3": "VariableID:857",
+    "b5E4Status": "VariableID:858",
+    "b5E4Contact": "VariableID:859",
+    "b5E4Future": "VariableID:860",
+    "b5ShowE4": "VariableID:861",
+    "b5E5Status": "VariableID:862",
+    "b5E5Contact": "VariableID:863",
+    "b5E5Future": "VariableID:864",
+    "b5ShowE5": "VariableID:865",
+    "b5E6Status": "VariableID:866",
+    "b5E6Contact": "VariableID:867",
+    "b5E6Future": "VariableID:868",
+    "b5ShowE6": "VariableID:869",
+    "b5V0Status": "VariableID:870",
+    "b5V0Restricted": "VariableID:871",
+    "b5ShowV0": "VariableID:872",
+    "b5V1Status": "VariableID:873",
+    "b5V1Restricted": "VariableID:874",
+    "b5ShowV1": "VariableID:875",
+    "b5V2Status": "VariableID:876",
+    "b5V2Restricted": "VariableID:877",
+    "b5ShowV2": "VariableID:878",
+    "b5V3Status": "VariableID:879",
+    "b5V3Restricted": "VariableID:880",
+    "b5ShowV3": "VariableID:881",
+    "b5CapacityApproved": "VariableID:882",
+    "b5DirectoryTeamPay0": "VariableID:883",
+    "b5DirectoryTeamPay1": "VariableID:884",
+    "b5DirectoryTeamPay2": "VariableID:885",
+    "b5DirectoryTeamPay3": "VariableID:886",
+    "b5DirectoryTeamPay4": "VariableID:887",
+    "b5DirectoryTeamPay5": "VariableID:888",
+    "b5DirectoryTeamPay6": "VariableID:889"
+  },
+  "defaults": {
+    "b5Read": true,
+    "b5EmpRead": true,
+    "b5EmpWrite": true,
+    "b5PayRead": true,
+    "b5PayWrite": true,
+    "b5AccessWrite": true,
+    "b5FleetRead": true,
+    "b5FleetWrite": true,
+    "b5FuelRead": true,
+    "b5Module": 24,
+    "b5Load": 0,
+    "b5Ready": true,
+    "b5Loading": false,
+    "b5Empty": false,
+    "b5NoResults": false,
+    "b5Failure": false,
+    "b5Denied": false,
+    "b5Stale": false,
+    "b5Emp": 0,
+    "b5EmpID": "EMP-007",
+    "b5EmpName": "Yaw Owusu",
+    "b5EmpEmail": "yaw.owusu@example.com",
+    "b5EmpRole": "Driver",
+    "b5EmpTeam": "Operations",
+    "b5EmpStart": "6 Jan 2027 · Fixture",
+    "b5EmpArea": "Spintex / Baatsona",
+    "b5EmpAccess": "DRV-007 · Authorised",
+    "b5EmpResponsibility": "Assigned collections, original returns and temporary retrievals",
+    "b5EmpStatus": "Active",
+    "b5LinkedDriver": true,
+    "b5NoDriver": false,
+    "b5EmployeeTab": 0,
+    "b5Employment": true,
+    "b5Pay": false,
+    "b5History": false,
+    "b5PayVisible": false,
+    "b5PayRestricted": false,
+    "b5PayHasRecords": true,
+    "b5NoPayRecords": false,
+    "b5FutureDate": "1 Mar 2027 · Draft",
+    "b5Query": "Search name or employee ID",
+    "b5EmpSearch": 0,
+    "b5EmpFilter": 0,
+    "b5EmpFilterLabel": "All employees",
+    "b5FleetQuery": "Search registration or driver",
+    "b5FleetSearch": 0,
+    "b5FleetFilter": 0,
+    "b5FleetFilterLabel": "All vehicles",
+    "b5Info": "",
+    "b5InfoShow": false,
+    "b5Dirty": false,
+    "b5Error": false,
+    "b5ErrorText": "Enter required identity and a valid contact.",
+    "b5Create": true,
+    "b5DraftName": "",
+    "b5DraftEmail": "",
+    "b5DraftRole": "Collection assistant",
+    "b5DraftID": "EMP-DEMO-016",
+    "b5DraftLocation": "Spintex / Baatsona",
+    "b5Duplicate": false,
+    "b5NewSaved": false,
+    "b5InvitationState": "No invitation prepared",
+    "b5Reason": "",
+    "b5ReasonError": false,
+    "b5StaffStage": 0,
+    "b5StaffReview": true,
+    "b5StaffPending": false,
+    "b5StaffFailed": false,
+    "b5StaffSaved": false,
+    "b5StaffFail": true,
+    "b5StatusTarget": "Inactive",
+    "b5PaySource": "PAY-EMP-007-JAN",
+    "b5PaySourceState": "Paid · Historical fixture",
+    "b5PaySourceOwner": "EMP-007 · Yaw Owusu",
+    "b5TermsDate": "15 Mar 2027 · Draft",
+    "b5TermsSaved": false,
+    "b5Vehicle": 0,
+    "b5Reg": "GA-2418-24",
+    "b5Category": "Open-bed truck",
+    "b5CategoryID": "VEH-OPEN",
+    "b5VehicleDriver": "Yaw Owusu · DRV-007",
+    "b5VehicleRoute": "SPF-01 · 5 stops / 3 recorded",
+    "b5VehicleWork": "2 unfinished handovers",
+    "b5AffectedCount": 2,
+    "b5VehicleState": "On assigned route",
+    "b5Condition": "No new fault recorded",
+    "b5Restricted": false,
+    "b5VYaw": true,
+    "b5VKwame": false,
+    "b5VUnassigned": false,
+    "b5VMaintenance": false,
+    "b5HasDriver": true,
+    "b5NoVehicleDriver": false,
+    "b5VehicleTab": 0,
+    "b5VehicleOverview": true,
+    "b5Maintenance": false,
+    "b5Assignments": false,
+    "b5Fuel": false,
+    "b5FuelVisible": false,
+    "b5FuelRestricted": false,
+    "b5FuelHasIssue": true,
+    "b5NoFuelIssue": false,
+    "b5ProposalStatus": "Under maintenance",
+    "b5ProposalStart": "15 Feb 2027 · 10:40",
+    "b5ProposalEnd": "Not set · Review required",
+    "b5ProposalReason": "",
+    "b5ProposalDirty": false,
+    "b5ProposalSaved": false,
+    "b5ImpactStage": 0,
+    "b5ImpactReview": true,
+    "b5ImpactPending": false,
+    "b5ImpactFailed": false,
+    "b5ImpactSaved": false,
+    "b5ImpactFail": true,
+    "b5ImpactResult": "Vehicle restriction recorded · Assigned work retained",
+    "b5VehicleCreate": true,
+    "b5DraftReg": "",
+    "b5DraftCategory": "Open-bed truck",
+    "b5VehicleDraftSaved": false,
+    "b5MultiArea": false,
+    "b5AutoDialog": 0,
+    "b5FutureTerms": false,
+    "b5E0Status": "Active",
+    "b5E0Contact": "yaw.owusu@example.com",
+    "b5E0Future": "1 Mar 2027 · Draft",
+    "b5ShowE0": true,
+    "b5E1Status": "Active",
+    "b5E1Contact": "abena.ofori@example.com",
+    "b5E1Future": "No future terms recorded",
+    "b5ShowE1": true,
+    "b5E2Status": "Active",
+    "b5E2Contact": "kwesi.asare@example.com",
+    "b5E2Future": "No future terms recorded",
+    "b5ShowE2": true,
+    "b5E3Status": "Active",
+    "b5E3Contact": "esi.boateng@example.com",
+    "b5E3Future": "No future terms recorded",
+    "b5ShowE3": true,
+    "b5E4Status": "Active",
+    "b5E4Contact": "akosua.mensah@example.com",
+    "b5E4Future": "No future terms recorded",
+    "b5ShowE4": true,
+    "b5E5Status": "Inactive",
+    "b5E5Contact": "kojo.opoku@example.com",
+    "b5E5Future": "No future terms recorded",
+    "b5ShowE5": true,
+    "b5E6Status": "Active",
+    "b5E6Contact": "kwame.adu@example.com",
+    "b5E6Future": "No future terms recorded",
+    "b5ShowE6": true,
+    "b5V0Status": "On assigned route",
+    "b5V0Restricted": false,
+    "b5ShowV0": true,
+    "b5V1Status": "In progress",
+    "b5V1Restricted": false,
+    "b5ShowV1": true,
+    "b5V2Status": "Available · Unassigned",
+    "b5V2Restricted": false,
+    "b5ShowV2": true,
+    "b5V3Status": "Under maintenance",
+    "b5V3Restricted": true,
+    "b5ShowV3": true,
+    "b5CapacityApproved": false,
+    "b5DirectoryTeamPay0": "Operations · Pay on file",
+    "b5DirectoryTeamPay1": "Washing · Pay not loaded",
+    "b5DirectoryTeamPay2": "Operations · Pay not loaded",
+    "b5DirectoryTeamPay3": "Dispatch · Pay not loaded",
+    "b5DirectoryTeamPay4": "Office · Pay not loaded",
+    "b5DirectoryTeamPay5": "Other staff · Pay not loaded",
+    "b5DirectoryTeamPay6": "Operations · Pay on file"
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899
+  },
+  "employees": [
+    {
+      "id": "EMP-007",
+      "name": "Yaw Owusu",
+      "email": "yaw.owusu@example.com",
+      "role": "Driver",
+      "team": "Operations",
+      "start": "6 Jan 2027 · Fixture",
+      "area": "Spintex / Baatsona",
+      "driver": 0,
+      "access": "DRV-007 · Authorised",
+      "responsibility": "Assigned collections, original returns and temporary retrievals",
+      "status": "Active"
+    },
+    {
+      "id": "EMP-DEMO-011",
+      "name": "Abena Ofori",
+      "email": "abena.ofori@example.com",
+      "role": "Washing staff",
+      "team": "Washing",
+      "start": "11 Jan 2027 · Fixture",
+      "area": "Office wash station",
+      "driver": -1,
+      "access": "No application access",
+      "responsibility": "Wash and prepare identified company originals for return",
+      "status": "Active"
+    },
+    {
+      "id": "EMP-DEMO-012",
+      "name": "Kwesi Asare",
+      "email": "kwesi.asare@example.com",
+      "role": "Collection assistant",
+      "team": "Operations",
+      "start": "11 Jan 2027 · Fixture",
+      "area": "Spintex / Baatsona",
+      "driver": -1,
+      "access": "No application access",
+      "responsibility": "Assist assigned company collections and bin handovers",
+      "status": "Active"
+    },
+    {
+      "id": "EMP-DEMO-013",
+      "name": "Esi Boateng",
+      "email": "esi.boateng@example.com",
+      "role": "Dispatcher",
+      "team": "Dispatch",
+      "start": "4 Jan 2027 · Fixture",
+      "area": "Office dispatch desk",
+      "driver": -1,
+      "access": "Web access · Scoped",
+      "responsibility": "Review internal work and dispatch exceptions",
+      "status": "Active"
+    },
+    {
+      "id": "EMP-DEMO-014",
+      "name": "Akosua Nyarko Mensah-Adjei",
+      "email": "akosua.mensah@example.com",
+      "role": "Office employee",
+      "team": "Office",
+      "start": "4 Jan 2027 · Fixture",
+      "area": "Office",
+      "driver": -1,
+      "access": "No mobile account",
+      "responsibility": "Maintain authorised office records",
+      "status": "Active"
+    },
+    {
+      "id": "EMP-DEMO-015",
+      "name": "Kojo Opoku",
+      "email": "kojo.opoku@example.com",
+      "role": "Operations support",
+      "team": "Other staff",
+      "start": "Not provided",
+      "area": "Office",
+      "driver": -1,
+      "access": "No application access",
+      "responsibility": "Support duties remain subject to authorised assignment",
+      "status": "Inactive"
+    },
+    {
+      "id": "EMP-008",
+      "name": "Kwame Adu",
+      "email": "kwame.adu@example.com",
+      "role": "Driver",
+      "team": "Operations",
+      "start": "6 Jan 2027 · Fixture",
+      "area": "Spintex / Baatsona",
+      "driver": 1,
+      "access": "DRV-008 · Authorised",
+      "responsibility": "Current collection COL-B01-04 · Kwesi Tetteh",
+      "status": "Active"
+    }
+  ],
+  "vehicles": [
+    {
+      "reg": "GA-2418-24",
+      "category": "Open-bed truck",
+      "categoryID": "VEH-OPEN",
+      "driver": "Yaw Owusu · DRV-007",
+      "driverIndex": 0,
+      "route": "SPF-01 · 5 stops / 3 recorded",
+      "work": "2 unfinished handovers",
+      "count": 2,
+      "status": "On assigned route",
+      "condition": "No new fault recorded",
+      "restricted": false
+    },
+    {
+      "reg": "GA-3260-24",
+      "category": "Category not loaded",
+      "categoryID": "Not linked",
+      "driver": "Kwame Adu · DRV-008",
+      "driverIndex": 1,
+      "route": "COL-B01-04 · In progress",
+      "work": "1 collection in progress",
+      "count": 1,
+      "status": "In progress",
+      "condition": "No new fault recorded",
+      "restricted": false
+    },
+    {
+      "reg": "GA-DEMO-10",
+      "category": "Open-bed truck · Fixture",
+      "categoryID": "VEH-OPEN",
+      "driver": "Unassigned",
+      "driverIndex": -1,
+      "route": "No current route",
+      "work": "No assigned work",
+      "count": 0,
+      "status": "Available · Unassigned",
+      "condition": "Condition record pending",
+      "restricted": false
+    },
+    {
+      "reg": "GA-DEMO-11",
+      "category": "Box truck · Fixture",
+      "categoryID": "VEH-BOX",
+      "driver": "Unassigned",
+      "driverIndex": -1,
+      "route": "No current route",
+      "work": "No assigned work",
+      "count": 0,
+      "status": "Under maintenance",
+      "condition": "Reported fault · Inspection required",
+      "restricted": true
+    }
+  ],
+  "names": {
+    "24": "Employees",
+    "25": "Employee profile and pay history",
+    "26": "Vehicles",
+    "27": "Vehicle details, maintenance and fuel history"
+  },
+  "regs": {
+    "24": "AW-16.01",
+    "25": "AW-16.02",
+    "26": "AW-08.01",
+    "27": "AW-08.02"
+  },
+  "sync": [
+    {
+      "type": "setVariable",
+      "variable": "VariableID:731",
+      "expression": "(b5Load == 0 || b5Load == 6) && ((b5Module == 24 && b5EmpRead) || (b5Module == 26 && b5FleetRead))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:732",
+      "expression": "b5Load == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:733",
+      "expression": "b5Load == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:734",
+      "expression": "b5Load == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:735",
+      "expression": "b5Load == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:736",
+      "expression": "b5Load == 5 || (b5Module == 24 && !b5EmpRead) || (b5Module == 26 && !b5FleetRead)"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:737",
+      "expression": "b5Load == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:752",
+      "expression": "b5EmployeeTab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:753",
+      "expression": "b5EmployeeTab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:754",
+      "expression": "b5EmployeeTab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:755",
+      "expression": "b5EmployeeTab == 1 && b5PayRead"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:756",
+      "expression": "b5EmployeeTab == 1 && !b5PayRead"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:757",
+      "expression": "b5Emp == 0 || b5Emp == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:758",
+      "expression": "b5Emp != 0 && b5Emp != 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:749",
+      "expression": "b5Emp == 0 || b5Emp == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:750",
+      "expression": "!b5LinkedDriver"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:807",
+      "expression": "b5Vehicle == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:808",
+      "expression": "b5Vehicle == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:809",
+      "expression": "b5Vehicle == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:810",
+      "expression": "b5Vehicle == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:811",
+      "expression": "b5Vehicle < 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:812",
+      "expression": "b5Vehicle > 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:814",
+      "expression": "b5VehicleTab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:815",
+      "expression": "b5VehicleTab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:816",
+      "expression": "b5VehicleTab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:817",
+      "expression": "b5VehicleTab == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:818",
+      "expression": "b5VehicleTab == 3 && b5FuelRead"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:819",
+      "expression": "b5VehicleTab == 3 && !b5FuelRead"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:820",
+      "expression": "b5Vehicle == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:821",
+      "expression": "b5Vehicle != 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:785",
+      "expression": "b5StaffStage == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:829",
+      "expression": "b5ImpactStage == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:786",
+      "expression": "b5StaffStage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:830",
+      "expression": "b5ImpactStage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:787",
+      "expression": "b5StaffStage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:831",
+      "expression": "b5ImpactStage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:788",
+      "expression": "b5StaffStage == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:832",
+      "expression": "b5ImpactStage == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:845",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 0 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && true) || (b5EmpFilter == 2 && false) || (b5EmpFilter == 3 && b5E0Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:849",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 1 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && false) || (b5EmpFilter == 2 && true) || (b5EmpFilter == 3 && b5E1Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:853",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 2 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && false) || (b5EmpFilter == 2 && true) || (b5EmpFilter == 3 && b5E2Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:857",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 3 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && false) || (b5EmpFilter == 2 && true) || (b5EmpFilter == 3 && b5E3Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:861",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 4 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && false) || (b5EmpFilter == 2 && true) || (b5EmpFilter == 3 && b5E4Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:865",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 5 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && false) || (b5EmpFilter == 2 && true) || (b5EmpFilter == 3 && b5E5Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:869",
+      "expression": "(b5EmpSearch == 0 || (b5EmpSearch == 1 && 6 == 0)) && (b5EmpFilter == 0 || (b5EmpFilter == 1 && true) || (b5EmpFilter == 2 && false) || (b5EmpFilter == 3 && b5E6Status == \"Inactive\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:872",
+      "expression": "(b5FleetSearch == 0 || (b5FleetSearch == 1 && 0 == 0)) && (b5FleetFilter == 0 || (b5FleetFilter == 1 && !b5V0Restricted) || (b5FleetFilter == 2 && b5V0Restricted) || (b5FleetFilter == 3 && 0 > 1))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:875",
+      "expression": "(b5FleetSearch == 0 || (b5FleetSearch == 1 && 1 == 0)) && (b5FleetFilter == 0 || (b5FleetFilter == 1 && !b5V1Restricted) || (b5FleetFilter == 2 && b5V1Restricted) || (b5FleetFilter == 3 && 1 > 1))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:878",
+      "expression": "(b5FleetSearch == 0 || (b5FleetSearch == 1 && 2 == 0)) && (b5FleetFilter == 0 || (b5FleetFilter == 1 && !b5V2Restricted) || (b5FleetFilter == 2 && b5V2Restricted) || (b5FleetFilter == 3 && 2 > 1))"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:881",
+      "expression": "(b5FleetSearch == 0 || (b5FleetSearch == 1 && 3 == 0)) && (b5FleetFilter == 0 || (b5FleetFilter == 1 && !b5V3Restricted) || (b5FleetFilter == 2 && b5V3Restricted) || (b5FleetFilter == 3 && 3 > 1))"
+    }
+  ],
+  "launcher": 27887,
+  "scenarioDefs": [
+    [
+      "Multi-area Driver draft",
+      25,
+      0,
+      {
+        "b5MultiArea": true,
+        "b5EmpArea": "Baatsona + 1 unpublished area draft"
+      }
+    ],
+    [
+      "Non-driver · No application access",
+      25,
+      1,
+      {}
+    ],
+    [
+      "Restricted employee editing",
+      25,
+      0,
+      {
+        "b5EmpWrite": false
+      }
+    ],
+    [
+      "Restricted pay history",
+      25,
+      0,
+      {
+        "b5PayRead": false,
+        "b5EmployeeTab": 1
+      }
+    ],
+    [
+      "Future terms / pay history",
+      25,
+      0,
+      {
+        "b5EmployeeTab": 1
+      }
+    ],
+    [
+      "Long employee name",
+      25,
+      4,
+      {}
+    ],
+    [
+      "Unassigned vehicle",
+      27,
+      2,
+      {}
+    ],
+    [
+      "Vehicle under maintenance",
+      27,
+      3,
+      {}
+    ],
+    [
+      "Vehicle with outstanding work",
+      27,
+      0,
+      {
+        "b5VehicleTab": 2
+      }
+    ],
+    [
+      "20 L issued / consumption unrecorded",
+      27,
+      0,
+      {
+        "b5VehicleTab": 3
+      }
+    ],
+    [
+      "Fuel source restricted",
+      27,
+      0,
+      {
+        "b5VehicleTab": 3,
+        "b5FuelRead": false
+      }
+    ],
+    [
+      "Loading employees",
+      24,
+      0,
+      {
+        "b5Load": 1
+      }
+    ],
+    [
+      "Empty vehicles",
+      26,
+      0,
+      {
+        "b5Load": 2
+      }
+    ],
+    [
+      "Load failure",
+      24,
+      0,
+      {
+        "b5Load": 4
+      }
+    ],
+    [
+      "Stale vehicle history",
+      27,
+      0,
+      {
+        "b5Load": 6
+      }
+    ],
+    [
+      "Employee read denied",
+      24,
+      0,
+      {
+        "b5EmpRead": false
+      }
+    ]
+  ],
+  "old": {
+    "driverRoot": 19194,
+    "driverVehicle": 20841,
+    "driverEmployee": 20834,
+    "pickerRoot": 280,
+    "pickerAction": 7001,
+    "assignmentConfirm": 7019
+  },
+  "hydrateEmp": [
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 0
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-007"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Yaw Owusu"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Driver"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Operations"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "6 Jan 2027 · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Spintex / Baatsona"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "expression": "\"DRV-007 · \" + b4YawAccess"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Assigned collections, original returns and temporary retrievals"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E0Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b4YawContact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E0Future"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 1
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-DEMO-011"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Abena Ofori"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Washing staff"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Washing"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "11 Jan 2027 · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Office wash station"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "value": "No application access"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Wash and prepare identified company originals for return"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E1Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b5E1Contact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E1Future"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 2
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-DEMO-012"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Kwesi Asare"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Collection assistant"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Operations"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "11 Jan 2027 · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Spintex / Baatsona"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "value": "No application access"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Assist assigned company collections and bin handovers"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E2Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b5E2Contact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E2Future"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 3
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-DEMO-013"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Esi Boateng"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Dispatcher"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Dispatch"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "4 Jan 2027 · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Office dispatch desk"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "value": "Web access · Scoped"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Review internal work and dispatch exceptions"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E3Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b5E3Contact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E3Future"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 4
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-DEMO-014"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Akosua Nyarko Mensah-Adjei"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Office employee"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Office"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "4 Jan 2027 · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Office"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "value": "No mobile account"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Maintain authorised office records"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E4Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b5E4Contact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E4Future"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 5
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-DEMO-015"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Kojo Opoku"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Operations support"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Other staff"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "Not provided"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Office"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "value": "No application access"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Support duties remain subject to authorised assignment"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E5Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b5E5Contact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E5Future"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:738",
+        "value": 6
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:739",
+        "value": "EMP-008"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:740",
+        "value": "Kwame Adu"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:742",
+        "value": "Driver"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:743",
+        "value": "Operations"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:744",
+        "value": "6 Jan 2027 · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:745",
+        "value": "Spintex / Baatsona"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:746",
+        "expression": "\"DRV-008 · \" + b4KwameAccess"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:747",
+        "value": "Current collection COL-B01-04 · Kwesi Tetteh"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:748",
+        "expression": "b5E6Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:741",
+        "expression": "b4KwameContact"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:759",
+        "expression": "b5E6Future"
+      }
+    ]
+  ],
+  "hydrateVehicle": [
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:796",
+        "value": 0
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:797",
+        "value": "GA-2418-24"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:798",
+        "value": "Open-bed truck"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:799",
+        "value": "VEH-OPEN"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:800",
+        "value": "Yaw Owusu · DRV-007"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:801",
+        "value": "SPF-01 · 5 stops / 3 recorded"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:802",
+        "value": "2 unfinished handovers"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:803",
+        "value": 2
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:804",
+        "expression": "b5V0Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:806",
+        "expression": "b5V0Restricted"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:805",
+        "value": "No new fault recorded"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:796",
+        "value": 1
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:797",
+        "value": "GA-3260-24"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:798",
+        "value": "Category not loaded"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:799",
+        "value": "Not linked"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:800",
+        "value": "Kwame Adu · DRV-008"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:801",
+        "value": "COL-B01-04 · In progress"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:802",
+        "value": "1 collection in progress"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:803",
+        "value": 1
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:804",
+        "expression": "b5V1Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:806",
+        "expression": "b5V1Restricted"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:805",
+        "value": "No new fault recorded"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:796",
+        "value": 2
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:797",
+        "value": "GA-DEMO-10"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:798",
+        "value": "Open-bed truck · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:799",
+        "value": "VEH-OPEN"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:800",
+        "value": "Unassigned"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:801",
+        "value": "No current route"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:802",
+        "value": "No assigned work"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:803",
+        "value": 0
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:804",
+        "expression": "b5V2Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:806",
+        "expression": "b5V2Restricted"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:805",
+        "value": "Condition record pending"
+      }
+    ],
+    [
+      {
+        "type": "setVariable",
+        "variable": "VariableID:796",
+        "value": 3
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:797",
+        "value": "GA-DEMO-11"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:798",
+        "value": "Box truck · Fixture"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:799",
+        "value": "VEH-BOX"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:800",
+        "value": "Unassigned"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:801",
+        "value": "No current route"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:802",
+        "value": "No assigned work"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:803",
+        "value": 0
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:804",
+        "expression": "b5V3Status"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:806",
+        "expression": "b5V3Restricted"
+      },
+      {
+        "type": "setVariable",
+        "variable": "VariableID:805",
+        "value": "Reported fault · Inspection required"
+      }
+    ]
+  ],
+  "overview": 28041
+}

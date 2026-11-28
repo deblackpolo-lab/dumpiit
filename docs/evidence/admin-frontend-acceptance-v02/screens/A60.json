@@ -1,0 +1,70 @@
+{
+  "id": "A60",
+  "route": "/financial-overview",
+  "heading": "Financial overview",
+  "text": "Financial overview28 Feb · Spintex / Baatsona · Updated 10:40OverviewIncomeAdjustmentsProfit & lossReportsSynthetic sources · 2027-02-01 to 2027-02-28 · Recorded/provisional basis · O7 unresolvedReporting periodReporting period presetCustomTodayThis weekThis monthThis yearSelected fixture dayFixture dayReport start dateReport end dateInclude undated source snapshots separatelyToday/week/month/year use the current clock. Future 2027 fixtures retain their actual dates. Undated snapshots are not attributed to a transaction period.Customer receipt flows by source cohortOperational sourceKnown confirmed receiptsGH₵82.00Confirmed refunds in periodGH₵0.00Known net retained receipt flowGH₵82.00Accepted amounts missing0Unconfirmed payment sources0Earned revenueNot calculated — O1/O7 recognition unresolvedB07 financial studyKnown confirmed receiptsGH₵100.00Confirmed refunds in periodGH₵0.00Known net retained receipt flowGH₵100.00Accepted amounts missing0Unconfirmed payment sources5Earned revenueNot calculated — O1/O7 recognition unresolvedOpen income ledgerProvider fees and settlement transfersScroll horizontally for more columns.SettlementGross / fee / netMatch / basisSET-DEMO-012027-02-16 · B07 statement study; company account verification not impliedGH₵142.00 grossGH₵3.00 recorded feeGH₵139.00 transferMatched sourceTransfer is not another sale. Fee recognition remains provisional.SET-DEMO-022027-02-16 · B07 statement study; company account verification not impliedGH₵20.00 grossGH₵0.50 recorded feeGH₵19.50 transferUnreconciledTransfer is not another sale. Fee recognition remains provisional.SET-DEMO-032027-02-16 · B07 statement study; company account verification not impliedGH₵20.00 grossFee not loadedNet not calculatedUnreconciledTransfer is not another sale. Fee recognition remains provisional.Recorded operating cost sourcesB08 purchasing source · Vehicle maintenance · Accepted provisionalGH₵450.00 known subtotal · 1 source recordsB08 purchasing source · Communication and software · Accepted provisionalGH₵180.00 known subtotal · 1 source recordsB09 supported expenditure source · Waste disposal · Accepted provisionalGH₵120.00 known subtotal · 1 source recordsInspect operating costs sourcesCurrent supplier obligations on dated invoicesB08 purchasing source · Supplier outstanding · OutstandingGH₵5,500.00 known subtotal · 2 source recordsInspect supplier payables sourcesSalary obligations and settlementsRecorded terms for overlapping full periodsGH₵2,850.00Current confirmed salary paymentsGH₵1,200.00Current outstanding salary balancesGH₵1,650.00Current settlements of full salary periods overlapping the filter; not daily expense or period payment flowOpen salary periodsCurrent recorded money-account snapshotBusiness bank A · ••2048GH₵8,139.00Business MoMo B · ••4107GH₵1,650.00Office cashGH₵800.00Opening dates are unconfigured. These are current loaded balances, not a calculated closing balance for the selected period.Open business accountsConfirmed payment and cash-movement sources in periodRecorded account source cohort · Provider net settlement · Recorded mock · not externally bank-verifiedGH₵139.00 known subtotal · 1 source recordsRecorded account source cohort · Supplier payment · Confirmed supplier sourceGH₵-2,150.00 known subtotal · 2 source recordsRecorded account source cohort · Direct expense payment · Confirmed source · account not inferredGH₵-180.00 known subtotal · 1 source recordsRecorded account source cohort · Salary payment · Confirmed synthetic salaryGH₵-1,200.00 known subtotal · 1 source recordsCurrent advances and Driver floatsInspect staff funds sourcesNo dated source rows match this scope. Undated sources remain separate.Financial completenessProfit: Not calculated — required costing or recognition policies unresolvedO1/O7 revenue recognitionActual fuel consumption and cost allocationInventory consumption valuationAsset depreciation / loss recognitionHistorical account opening dates and period closing basisCustomer receipts: 3 undated sources excluded from dated totals.Payroll: 2 undated sources excluded from dated totals.Staff funds: 2 undated sources excluded from dated totals.Stock movements: 1 undated sources excluded from dated totals.Assets and incidents: 15 undated sources excluded from dated totals.Bin obligations: 3 undated sources excluded from dated totals.2 unreconciled settlement sources in scope. 0 pending reporting proposals.",
+  "buttons": [],
+  "links": [
+    {
+      "text": "Overview",
+      "href": "/financial-overview"
+    },
+    {
+      "text": "Income",
+      "href": "/income-ledger"
+    },
+    {
+      "text": "Adjustments",
+      "href": "/financial-adjustments"
+    },
+    {
+      "text": "Profit & loss",
+      "href": "/profit-loss"
+    },
+    {
+      "text": "Reports",
+      "href": "/reports"
+    },
+    {
+      "text": "Open income ledger",
+      "href": "/income-ledger?start=2027-02-01&end=2027-02-28&includeUndated=false"
+    },
+    {
+      "text": "SET-DEMO-01",
+      "href": "/settlements/SET-DEMO-01"
+    },
+    {
+      "text": "SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "SET-DEMO-03",
+      "href": "/settlements/SET-DEMO-03"
+    },
+    {
+      "text": "Inspect operating costs sources",
+      "href": "/reports?start=2027-02-01&end=2027-02-28&cohort=&service=&areaId=&customerId=&employeeId=&driverId=&vehicleId=&supplierId=&status=Accepted+provisional&includeUndated=false&kind=Operating+costs"
+    },
+    {
+      "text": "Inspect supplier payables sources",
+      "href": "/reports?start=2027-02-01&end=2027-02-28&cohort=&service=&areaId=&customerId=&employeeId=&driverId=&vehicleId=&supplierId=&status=&includeUndated=false&kind=Supplier+payables"
+    },
+    {
+      "text": "Open salary periods",
+      "href": "/salary-periods"
+    },
+    {
+      "text": "Open business accounts",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Inspect staff funds sources",
+      "href": "/reports?start=2027-02-01&end=2027-02-28&cohort=&service=&areaId=&customerId=&employeeId=&driverId=&vehicleId=&supplierId=&status=&includeUndated=false&kind=Staff+funds"
+    }
+  ],
+  "inputs": 5,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

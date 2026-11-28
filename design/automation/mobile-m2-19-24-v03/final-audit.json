@@ -1,0 +1,1140 @@
+{
+  "date": "2026-11-18",
+  "native": {
+    "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+    "bytes": 23400521,
+    "documentId": 19,
+    "dirty": false,
+    "pages": 22,
+    "nodes": 14835,
+    "images": 14,
+    "variables": 242
+  },
+  "originalFileCount": 48,
+  "allOriginalsUnchanged": true,
+  "originalChecks": [
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.2.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.3.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.4.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-representative-v0.1.figcraft",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\box-truck.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\large.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\medium.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\open-bed-truck.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\PROMPTS.md",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\small.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\large.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\medium.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\pickup.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\PROMPTS.md",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\small.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\van.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\collection-worker.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpiit-official-logo-source.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.prompt.md",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.prompt.md",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\media-fixtures-v1\\PROMPTS.md",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\media-fixtures-v1\\waste-sample.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-left.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-right.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\bell.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\calendar.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\check.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\exclamation-circle.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\home.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\LICENSE",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\mail.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\shield-lock.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\SOURCE.md",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\stack-2.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\user.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\x.svg",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\approved-dumpit-concept.png",
+      "unchanged": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\workouts-style-reference.jpg",
+      "unchanged": true
+    }
+  ],
+  "previewCount": 101,
+  "allPreviewHeadersValid": true,
+  "previews": [
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/19-bk-09.png",
+      "bytes": 102788,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/20-bk-10.png",
+      "bytes": 154070,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/21-bk-12.png",
+      "bytes": 66229,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/22-bk-13.png",
+      "bytes": 124526,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/23-hi-01.png",
+      "bytes": 134446,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/24-hi-02.png",
+      "bytes": 168916,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/boundaries/journeys.png",
+      "bytes": 79206,
+      "width": 760,
+      "height": 600,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/boundaries/later-screen.png",
+      "bytes": 55953,
+      "width": 760,
+      "height": 600,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/boundaries/paystack.png",
+      "bytes": 69313,
+      "width": 760,
+      "height": 600,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/boundaries/picker.png",
+      "bytes": 71562,
+      "width": 760,
+      "height": 600,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/19-bk-09-layout-study.png",
+      "bytes": 207457,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/19-bk-09-lower-scroll.png",
+      "bytes": 207457,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/20-bk-10-layout-study.png",
+      "bytes": 123527,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/20-bk-10-lower-scroll.png",
+      "bytes": 123242,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/21-bk-12-layout-study.png",
+      "bytes": 59081,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/21-bk-12-lower-scroll.png",
+      "bytes": 59081,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/22-bk-13-layout-study.png",
+      "bytes": 108472,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/22-bk-13-lower-scroll.png",
+      "bytes": 111779,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/23-hi-01-layout-study.png",
+      "bytes": 137501,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/23-hi-01-lower-scroll.png",
+      "bytes": 133428,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/24-hi-02-layout-study.png",
+      "bytes": 140577,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/compact/24-hi-02-lower-scroll.png",
+      "bytes": 131370,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/19-upload-progress.png",
+      "bytes": 229889,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/20-full-scroll-compact.png",
+      "bytes": 228425,
+      "width": 750,
+      "height": 2344,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/20-full-scroll-large.png",
+      "bytes": 271069,
+      "width": 780,
+      "height": 2536,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/20-full-scroll-overview.png",
+      "bytes": 229901,
+      "width": 780,
+      "height": 2344,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/20-price-breakdown.png",
+      "bytes": 154509,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/21-payment-external-annotation.png",
+      "bytes": 86216,
+      "width": 780,
+      "height": 1816,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/24-accessible-receipt-compact.png",
+      "bytes": 131370,
+      "width": 750,
+      "height": 1334,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/24-accessible-receipt-large.png",
+      "bytes": 180730,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/24-accessible-receipt-main.png",
+      "bytes": 164105,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/24-full-scroll-collection-complete-washing-pending.png",
+      "bytes": 227627,
+      "width": 780,
+      "height": 2088,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/24-full-scroll-unsuccessful-original-return.png",
+      "bytes": 249601,
+      "width": 780,
+      "height": 2184,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/focused/24-payment-media.png",
+      "bytes": 171118,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/19-bk-09-layout-study.png",
+      "bytes": 232137,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/19-bk-09-lower-scroll.png",
+      "bytes": 232137,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/20-bk-10-layout-study.png",
+      "bytes": 177131,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/20-bk-10-lower-scroll.png",
+      "bytes": 167199,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/21-bk-12-layout-study.png",
+      "bytes": 71840,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/21-bk-12-lower-scroll.png",
+      "bytes": 71840,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/22-bk-13-layout-study.png",
+      "bytes": 141099,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/22-bk-13-lower-scroll.png",
+      "bytes": 141099,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/23-hi-01-layout-study.png",
+      "bytes": 188202,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/23-hi-01-lower-scroll.png",
+      "bytes": 179194,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/24-hi-02-layout-study.png",
+      "bytes": 188942,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/large-text/24-hi-02-lower-scroll.png",
+      "bytes": 180730,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/M2-19-24-six-screen-overview.png",
+      "bytes": 420914,
+      "width": 1298,
+      "height": 2044,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/M2-compact-overview.png",
+      "bytes": 330797,
+      "width": 1253,
+      "height": 1434,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/M2-large-overview.png",
+      "bytes": 441997,
+      "width": 1298,
+      "height": 1788,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-09-add-media.png",
+      "bytes": 59121,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-09-media-preview.png",
+      "bytes": 588834,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-11-availability-changed.png",
+      "bytes": 67829,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-11-check-availability.png",
+      "bytes": 69385,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-11-checking-availability.png",
+      "bytes": 62658,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-11-checkout-check-expiring.png",
+      "bytes": 65480,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/bk-11-price-check-expired.png",
+      "bytes": 68474,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/cu-03-pickup-location.png",
+      "bytes": 54304,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/hi-01-booking-status.png",
+      "bytes": 67495,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/hi-01-filter-bookings.png",
+      "bytes": 75745,
+      "width": 780,
+      "height": 1200,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/sheets/sh-08-use-the-camera.png",
+      "bytes": 89972,
+      "width": 780,
+      "height": 960,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/06-confirmed-booking-home.png",
+      "bytes": 212906,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-empty.png",
+      "bytes": 102788,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-oversized.png",
+      "bytes": 116091,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-permission-denied.png",
+      "bytes": 122175,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-picker-cancelled.png",
+      "bytes": 109816,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-selected.png",
+      "bytes": 332605,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-unsupported.png",
+      "bytes": 121550,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-upload-failed.png",
+      "bytes": 235567,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/19-bk-09-uploading.png",
+      "bytes": 229889,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-changed-price.png",
+      "bytes": 166757,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-covered-extras.png",
+      "bytes": 171423,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-covered.png",
+      "bytes": 154567,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-expired.png",
+      "bytes": 169793,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-missing-return.png",
+      "bytes": 163340,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-no-entitlement.png",
+      "bytes": 164391,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-standard.png",
+      "bytes": 153358,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/20-bk-10-with-temporary.png",
+      "bytes": 175062,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-awaiting-confirmation.png",
+      "bytes": 88189,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-cancelled.png",
+      "bytes": 82063,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-existing-pending.png",
+      "bytes": 88189,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-failed.png",
+      "bytes": 82188,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-late-payment-resolution.png",
+      "bytes": 90272,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-processing.png",
+      "bytes": 87558,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/21-bk-12-successful-return.png",
+      "bytes": 74122,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/22-bk-13-covered-confirmed.png",
+      "bytes": 113527,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/22-bk-13-pending-not-confirmed.png",
+      "bytes": 104287,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/23-hi-01-cancelled.png",
+      "bytes": 101907,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/23-hi-01-completed.png",
+      "bytes": 110746,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/23-hi-01-empty.png",
+      "bytes": 85135,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/23-hi-01-payment-pending.png",
+      "bytes": 121445,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/23-hi-01-upcoming.png",
+      "bytes": 133505,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-cancelled.png",
+      "bytes": 197778,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-collection-complete-washing-pending.png",
+      "bytes": 177103,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-fully-returned.png",
+      "bytes": 187898,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-media-cleanup-retrying.png",
+      "bytes": 177103,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-original-returned-temporary-outstanding.png",
+      "bytes": 180843,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-partial-bin-return.png",
+      "bytes": 179263,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-payment-pending.png",
+      "bytes": 174103,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-unsuccessful-original-return.png",
+      "bytes": 184817,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-washed-not-returned.png",
+      "bytes": 174538,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    },
+    {
+      "path": "design/exports/mobile-M2-19-24-v0.3/states/24-hi-02-with-temporary.png",
+      "bytes": 207565,
+      "width": 780,
+      "height": 1688,
+      "valid": true
+    }
+  ],
+  "mainScreenCount": 60,
+  "roleCounts": {
+    "Shared": 7,
+    "Customer": 38,
+    "Driver": 15
+  },
+  "sheetFamilies": 22,
+  "changedEarlierNodeIds": [],
+  "exactPrimaryNodeEquality": {
+    "19": false,
+    "22": true
+  },
+  "preservedPrimaryNodes": {
+    "19": true,
+    "22": true
+  },
+  "preservedPrimaryPNGs": {
+    "19-bk-09.png": true,
+    "22-bk-13.png": true
+  },
+  "primarySourceLimit": "19 has changed hidden auto-layout position caches and instance override metadata after playback; content, styles, bindings, programs and primary PNG remain unchanged.",
+  "variablesRestored": true,
+  "illustrativeConfigurationUnchanged": true,
+  "reviewRegions": [
+    {
+      "group": "main",
+      "viewportHeight": 514,
+      "bodyHeight": 841,
+      "scroll": "vertical",
+      "endPadding": 32,
+      "footerGap": 14
+    },
+    {
+      "group": "compact",
+      "viewportHeight": 337,
+      "bodyHeight": 841,
+      "scroll": "vertical",
+      "endPadding": 32,
+      "footerGap": 14
+    },
+    {
+      "group": "large",
+      "viewportHeight": 502,
+      "bodyHeight": 925,
+      "scroll": "vertical",
+      "endPadding": 32,
+      "footerGap": 14
+    }
+  ],
+  "paymentFooters": [
+    {
+      "root": 8832,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10103,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10131,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10159,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10187,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10215,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10243,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 10271,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 11533,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 343,
+      "viewportHeight": 343
+    },
+    {
+      "root": 11887,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 492,
+      "viewportHeight": 492
+    },
+    {
+      "root": 12241,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 520,
+      "viewportHeight": 520
+    },
+    {
+      "root": 12781,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 343,
+      "viewportHeight": 343
+    },
+    {
+      "root": 13129,
+      "bottomAllowance": 36,
+      "actionGap": 16,
+      "bodyFitsViewport": true,
+      "bodyBottom": 492,
+      "viewportHeight": 492
+    }
+  ],
+  "receipt": {
+    "id": 9052,
+    "height": 56,
+    "initialViewportClearance": 14,
+    "endPadding": 48
+  },
+  "priceRowsTransparent": true,
+  "mainEntriesInteractive": true,
+  "reviewPageFrames": 6,
+  "canvasCollisions": [],
+  "unchangedMediaPaymentConfirmationPrograms": true,
+  "missingReviewLinks": [],
+  "refinementBatchErrors": 0,
+  "confirmationExportCount": 101,
+  "confirmationExportErrors": 0,
+  "detector": {
+    "before": [],
+    "after": [],
+    "scope": "Source layout regex only; not native/accessibility certification"
+  },
+  "playback": {
+    "connected": "B02–B13: 42 retained through Review/payment/check/confirmation/details/receipt boundary/back to populated history/full-entry tap",
+    "scroll": "Actual compact and enlarged Review top to bottom",
+    "media": "Ordinary sample photo/progress/preview/removal/Skip; explicit temporary photo+video failure fixture, blocked Continue, Retry, individual removal and final cleanup",
+    "failureFixtureRestored": true,
+    "evidence": [
+      "design/automation/mobile-m2-19-24-v03/playback/B01-empty-media.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B02-review-42.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B03-full-scroll-total-42.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B04-payment-bottom-action.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B05-secondary-review-retains-42.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B06-external-payment-simulation.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B07-awaiting-confirmation.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B08-checked-payment-confirmed.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B09-booking-confirmed-DEMO0042.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B10-details-receipt-in-initial-viewport.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B11-receipt-action-held-boundary.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B12-populated-history-DEMO0042.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/B13-full-entry-tap-opens-same-details.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/compact20-bottom-total-clear.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/compact20-top.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/final-editable-overview.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/large20-bottom-total-clear.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/large20-top.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media01-selected-photo-progress.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media02-upload-complete.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media03-individual-preview.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media04-last-removal-single-skip.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media05-injected-failure-photo-video.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media06-failure-blocks-continue.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media07-retry-shows-progress.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media08-photo-removed-video-retained.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media09-video-poster-preview.jpg",
+      "design/automation/mobile-m2-19-24-v03/playback/media10-last-video-removal-clears-progress.jpg"
+    ]
+  },
+  "notPerformed": [
+    "native Android/iOS product runtime",
+    "OS keyboard/picker/camera",
+    "platform Dynamic Type",
+    "TalkBack/VoiceOver",
+    "real video/uploads/storage/deletion",
+    "provider/entitlement/backend transactions"
+  ],
+  "approval": "19–24 v0.3 owner visual approval pending; 25 onward and later roles/implementation held"
+}

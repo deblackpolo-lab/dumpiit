@@ -1,0 +1,18 @@
+{
+  "method": "Actual interaction with the installed FigCraft0.18.1 presenter through native Windows CUA; settled screenshots observed in this chat. This is separate from exported fixture PNGs and compiled-graph evaluation.",
+  "checks": [
+    "A12 medium-bin row opened the matching yellow bin editor and its washing eligibility.",
+    "Waste and vehicle tabs changed actual table content. The open-bed row opened a matching coloured vehicle preview and vehicle-specific compatibility/transport labels.",
+    "Affected prices reached A15; successor draft reached A16 and rule editor. Minus/plus changed the medium sample22→21→22.",
+    "Draft preview showed22+15+7=44. Comparison showed current42, proposed44 and accepted COL-B01-03 unchanged42. Cancel preserved sample01; switching preview back to published showed42.",
+    "The preview form scrolled to date, washing, optional temporary and loose-load quantity controls with clear end space.",
+    "Temporary quantity1 raised42→50 with one8 charge and no extra rubbish or included-transport charge.",
+    "No washing selected0 and cleared temporary0; total35. With2 medium and1 washed the total62 and neither washing preset selected.",
+    "Included collection fixture showed collection20 minus included20 =0, regular date and no entitlement consumption.",
+    "Unsupported waste showed calculation unavailable and no usable amount or quote fallback.",
+    "Publication review preceded confirmation. Initial pending timer was observed to stall, corrected, and replayed to failure with draft/reason retained; retry reached sample publication success with accepted42 retained.",
+    "Weekly draft showed no approved entitlement and no generated four-date list; publication review visibly blocked unresolved O1/O6 terms."
+  ],
+  "subsequentChecks": "Future-effective scheduling/current-price preservation, per-service rule-family controls, dirty discard, missing-rule state, validation variations and narrow column buttons were subsequently checked through actual compiled FigCraft interaction graph and static exports. They were not all replayed manually.",
+  "notRun": ["React/browser runtime", "native Android/iOS runtime", "OS keyboard/IME", "screen reader", "real web focus/zoom semantics", "backend", "database", "provider or payment integration"]
+}

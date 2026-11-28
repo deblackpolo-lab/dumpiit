@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-26T11:52:34.074Z",
+  "request": {
+    "name": "run_command",
+    "arguments": {
+      "command": "proto.present",
+      "params": {
+        "start": 61185
+      }
+    },
+    "out": "design/automation/admin-bounded-v04/D-present-result.json"
+  },
+  "result": {
+    "content": [
+      {
+        "text": "{\n  \"start\": 61185\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

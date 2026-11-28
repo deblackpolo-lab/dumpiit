@@ -1,0 +1,92 @@
+{
+  "id": "A02",
+  "route": "/bookings",
+  "heading": "Bookings",
+  "text": "BookingsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / BaatsonaSearch name or referenceFiltersClearReview eligible workSort A–ZAll bookingsScroll horizontally for more columnsSample bookings for 15 Feb 2027, Spintex / BaatsonaCustomer / referenceLocationServiceDate / windowBookingPaymentCollectionAssignmentActionKofi OwusuCOL-M5-0118 Baatsona RoadSpintex / BaatsonaCollection2 medium · washWash DMP-M02 · Return owed15 Feb 202709:00–12:00ConfirmedVerifiedCompletedYaw OwusuGA-2418-24Open Kofi Owusu bookingBaatsona ClinicCOL-M5-044 Clinic RoadSpintex / BaatsonaCollection1 medium15 Feb 2027Completed 08:10ConfirmedCoveredCompletedYaw OwusuGA-2418-24Open Baatsona Clinic bookingAdjoa AsareCOL-B01-0316 Community RoadSpintex / BaatsonaCollection1 medium · washWash DMP-M04 · Return owed15 Feb 202709:00–12:00ConfirmedPaidGH₵42.00Payment recordNot startedUnassignedOpen Adjoa Asare bookingKwesi AppiahCOL-B01-046 Community RoadSpintex / BaatsonaCollection1 medium15 Feb 202709:00–12:00ConfirmedPaidGH₵20.00Payment recordIn progressKwame AduGA-3260-24Open Kwesi Appiah bookingAbena AddoCOL-B01-0510 Baatsona RoadSpintex / BaatsonaCollectionMonthly included15 Feb 202709:00–12:00ConfirmedCoveredNot startedUnassignedOpen Abena Addo bookingKojo AddyPAY-B01-063 Market LaneSpintex / BaatsonaCollectionCapacity unresolved15 Feb 2027Requested 11:00Needs resolutionPaidGH₵20.00Payment recordNot confirmedNot eligibleOpen Kojo Addy booking6 sample records · Booking and payment are separate",
+  "buttons": [
+    {
+      "text": "Filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review eligible work",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Sort A–Z",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Customer / reference",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Wash DMP-M02",
+      "href": "/washing/DMP-M02"
+    },
+    {
+      "text": "Return owed",
+      "href": "/returns/WASH-KOFI"
+    },
+    {
+      "text": "Open Kofi Owusu booking",
+      "href": "/bookings/COL-M5-01"
+    },
+    {
+      "text": "Open Baatsona Clinic booking",
+      "href": "/bookings/COL-M5-04"
+    },
+    {
+      "text": "Wash DMP-M04",
+      "href": "/washing/DMP-M04"
+    },
+    {
+      "text": "Return owed",
+      "href": "/returns/WASH-ADJOA"
+    },
+    {
+      "text": "Payment record",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "Open Adjoa Asare booking",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Payment record",
+      "href": "/payments/PAY-B01-04"
+    },
+    {
+      "text": "Open Kwesi Appiah booking",
+      "href": "/bookings/COL-B01-04"
+    },
+    {
+      "text": "Open Abena Addo booking",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "Payment record",
+      "href": "/payments/PAY-B01-06"
+    },
+    {
+      "text": "Open Kojo Addy booking",
+      "href": "/bookings/PAY-B01-06"
+    }
+  ],
+  "inputs": 1,
+  "rows": 6,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

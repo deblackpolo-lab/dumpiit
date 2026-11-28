@@ -1,0 +1,8 @@
+import fs from 'node:fs';const d=JSON.parse(fs.readFileSync('design/automation/admin-b01/saved.json','utf8')),m=JSON.parse(fs.readFileSync('design/automation/admin-b01/model.json','utf8')),cs=[];const a=(k,value)=>({type:'setVariable',variable:m.V[k],value}),go=id=>({type:'navigate',dest:id}),guard=actions=>[{type:'conditional',blocks:[{expression:'adAuthorised',actions},{actions:[go(171)]}]}];
+for(const n of Object.values(d.nodes)){
+ if(n.type!=='instance')continue;
+ if(['Return to dispatch','Refresh route'].includes(n.name)&&!n.interactions?.some(i=>i.trigger.type==='onClick'))cs.push({command:'proto.interaction.add',params:{id:n.id,actions:guard([go(n.name==='Return to dispatch'?167:169)])}});
+ if(n.name==='Try again'&&n.interactions){const actions=structuredClone(n.interactions[0].actions);function retain(as){for(let i=as.length-1;i>=0;i--){const x=as[i];if(x.type==='setVariable'&&[m.V.adQuery,m.V.adFilter].includes(x.variable))as.splice(i,1);else for(const b of x.blocks||[])retain(b.actions||[])}}retain(actions);cs.push({command:'proto.interaction.set',params:{id:n.id,index:0,actions}})}
+ if(['Clear filters','Clear'].includes(n.name)&&n.interactions?.some(i=>i.trigger.type==='onClick')){cs.push({command:'proto.action.add',params:{id:n.id,index:0,path:[0],action:a('adSearchLabel','Search name or reference')}});cs.push({command:'proto.action.add',params:{id:n.id,index:0,path:[0],action:a('adFilterLabel','All bookings')}})}
+}
+fs.writeFileSync('design/automation/admin-b01/recovery-fixes.json',JSON.stringify(cs));console.log(JSON.stringify({commands:cs.length,controls:cs.map(x=>x.params.id)}));

@@ -1,0 +1,175 @@
+{
+  "id": "A48",
+  "route": "/staff-funds",
+  "heading": "Advances and driver floats",
+  "text": "Advances and driver floats17 Feb · Spintex / Baatsona · Updated 10:40Salary periodsAdvances & floatsMoney accountsFind staff fundingNew staff requestShow all staff fundsAdvance · ADV-EMP007-DEMO-01EmployeeEMP-007DriverNot an operational floatWork sourceNo operational work linkPurposeB09 voluntary employee advance; no wage deduction agreementRequestedGH₵300.00Issue stateRequestedConfirmed issuedGH₵0.00RecoveredGH₵0.00Supported spendingGH₵0.00Returned cashGH₵0.00OutstandingGH₵0.00Fund action reason ADV-EMP007-DEMO-01Review fund approval ADV-EMP007-DEMO-01Simulate fund processing ADV-EMP007-DEMO-01Record issue failure ADV-EMP007-DEMO-01Record issue uncertainty ADV-EMP007-DEMO-01Confirm synthetic issue ADV-EMP007-DEMO-01Voluntary recovery amount GH₵Review recovery proposalConfirm voluntary recoveryOutstanding advance is not deducted from salary.Open money historyTreasury source historyInvestigationInvestigation note ADV-EMP007-DEMO-01Review investigation ADV-EMP007-DEMO-01Driver float · FLT-DRV007-DEMO-01EmployeeEMP-007DriverDRV-007Work sourceCOL-B01-03PurposeB09 operational preparation; no new assignment createdRequestedGH₵200.00Issue stateRequestedConfirmed issuedGH₵0.00RecoveredGH₵0.00Supported spendingGH₵0.00Returned cashGH₵0.00OutstandingGH₵0.00Fund action reason FLT-DRV007-DEMO-01Review fund approval FLT-DRV007-DEMO-01Simulate fund processing FLT-DRV007-DEMO-01Record issue failure FLT-DRV007-DEMO-01Record issue uncertainty FLT-DRV007-DEMO-01Confirm synthetic issue FLT-DRV007-DEMO-01Spending · Not startedCase amount GH₵120.00Open existing supported expense EXP-FLOAT-120Start float SpendingRecord uncertain float SpendingRecord failed float SpendingConfirm float SpendingReturn · Not startedCase amount GH₵50.00Start float ReturnRecord uncertain float ReturnRecord failed float ReturnConfirm float ReturnSupported spending explains previously issued cash. Returned money is not revenue. Any unexplained balance stays outstanding.Open money historyTreasury source historyInvestigationInvestigation note FLT-DRV007-DEMO-01Review investigation FLT-DRV007-DEMO-01",
+  "buttons": [
+    {
+      "text": "New staff request",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Show all staff funds",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review fund approval ADV-EMP007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate fund processing ADV-EMP007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record issue failure ADV-EMP007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record issue uncertainty ADV-EMP007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm synthetic issue ADV-EMP007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review recovery proposal",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm voluntary recovery",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review investigation ADV-EMP007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review fund approval FLT-DRV007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate fund processing FLT-DRV007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record issue failure FLT-DRV007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record issue uncertainty FLT-DRV007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm synthetic issue FLT-DRV007-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Start float Spending",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record uncertain float Spending",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record failed float Spending",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm float Spending",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Start float Return",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record uncertain float Return",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record failed float Return",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm float Return",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review investigation FLT-DRV007-DEMO-01",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Salary periods",
+      "href": "/salary-periods"
+    },
+    {
+      "text": "Advances & floats",
+      "href": "/staff-funds"
+    },
+    {
+      "text": "Money accounts",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "Open money history",
+      "href": "/money-accounts?source=ADV-EMP007-DEMO-01"
+    },
+    {
+      "text": "EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "DRV-007",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "COL-B01-03",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Open existing supported expense EXP-FLOAT-120",
+      "href": "/expenses/EXP-FLOAT-120"
+    },
+    {
+      "text": "Open money history",
+      "href": "/money-accounts?source=FLT-DRV007-DEMO-01"
+    }
+  ],
+  "inputs": 6,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

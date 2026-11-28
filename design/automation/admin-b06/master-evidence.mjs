@@ -1,0 +1,8 @@
+import fs from'node:fs';import{connect}from'../admin-b02/transport.mjs';
+const d='design/automation/admin-b06/',m=JSON.parse(fs.readFileSync(d+'model.json')),c=await connect();
+const fields=['name','type','width','height','fills','strokes','strokeWeight','cornerRadius','layout','sizing','fontFamily','fontSize','fontStyle','lineHeight','textAlign','componentProperties','componentPropertyDefinitions','mainComponent'];
+try{const out={};for(const[label,document]of[['approvedB05',15],['currentB06',m.document]]){const r=await c.rpc('tools/call',{name:'get_node',arguments:{document,id:1,depth:16,fields,maxBytes:6000000}});if(r.isError)throw Error(r.content[0].text);out[label]=JSON.parse(r.content[0].text);if(out[label].truncated)throw Error('Master evidence truncated');fs.writeFileSync(d+'masters-'+label+'.json',JSON.stringify(out[label]));}
+const baseline=out.approvedB05.children,current=out.currentB06.children,results=baseline.map(n=>({id:n.id,name:n.name,identical:JSON.stringify(n)===JSON.stringify(current.find(x=>x.id===n.id))}));
+const extra=current.filter(n=>!baseline.some(b=>b.id===n.id)).map(n=>({id:n.id,name:n.name}));
+const result={scope:'Authored visual/component properties; source files untouched. New B05 sidebar variant is additive. Prototype destinations extend only in B05 copy.',baseline:baseline.length,current:current.length,unchanged:results.filter(x=>x.identical).length,additional:extra,results};
+fs.writeFileSync(d+'master-comparison.json',JSON.stringify(result,null,2));console.log(JSON.stringify({baseline:result.baseline,current:result.current,unchanged:result.unchanged,additional:extra}));}finally{c.close();}

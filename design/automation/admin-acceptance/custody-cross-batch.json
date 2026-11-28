@@ -1,0 +1,73 @@
+{
+  "id": "MAJ-03",
+  "source": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft",
+  "method": "New deterministic replay of actual native archive actions, no manual/native-runtime claim",
+  "flow": [
+    {
+      "click": 29392,
+      "name": "Prepare depot release"
+    },
+    {
+      "click": 31833,
+      "name": "Field/Identify bin"
+    },
+    {
+      "click": 31844,
+      "name": "Confirm physical action"
+    },
+    {
+      "click": 31851,
+      "name": "Submit handover for confirmation"
+    },
+    {
+      "click": 31869,
+      "name": "Back to source record"
+    },
+    {
+      "click": 29403,
+      "name": "Confirm original return"
+    },
+    {
+      "click": 31833,
+      "name": "Field/Identify bin"
+    },
+    {
+      "click": 31844,
+      "name": "Confirm physical action"
+    },
+    {
+      "click": 31851,
+      "name": "Submit handover for confirmation"
+    },
+    {
+      "click": 31869,
+      "name": "Back to source record"
+    },
+    {
+      "click": 29283,
+      "name": "Customers"
+    },
+    {
+      "click": 19963,
+      "name": "Row Ama Mensah"
+    }
+  ],
+  "acceptedAtA33": {
+    "originalReturned": true,
+    "originalCustody": "With Ama · Customer premises",
+    "temporaryRetrieved": false,
+    "taskComplete": false
+  },
+  "destination": {
+    "root": 19192,
+    "screen": "A21",
+    "conflictingValue": {
+      "id": 20222,
+      "text": "DMP-M01 · Ready at depot · Owed"
+    }
+  },
+  "pass": false,
+  "classification": "Major: inconsistent critical records; source handback remains recorded, but customer projection is stale",
+  "finding": "MAJ-03",
+  "noPhysicalDataErased": true
+}

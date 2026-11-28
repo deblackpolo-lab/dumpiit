@@ -1,0 +1,11 @@
+{
+  "checked": {
+    "A": 2138,
+    "B": 2433,
+    "C": 3144,
+    "D": 3092
+  },
+  "mismatches": [],
+  "pass": true,
+  "method": "Every included node interaction AST hashed against the preserved saved v0.2. Fixture initial variable values/page child lists differ intentionally; untested outside-scope targets are not claimed connected."
+}

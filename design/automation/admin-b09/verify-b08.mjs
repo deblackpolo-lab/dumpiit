@@ -1,0 +1,20 @@
+import fs from 'node:fs';import crypto from 'node:crypto';import assert from 'node:assert/strict';
+import {connect} from '../admin-b02/transport.mjs';import {Sim} from '../admin-b08/simulate.mjs';
+const d='design/automation/admin-b09/',m=JSON.parse(fs.readFileSync('design/automation/admin-b08/model.json')),ours=JSON.parse(fs.readFileSync(d+'model.json')),document=5,c=await connect(),prefix='C:/Users/Nana Kwadwo/Documents/DumpiiT/';
+async function call(name,args){const r=await c.rpc('tools/call',{name,arguments:args});if(r.isError)throw Error(r.content[0].text);return JSON.parse(r.content[0].text);}
+function idat(p){const b=fs.readFileSync(p),a=[];for(let i=8;i<b.length;){const n=b.readUInt32BE(i);if(b.toString('ascii',i+4,i+8)==='IDAT')a.push(b.subarray(i+8,i+8+n));i+=n+12;}return crypto.createHash('sha256').update(Buffer.concat(a)).digest('hex');}
+const checks=[];let values=null;
+async function state(s){if(!values){const v=await call('run_command',{document,command:'variable.list',params:{}});values=Object.fromEntries(v.variables.map(x=>[x.id,Object.values(x.values)[0].value]));}const commands=Object.entries(m.V).map(([k,id])=>({command:'variable.set',params:{variable:id,value:s.v[id]??m.defaults[k]}})).filter(x=>x.params.value!==undefined&&values[x.params.variable]!==x.params.value);for(const x of commands)values[x.params.variable]=x.params.value;if(commands.length)await call('batch',{document,commands,onError:'abort'});}
+try{
+ for(let n=40;n<=45;n++){await state(new Sim(m.main[n].root,m.defaults).tick());const out=d+'b08-evidence/A'+n+'.png';await call('export',{document,ids:[m.main[n].root],format:'png',path:prefix+out,scale:1,colorProfile:'srgb'});checks.push({name:'Saved v0.2 A'+n+' matches delivered main preview',pass:idat(out)===idat('design/exports/admin-B08-v0.1/A'+n+'.png')});}
+ const ov=await call('get_node',{document,id:42474,depth:2,fields:['name','id','type'],maxBytes:12000});const pics=ov.children.filter(x=>/Actual native frame preview/.test(x.name));assert.equal(pics.length,6);
+ await call('batch',{document,commands:pics.map(x=>({command:'image.replace',params:{ids:[x.id],path:prefix+d+'b08-evidence/'+x.name.slice(0,3)+'.png'}})),onError:'abort'});
+ await call('export',{document,ids:[42474],format:'png',path:prefix+d+'b08-evidence/B08-fresh-overview.png',scale:1,colorProfile:'srgb'});
+ checks.push({name:'Published overview matches composition made from all six fresh v0.2 exports',pass:idat(d+'b08-evidence/B08-fresh-overview.png')===idat('design/exports/admin-B08-v0.1/B08-A40-45-overview.png')});
+ const receipt=new Sim(m.main[45].root,{...m.defaults,b8orderIdx:1,b8newExists:true,b8newStage:2}).tick().press('Record goods receipt').press('Confirm actual delivery').press('Confirm inspection and acceptance').press('Record goods receipt').press('Check receipt confirmation').press('Return to purchase');
+ checks.push({name:'100 ordered /60 received /60 accepted /40 outstanding; no invoice inferred',pass:receipt.get('b8orderQty')===100&&receipt.get('b8orderReceived')===60&&receipt.get('b8orderAccepted')===60&&receipt.get('b8orderOutstanding')===40&&!receipt.get('b8orderInvoiceKnown')});
+ const payment=new Sim(m.main[43].root,m.defaults).tick().press('Row INV-TCW-DEMO-01').press('Attach payment evidence').press('Confirm amount, source and allocation').press('Record outgoing payment').press('Check payment confirmation');
+ checks.push({name:'7200 obligation −2000 confirmed payment =5200; expense count unchanged',pass:payment.get('b8basePaid')===200000&&payment.get('b8supplierDueText')==='5,200.00'&&payment.get('b8expCount')===m.defaults.b8expCount});
+ const result={source:ours.source,sourceSHA256:ours.sourceSHA256,workingDocument:document,scope:'Focused owner B08 carry-forward; no full-batch re-review.',checks,passed:checks.filter(x=>x.pass).length,total:checks.length};
+ fs.writeFileSync(d+'b08-carry-forward.json',JSON.stringify(result,null,2));ours.document=document;ours.b08GatePassed=checks.every(x=>x.pass);fs.writeFileSync(d+'model.json',JSON.stringify(ours,null,2));console.log(JSON.stringify(result));if(!ours.b08GatePassed)process.exitCode=1;
+}finally{c.close();}

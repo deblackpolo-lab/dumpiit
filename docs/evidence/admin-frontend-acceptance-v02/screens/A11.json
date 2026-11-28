@@ -1,0 +1,213 @@
+{
+  "id": "A11",
+  "route": "/calendar",
+  "heading": "Service calendar and capacity",
+  "text": "Service calendar and capacityMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CommunitiesCoverageCalendarArea / subareaSpintex / Baatsona · Configured sampleCalendar monthSelected dateConfigure regular days2027-02 · Spintex / BaatsonaMonTueWedThuFriSatSun1Unavailable0 / 2 slots2Unavailable0 / 2 slots3Unavailable0 / 2 slots4Unavailable0 / 2 slots5Available1 / 2 slots6Unavailable0 / 2 slots7Unavailable0 / 2 slots8Unavailable0 / 2 slots9Unavailable0 / 2 slots10Unavailable0 / 2 slots11Unavailable0 / 2 slots12Available1 / 2 slots13Unavailable0 / 2 slots14Unavailable0 / 2 slots15Full5 / 5 slots16Special date0 / 2 slots17Unavailable0 / 2 slots18Closure0 / 0 slots19Available1 / 2 slots20Unavailable0 / 2 slots21Unavailable0 / 2 slots22Unavailable0 / 2 slots23Unavailable0 / 2 slots24Unavailable0 / 2 slots25Unavailable0 / 2 slots26Available0 / 2 slots27Unavailable0 / 2 slots28Unavailable0 / 2 slotsSelected day2027-02-15FullCollection reservations5 / 5Washing bins2 / 2Original-return visits1 / 2Remaining collection slots0Window09:00–12:00Edit date availabilityPreview configured pricing for this dateSynthetic reservation limits only; vehicle load compatibility remains separate. Rates in the price preview are synthetic; final special-date pricing remains unresolved. Fees cannot make an unavailable date bookable. Monthly packages retain exactly four included collections.Company resources3 of 5 accepted collection reservations assigned. Assignments do not reserve these bookings twice.Yaw OwusuAvailable fixtureKwame AduCommitted to active workGA-2418-24Available fixtureGA-3260-24Unavailable for new workGA-DEMO-10Unavailable for new workGA-DEMO-11Unavailable for new work2 related assignment records. Compatibility requires the existing explicit job/vehicle fixture; availability alone grants no capacity.Open dispatchSelected-date bookingsRelated bookingsBooking / customerAccepted date / windowService / collectionActionCOL-M5-01Kofi Owusu2027-02-1509:00–12:00ConfirmedCompletedOpen booking COL-M5-01COL-M5-04Baatsona Clinic2027-02-15Completed 08:10ConfirmedCompletedOpen booking COL-M5-04COL-B01-03Adjoa Asare2027-02-1509:00–12:00ConfirmedNot startedOpen booking COL-B01-03COL-B01-04Kwesi Appiah2027-02-1509:00–12:00ConfirmedIn progressOpen booking COL-B01-04COL-B01-05Abena Addo2027-02-1509:00–12:00ConfirmedNot startedOpen booking COL-B01-05PAY-B01-06Kojo Addy2027-02-15Requested 11:00Needs resolutionNot confirmedOpen booking PAY-B01-06Back to area",
+  "buttons": [
+    {
+      "text": "Configure regular days",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "1Unavailable0 / 2 slots",
+      "label": "2027-02-01 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "2Unavailable0 / 2 slots",
+      "label": "2027-02-02 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "3Unavailable0 / 2 slots",
+      "label": "2027-02-03 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "4Unavailable0 / 2 slots",
+      "label": "2027-02-04 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "5Available1 / 2 slots",
+      "label": "2027-02-05 Available",
+      "disabled": false
+    },
+    {
+      "text": "6Unavailable0 / 2 slots",
+      "label": "2027-02-06 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "7Unavailable0 / 2 slots",
+      "label": "2027-02-07 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "8Unavailable0 / 2 slots",
+      "label": "2027-02-08 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "9Unavailable0 / 2 slots",
+      "label": "2027-02-09 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "10Unavailable0 / 2 slots",
+      "label": "2027-02-10 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "11Unavailable0 / 2 slots",
+      "label": "2027-02-11 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "12Available1 / 2 slots",
+      "label": "2027-02-12 Available",
+      "disabled": false
+    },
+    {
+      "text": "13Unavailable0 / 2 slots",
+      "label": "2027-02-13 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "14Unavailable0 / 2 slots",
+      "label": "2027-02-14 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "15Full5 / 5 slots",
+      "label": "2027-02-15 Full",
+      "disabled": false
+    },
+    {
+      "text": "16Special date0 / 2 slots",
+      "label": "2027-02-16 Special date",
+      "disabled": false
+    },
+    {
+      "text": "17Unavailable0 / 2 slots",
+      "label": "2027-02-17 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "18Closure0 / 0 slots",
+      "label": "2027-02-18 Closure",
+      "disabled": false
+    },
+    {
+      "text": "19Available1 / 2 slots",
+      "label": "2027-02-19 Available",
+      "disabled": false
+    },
+    {
+      "text": "20Unavailable0 / 2 slots",
+      "label": "2027-02-20 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "21Unavailable0 / 2 slots",
+      "label": "2027-02-21 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "22Unavailable0 / 2 slots",
+      "label": "2027-02-22 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "23Unavailable0 / 2 slots",
+      "label": "2027-02-23 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "24Unavailable0 / 2 slots",
+      "label": "2027-02-24 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "25Unavailable0 / 2 slots",
+      "label": "2027-02-25 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "26Available0 / 2 slots",
+      "label": "2027-02-26 Available",
+      "disabled": false
+    },
+    {
+      "text": "27Unavailable0 / 2 slots",
+      "label": "2027-02-27 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "28Unavailable0 / 2 slots",
+      "label": "2027-02-28 Unavailable",
+      "disabled": false
+    },
+    {
+      "text": "Edit date availability",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Communities",
+      "href": "/areas"
+    },
+    {
+      "text": "Coverage",
+      "href": "/areas/SUB-BA01"
+    },
+    {
+      "text": "Calendar",
+      "href": "/calendar?area=SUB-BA01"
+    },
+    {
+      "text": "Preview configured pricing for this date",
+      "href": "/price-preview?area=SUB-BA01&date=2027-02-15"
+    },
+    {
+      "text": "Open dispatch",
+      "href": "/dispatch"
+    },
+    {
+      "text": "Open booking COL-M5-01",
+      "href": "/bookings/COL-M5-01"
+    },
+    {
+      "text": "Open booking COL-M5-04",
+      "href": "/bookings/COL-M5-04"
+    },
+    {
+      "text": "Open booking COL-B01-03",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Open booking COL-B01-04",
+      "href": "/bookings/COL-B01-04"
+    },
+    {
+      "text": "Open booking COL-B01-05",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "Open booking PAY-B01-06",
+      "href": "/bookings/PAY-B01-06"
+    },
+    {
+      "text": "Back to area",
+      "href": "/areas/SUB-BA01"
+    }
+  ],
+  "inputs": 3,
+  "rows": 10,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

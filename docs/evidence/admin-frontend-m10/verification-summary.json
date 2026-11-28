@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-27",
+  "milestone": "A46–A49",
+  "status": "Ready for owner functional review; not owner accepted",
+  "typecheck": "pass",
+  "lint": "pass",
+  "productionBuild": {
+    "status": "pass",
+    "main": "index-DnptP0VH.js",
+    "bytes": 757723,
+    "gzipBytes": 196452,
+    "advisory": "Vite500kB chunk advisory remains; no profiling/splitting claimed",
+    "gzipMethod": "Node zlib default measurement",
+    "viteReportedGzipKB": 197.81
+  },
+  "unit": {
+    "passed": 190,
+    "total": 190,
+    "failed": 0,
+    "newTreasuryTests": 22
+  },
+  "chrome": {
+    "distinctPassingCoverage": 116,
+    "unresolved": 0,
+    "fullRun": {
+      "startTime": "2026-11-27T10:05:45.522Z",
+      "duration": 701472.8160000001,
+      "expected": 112,
+      "skipped": 0,
+      "unexpected": 4,
+      "flaky": 0
+    },
+    "finalFocusedRun": {
+      "startTime": "2026-11-27T10:18:07.721Z",
+      "duration": 87787.428,
+      "expected": 18,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "explanation": "Full112/116; four failures were a changed booking-row expectation. Final18/18 reran all14 treasury checks plus those4 corrected assertions. Not a single clean116 run."
+  },
+  "previews": {
+    "newA46to49": 28,
+    "inspection": "preview-inspection.json"
+  },
+  "preservation": {
+    "originals": 2721,
+    "changed": 0,
+    "identicalArtworkCopies": 5
+  },
+  "persistence": {
+    "version": 8,
+    "previous": 7,
+    "key": "dumpiit.admin.synthetic.v1",
+    "hydrationWrites": 0,
+    "newSource": "One imported B09 supported-expense120 source/event/accepted identity; earlier purchasing history preserved as prefix"
+  },
+  "exampleChecks": {
+    "salary": {
+      "obligation": 165000,
+      "paid": 50000,
+      "unpaid": 115000,
+      "periodTotal": 285000
+    },
+    "advance": {
+      "issued": 30000,
+      "recovered": 10000,
+      "outstanding": 20000
+    },
+    "float": {
+      "issued": 20000,
+      "spent": 12000,
+      "returned": 5000,
+      "outstanding": 3000
+    },
+    "transfer": {
+      "amount": 50000,
+      "aggregatePreserved": true
+    },
+    "accounts": {
+      "beforeFloatIssue": 1058900,
+      "afterFloatIssue": 1038900,
+      "currency": "GHS",
+      "allConstituentsIncluded": true
+    }
+  },
+  "sources": [
+    {
+      "file": "packages/domain/src/treasury.ts",
+      "sha256": "19f8e661810d4f6b77e9a31b8b466a488705fd19332f258949ae6f379fb84149"
+    },
+    {
+      "file": "apps/admin/src/pages/Treasury.tsx",
+      "sha256": "dbf8d4af87f2fddee1cae570eb8a42fd737240c17dab733ea1f00ad591c25c4d"
+    },
+    {
+      "file": "apps/admin/src/data/persistence.ts",
+      "sha256": "c1b449e514afdc9f7ec5d883cc3fb7915d8b3d7c2f797303f6873678033d9bde"
+    },
+    {
+      "file": "apps/admin/src/test/treasury.test.ts",
+      "sha256": "c7c1717b9a2619192ef87db65ba651a6f1502889ba7b791bbff3915d8d2b1dde"
+    },
+    {
+      "file": "apps/admin/e2e/treasury.spec.ts",
+      "sha256": "8ebd80118e58d656983f67b3fc7d96af9dc5fcea67d55d38a6f12d9ed6d67edc"
+    }
+  ],
+  "policies": "O1–O8 unresolved, especially O6/O7; explicit synthetic cases only",
+  "held": "A50 onward, mobile/public, broad polish, backend/database/providers, real financial operations and deployment",
+  "historicalFigCraftAcceptance": "BLOCKED",
+  "notClaimed": [
+    "Legal payroll or accounting compliance",
+    "Real salary payment",
+    "External bank/provider verification",
+    "Production financial security",
+    "Native/OS-keyboard/screen-reader testing"
+  ]
+}

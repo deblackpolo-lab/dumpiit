@@ -1,0 +1,4 @@
+import fs from 'node:fs';
+const d=JSON.parse(fs.readFileSync('design/automation/mobile-m3-31-36/native-final.json')),r=JSON.parse(fs.readFileSync('design/automation/mobile-m3-31-36/screen-ids.json'));
+function walk(id){return[d.nodes[id],...(d.nodes[id]?.children??[]).flatMap(walk)].filter(Boolean);}
+console.log(JSON.stringify(Object.values(r.main).map(s=>({n:s.number,ids:walk(s.root).filter(n=>['Loaded records','Subscription','Four collection progress','Plan services','Next service package','Current package','Notification rows','Inbox controls','Bin identity','Bin identification','Service history'].includes(n.name)).map(n=>({id:n.id,name:n.name,parent:n.parent,width:n.width,height:n.height,transform:n.transform,children:n.children,auto_layout:n.auto_layout})),body:s.body,view:s.viewport})),null,2));

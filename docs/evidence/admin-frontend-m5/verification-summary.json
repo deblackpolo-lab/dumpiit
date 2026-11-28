@@ -1,0 +1,37 @@
+{
+  "milestone": "Admin A18-A23",
+  "date": "2026-11-26",
+  "typecheck": "PASS: npm run typecheck",
+  "lint": "PASS: npm run lint",
+  "build": "PASS: npm run build (tsc -b and Vite)",
+  "unit": {
+    "failed": 0,
+    "total": 92,
+    "passed": 92
+  },
+  "chrome": {
+    "startTime": "2026-11-26T19:36:46.647Z",
+    "duration": 123673.646,
+    "expected": 51,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preservation": {
+    "checked": 2721,
+    "changed": 0
+  },
+  "artworkCopies": {
+    "checked": 5,
+    "changed": 0
+  },
+  "scope": "Frontend-only synthetic data; safe schema1/2 to3 migration; A18-A23 pending owner functional review; A24 onward held.",
+  "notRun": [
+    "FigCraft playback",
+    "Native mobile/runtime",
+    "OS keyboard",
+    "Screen reader",
+    "Production security/authentication",
+    "Live providers/payments/accounting/backend"
+  ]
+}

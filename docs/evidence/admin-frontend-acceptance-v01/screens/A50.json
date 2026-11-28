@@ -1,0 +1,84 @@
+{
+  "id": "A50",
+  "route": "/stock",
+  "heading": "Consumable stock",
+  "text": "Consumable stock18 Feb · Spintex / Baatsona · Updated 10:40StockMovementsStock countAssetsLosses & damageFind stock itemStock category filterAll categoriesWashing suppliesCleaning materialsProtective suppliesOffice consumablesOther configured suppliesStock location filterAll locationsOffice storesWash depotCompany-bin identity intakeStock status filterAll statesActiveDraftArchivedCreate item draftOpen purchase orderStart stock countScroll horizontally for more columns.Item / categoryUnit / locationRecordedReserved / heldAvailableThreshold / stateWashing detergentDET-001 · Washing suppliescontainers · All stores202 reserved / 0 held18Threshold unset · ActiveBin linersLIN-001 · Other configured suppliesrolls · All stores12020 reserved / 0 held10030 rolls · ActiveDisposable work glovesPPE-002 · Protective suppliespairs · All stores00 reserved / 0 held010 pairs · Active · UnavailableCleaning clothsCLN-003 · Cleaning materialspacks · All stores30 reserved / 0 held35 packs · Active · Low stockSpecialised property and stockAccepted reusable-bin intake quantitiesBin identities and custody stay in the company-bin register. Office fuel is managed separately.Stock and property follow-up3 inventory exceptions · no automatic financial loss or operational completionDisposable work gloves · 0 pairs available · threshold 10Cleaning cloths · 3 packs available · threshold 5INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains openOpen stock and assets",
+  "buttons": [
+    {
+      "text": "Create item draft",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Movements",
+      "href": "/stock-movements"
+    },
+    {
+      "text": "Stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Assets",
+      "href": "/assets"
+    },
+    {
+      "text": "Losses & damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "Open purchase order",
+      "href": "/purchases/PO-BIN-DEMO-02"
+    },
+    {
+      "text": "Start stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Washing detergent",
+      "href": "/stock/DET-001"
+    },
+    {
+      "text": "Bin liners",
+      "href": "/stock/LIN-001"
+    },
+    {
+      "text": "Disposable work gloves",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "Cleaning cloths",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "Accepted reusable-bin intake quantities",
+      "href": "/stock/BIN-INTAKE"
+    },
+    {
+      "text": "Disposable work gloves · 0 pairs available · threshold 10",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "Cleaning cloths · 3 packs available · threshold 5",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains open",
+      "href": "/incidents?incident=INC-TOOL-DEMO-01"
+    },
+    {
+      "text": "Open stock and assets",
+      "href": "/stock"
+    }
+  ],
+  "inputs": 4,
+  "rows": 4,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

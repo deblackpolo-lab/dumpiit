@@ -1,0 +1,373 @@
+{
+  "controls": {
+    "original": "r12n3",
+    "temporary": "r12n4",
+    "feb-booking": "r12n5",
+    "current-booking": "r12n6",
+    "plan-payment": "r12n7",
+    "booking-payment": "r12n8",
+    "plan": "r12n9",
+    "cancel": "r12n20"
+  },
+  "review": {
+    "root": "r12n21",
+    "body": "r12n33",
+    "viewport": "r12n32",
+    "back": "r12n30",
+    "w": 390,
+    "h": 844,
+    "g": 24,
+    "c": 342,
+    "large": false,
+    "compact": false,
+    "top": 152,
+    "end": 808,
+    "label": "Review only · fixture account/scope · no authentication"
+  },
+  "launch": {
+    "Owned bins": "r12n34",
+    "Owned booking": "r12n35",
+    "Owned payment": "r12n36",
+    "Owned plan": "r12n37",
+    "Fresh account · empty": "r12n38",
+    "Authorised Shop · empty bins": "r12n39",
+    "Loading": "r12n40",
+    "Load failure": "r12n41",
+    "Unavailable record": "r12n42",
+    "Stale Home bin in Shop": "r12n43"
+  },
+  "calc": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "auditFreshAccount",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "r12vrCurrentScope"
+              },
+              "value": "new-account"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m9Business && m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "r12vrCurrentScope"
+                      },
+                      "value": "business-shop"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "!m9Business && m2Location == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "r12vrCurrentScope"
+                              },
+                              "value": "household-home"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "r12vrCurrentScope"
+                              },
+                              "value": "unavailable-context"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "rRecordScope != \"\" && rRecordScope != rCurrentScope",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "r12vrRecordKey"
+              },
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "r12vrRecordScope"
+              },
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:609",
+              "value": "Choose related record"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:610",
+              "value": ""
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:613",
+              "value": "Your service context changed. Choose an eligible record again."
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:614",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrCanSeed"
+      },
+      "expression": "!auditFreshAccount && !m9Business && m2Location == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrCanBins"
+      },
+      "expression": "(!auditFreshAccount && !m9Business && m2Location == 1) && m7HasBins"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrCanPlan"
+      },
+      "expression": "m7HasPlan && ((!m9Business && m2Location == 1) || (m9Business && m2Location == 2)) && ((!m9Business && m7Location == \"Home · Spintex / Baatsona\\n22 Baatsona Road\") || (m9Business && m7Location == \"Shop · Spintex / Baatsona\\nMensah Stores · 8 Market Lane\"))"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrCanCurrent"
+      },
+      "expression": "((!m9Business && m2Location == 1) || (m9Business && m2Location == 2)) && bkLocation == m2Location && (m3HasConfirmedBooking || (!auditFreshAccount && m3HistoryExamples))"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowRows"
+      },
+      "expression": "!rPickerLoading && !rPickerFailed && !rRecordUnavailable"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowOriginal"
+      },
+      "expression": "rShowRows && rCanBins && m9Concern == \"Assigned bin\" && m7ShowOriginal"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowTemporary"
+      },
+      "expression": "rShowRows && rCanBins && m9Concern == \"Assigned bin\" && m7TemporaryCurrent"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowFeb"
+      },
+      "expression": "rShowRows && rCanSeed && m9Concern == \"Booking\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowBooking"
+      },
+      "expression": "rShowRows && rCanCurrent && m9Concern == \"Booking\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowPlanPayment"
+      },
+      "expression": "rShowRows && rCanPlan && m9Concern == \"Payment\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowBookingPayment"
+      },
+      "expression": "rShowRows && rCanCurrent && m3PayState == 3 && m9Concern == \"Payment\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowPlan"
+      },
+      "expression": "rShowRows && rCanPlan && m9Concern == \"Subscription\""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrShowEmpty"
+      },
+      "expression": "rShowRows && !rShowOriginal && !rShowTemporary && !rShowFeb && !rShowBooking && !rShowPlanPayment && !rShowBookingPayment && !rShowPlan"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "m9Concern == \"Another service problem\"",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "r12vrPickerEmptyText"
+              },
+              "value": "No related record is required for this issue."
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "r12vrPickerEmptyText"
+              },
+              "value": "No eligible records for this issue type."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrRecordValid"
+      },
+      "expression": "!rRecordUnavailable && !rPickerLoading && !rPickerFailed && rRecordScope == rCurrentScope && ((rRecordKey == \"original\" && rCanBins && m7ShowOriginal && m9Concern == \"Assigned bin\") || (rRecordKey == \"temporary\" && rCanBins && m7TemporaryCurrent && m9Concern == \"Assigned bin\") || (rRecordKey == \"feb-booking\" && rCanSeed && m9Concern == \"Booking\") || (rRecordKey == \"current-booking\" && rCanCurrent && m9Concern == \"Booking\") || (rRecordKey == \"plan-payment\" && rCanPlan && m9Concern == \"Payment\") || (rRecordKey == \"booking-payment\" && rCanCurrent && m3PayState == 3 && m9Concern == \"Payment\") || (rRecordKey == \"plan\" && rCanPlan && m9Concern == \"Subscription\") || (rRecordKey == \"none\" && m9Concern == \"Another service problem\"))"
+    }
+  ],
+  "clearSelection": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrRecordKey"
+      },
+      "value": ""
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "r12vrRecordScope"
+      },
+      "value": ""
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:609",
+      "value": "Choose related record"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:610",
+      "value": ""
+    }
+  ],
+  "tests": {
+    "Owned bins": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Assigned bin"
+    },
+    "Owned booking": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Booking"
+    },
+    "Owned payment": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Payment"
+    },
+    "Owned plan": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Subscription"
+    },
+    "Fresh account · empty": {
+      "fresh": true,
+      "business": false,
+      "location": 1,
+      "concern": "Assigned bin"
+    },
+    "Authorised Shop · empty bins": {
+      "fresh": false,
+      "business": true,
+      "location": 2,
+      "concern": "Assigned bin"
+    },
+    "Loading": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Booking",
+      "loading": true
+    },
+    "Load failure": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Booking",
+      "failed": true
+    },
+    "Unavailable record": {
+      "fresh": false,
+      "business": false,
+      "location": 1,
+      "concern": "Assigned bin",
+      "unavailable": true
+    },
+    "Stale Home bin in Shop": {
+      "fresh": false,
+      "business": true,
+      "location": 2,
+      "concern": "Assigned bin",
+      "stale": true
+    }
+  }
+}

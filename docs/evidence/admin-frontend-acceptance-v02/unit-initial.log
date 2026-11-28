@@ -1,0 +1,5 @@
+
+> @dumpiit/admin@0.1.0 test
+> vitest run --reporter=json --outputFile=../../docs/evidence/admin-frontend-acceptance-v02/unit-initial.json
+
+JSON report written to C:/Users/Nana Kwadwo/Documents/DumpiiT/docs/evidence/admin-frontend-acceptance-v02/unit-initial.json

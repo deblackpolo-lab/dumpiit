@@ -1,0 +1,98 @@
+[
+  {
+    "number": 70,
+    "id": "A70",
+    "canonical": "AW-21.01",
+    "title": "Roles and permissions",
+    "requirements": {
+      "Purpose": "Review staff access with explicit boundaries.",
+      "Required information": "Capability matrix, authorised identities/invitations, existing grants, sensitive scope and affected assignments.",
+      "Main actions": "Review invite/grant/revoke proposal; inspect access changes and affected work. **Related screens:** A06,A23,A25,A71,A72.",
+      "Dialogs/drawers": "Invitation; grant/revoke consequence and re-auth review.",
+      "Required states": "L+E; expired invite, forbidden escalation, revoked staff and stale matrix.",
+      "Permissions": "Existing SA; SEC.roles; other capability profiles are proposals, not approved grants.",
+      "Business-rule dependencies": "Server-side authority intent; staff/dual-role scope unresolved.",
+      "Specific acceptance criterion": "No public role selector grants Admin/Driver; revocation preserves accountable unfinished work and has an audit record."
+    }
+  },
+  {
+    "number": 71,
+    "id": "A71",
+    "canonical": "AW-21.02",
+    "title": "Audit history",
+    "requirements": {
+      "Purpose": "Attribute sensitive changes without rewriting the log.",
+      "Required information": "Actor/time, action/reason, before/after reference, assignment/finance/custody/access source and correlation ID.",
+      "Main actions": "Filter/search; inspect change/source; preview authorised export. **Related screens:** A03,A04,A29,A62,A69,A70,A74.",
+      "Dialogs/drawers": "Read-only event/change/source detail.",
+      "Required states": "L+R; unavailable/redacted source, restricted event and failed query.",
+      "Permissions": "SA; AUDIT.read; sensitive event detail separately scoped.",
+      "Business-rule dependencies": "Append correction not erasure; O7/O8 and retention policy.",
+      "Specific acceptance criterion": "Important assignment, money, stock, custody and access changes have attributable reasons; audit is not an editor for original records."
+    }
+  },
+  {
+    "number": 72,
+    "id": "A72",
+    "canonical": "AW-21.03",
+    "title": "Settings and policy configuration",
+    "requirements": {
+      "Purpose": "Expose controlled business configuration without inventing policy.",
+      "Required information": "Company/support details, currency/timezone proposals, permitted channels, unresolved O1–O8 fields and configuration history.",
+      "Main actions": "Edit allowed draft; validate; preview/publish scoped changes; open specialised module. **Related screens:** A09,A11,A14,A16,A68,A70,A73.",
+      "Dialogs/drawers": "Setting editor; impact/publish review.",
+      "Required states": "R+E; unset/unapproved policy, invalid field, dirty/conflict and failed save.",
+      "Permissions": "SA; CONFIG.settings; secrets never displayed.",
+      "Business-rule dependencies": "O1–O8; Ghana GH₵; proposed Africa/Accra; no integration now.",
+      "Specific acceptance criterion": "A setting cannot extend completed-pickup media retention or silently decide billing/refund/accounting/offline rules."
+    }
+  },
+  {
+    "number": 73,
+    "id": "A73",
+    "canonical": "AW-21.04",
+    "title": "Imports and opening balances",
+    "requirements": {
+      "Purpose": "Review data mapping and proposed starting records safely.",
+      "Required information": "Source/type, field/unit/currency mapping, row preview, duplicates/errors, reconciled totals and opening-balance basis.",
+      "Main actions": "Choose mock file; map/validate; correct rows; review dry-run/import proposal. **Related screens:** A38,A49,A50,A56,A60,A72.",
+      "Dialogs/drawers": "Row-error correction; duplicate/source detail; import confirmation.",
+      "Required states": "E; wrong type/unit, duplicate/partial validation, unset basis and retry.",
+      "Permissions": "SA; scoped FIN/INV/FUEL import authority; no unrestricted overwrite.",
+      "Business-rule dependencies": "O7; O6 payment sources; no production imports.",
+      "Specific acceptance criterion": "Preview identifies duplicates and balance effects before application; import retry cannot duplicate money, stock or opening balances."
+    }
+  },
+  {
+    "number": 74,
+    "id": "A74",
+    "canonical": "AW-21.05",
+    "title": "System recovery and background jobs",
+    "requirements": {
+      "Purpose": "Inspect recoverable system failures and backup status.",
+      "Required information": "Job type/source, requested/in-progress/failed/retry/accepted, correlation, attempts, notification/payment/sync work and backup/restore-status mock.",
+      "Main actions": "Filter/open; review safe retry proposal; inspect linked task/deletion monitor. **Related screens:** A07,A68,A69,A71,A75.",
+      "Dialogs/drawers": "Read-only job detail; retry consequence/confirmation.",
+      "Required states": "L+E; failed retry, stale/conflicting job, unavailable backup and recovery pending.",
+      "Permissions": "SA; SYS.recovery; sensitive task scope retained.",
+      "Business-rule dependencies": "Idempotent effects; no live restore; O6/O8 and retention policy.",
+      "Specific acceptance criterion": "Retry does not duplicate payment/service effects; backup status never promises completed-job media can be restored."
+    }
+  },
+  {
+    "number": 75,
+    "id": "A75",
+    "canonical": "AW-21.06",
+    "title": "Pickup-media deletion monitor",
+    "requirements": {
+      "Purpose": "Verify cleanup status without providing a retained gallery.",
+      "Required information": "Accepted pickup/event ID, access-revoked state, original/derivative/cache cleanup requests, failed/retrying/completed and late-upload rejection.",
+      "Main actions": "Filter/open structured task; review safe retry; inspect linked completion/system failure. **Related screens:** A03,A07,A71,A74.",
+      "Dialogs/drawers": "Structured cleanup detail; retry confirmation.",
+      "Required states": "L+R; failed/partial cleanup, pending device cache, late upload and retry.",
+      "Permissions": "SA; SYS.media-cleanup; no media restoration capability.",
+      "Business-rule dependencies": "Completed-pickup deletion fixed; O8/cache policy.",
+      "Specific acceptance criterion": "Pickup completion removes access independently of washing/return; failed cleanup is visible and retryable, never labelled deleted until the relevant mock result confirms it."
+    }
+  }
+]

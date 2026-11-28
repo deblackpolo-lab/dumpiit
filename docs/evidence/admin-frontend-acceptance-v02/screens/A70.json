@@ -1,0 +1,161 @@
+{
+  "id": "A70",
+  "route": "/roles",
+  "heading": "Roles and permissions",
+  "text": "Roles and permissions19 Feb · Spintex / Baatsona · Updated 10:40AccessAuditSettingsImportsRecoveryMedia cleanupSynthetic administration fixtures · 19 February 2027. Client mock controls; server enforcement remains later work.Find staff or employeeAccess status filterAll access statesActiveNo active Admin grantMock preset filterAll retained presetsFull mock fixtureRead-only mock fixtureNo active Admin grantClear access filtersScroll horizontally for more columns.Staff / canonical linksAdmin capabilitiesDriver / employmentActionExisting Super Admin test identitystaff@example.testActiveFull mock fixture67 capabilities · inspect details for scopeNo Driver linkRetained test identity; no employee inventedOpen access staff@example.testExisting read-only test identityreadonly@example.testActiveRead-only mock fixture16 capabilities · inspect details for scopeNo Driver linkRetained test identity; no employee inventedOpen access readonly@example.testYaw Owusuyaw.owusu@example.testEMP-007No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeDRV-007Driver workspace authorisedActive sampleOpen access EMP-007Kwame Adukwame.adu@example.testEMP-008No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeDRV-008Driver workspace authorisedActive sampleOpen access EMP-008Abena Oforiabena.ofori@example.testEMP-DEMO-011No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeNo Driver linkActive sampleOpen access EMP-DEMO-011Kwesi Asarekwesi.asare@example.testEMP-DEMO-012No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeNo Driver linkActive sampleOpen access EMP-DEMO-012Esi Boatengesi.boateng@example.testEMP-DEMO-013No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeNo Driver linkActive sampleOpen access EMP-DEMO-013Akosua Nyarko Mensah-Adjeiakosua.nyarko.mensah.adjei@example.testEMP-DEMO-014No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeNo Driver linkActive sampleOpen access EMP-DEMO-014Kojo Opokukojo.opoku@example.testEMP-DEMO-015No active Admin grantNo active Admin grant0 capabilities · inspect details for scopeNo Driver linkInactive sampleOpen access EMP-DEMO-015Access details · Yaw OwusuIdentityyaw.owusu@example.testEmployeeEMP-007PersonPERSON-007EmploymentActive sampleAdmin scopeNo active Admin assignmentCapabilitiesNoneDriver accessAuthorised assigned Driver work only; no Super Admin permissionsPrepare invitation draftPropose capability assignmentReview Admin revocationReview Driver revocationInspect access auditExisting Driver work retainedDriver workspace authorised · DRV-007 / EMP-007 remain one person.1 existing assignment records. Employment, completed jobs, salary terms, floats, customer bookings and company-bin obligations remain in their owning modules.Open Driver sourceOpen employee and permitted pay historyCapability boundariesExpense entry does not grant financial adjustment approval or payroll access. Support coordination does not grant account-deletion execution. Customer/Driver workspace selection grants no administrative capabilities.These are existing frontend capability fixtures; permanent staff/dual-role/approval policies remain unresolved. Every accepted action rechecks current authority.Administration historyNo accepted administration changes for this source.Invitation draftsInvitation preparation creates no person, permission or email. No final expiry period or staff policy is configured.",
+  "buttons": [
+    {
+      "text": "Clear access filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access staff@example.test",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access readonly@example.test",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-007",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-008",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-DEMO-011",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-DEMO-012",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-DEMO-013",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-DEMO-014",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open access EMP-DEMO-015",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Prepare invitation draft",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Propose capability assignment",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review Admin revocation",
+      "label": null,
+      "disabled": true
+    },
+    {
+      "text": "Review Driver revocation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Access",
+      "href": "/roles"
+    },
+    {
+      "text": "Audit",
+      "href": "/audit"
+    },
+    {
+      "text": "Settings",
+      "href": "/settings"
+    },
+    {
+      "text": "Imports",
+      "href": "/imports"
+    },
+    {
+      "text": "Recovery",
+      "href": "/system-recovery"
+    },
+    {
+      "text": "Media cleanup",
+      "href": "/media-cleanup"
+    },
+    {
+      "text": "EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "DRV-007",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "EMP-008",
+      "href": "/employees/EMP-008"
+    },
+    {
+      "text": "DRV-008",
+      "href": "/drivers/DRV-008"
+    },
+    {
+      "text": "EMP-DEMO-011",
+      "href": "/employees/EMP-DEMO-011"
+    },
+    {
+      "text": "EMP-DEMO-012",
+      "href": "/employees/EMP-DEMO-012"
+    },
+    {
+      "text": "EMP-DEMO-013",
+      "href": "/employees/EMP-DEMO-013"
+    },
+    {
+      "text": "EMP-DEMO-014",
+      "href": "/employees/EMP-DEMO-014"
+    },
+    {
+      "text": "EMP-DEMO-015",
+      "href": "/employees/EMP-DEMO-015"
+    },
+    {
+      "text": "EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "Inspect access audit",
+      "href": "/audit?q=EMP-007"
+    },
+    {
+      "text": "Open Driver source",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "Open employee and permitted pay history",
+      "href": "/employees/EMP-007"
+    }
+  ],
+  "inputs": 3,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

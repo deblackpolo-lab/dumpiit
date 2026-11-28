@@ -1,0 +1,21 @@
+import fs from'node:fs';import{connect}from'../admin-b02/transport.mjs';import{readNative}from'../admin-acceptance/archive.mjs';import{NativeSim}from'../admin-acceptance/simulate-native.mjs';
+const p='design/automation/admin-remediation-v02/',base='C:/Users/Nana Kwadwo/Documents/DumpiiT/',c=await connect(),log=[];if(fs.existsSync(p+'probe-evidence.json'))throw Error('Probe already completed; reuse evidence');
+async function call(name,args){const r=await c.rpc('tools/call',{name,arguments:args});if(r.isError)throw Error(r.content[0].text);return JSON.parse(r.content[0].text)}
+async function cmd(doc,command,params={}){const q=await call('run_command',{...(doc?{document:doc}:{}),command,params});log.push({command,result:q});return q}
+async function newDoc(name){await cmd(null,'file.new',{name});return(await cmd(null,'doc.list')).find(d=>d.name===name).id}
+try{
+const source=await newDoc('DumpIt integration method probe source');
+await cmd(source,'variable.createCollection',{name:'Integration probe'});const variable=await cmd(source,'variable.create',{collection:'Integration probe',name:'probeCount',type:'number',value:0});const vid=variable.id??variable.variable;
+const make=(name,x)=>cmd(source,'node.create',{type:'frame',name,parent:1,x,y:0,width:390,height:300,props:{fill:'#080808'},select:false});
+const a=await make('Probe A',0),b=await make('Probe B',500);
+const t=await cmd(source,'node.create',{type:'text',name:'Probe counter',parent:b.id,x:24,y:24,width:342,text:'0',props:{fontFamily:'Segoe UI',fontSize:28,fill:'#F5F5F5'},select:false});await cmd(source,'variable.bind',{ids:[t.id],field:'characters',variable:vid});
+const next=await cmd(source,'node.create',{type:'text',name:'Probe increment and next',parent:a.id,x:24,y:24,width:342,text:'Increment / Next',props:{fontFamily:'Segoe UI',fontSize:20,fill:'#F5F5F5'},select:false});
+await cmd(source,'proto.interaction.add',{id:next.id,trigger:{type:'onClick'},actions:[{type:'setVariable',variable:vid,expression:'probeCount + 1'},{type:'navigate',dest:b.id}]});
+const back=await cmd(source,'node.create',{type:'text',name:'Probe Back',parent:b.id,x:24,y:100,width:342,text:'Back',props:{fontFamily:'Segoe UI',fontSize:20,fill:'#F5F5F5'},select:false});await cmd(source,'proto.interaction.add',{id:back.id,trigger:{type:'onClick'},actions:[{type:'back'}]});
+await call('save_file',{document:source,path:base+p+'probe-source.figcraft'});
+const host=await newDoc('DumpIt integration method probe host');await cmd(host,'variable.createCollection',{name:'Integration probe'});await cmd(host,'variable.create',{collection:'Integration probe',name:'probeCount',type:'number',value:999});await cmd(host,'node.create',{type:'frame',name:'Existing host frame',parent:1,width:100,height:100,select:false});
+const imported=await cmd(host,'file.import',{path:base+p+'probe-source.figcraft'});await call('save_file',{document:host,path:base+p+'probe-host.figcraft'});
+const doc=readNative(p+'probe-host.figcraft'),nodes=Object.values(doc.nodes),find=n=>nodes.find(x=>x.name===n),vars=doc.variables.variables.filter(v=>v.name==='probeCount'),sim=new NativeSim(doc,{defaults:{}},find('Probe A').id).tick();sim.press('Probe increment and next');const afterNext={root:sim.root,variables:vars.map(v=>({id:v.id,value:sim.get(v.id)}))};sim.press('Probe Back');const afterBack={root:sim.root,variables:vars.map(v=>({id:v.id,value:sim.get(v.id)}))};
+const evidence={sourceDocument:source,hostDocument:host,imported,sourceIDs:{a:a.id,b:b.id,variable:vid},importedIDs:{a:find('Probe A').id,b:find('Probe B').id,next:find('Probe increment and next').id,back:find('Probe Back').id},variables:vars,afterNext,afterBack,layerIDsRemapped:find('Probe A').id!==a.id,localNavigateAndBack:afterNext.root===find('Probe B').id&&afterBack.root===find('Probe A').id,stateRetainedAfterBack:afterBack.variables.some(v=>v.value===1),crossDocumentNavigation:'No documented document destination or state-transfer parameter; openUrl is an external URL boundary, not a shared-state prototype route.',methodScope:'Native file.import/save/readback plus actual saved-action replay; not yet a visible CUA playback claim'};
+fs.writeFileSync(p+'probe-evidence.json',JSON.stringify(evidence,null,2));fs.writeFileSync(p+'probe-log.json',JSON.stringify(log,null,2));console.log(JSON.stringify(evidence));
+}finally{c.close()}

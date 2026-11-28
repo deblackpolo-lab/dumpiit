@@ -1,0 +1,20 @@
+[
+  {
+    "content": [
+      {
+        "text": "{\n  \"bytes\": 1094725,\n  \"path\": \"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M1-v0.3.figcraft\"\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "{\n  \"absoluteBounds\": {\n    \"height\": 342.0,\n    \"width\": 342.0,\n    \"x\": 1180.0,\n    \"y\": 150.0\n  },\n  \"children\": [\n    {\n      \"absoluteBounds\": {\n        \"height\": 342.0,\n        \"width\": 342.0,\n        \"x\": 1180.0,\n        \"y\": 150.0\n      },\n      \"constraints\": {\n        \"horizontal\": \"scale\",\n        \"vertical\": \"scale\"\n      },\n      \"fills\": [\n        {\n          \"blend\": \"normal\",\n          \"crop\": null,\n          \"filters\": {\n            \"contrast\": 0.0,\n            \"exposure\": 0.0,\n            \"highlights\": 0.0,\n            \"saturation\": 0.0,\n            \"shadows\": 0.0,\n            \"temperature\": 0.0,\n            \"tint\": 0.0\n          },\n          \"image\": \"6e5a9f0928f86b75f4f93e7b8fa22a259b21895853ac43a80e982df4785880b0\",\n          \"opacity\": 1.0,\n          \"rotation\": 0,\n          \"scale\": 1.0,\n          \"scale_mode\": \"fit\",\n          \"type\": \"image\",\n          \"visible\": true\n        }\n      ],\n      \"height\": 342.0,\n      \"id\": 437,\n      \"name\": \"Approved-direction illustration\",\n      \"type\": \"RECTANGLE\",\n      \"width\": 342.0,\n      \"x\": 0.0,\n      \"y\": 0.0\n    }\n  ],\n  \"clip\": true,\n  \"height\": 342.0,\n  \"id\": 436,\n  \"name\": \"M1/Illustration/Verification character\",\n  \"type\": \"COMPONENT\",\n  \"width\": 342.0,\n  \"x\": 1180.0,\n  \"y\": 150.0\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+]

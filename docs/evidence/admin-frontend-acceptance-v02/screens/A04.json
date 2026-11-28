@@ -1,0 +1,82 @@
+{
+  "id": "A04",
+  "route": "/dispatch",
+  "heading": "Dispatch and assignment",
+  "text": "Dispatch and assignmentMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / Baatsona2 eligible unassigned collectionsView assigned routeCollections Adjoa AsareCOL-B01-03 · 09:00–12:00 · Spintex / Baatsona1 medium · General waste · Paid · ConfirmedInspect booking Abena AddoCOL-B01-05 · 09:00–12:00 · Spintex / Baatsona1 medium · Covered · ConfirmedInspect booking Kojo AddyPAY-B01-06 · Requested 11:00 · Spintex / BaatsonaCapacity unresolved · Paid · Needs resolutionNeeds eligibility review; no confirmed assignment permitted.Inspect bookingSelect eligible groupClear selectionAssignment review0 selectedCompany driverSelect company driverYaw Owusu · DRV-007 · AvailableKwame Adu · DRV-008 · BusyCompany vehicleSelect company vehicleGA-2418-24 · Open-bed truckGA-3260-24 · Company vehicle · Unavailable for new work · Unavailable / restricted · ConflictGA-DEMO-10 · Open-bed truck · Unavailable / restrictedGA-DEMO-11 · Box truck · Unavailable / restrictedTest-only compatibility: one medium bin per selected eligible B01 job. No general vehicle-capacity policy is configured.Review assignmentRefresh availabilityAssigned workASG-M5-COMPLETED · Yaw Owusu · GA-2418-24Kofi Owusu, Baatsona ClinicInspect assignmentReassign COL-M5-01COL-M5-01: Completed — lockedReassign COL-M5-04COL-M5-04: Completed — lockedASG-B01-KWESI · Kwame Adu · GA-3260-24Kwesi AppiahInspect assignmentReassign COL-B01-04COL-B01-04: In progress or uncertain — investigation required (O8)Assignment attemptsNo attempts recorded in this local session.Assignment historyASG-B01-KWESI · Current membership: COL-B01-04Kwame Adu · GA-3260-24 · 2027-02-15COL-B01-04Original accepted source; actor/time not recorded in this retained assignment.Open current route ASG-B01-KWESIASG-M5-COMPLETED · Current membership: COL-M5-01, COL-M5-04Yaw Owusu · GA-2418-24 · 2027-02-15COL-M5-01, COL-M5-04Original accepted source; actor/time not recorded in this retained assignment.Open current route ASG-M5-COMPLETED",
+  "buttons": [
+    {
+      "text": "Select eligible group",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Clear selection",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review assignment",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Refresh availability",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Reassign COL-M5-01",
+      "label": "Reassign COL-M5-01",
+      "disabled": true
+    },
+    {
+      "text": "Reassign COL-M5-04",
+      "label": "Reassign COL-M5-04",
+      "disabled": true
+    },
+    {
+      "text": "Reassign COL-B01-04",
+      "label": "Reassign COL-B01-04",
+      "disabled": true
+    }
+  ],
+  "links": [
+    {
+      "text": "View assigned route",
+      "href": "/routes"
+    },
+    {
+      "text": "Inspect booking",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Inspect booking",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "Inspect booking",
+      "href": "/bookings/PAY-B01-06"
+    },
+    {
+      "text": "Inspect assignment",
+      "href": "/routes?assignment=ASG-M5-COMPLETED"
+    },
+    {
+      "text": "Inspect assignment",
+      "href": "/routes?assignment=ASG-B01-KWESI"
+    },
+    {
+      "text": "Open current route ASG-B01-KWESI",
+      "href": "/routes?route=SPF-02%7C2027-02-15%7CDRV-008%7CGA-3260-24"
+    },
+    {
+      "text": "Open current route ASG-M5-COMPLETED",
+      "href": "/routes?route=SPF-01%7C2027-02-15%7CDRV-007%7CGA-2418-24"
+    }
+  ],
+  "inputs": 5,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

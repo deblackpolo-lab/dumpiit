@@ -1,0 +1,61 @@
+{
+  "scope": "Saved FigCraft action model inspection; not native runtime or UI playback",
+  "results": [
+    {
+      "name": "Pickup completion requires both first-visit handovers; no temporary by default",
+      "pass": true
+    },
+    {
+      "name": "Purchased replacement needs correct temporary identity and delivery",
+      "pass": true
+    },
+    {
+      "name": "Original identification, return, temporary identification/retrieval and rubbish are independent",
+      "pass": true
+    },
+    {
+      "name": "Wrong original cannot be handed over",
+      "pass": true
+    },
+    {
+      "name": "Partial multi-original return does not complete the task",
+      "pass": true
+    },
+    {
+      "name": "Offline completion leaves customer/media effect untouched; retry after mock network restoration accepts once",
+      "pass": true
+    },
+    {
+      "name": "Failure retains recorded handovers and manual retry recovers",
+      "pass": true
+    },
+    {
+      "name": "Retry cannot complete an incomplete draft",
+      "pass": true
+    },
+    {
+      "name": "Restoring mock connectivity keeps an unsent completion waiting to sync until manual Retry",
+      "pass": true
+    },
+    {
+      "name": "Return details reflect retained physical handovers after Back navigation",
+      "pass": true
+    },
+    {
+      "name": "Conflict cannot overwrite or complete either job",
+      "pass": true
+    },
+    {
+      "name": "End-day review preserves unfinished work and handovers",
+      "pass": true
+    },
+    {
+      "name": "Validation and reporting do not complete, bill, refund, assign or modify Customer records",
+      "pass": true
+    },
+    {
+      "name": "Six authorised main roots; no later-role drawing; same fixed-footer clearance on size studies",
+      "pass": true
+    }
+  ]
+}

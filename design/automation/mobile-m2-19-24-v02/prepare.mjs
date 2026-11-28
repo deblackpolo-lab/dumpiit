@@ -1,0 +1,16 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const root='C:/Users/Nana Kwadwo/Documents/DumpiiT/',dir=root+'design/automation/mobile-m2-19-24-v02/';
+fs.mkdirSync(dir,{recursive:true});fs.mkdirSync(root+'design/checkpoints/2026-11-17-before-19-24-v02/',{recursive:true});
+const originals=[];const walk=p=>{for(const e of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,e.name);if(e.isDirectory())walk(f);else originals.push(f);}};
+for(const area of ['design/assets','design/references'])walk(root+area);
+for(const f of fs.readdirSync(root+'design'))if(f.endsWith('.figcraft'))originals.push(root+'design/'+f);
+fs.writeFileSync(dir+'preservation-before.json',JSON.stringify(originals.map(p=>({path:p,sha256:crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex')})),null,2));
+fs.copyFileSync(root+'design/M2-19-24-review.md',root+'design/checkpoints/2026-11-17-before-19-24-v02/M2-19-24-review.md');
+fs.writeFileSync(dir+'preflight-request.json',JSON.stringify({name:'inspect_document',arguments:{allPages:true,depth:1,maxBytes:24000}}));
+const r=JSON.parse(fs.readFileSync(root+'design/automation/mobile-m2-19-24/screen-ids.json')),d=JSON.parse(fs.readFileSync(root+'design/automation/mobile-m2-19-24/native-inspection.json'));
+fs.copyFileSync(root+'design/automation/mobile-m2-19-24/native-inspection.json',dir+'native-before.json');
+const desc=id=>[d.nodes[id],...(d.nodes[id]?.children??[]).flatMap(desc)].filter(Boolean);
+const fields=n=>Object.fromEntries(Object.entries(n).filter(([k,v])=>['id','name','type','x','y','width','height','layout','layoutMode','gap','paddingTop','paddingBottom','paddingLeft','paddingRight','sizingV','children','characters','componentId','boundVariables','visible'].includes(k)));
+const measured=Object.fromEntries(Object.entries(r.main).map(([n,s])=>[n,{root:fields(d.nodes[s.root]),viewport:fields(d.nodes[s.viewport]),body:fields(d.nodes[s.body]),children:d.nodes[s.body].children.map(id=>fields(d.nodes[id])),footer:desc(s.root).filter(t=>['Amount due summary','Continue to payment','Continue','Skip for now','Report an issue','Review booking','Return Home','View booking'].includes(t.name)).map(fields)}]));
+fs.writeFileSync(dir+'measurements-before.json',JSON.stringify(measured,null,2));
+console.log({originals:originals.length,main:Object.entries(measured).map(([n,s])=>({n,viewport:s.viewport,body:s.body,children:s.children.map(c=>[c.id,c.name,c.height,c.gap])}))});

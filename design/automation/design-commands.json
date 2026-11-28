@@ -1,0 +1,7 @@
+[
+ {"name":"inspect_document","arguments":{"depth":1}},
+ {"name":"list_commands","arguments":{"filter":"file.new"}},
+ {"name":"list_commands","arguments":{"filter":"page."}},
+ {"name":"list_commands","arguments":{"filter":"edit.duplicate"}},
+ {"name":"list_commands","arguments":{"filter":"view.zoom"}}
+]

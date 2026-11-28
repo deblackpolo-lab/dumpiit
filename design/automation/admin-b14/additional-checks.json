@@ -1,0 +1,46 @@
+{
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "Cancellation appends a distinct immutable event and retains original event",
+      "pass": true
+    },
+    {
+      "name": "Revocation reason is snapshotted apart from later draft",
+      "pass": true
+    },
+    {
+      "name": "Configuration v2 has distinct event and retains original v1",
+      "pass": true
+    },
+    {
+      "name": "Job retry outcome appends separate event and retains original failed attempt",
+      "pass": true
+    },
+    {
+      "name": "All three widths retain original audit rows and add four conditional rows",
+      "pass": true
+    },
+    {
+      "name": "Opening and wrong-unit confirmation have unavailable appearance",
+      "pass": true
+    },
+    {
+      "name": "Eligible import confirmation activates only after explicit partial acknowledgement",
+      "pass": true
+    },
+    {
+      "name": "Staff access cannot bypass a missing audit capability",
+      "pass": true
+    },
+    {
+      "name": "Scheduling audit opens scheduling source rather than pickup-media context",
+      "pass": true
+    },
+    {
+      "name": "Appended event filters retain proper capability category",
+      "pass": true
+    }
+  ]
+}

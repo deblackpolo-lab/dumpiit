@@ -1,0 +1,97 @@
+{
+  "kind": "Compiled FigCraft interaction-graph inspection; not live playback or product runtime",
+  "results": [
+    {
+      "name": "Dashboard single payment exception opens exact B02 source",
+      "pass": true
+    },
+    {
+      "name": "Follow-up validation, saved ownership and physical/finance preservation",
+      "pass": true
+    },
+    {
+      "name": "Custody source retains queue and original/temp obligations",
+      "pass": true
+    },
+    {
+      "name": "Follow-up transport failure retains draft and explicit retry",
+      "pass": true
+    },
+    {
+      "name": "FIN details hidden while operational record remains readable",
+      "pass": true
+    },
+    {
+      "name": "Alternate access and handover failures separate from primary counts",
+      "pass": true
+    },
+    {
+      "name": "Handover validates note, preserves unfinished tasks, records once",
+      "pass": true
+    },
+    {
+      "name": "Communities open correct parent, subarea and calendar",
+      "pass": true
+    },
+    {
+      "name": "Community and child drafts are unpublished and duplicate blocked",
+      "pass": true
+    },
+    {
+      "name": "Subarea edit is Baatsona under Spintex, not self-parented community",
+      "pass": true
+    },
+    {
+      "name": "Map unavailable and conflicting classification retain accepted location",
+      "pass": true
+    },
+    {
+      "name": "Coverage pause requires impact review and keeps accepted work",
+      "pass": true
+    },
+    {
+      "name": "Calendar date selection follows clicked day and independent units",
+      "pass": true
+    },
+    {
+      "name": "Capacity below accepted count is blocked without current mutation",
+      "pass": true
+    },
+    {
+      "name": "Unavailable/unset custom date cannot be made bookable by linked fee",
+      "pass": true
+    },
+    {
+      "name": "Impact review is read-only until a proposal exists",
+      "pass": true
+    },
+    {
+      "name": "Cancel a valid draft preserves current capacity and price snapshots",
+      "pass": true
+    },
+    {
+      "name": "Publish 5 to 6 only after reason and affected-booking review",
+      "pass": true
+    },
+    {
+      "name": "Concurrent/failing save retains draft then permits explicit refresh/review",
+      "pass": true
+    },
+    {
+      "name": "Save-time revocation blocks mutation and retains draft",
+      "pass": true
+    },
+    {
+      "name": "Changing 19 February preserves 15 February and original return",
+      "pass": true
+    },
+    {
+      "name": "Review loading, empty, denied, stale, failures remain distinct",
+      "pass": true
+    },
+    {
+      "name": "All prototype destinations exist; exactly five new primary screen IDs",
+      "pass": true
+    }
+  ]
+}

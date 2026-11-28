@@ -1,0 +1,121 @@
+{
+  "method": "Inspection and local evaluation of actual compiled FigCraft interaction AST; separate from FigCraft playback and product runtime",
+  "results": [
+    {
+      "name": "Catalogue medium → waste → vehicle → automatic pricing journey",
+      "pass": true
+    },
+    {
+      "name": "Catalogue unsupported draft cannot enable collection",
+      "pass": true
+    },
+    {
+      "name": "Image chooser and draft preserve original assets",
+      "pass": true
+    },
+    {
+      "name": "Weekly remains present without quota; monthly has exactly4 and blocked publication",
+      "pass": true
+    },
+    {
+      "name": "Established sample20+15+7=42, no temporary",
+      "pass": true
+    },
+    {
+      "name": "Optional temporary8 gives50; no duplicated rubbish/transport",
+      "pass": true
+    },
+    {
+      "name": "Multiple bin quantities with selected subset washing",
+      "pass": true
+    },
+    {
+      "name": "Declining washing clears dependent temporary and return charges",
+      "pass": true
+    },
+    {
+      "name": "All medium bins selects exact quantity; partial falsely selects neither preset",
+      "pass": true
+    },
+    {
+      "name": "Included collection offsets collection once; compares zero correctly",
+      "pass": true
+    },
+    {
+      "name": "Additional paid collection retains entitlement; included custom date held for O1/O3",
+      "pass": true
+    },
+    {
+      "name": "Separate loose/bulky branch uses compatible transport and itemised fees",
+      "pass": true
+    },
+    {
+      "name": "Unsupported waste, unavailable vehicle, capacity and missing load block calculation",
+      "pass": true
+    },
+    {
+      "name": "Calculation failure retains inputs and retry restores result",
+      "pass": true
+    },
+    {
+      "name": "Changed draft recalculates44; compare shows accepted42; cancel keeps published20",
+      "pass": true
+    },
+    {
+      "name": "Each medium service fee has an appropriate editable rule family",
+      "pass": true
+    },
+    {
+      "name": "Failed publication retains draft, retry schedulesfuture version; accepted/current price retained",
+      "pass": true
+    },
+    {
+      "name": "Historical version and missingpublish capability cannot confirm",
+      "pass": true
+    },
+    {
+      "name": "Invalid currency, quantities and overlapping effective date retained with recovery",
+      "pass": true
+    },
+    {
+      "name": "Required loading/empty/noresults/failure/denied/stale modes; clear/retry retains draft",
+      "pass": true
+    },
+    {
+      "name": "Dirty pricing draft keeps editing or discards to last saved draft",
+      "pass": true
+    },
+    {
+      "name": "Special-date draft fee comparison agrees with displayed calculation",
+      "pass": true
+    },
+    {
+      "name": "Unconfigured rule has explicit recovery and no manual quote",
+      "pass": true
+    },
+    {
+      "name": "F1 mixed-size washing subset uses each size rate and eligible optional replacement",
+      "pass": true
+    },
+    {
+      "name": "F1 all three washing and replacement sizes calculate; no-wash clears all dependent amounts",
+      "pass": true
+    },
+    {
+      "name": "F1 same-size replacement quantities clamp to selected washing quantities",
+      "pass": true
+    },
+    {
+      "name": "F1 rule editor identifies and recalculates a small-bin washing draft",
+      "pass": true
+    },
+    {
+      "name": "F2 financial values have right-aligned decimal edges and currency-labelled rate columns",
+      "pass": true
+    },
+    {
+      "name": "Exactly six primary B03screenIDs and bounded layouts at1440/1366/1024",
+      "pass": true
+    }
+  ]
+}

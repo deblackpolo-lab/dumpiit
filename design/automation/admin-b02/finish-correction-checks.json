@@ -1,0 +1,45 @@
+{
+  "method": "Compiled FigCraft interaction-graph inspection of the material corrections; not manual playback or product runtime",
+  "results": [
+    {
+      "name": "Regular pattern has editable weekdays/window and separate resource units",
+      "pass": true
+    },
+    {
+      "name": "Cancel regular configuration preserves saved days/windows/limits",
+      "pass": true
+    },
+    {
+      "name": "Explicit unavailable/closure edits remain closed to new bookings",
+      "pass": true
+    },
+    {
+      "name": "A linked fee alone never opens an unavailable custom date",
+      "pass": true
+    },
+    {
+      "name": "Custom date requires explicit capacity/window and separate resource configuration",
+      "pass": true
+    },
+    {
+      "name": "Washing and return limits cannot undercut their own reserved units",
+      "pass": true
+    },
+    {
+      "name": "Configuration failure retains all new fields for explicit recovery/review",
+      "pass": true
+    },
+    {
+      "name": "Configuration access is rechecked at pending submission",
+      "pass": true
+    },
+    {
+      "name": "Handover explicitly shows the unresolved payment exception independently",
+      "pass": true
+    },
+    {
+      "name": "Recording handover retains the payment investigation and physical counts",
+      "pass": true
+    }
+  ]
+}

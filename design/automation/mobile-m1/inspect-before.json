@@ -1,0 +1,6 @@
+[
+ {"name":"run_command","arguments":{"command":"doc.list","params":{}}},
+ {"name":"inspect_document","arguments":{"depth":1,"allPages":true}},
+ {"name":"list_commands","arguments":{"filter":"component"}},
+ {"name":"list_commands","arguments":{"filter":"page."}}
+]

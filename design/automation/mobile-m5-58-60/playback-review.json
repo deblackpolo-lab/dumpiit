@@ -1,0 +1,73 @@
+{
+  "scope": "Actual FigCraft window playback; synthetic fixtures; no native app or provider tests",
+  "journey": "Account→own Work history→completed collection record→Account→Vehicle/fuel→validation→tyre problem/report→Account→Sign out/shared Welcome. Final replay verifies corrected tabs, compact enlarged scroll, combined date/type/outcome filter and already-authorised Customer switch to empty Home.",
+  "fixtureKeys": "L selects compact-enlarged review geometry; D selects synthetic already-dual-authorised account. These are review-only controls, not product permission grants.",
+  "input": "Description/contact fields use fixture taps, not OS keyboard input.",
+  "captures": [
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/01-account.jpg",
+      "sha256": "558692fabe2e04182135ce4174f04606c31e2cb047c194ec0dd67ae0eb7fc485",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/02-history.jpg",
+      "sha256": "f4037cacb6535300e4980bc0c3999e3436947f25472f0f83957f4f300e3a6c8d",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/03-completed-collection-record.jpg",
+      "sha256": "1484505c049f15ccc3e8f3fc1fb56a534347183ba83854d7e8272bc200d0d219",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/04-filtered-history.jpg",
+      "sha256": "1c08fed572d34aada93fc8c24c985e6bfbb6aac3f97053645cf36452f6bb87d0",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/05-vehicle-fuel-issued.jpg",
+      "sha256": "638de698db527ec61f5e17324be96efce99de3fbdcb0bb46ab7078981bbd9206",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/06-report-validation.jpg",
+      "sha256": "ebae344b324b480731253221763378a316cc61b9bc827e7941de17515228b872",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/07-vehicle-problem-reported.jpg",
+      "sha256": "e4497072c5d9ef127b389e38b31c24956f73315d0263cdc4dcd5f8d5e9928262",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/08-signed-out-shared-entry.jpg",
+      "sha256": "c6547b095fcc1e24414f7e85a748d97c353feb00df31093443b522a29e9aa1a2",
+      "scope": "Actual transition/state evidence before later navigation-only fix"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/09-corrected-account-navigation.jpg",
+      "sha256": "0f88d9fd10b53b1cd56d38d74874d31297dda2aa92d8cffea72f8f2b4109406c",
+      "scope": "Final saved/reopened document playback"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/10-compact-enlarged-scrolled.jpg",
+      "sha256": "05fae49d290554a7fc6ac5d24da7c027f20e63f41d42881bab6150f885ed59f7",
+      "scope": "Final saved/reopened document playback"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/11-combined-filters-applied.jpg",
+      "sha256": "770b2e9744ea630379310c9d50ae89a35ca8cf891149d84a3b06ea63246029ac",
+      "scope": "Final saved/reopened document playback"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/12-dual-authorised-account.jpg",
+      "sha256": "530468cf746e9e34a7eac1a33e3625cd3467f2d6cb4cf5fec6e9216e6b90e843",
+      "scope": "Final saved/reopened document playback"
+    },
+    {
+      "path": "design/automation/mobile-m5-58-60/playback/13-authorised-customer-home.jpg",
+      "sha256": "5d543ff51c14f692c0954fcde84c0e3bcad5e81036871cdb0b1664b58c9946e2",
+      "scope": "Final saved/reopened document playback"
+    }
+  ]
+}

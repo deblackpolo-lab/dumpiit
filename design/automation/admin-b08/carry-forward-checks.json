@@ -1,0 +1,47 @@
+{
+  "scope": "Focused B07 carry-forward, not repeated full review",
+  "currentA39NativeActionsMatchSavedEvidence": true,
+  "rows": [
+    {
+      "settlement": "SET-DEMO-01",
+      "customerPayments": [
+        "PAY-B01-03",
+        "PAY-DEMO-FULL-07"
+      ],
+      "grossCents": 14200,
+      "providerFeeCents": 300,
+      "refundDeductedCents": 0,
+      "otherRecordedAdjustments": [],
+      "expectedNetCents": 13900,
+      "receivedCents": 13900,
+      "differenceCents": 0,
+      "status": "Matched"
+    },
+    {
+      "settlement": "SET-DEMO-02",
+      "customerPayments": [
+        "PAY-B01-06"
+      ],
+      "grossCents": 2000,
+      "providerFeeCents": 50,
+      "refundDeductedCents": 0,
+      "otherRecordedAdjustments": [],
+      "expectedNetCents": 1950,
+      "receivedCents": 1850,
+      "differenceCents": -100,
+      "status": "Unmatched;100-cent discrepancy remains open"
+    },
+    {
+      "settlement": "SET-DEMO-03",
+      "grossCents": 2000,
+      "providerFee": "Not loaded",
+      "expectedNet": "Not calculated",
+      "amountReceived": "Not available",
+      "difference": "Pending;no amount invented"
+    }
+  ],
+  "receiptCountBeforeAndAfter": 4,
+  "subsequentSettlementIsAnotherSale": false,
+  "later7RefundRewritesHistoricalPayout": false,
+  "correctionRequired": false
+}

@@ -1,0 +1,48 @@
+{
+  "milestone": "Admin A28-A33",
+  "date": "2026-11-27",
+  "typecheck": "PASS: npm run typecheck",
+  "lint": "PASS: npm run lint",
+  "build": "PASS: npm run build",
+  "buildAdvisory": "Main minified bundle 593.41 kB (159.41 kB gzip); Vite 500kB advisory, no build failure",
+  "unit": {
+    "passed": 128,
+    "total": 128,
+    "failed": 0
+  },
+  "chrome": {
+    "startTime": "2026-11-27T04:14:58.472Z",
+    "duration": 191471.842,
+    "expected": 75,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preservation": {
+    "checked": 2721,
+    "changed": 0
+  },
+  "artworkCopies": {
+    "checked": 5,
+    "changed": 0
+  },
+  "inspectedCaptures": 19,
+  "schema": "Browser-local versions1-4 to5, same key; no hydration write or database migration",
+  "scope": "A28-A33 pending owner functional review; A34 onward held",
+  "evidenceNotes": [
+    "Final full Chrome run completed with application files unchanged.",
+    "An earlier run was discarded after a persistence-validation edit triggered hot reload during a checkbox action."
+  ],
+  "notRun": [
+    "FigCraft playback",
+    "Native mobile/runtime",
+    "OS keyboard",
+    "Screen reader",
+    "Actual physical scans",
+    "Driver-device synchronisation",
+    "Real inventory movement",
+    "Financial posting",
+    "Live providers",
+    "Production server security"
+  ]
+}

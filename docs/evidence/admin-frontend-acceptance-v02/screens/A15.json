@@ -1,0 +1,62 @@
+{
+  "id": "A15",
+  "route": "/pricing",
+  "heading": "Pricing versions",
+  "text": "Pricing versionsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CataloguePlansPricingPrice previewCreate pricing successorVersion / sourceEffective periodScope / rulesStateActionSAMPLE-PRICE-00Historical sample · rates not recorded2027-01-01 → 2027-01-31Spintex / Baatsona0 enabled components · GHSHistoricalOffice Admin · fixtureOpen SAMPLE-PRICE-00Preview SAMPLE-PRICE-00SAMPLE-PRICE-01B03 current synthetic configuration2027-02-01 → Open endSpintex / Baatsona15 enabled components · GHSCurrent sampleOffice Admin · fixtureOpen SAMPLE-PRICE-01Preview SAMPLE-PRICE-01SAMPLE-PRICE-02B03 successor draftSuccessor of SAMPLE-PRICE-012027-02-22 → Open endSpintex / Baatsona15 enabled components · GHSDraftNot active; current pricing unchangedOpen SAMPLE-PRICE-02Preview SAMPLE-PRICE-02Accepted price snapshotsCOL-B01-03 · Adjoa Asare · SAMPLE-PRICE-01 · GH₵42.00. Accepted payment, appointment and original-bin return remain unchanged.Draft comparison never records revenue or recalculates accepted prices.",
+  "buttons": [],
+  "links": [
+    {
+      "text": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "text": "Price preview",
+      "href": "/price-preview"
+    },
+    {
+      "text": "Create pricing successor",
+      "href": "/pricing/new?source=SAMPLE-PRICE-01"
+    },
+    {
+      "text": "Open SAMPLE-PRICE-00",
+      "href": "/pricing/SAMPLE-PRICE-00"
+    },
+    {
+      "text": "Preview SAMPLE-PRICE-00",
+      "href": "/price-preview?version=SAMPLE-PRICE-00"
+    },
+    {
+      "text": "Open SAMPLE-PRICE-01",
+      "href": "/pricing/SAMPLE-PRICE-01"
+    },
+    {
+      "text": "Preview SAMPLE-PRICE-01",
+      "href": "/price-preview?version=SAMPLE-PRICE-01"
+    },
+    {
+      "text": "Open SAMPLE-PRICE-02",
+      "href": "/pricing/SAMPLE-PRICE-02"
+    },
+    {
+      "text": "Preview SAMPLE-PRICE-02",
+      "href": "/price-preview?version=SAMPLE-PRICE-02"
+    },
+    {
+      "text": "COL-B01-03 · Adjoa Asare",
+      "href": "/bookings/COL-B01-03"
+    }
+  ],
+  "inputs": 0,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

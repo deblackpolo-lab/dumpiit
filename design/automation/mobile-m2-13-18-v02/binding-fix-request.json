@@ -1,0 +1,88 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "label": "Restore dynamic text bindings after approved subtotal copy update",
+      "commands": [
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              4902
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        },
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              4965
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        },
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              5012
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        },
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              5053
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        },
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              5098
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        },
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              5164
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        },
+        {
+          "command": "variable.bind",
+          "params": {
+            "ids": [
+              5203
+            ],
+            "field": "characters",
+            "variable": "VariableID:53"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft"
+    }
+  }
+]

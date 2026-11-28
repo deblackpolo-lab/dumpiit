@@ -1,0 +1,82 @@
+[
+  {
+    "number": 60,
+    "id": "A60",
+    "canonical": "AW-19.02",
+    "title": "Financial overview",
+    "requirements": {
+      "Purpose": "Show the owner's financial position with a stated basis.",
+      "Required information": "Period/basis, money received/paid, earned revenue, costs, receivables/payables, asset context and provisional results.",
+      "Main actions": "Filter; drill to source; inspect missing-cost/basis warnings. **Related screens:** A34,A38,A40,A46,A49,A61,A63,A64.",
+      "Dialogs/drawers": "Basis/period filters; source/data detail.",
+      "Required states": "L; incomplete/unconfigured accounting basis, partial cost data and failed aggregation.",
+      "Permissions": "SA; FIN.reports.",
+      "Business-rule dependencies": "Cash versus revenue/cost/assets/profit; O7.",
+      "Specific acceptance criterion": "A cash receipt is not automatically earned revenue; no invented precise profit is shown when recognition/cost basis is unresolved."
+    }
+  },
+  {
+    "number": 61,
+    "id": "A61",
+    "canonical": "AW-19.03",
+    "title": "Income and earned-revenue ledger",
+    "requirements": {
+      "Purpose": "Explain recognised income separately from receipts.",
+      "Required information": "Service line/period, cash source, applicable recognition basis/date, deferred/unrecognised status and correction links.",
+      "Main actions": "Filter; open source; inspect eligible adjustment. **Related screens:** A60,A35,A03,A19,A62,A63.",
+      "Dialogs/drawers": "Source/recognition detail; policy-unconfigured state.",
+      "Required states": "L+R; unrecognised, partial, corrected and unavailable basis.",
+      "Permissions": "SA; FIN.revenue.",
+      "Business-rule dependencies": "No second sale for visits or settlements; O1/O6/O7.",
+      "Specific acceptance criterion": "Package receipt and generated collections do not duplicate revenue; chosen basis and source remain visible."
+    }
+  },
+  {
+    "number": 62,
+    "id": "A62",
+    "canonical": "AW-19.04",
+    "title": "Financial adjustments",
+    "requirements": {
+      "Purpose": "Review corrections without erasing originals.",
+      "Required information": "Source records, reason, proposed affected balances/lines, actor, draft/posted state and reversal links.",
+      "Main actions": "Prepare permitted correction; validate/compare impact; review post/reversal proposal. **Related screens:** A35,A37,A41,A47,A49,A55,A61,A71.",
+      "Dialogs/drawers": "Reason/consequence confirmation; related-source chooser.",
+      "Required states": "E+R; missing source, unbalanced/ineligible correction, duplicate and policy-incomplete.",
+      "Permissions": "SA; FIN.adjust; final approval matrix unresolved.",
+      "Business-rule dependencies": "O3/O6/O7; no hidden manual quote editor.",
+      "Specific acceptance criterion": "Corrections preserve original history and create one explained effect; no pricing/fee policy is bypassed through an adjustment."
+    }
+  },
+  {
+    "number": 63,
+    "id": "A63",
+    "canonical": "AW-19.05",
+    "title": "Provisional profit and loss",
+    "requirements": {
+      "Purpose": "Explain an estimate with missing-cost awareness.",
+      "Required information": "Period, approved basis or unconfigured state, earned income, recognised costs, salary/stock/fuel allocation, losses and exclusions.",
+      "Main actions": "Filter; drill into lines; compare periods only on the same basis; preview export. **Related screens:** A60,A61,A40,A47,A55,A64.",
+      "Dialogs/drawers": "Line/source detail; basis/export preview.",
+      "Required states": "L+R; missing costs, unconfigured costing, provisional and failed load.",
+      "Permissions": "SA; FIN.reports.",
+      "Business-rule dependencies": "O7; no audited/statutory claim.",
+      "Specific acceptance criterion": "Profit differs visibly from cash movement; fuel purchase/issue/consumption and salary owed/paid are not counted repeatedly as expenses."
+    }
+  },
+  {
+    "number": 64,
+    "id": "A64",
+    "canonical": "AW-19.06",
+    "title": "Reports and analytics",
+    "requirements": {
+      "Purpose": "Choose operational and financial reports with traceable data.",
+      "Required information": "Report catalogue, scope/period/units/basis, underlying rows, activity definitions, vehicle/route costs and missing-cost labels.",
+      "Main actions": "Select report; filter; drill down; preview/export mock data. **Related screens:** A01,A05,A30,A32,A60,A63,A49.",
+      "Dialogs/drawers": "Report parameters; chart table; export preview.",
+      "Required states": "L+R; no data versus load error, forbidden report and incomplete allocation.",
+      "Permissions": "SA; OPS reports or FIN reports according to capability.",
+      "Business-rule dependencies": "No decorative metrics; O1/O4/O5/O7/O8.",
+      "Specific acceptance criterion": "Operational charts use valid definitions/denominators; route costs separate actual linked costs from estimates and unrecorded consumption."
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "rules": [
+    [
+      "payRef",
+      "payReferenceDisplay",
+      "SAL-YAW-FEB-01",
+      "Enter payment reference",
+      "Field/Payment reference (required)"
+    ],
+    [
+      "transferRef",
+      "transferReferenceDisplay",
+      "TRF-MOMO-BANK-01",
+      "Enter transfer reference",
+      "Field/Reference (required)"
+    ]
+  ],
+  "commands": 52
+}

@@ -1,0 +1,949 @@
+{
+  "source": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+  "sourceSHA256": "fffa8c30a240c4b0190c897526482950fcaa29b9b1411839a1d2f83885028175",
+  "outputPath": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143,
+    "b07Sidebar": 37306,
+    "b08Sidebar": 37417,
+    "b09Sidebar": 42495,
+    "b10Sidebar": 46849,
+    "b11Sidebar": 53056,
+    "financeSidebar": 37306
+  },
+  "priorPages": {
+    "main": 53130,
+    "layouts": 53131,
+    "dialogs": 53132,
+    "review": 53133
+  },
+  "document": 13,
+  "names": {
+    "60": "Financial overview",
+    "61": "Income and earned-revenue ledger",
+    "62": "Financial adjustments",
+    "63": "Provisional profit and loss",
+    "64": "Reports and analytics"
+  },
+  "regs": {
+    "60": "AW-19.02",
+    "61": "AW-19.03",
+    "62": "AW-19.04",
+    "63": "AW-19.05",
+    "64": "AW-19.06"
+  },
+  "pages": {
+    "main": "bqpageB12main",
+    "layouts": "bqpageB12layouts",
+    "dialogs": "bqpageB12dialogs",
+    "review": "bqpageB12review"
+  },
+  "main": {
+    "60": {
+      "num": 60,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn0",
+      "sidebar": "bqn120",
+      "view": "bqn122",
+      "body": "bqn123",
+      "content": "bqn179"
+    },
+    "61": {
+      "num": 61,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn1",
+      "sidebar": "bqn235",
+      "view": "bqn237",
+      "body": "bqn238",
+      "content": "bqn294"
+    },
+    "62": {
+      "num": 62,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn2",
+      "sidebar": "bqn378",
+      "view": "bqn380",
+      "body": "bqn381",
+      "content": "bqn437"
+    },
+    "63": {
+      "num": 63,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn3",
+      "sidebar": "bqn514",
+      "view": "bqn516",
+      "body": "bqn517",
+      "content": "bqn573"
+    },
+    "64": {
+      "num": 64,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn4",
+      "sidebar": "bqn683",
+      "view": "bqn685",
+      "body": "bqn686",
+      "content": "bqn742"
+    }
+  },
+  "screens": [
+    {
+      "num": 60,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn0",
+      "sidebar": "bqn120",
+      "view": "bqn122",
+      "body": "bqn123",
+      "content": "bqn179"
+    },
+    {
+      "num": 61,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn1",
+      "sidebar": "bqn235",
+      "view": "bqn237",
+      "body": "bqn238",
+      "content": "bqn294"
+    },
+    {
+      "num": 62,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn2",
+      "sidebar": "bqn378",
+      "view": "bqn380",
+      "body": "bqn381",
+      "content": "bqn437"
+    },
+    {
+      "num": 63,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn3",
+      "sidebar": "bqn514",
+      "view": "bqn516",
+      "body": "bqn517",
+      "content": "bqn573"
+    },
+    {
+      "num": 64,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn4",
+      "sidebar": "bqn683",
+      "view": "bqn685",
+      "body": "bqn686",
+      "content": "bqn742"
+    },
+    {
+      "num": 60,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn5",
+      "sidebar": "bqn946",
+      "view": "bqn948",
+      "body": "bqn949",
+      "content": "bqn1005"
+    },
+    {
+      "num": 61,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn6",
+      "sidebar": "bqn1061",
+      "view": "bqn1063",
+      "body": "bqn1064",
+      "content": "bqn1120"
+    },
+    {
+      "num": 62,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn7",
+      "sidebar": "bqn1204",
+      "view": "bqn1206",
+      "body": "bqn1207",
+      "content": "bqn1263"
+    },
+    {
+      "num": 63,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn8",
+      "sidebar": "bqn1340",
+      "view": "bqn1342",
+      "body": "bqn1343",
+      "content": "bqn1399"
+    },
+    {
+      "num": 64,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn9",
+      "sidebar": "bqn1509",
+      "view": "bqn1511",
+      "body": "bqn1512",
+      "content": "bqn1568"
+    },
+    {
+      "num": 60,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn10",
+      "sidebar": "bqn1772",
+      "view": "bqn1774",
+      "body": "bqn1775",
+      "content": "bqn1831"
+    },
+    {
+      "num": 61,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn11",
+      "sidebar": "bqn1887",
+      "view": "bqn1889",
+      "body": "bqn1890",
+      "content": "bqn1946"
+    },
+    {
+      "num": 62,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn12",
+      "sidebar": "bqn2037",
+      "view": "bqn2039",
+      "body": "bqn2040",
+      "content": "bqn2096"
+    },
+    {
+      "num": 63,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn13",
+      "sidebar": "bqn2180",
+      "view": "bqn2182",
+      "body": "bqn2183",
+      "content": "bqn2239"
+    },
+    {
+      "num": 64,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn14",
+      "sidebar": "bqn2356",
+      "view": "bqn2358",
+      "body": "bqn2359",
+      "content": "bqn2415"
+    }
+  ],
+  "dialogs": {
+    "Dirty draft": {
+      "root": "bqn15",
+      "body": "bqn17",
+      "view": "bqn16",
+      "w": 552
+    },
+    "Period and scope": {
+      "root": "bqn22",
+      "body": "bqn24",
+      "view": "bqn23",
+      "w": 692
+    },
+    "Reporting basis": {
+      "root": "bqn29",
+      "body": "bqn31",
+      "view": "bqn30",
+      "w": 732
+    },
+    "Source record": {
+      "root": "bqn36",
+      "body": "bqn38",
+      "view": "bqn37",
+      "w": 772
+    },
+    "Revenue recognition": {
+      "root": "bqn43",
+      "body": "bqn45",
+      "view": "bqn44",
+      "w": 772
+    },
+    "Operating cost sources": {
+      "root": "bqn50",
+      "body": "bqn52",
+      "view": "bqn51",
+      "w": 772
+    },
+    "Cash movement sources": {
+      "root": "bqn57",
+      "body": "bqn59",
+      "view": "bqn58",
+      "w": 772
+    },
+    "Correction review": {
+      "root": "bqn64",
+      "body": "bqn66",
+      "view": "bqn65",
+      "w": 752
+    },
+    "Correction history": {
+      "root": "bqn71",
+      "body": "bqn73",
+      "view": "bqn72",
+      "w": 752
+    },
+    "Report parameters": {
+      "root": "bqn78",
+      "body": "bqn80",
+      "view": "bqn79",
+      "w": 712
+    },
+    "Report export": {
+      "root": "bqn85",
+      "body": "bqn87",
+      "view": "bqn86",
+      "w": 752
+    },
+    "Data completeness": {
+      "root": "bqn92",
+      "body": "bqn94",
+      "view": "bqn93",
+      "w": 752
+    },
+    "Access unavailable": {
+      "root": "bqn99",
+      "body": "bqn101",
+      "view": "bqn100",
+      "w": 592
+    },
+    "Related workspace": {
+      "root": "bqn106",
+      "body": "bqn108",
+      "view": "bqn107",
+      "w": 692
+    },
+    "B12 scenarios": {
+      "root": "bqn113",
+      "body": "bqn115",
+      "view": "bqn114",
+      "w": 852
+    }
+  },
+  "launcher": "bqn3062",
+  "V": {
+    "b12screen": "bqvB12screen",
+    "b12session": "bqvB12session",
+    "b12reports": "bqvB12reports",
+    "b12revenue": "bqvB12revenue",
+    "b12adjustRead": "bqvB12adjustRead",
+    "b12adjustWrite": "bqvB12adjustWrite",
+    "b12audit": "bqvB12audit",
+    "b12ops": "bqvB12ops",
+    "b12period": "bqvB12period",
+    "b12customValid": "bqvB12customValid",
+    "b12area": "bqvB12area",
+    "b12service": "bqvB12service",
+    "b12query": "bqvB12query",
+    "b12load": "bqvB12load",
+    "b12fresh": "bqvB12fresh",
+    "b12basis": "bqvB12basis",
+    "b12costMissing": "bqvB12costMissing",
+    "b12source": "bqvB12source",
+    "b12sourceAvailable": "bqvB12sourceAvailable",
+    "b12report": "bqvB12report",
+    "b12exportStage": "bqvB12exportStage",
+    "b12exportFail": "bqvB12exportFail",
+    "b12exportPermission": "bqvB12exportPermission",
+    "b12correction": "bqvB12correction",
+    "b12reason": "bqvB12reason",
+    "b12authority": "bqvB12authority",
+    "b12confirmed": "bqvB12confirmed",
+    "b12balanced": "bqvB12balanced",
+    "b12sourceValid": "bqvB12sourceValid",
+    "b12policyEligible": "bqvB12policyEligible",
+    "b12stage": "bqvB12stage",
+    "b12booked": "bqvB12booked",
+    "b12reversed": "bqvB12reversed",
+    "b12correctionEffects": "bqvB12correctionEffects",
+    "b12reverseEffects": "bqvB12reverseEffects",
+    "b12failOnce": "bqvB12failOnce",
+    "b12dirty": "bqvB12dirty",
+    "b12errorShow": "bqvB12errorShow",
+    "b12error": "bqvB12error",
+    "b12infoShow": "bqvB12infoShow",
+    "b12info": "bqvB12info",
+    "b12cashIn": "bqvB12cashIn",
+    "b12cashOut": "bqvB12cashOut",
+    "b12internal": "bqvB12internal",
+    "b12opening": "bqvB12opening",
+    "b12closing": "bqvB12closing",
+    "b12bank": "bqvB12bank",
+    "b12momo": "bqvB12momo",
+    "b12cash": "bqvB12cash",
+    "b12receipts": "bqvB12receipts",
+    "b12refund": "bqvB12refund",
+    "b12earned": "bqvB12earned",
+    "b12unrecognised": "bqvB12unrecognised",
+    "b12knownCosts": "bqvB12knownCosts",
+    "b12expensePaid": "bqvB12expensePaid",
+    "b12salaryPaid": "bqvB12salaryPaid",
+    "b12salaryDue": "bqvB12salaryDue",
+    "b12supplierDue": "bqvB12supplierDue",
+    "b12profitEffects": "bqvB12profitEffects",
+    "b12stockEffects": "bqvB12stockEffects",
+    "b12salaryEffects": "bqvB12salaryEffects",
+    "b12moneyEffects": "bqvB12moneyEffects",
+    "b12format": "bqvB12format",
+    "b12reverseAuthority": "bqvB12reverseAuthority",
+    "b12reasonAccepted": "bqvB12reasonAccepted",
+    "b12canRead": "bqvB12canRead",
+    "b12ready": "bqvB12ready",
+    "b12denied": "bqvB12denied",
+    "b12loading": "bqvB12loading",
+    "b12empty": "bqvB12empty",
+    "b12failed": "bqvB12failed",
+    "b12noResults": "bqvB12noResults",
+    "b12stale": "bqvB12stale",
+    "b12unknownBasis": "bqvB12unknownBasis",
+    "b12incomplete": "bqvB12incomplete",
+    "b12earnedData": "bqvB12earnedData",
+    "b12isMonth": "bqvB12isMonth",
+    "b12isToday": "bqvB12isToday",
+    "b12isWeek": "bqvB12isWeek",
+    "b12showPayg": "bqvB12showPayg",
+    "b12showPackage": "bqvB12showPackage",
+    "b12showPrepaid": "bqvB12showPrepaid",
+    "b12isCash": "bqvB12isCash",
+    "b12isService": "bqvB12isService",
+    "b12isLocation": "bqvB12isLocation",
+    "b12isVehicle": "bqvB12isVehicle",
+    "b12isAssets": "bqvB12isAssets",
+    "b12canEdit": "bqvB12canEdit",
+    "b12cannotEdit": "bqvB12cannotEdit",
+    "b12draft": "bqvB12draft",
+    "b12review": "bqvB12review",
+    "b12pending": "bqvB12pending",
+    "b12done": "bqvB12done",
+    "b12rejected": "bqvB12rejected",
+    "b12failedSave": "bqvB12failedSave",
+    "b12reversalReview": "bqvB12reversalReview",
+    "b12reversalPending": "bqvB12reversalPending",
+    "b12reversedState": "bqvB12reversedState",
+    "b12exportIdle": "bqvB12exportIdle",
+    "b12exportPending": "bqvB12exportPending",
+    "b12exportDone": "bqvB12exportDone",
+    "b12exportFailed": "bqvB12exportFailed",
+    "b12exportBlocked": "bqvB12exportBlocked",
+    "b12hasReason": "bqvB12hasReason",
+    "b12hasAuthority": "bqvB12hasAuthority",
+    "b12hasConfirm": "bqvB12hasConfirm",
+    "b12correctionValid": "bqvB12correctionValid",
+    "b12sourceUnavailable": "bqvB12sourceUnavailable",
+    "b12correctionSource": "bqvB12correctionSource",
+    "b12balancedText": "bqvB12balancedText",
+    "b12historyReasonText": "bqvB12historyReasonText",
+    "b12paygEarned": "bqvB12paygEarned",
+    "b12packageEarned": "bqvB12packageEarned",
+    "b12prepaidEarned": "bqvB12prepaidEarned",
+    "b12paygRevenueText": "bqvB12paygRevenueText",
+    "b12packageRevenueText": "bqvB12packageRevenueText",
+    "b12dateRevenueText": "bqvB12dateRevenueText",
+    "b12bankOpeningText": "bqvB12bankOpeningText",
+    "b12bankFlowText": "bqvB12bankFlowText",
+    "b12momoOpeningText": "bqvB12momoOpeningText",
+    "b12momoFlowText": "bqvB12momoFlowText",
+    "b12cashOpeningText": "bqvB12cashOpeningText",
+    "b12cashFlowText": "bqvB12cashFlowText",
+    "b12paygBar": "bqvB12paygBar",
+    "b12packageBar": "bqvB12packageBar",
+    "b12dateBar": "bqvB12dateBar",
+    "b12periodText": "bqvB12periodText",
+    "b12basisText": "bqvB12basisText",
+    "b12receiptText": "bqvB12receiptText",
+    "b12refundText": "bqvB12refundText",
+    "b12earnedText": "bqvB12earnedText",
+    "b12unrecognisedText": "bqvB12unrecognisedText",
+    "b12costText": "bqvB12costText",
+    "b12expensePaidText": "bqvB12expensePaidText",
+    "b12salaryPaidText": "bqvB12salaryPaidText",
+    "b12salaryDueText": "bqvB12salaryDueText",
+    "b12supplierDueText": "bqvB12supplierDueText",
+    "b12closingText": "bqvB12closingText",
+    "b12cashInText": "bqvB12cashInText",
+    "b12cashOutText": "bqvB12cashOutText",
+    "b12internalText": "bqvB12internalText",
+    "b12openingText": "bqvB12openingText",
+    "b12profitText": "bqvB12profitText",
+    "b12scopeText": "bqvB12scopeText",
+    "b12reasonText": "bqvB12reasonText",
+    "b12authorityText": "bqvB12authorityText",
+    "b12confirmText": "bqvB12confirmText",
+    "b12statusText": "bqvB12statusText",
+    "b12mappingText": "bqvB12mappingText",
+    "b12reportText": "bqvB12reportText",
+    "b12sourceTitle": "bqvB12sourceTitle",
+    "b12sourceRef": "bqvB12sourceRef",
+    "b12sourceAmount": "bqvB12sourceAmount",
+    "b12sourceBasis": "bqvB12sourceBasis",
+    "b12sourceState": "bqvB12sourceState",
+    "b12sourceRows": "bqvB12sourceRows",
+    "b12exportText": "bqvB12exportText"
+  },
+  "defaults": {
+    "b12screen": 60,
+    "b12session": true,
+    "b12reports": true,
+    "b12revenue": true,
+    "b12adjustRead": true,
+    "b12adjustWrite": true,
+    "b12audit": true,
+    "b12ops": true,
+    "b12period": 0,
+    "b12customValid": true,
+    "b12area": 0,
+    "b12service": 0,
+    "b12query": 0,
+    "b12load": 0,
+    "b12fresh": true,
+    "b12basis": true,
+    "b12costMissing": true,
+    "b12source": 0,
+    "b12sourceAvailable": true,
+    "b12report": 0,
+    "b12exportStage": 0,
+    "b12exportFail": false,
+    "b12exportPermission": true,
+    "b12correction": 0,
+    "b12reason": "",
+    "b12authority": false,
+    "b12confirmed": false,
+    "b12balanced": true,
+    "b12sourceValid": true,
+    "b12policyEligible": true,
+    "b12stage": 0,
+    "b12booked": false,
+    "b12reversed": false,
+    "b12correctionEffects": 0,
+    "b12reverseEffects": 0,
+    "b12failOnce": false,
+    "b12dirty": false,
+    "b12errorShow": false,
+    "b12error": "",
+    "b12infoShow": false,
+    "b12info": "",
+    "b12cashIn": 139,
+    "b12cashOut": 3850,
+    "b12internal": 500,
+    "b12opening": 13800,
+    "b12closing": 10089,
+    "b12bank": 8339,
+    "b12momo": 1150,
+    "b12cash": 600,
+    "b12receipts": 222,
+    "b12refund": 7,
+    "b12earned": 55,
+    "b12unrecognised": 160,
+    "b12knownCosts": 3483,
+    "b12expensePaid": 330,
+    "b12salaryPaid": 1200,
+    "b12salaryDue": 1650,
+    "b12supplierDue": 6100,
+    "b12profitEffects": 0,
+    "b12stockEffects": 0,
+    "b12salaryEffects": 0,
+    "b12moneyEffects": 0,
+    "b12format": 0,
+    "b12reverseAuthority": false,
+    "b12reasonAccepted": "",
+    "b12canRead": false,
+    "b12ready": false,
+    "b12denied": false,
+    "b12loading": false,
+    "b12empty": false,
+    "b12failed": false,
+    "b12noResults": false,
+    "b12stale": false,
+    "b12unknownBasis": false,
+    "b12incomplete": false,
+    "b12earnedData": false,
+    "b12isMonth": false,
+    "b12isToday": false,
+    "b12isWeek": false,
+    "b12showPayg": false,
+    "b12showPackage": false,
+    "b12showPrepaid": false,
+    "b12isCash": false,
+    "b12isService": false,
+    "b12isLocation": false,
+    "b12isVehicle": false,
+    "b12isAssets": false,
+    "b12canEdit": false,
+    "b12cannotEdit": false,
+    "b12draft": false,
+    "b12review": false,
+    "b12pending": false,
+    "b12done": false,
+    "b12rejected": false,
+    "b12failedSave": false,
+    "b12reversalReview": false,
+    "b12reversalPending": false,
+    "b12reversedState": false,
+    "b12exportIdle": false,
+    "b12exportPending": false,
+    "b12exportDone": false,
+    "b12exportFailed": false,
+    "b12exportBlocked": false,
+    "b12hasReason": false,
+    "b12hasAuthority": false,
+    "b12hasConfirm": false,
+    "b12correctionValid": false,
+    "b12sourceUnavailable": false,
+    "b12correctionSource": "",
+    "b12balancedText": "",
+    "b12historyReasonText": "",
+    "b12paygEarned": "",
+    "b12packageEarned": "",
+    "b12prepaidEarned": "",
+    "b12paygRevenueText": "",
+    "b12packageRevenueText": "",
+    "b12dateRevenueText": "",
+    "b12bankOpeningText": "",
+    "b12bankFlowText": "",
+    "b12momoOpeningText": "",
+    "b12momoFlowText": "",
+    "b12cashOpeningText": "",
+    "b12cashFlowText": "",
+    "b12paygBar": 0,
+    "b12packageBar": 0,
+    "b12dateBar": 0,
+    "b12periodText": "",
+    "b12basisText": "",
+    "b12receiptText": "",
+    "b12refundText": "",
+    "b12earnedText": "",
+    "b12unrecognisedText": "",
+    "b12costText": "",
+    "b12expensePaidText": "",
+    "b12salaryPaidText": "",
+    "b12salaryDueText": "",
+    "b12supplierDueText": "",
+    "b12closingText": "",
+    "b12cashInText": "",
+    "b12cashOutText": "",
+    "b12internalText": "",
+    "b12openingText": "",
+    "b12profitText": "",
+    "b12scopeText": "",
+    "b12reasonText": "",
+    "b12authorityText": "",
+    "b12confirmText": "",
+    "b12statusText": "",
+    "b12mappingText": "",
+    "b12reportText": "",
+    "b12sourceTitle": "",
+    "b12sourceRef": "",
+    "b12sourceAmount": "",
+    "b12sourceBasis": "",
+    "b12sourceState": "",
+    "b12sourceRows": "",
+    "b12exportText": ""
+  },
+  "raw": {
+    "screen": 60,
+    "session": true,
+    "reports": true,
+    "revenue": true,
+    "adjustRead": true,
+    "adjustWrite": true,
+    "audit": true,
+    "ops": true,
+    "period": 0,
+    "customValid": true,
+    "area": 0,
+    "service": 0,
+    "query": 0,
+    "load": 0,
+    "fresh": true,
+    "basis": true,
+    "costMissing": true,
+    "source": 0,
+    "sourceAvailable": true,
+    "report": 0,
+    "exportStage": 0,
+    "exportFail": false,
+    "exportPermission": true,
+    "correction": 0,
+    "reason": "",
+    "authority": false,
+    "confirmed": false,
+    "balanced": true,
+    "sourceValid": true,
+    "policyEligible": true,
+    "stage": 0,
+    "booked": false,
+    "reversed": false,
+    "correctionEffects": 0,
+    "reverseEffects": 0,
+    "failOnce": false,
+    "dirty": false,
+    "errorShow": false,
+    "error": "",
+    "infoShow": false,
+    "info": "",
+    "cashIn": 139,
+    "cashOut": 3850,
+    "internal": 500,
+    "opening": 13800,
+    "closing": 10089,
+    "bank": 8339,
+    "momo": 1150,
+    "cash": 600,
+    "receipts": 222,
+    "refund": 7,
+    "earned": 55,
+    "unrecognised": 160,
+    "knownCosts": 3483,
+    "expensePaid": 330,
+    "salaryPaid": 1200,
+    "salaryDue": 1650,
+    "supplierDue": 6100,
+    "profitEffects": 0,
+    "stockEffects": 0,
+    "salaryEffects": 0,
+    "moneyEffects": 0,
+    "format": 0,
+    "reverseAuthority": false,
+    "reasonAccepted": ""
+  },
+  "scenarios": [
+    [
+      "Baseline linked cohort",
+      60,
+      {}
+    ],
+    [
+      "Journey B · Income and settlement",
+      61,
+      {}
+    ],
+    [
+      "Journey C · Operating cost sources",
+      63,
+      {}
+    ],
+    [
+      "Journey D · Recorded cash / internal transfer",
+      64,
+      {}
+    ],
+    [
+      "Journey E · Reporting correction",
+      62,
+      {}
+    ],
+    [
+      "Journey F · Incomplete profit",
+      63,
+      {}
+    ],
+    [
+      "Today · No customer activity in cohort",
+      60,
+      {
+        "period": 1
+      }
+    ],
+    [
+      "Week · Retained source scope",
+      61,
+      {
+        "period": 2
+      }
+    ],
+    [
+      "Basis unconfigured",
+      63,
+      {
+        "basis": false
+      }
+    ],
+    [
+      "Vehicle / route unallocated",
+      64,
+      {
+        "report": 3
+      }
+    ],
+    [
+      "Read-only correction",
+      62,
+      {
+        "adjustWrite": false
+      }
+    ],
+    [
+      "Financial permission denied",
+      60,
+      {
+        "reports": false,
+        "revenue": false,
+        "adjustRead": false
+      }
+    ],
+    [
+      "Loading",
+      60,
+      {
+        "load": 1
+      }
+    ],
+    [
+      "Empty cohort",
+      61,
+      {
+        "load": 2
+      }
+    ],
+    [
+      "Calculation failed / retry",
+      63,
+      {
+        "load": 3
+      }
+    ],
+    [
+      "No matching sources",
+      61,
+      {
+        "query": 1
+      }
+    ],
+    [
+      "Stale snapshot",
+      62,
+      {
+        "fresh": false
+      }
+    ],
+    [
+      "Invalid date range",
+      60,
+      {
+        "customValid": false
+      }
+    ],
+    [
+      "Source unavailable",
+      62,
+      {
+        "sourceAvailable": false
+      }
+    ],
+    [
+      "Missing correction source",
+      62,
+      {
+        "sourceValid": false
+      }
+    ],
+    [
+      "Unbalanced correction",
+      62,
+      {
+        "balanced": false
+      }
+    ],
+    [
+      "Policy-incomplete valuation blocked",
+      62,
+      {
+        "policyEligible": false
+      }
+    ],
+    [
+      "Correction fails once",
+      62,
+      {
+        "failOnce": true
+      }
+    ],
+    [
+      "Mock export fails once",
+      64,
+      {
+        "exportFail": true
+      }
+    ],
+    [
+      "Export access restricted",
+      64,
+      {
+        "exportPermission": false
+      }
+    ],
+    [
+      "Monthly only",
+      61,
+      {
+        "service": 2
+      }
+    ],
+    [
+      "Weekly has no loaded sources",
+      61,
+      {
+        "service": 3
+      }
+    ]
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "native": {
+    "oldNodes": 1488,
+    "newNodes": 1488,
+    "styles": 60,
+    "pages": 5,
+    "embeddedImages": 2
+  },
+  "splashSubtreesUnchanged": true,
+  "splashPngUnchanged": true,
+  "historicalPageUnchanged": true,
+  "stylesUnchanged": true,
+  "interactionsUnchanged": true,
+  "homeNavigationAndNotificationNodesUnchanged": true,
+  "allChangesWithinM1": true,
+  "changedNodeCount": 249,
+  "visibleBrandNodes": [
+    {
+      "id": 451,
+      "text": "DumpIt"
+    },
+    {
+      "id": 634,
+      "text": "DumpIt"
+    },
+    {
+      "id": 1231,
+      "text": "DumpIt"
+    }
+  ],
+  "unexpectedBrand": [],
+  "activeImageNodes": 12,
+  "unbrandedImageHash": "5247c883f9816dc2b87e7b3d1aea894b7dc50239be0230d82eee91d3d60e03e1",
+  "wrongImages": [],
+  "preservedFilesChecked": 84,
+  "modifiedPreservedFiles": [],
+  "priorNativePreserved": true,
+  "newScreens": [],
+  "limitations": [
+    "Static prototype and native artifact inspection only. No browser, mobile runtime, screen reader, keyboard, OS permission or real provider tests.",
+    "Existing prototype links compared, not replayed in this branding-only revision.",
+    "Owner visual approval is pending; 07 onward, Driver and Admin remain held."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "source": "design/DumpIt-Admin-Acceptance-v0.2.figcraft",
+  "sourceSha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded",
+  "fixtures": {
+    "A": {
+      "file": "design/DumpIt-Admin-Diagnostic-A-v0.4.figcraft",
+      "bytes": 6972192,
+      "jsonBytes": 5976901,
+      "nodes": 2138,
+      "root": 65305,
+      "screens": [
+        70,
+        1,
+        2,
+        6
+      ],
+      "sha256": "2b07e65e73f9319aba11764f1db6b2089e81baec7ad10d4dd07d78410fc1cfb2",
+      "sourceActionDefinitionPreservation": "All selected non-page native node objects copied byte-for-byte from saved v0.2. Only page child lists/name/current page and explicit initial fixture variable values differ. No action replaced or success branch added.",
+      "initialContext": "A70-saved-corrected-1440",
+      "outsideReferences": 426,
+      "scope": "Actual primary trees, shared masters and reachable business overlays. Untested other-module/historical-review references remain unchanged and are explicitly outside this fixture; no success substitute added."
+    },
+    "B": {
+      "file": "design/DumpIt-Admin-Diagnostic-B-v0.4.figcraft",
+      "bytes": 7143548,
+      "jsonBytes": 8880021,
+      "nodes": 2433,
+      "root": 29246,
+      "screens": [
+        33,
+        21,
+        29,
+        6
+      ],
+      "sha256": "c244dcbfc9aa9e08240debdb49e403e3a957c18aa3a900c313bf1b3df8b9a34d",
+      "sourceActionDefinitionPreservation": "All selected non-page native node objects copied byte-for-byte from saved v0.2. Only page child lists/name/current page and explicit initial fixture variable values differ. No action replaced or success branch added.",
+      "initialContext": "Existing before-original-return Ama scenario",
+      "outsideReferences": 436,
+      "scope": "Actual primary trees, shared masters and reachable business overlays. Untested other-module/historical-review references remain unchanged and are explicitly outside this fixture; no success substitute added."
+    },
+    "C": {
+      "file": "design/DumpIt-Admin-Diagnostic-C-v0.4.figcraft",
+      "bytes": 7504003,
+      "jsonBytes": 15912025,
+      "nodes": 3144,
+      "root": 33565,
+      "screens": [
+        39,
+        49,
+        60,
+        6
+      ],
+      "sha256": "0c008bee032ed432faa78008060553c8144d54cb2fe10809e3f0f0952dffb87f",
+      "sourceActionDefinitionPreservation": "All selected non-page native node objects copied byte-for-byte from saved v0.2. Only page child lists/name/current page and explicit initial fixture variable values differ. No action replaced or success branch added.",
+      "initialContext": "A39-saved-corrected-1440",
+      "outsideReferences": 436,
+      "scope": "Actual primary trees, shared masters and reachable business overlays. Untested other-module/historical-review references remain unchanged and are explicitly outside this fixture; no success substitute added."
+    },
+    "D": {
+      "file": "design/DumpIt-Admin-Diagnostic-D-v0.4.figcraft",
+      "bytes": 7228530,
+      "jsonBytes": 11094008,
+      "nodes": 3092,
+      "root": 61185,
+      "screens": [
+        66,
+        33,
+        21,
+        29,
+        6
+      ],
+      "sha256": "fa23e79214b7144cc79a9eb6b33c4c58e138cca82672b8496d77c0a24e0c0830",
+      "sourceActionDefinitionPreservation": "All selected non-page native node objects copied byte-for-byte from saved v0.2. Only page child lists/name/current page and explicit initial fixture variable values differ. No action replaced or success branch added.",
+      "initialContext": "A66-saved-corrected-1440",
+      "outsideReferences": 459,
+      "scope": "Actual primary trees, shared masters and reachable business overlays. Untested other-module/historical-review references remain unchanged and are explicitly outside this fixture; no success substitute added."
+    }
+  }
+}

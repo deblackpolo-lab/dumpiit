@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const dir='design/automation/mobile-m4-43-45-v02/',r=JSON.parse(fs.readFileSync('design/automation/mobile-m4-43-45/screen-ids.json')),d=JSON.parse(fs.readFileSync('design/automation/mobile-m4-43-45/native-final.json')),cs=[],log=[];
+const set=(id,props)=>cs.push({command:'node.set',params:{ids:[id],props}}),walk=id=>[d.nodes[id],...(d.nodes[id]?.children||[]).flatMap(walk)].filter(Boolean);
+for(const n of Object.values(d.nodes).filter(n=>n.id>=37503&&n.type==='text')){
+if(/^Draft information · (for review|not final policy)$/.test(n.characters||'')){set(n.id,{visible:false});log.push({id:n.id,change:'Removed customer-facing draft label; policy caveats retained in external review.'});}
+if(n.characters==='Your request has been received. Account deletion is not complete.'){set(n.id,{characters:'Account deletion is not yet complete.'});log.push({id:n.id,change:'Shortened Request received explanation.'});}
+}
+// The current record makes the service operator responsible for both physical movements.
+for(const s of r.screens.filter(s=>s.number===44&&['outstanding','return'].includes(s.scenario))){const group=walk(s.body).find(n=>n.type==='frame'&&n.name==='Return still owed');if(!group)continue;const children=group.children.map(id=>d.nodes[id]);const heading=children.find(n=>n.type==='text'&&n.characters==='Return still owed');set(heading.id,{characters:s.scenario==='outstanding'?'Return & retrieval':'Original-bin return'});
+const statement=s.scenario==='outstanding'?'Dumpiit must return original DMP-M01 and retrieve temporary TMP-M01.':'Dumpiit must return original bin DMP-M01.';
+const a='a44Responsibility'+s.root;cs.push({command:'node.create',as:a,params:{type:'text',parent:group.id,index:1,name:'Company service responsibilities',width:s.c,text:statement,props:{fontFamily:'Poppins',fontStyle:'Regular',fontSize:s.large?20:16,lineHeight:s.large?30:24,fill:r.C.Text,textAutoResize:'height',sizingV:'hug'},select:false}});
+log.push({id:group.id,change:statement});
+// Carry the same local correction to existing native overview/full-scroll copies.
+for(const copy of r.previewCopies.filter(c=>c.source===s.root)){const map=JSON.parse(fs.readFileSync('design/automation/mobile-m4-43-45/preview-aliases.json'))[copy.alias]?.map;if(!map)continue;set(map[heading.id],{characters:s.scenario==='outstanding'?'Return & retrieval':'Original-bin return'});cs.push({command:'node.create',params:{type:'text',parent:map[group.id],index:1,name:'Company service responsibilities',width:s.c,text:statement,props:{fontFamily:'Poppins',fontStyle:'Regular',fontSize:s.large?20:16,lineHeight:s.large?30:24,fill:r.C.Text,textAutoResize:'height',sizingV:'hug'},select:false}});}}
+const doc='C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M4-43-45-v0.2.figcraft';
+fs.writeFileSync(dir+'part-a-requests.json',JSON.stringify([{name:'get_node',arguments:{document:doc,id:37578,depth:1,fields:['name','width','height'],maxBytes:8000}},{name:'batch',arguments:{document:doc,label:'Owner final Customer copy corrections',commands:cs}},{name:'save_file',arguments:{document:doc}}]));fs.writeFileSync(dir+'part-a-changes.json',JSON.stringify(log,null,2));console.log({commands:cs.length,changes:log.length});

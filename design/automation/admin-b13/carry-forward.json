@@ -1,0 +1,21 @@
+{
+  "source": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+  "sha256": "efa91da1f0278e77240708aaa656ce5c277532a045fee103f198ebf386479f55",
+  "acceptedFileUnchanged": true,
+  "reopened": false,
+  "basis": [
+    "design/DumpIt-Admin-B12-review.md",
+    "design/automation/admin-b12/checks.json",
+    "design/automation/admin-b12/native-playback.json"
+  ],
+  "distinctions": [
+    "Payments vs proposed earned revenue",
+    "Salary obligations vs payments",
+    "Inventory purchases vs usage",
+    "Fuel purchase vs issue vs unmeasured consumption",
+    "Internal transfers vs revenue",
+    "Estimated physical losses vs approved financial adjustment"
+  ],
+  "incompleteProfitWithheld": true,
+  "action": "Preserved unchanged; no full B12 re-audit"
+}

@@ -1,0 +1,22 @@
+{
+  "reloadedDocument": 12,
+  "clean": true,
+  "pages": 18,
+  "variables": 719,
+  "reopenRepairs": [],
+  "comparison": [
+    {
+      "path": "design/exports/admin-B04-v0.1/A19.png",
+      "width": 1440,
+      "height": 900,
+      "imageDataSha256": "6bab66d785c12e23da579f6e984229abace74f6b688f5dd39a101b0f1a9aa613"
+    },
+    {
+      "path": ".impeccable/review/admin-b04/reopen-A19.png",
+      "width": 1440,
+      "height": 900,
+      "imageDataSha256": "6bab66d785c12e23da579f6e984229abace74f6b688f5dd39a101b0f1a9aa613"
+    }
+  ],
+  "pixelsIdentical": true
+}

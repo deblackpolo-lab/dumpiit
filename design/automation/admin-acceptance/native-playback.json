@@ -1,0 +1,14 @@
+{
+ "date":"2026-11-24",
+ "application":"Existing installed Windows FigCraft 0.18.1, attached 7979",
+ "native":"design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+ "method":"Visible native presenter operated through CUA after owner restored window. No document save or design mutation.",
+ "observations":[
+  {"action":"Restart existing B14 presenter","result":"Roles and permissions / A70 visible, baseline Driver authorised"},
+  {"action":"Click Dashboard in shared sidebar","expected":"A01 Dashboard","actual":"Remained A70 Roles and permissions, frame1/6","result":"FAILED; native node66114 navigates to absent161/171"},
+  {"action":"Click Bookings in shared sidebar","expected":"A02 Bookings","actual":"Remained A70 Roles and permissions, frame1/6","result":"FAILED; native node66124 navigates to absent163/171"},
+  {"action":"Click local Audit tab","expected":"A71 Audit history","actual":"Audit history visible, frame2/6","result":"PASSED positive control; presenter responds to valid local target"}
+ ],
+ "limits":"New manual playback limited to the missing/inconsistent navigation evidence. Earlier local batch journeys reused only at their documented scope. No browser, OS keyboard, screen reader, product runtime or provider test.",
+ "finding":"MAJ-01"
+}

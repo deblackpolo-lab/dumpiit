@@ -1,0 +1,375 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "label": "Measure final lower scroll offsets and full service-state audits",
+      "commands": [
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12668
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12717
+            ],
+            "props": {
+              "y": -455
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12797
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12824
+            ],
+            "props": {
+              "y": -84
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12855
+            ],
+            "props": {
+              "y": -617
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12960
+            ],
+            "props": {
+              "y": -407
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13016
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13065
+            ],
+            "props": {
+              "y": -370
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13145
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13172
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13203
+            ],
+            "props": {
+              "y": -566
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13308
+            ],
+            "props": {
+              "y": -366
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13364
+            ],
+            "props": {
+              "y": -278
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13444
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13493
+            ],
+            "props": {
+              "y": -230
+            }
+          }
+        },
+        {
+          "command": "edit.duplicate",
+          "params": {
+            "ids": [
+              10889
+            ],
+            "dx": 0,
+            "dy": 0,
+            "map": true
+          },
+          "as": "fullDetails_0"
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_0",
+                "field": "ids/0"
+              }
+            ],
+            "parent": 8694
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_0",
+                "field": "ids/0"
+              }
+            ],
+            "props": {
+              "x": 0,
+              "y": 6500,
+              "height": 1076,
+              "name": "24 / HI-02 · full scroll audit · collection-complete-washing-pending",
+              "pluginData": {
+                "dumpit.primary": "false",
+                "dumpit.number": "24",
+                "dumpit.variant": "Full scroll service-state audit; not an initial phone viewport"
+              }
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_0",
+                "field": "map/10905"
+              }
+            ],
+            "props": {
+              "y": 152,
+              "height": 882
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_0",
+                "field": "map/10906"
+              }
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_0",
+                "field": "map/10898"
+              }
+            ],
+            "props": {
+              "y": 1062
+            }
+          }
+        },
+        {
+          "command": "edit.duplicate",
+          "params": {
+            "ids": [
+              14042
+            ],
+            "dx": 0,
+            "dy": 0,
+            "map": true
+          },
+          "as": "fullDetails_1"
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_1",
+                "field": "ids/0"
+              }
+            ],
+            "parent": 8694
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_1",
+                "field": "ids/0"
+              }
+            ],
+            "props": {
+              "x": 454,
+              "y": 6500,
+              "height": 1124,
+              "name": "24 / HI-02 · full scroll audit · unsuccessful-original-return",
+              "pluginData": {
+                "dumpit.primary": "false",
+                "dumpit.number": "24",
+                "dumpit.variant": "Full scroll service-state audit; not an initial phone viewport"
+              }
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_1",
+                "field": "map/14057"
+              }
+            ],
+            "props": {
+              "y": 152,
+              "height": 930
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_1",
+                "field": "map/14058"
+              }
+            ],
+            "props": {
+              "y": 0
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              {
+                "$ref": "fullDetails_1",
+                "field": "map/14050"
+              }
+            ],
+            "props": {
+              "y": 1110
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft"
+    }
+  },
+  {
+    "name": "open_file",
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "reload": true
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "depth": 1,
+      "maxBytes": 10000
+    }
+  }
+]

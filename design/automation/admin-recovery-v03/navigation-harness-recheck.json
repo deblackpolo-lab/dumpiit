@@ -1,0 +1,27 @@
+{
+  "reason": "The VM wrapper compared [] arrays from different JavaScript realms with deepStrictEqual. That is a harness error, not a changed native destination. Only this assertion was rechecked, in one realm; the full33 checks were not rerun.",
+  "pass": true,
+  "nav": [
+    {
+      "label": "Dashboard",
+      "root": 779,
+      "pass": true
+    },
+    {
+      "label": "Bookings",
+      "root": 959,
+      "pass": true
+    },
+    {
+      "label": "Dispatch",
+      "root": 1649,
+      "pass": true
+    },
+    {
+      "label": "Routes & monitoring",
+      "root": 1791,
+      "pass": true
+    }
+  ],
+  "sourceSha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "run_command",
+    "arguments": {
+      "command": "doc.list"
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "depth": 9,
+      "allPages": true,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "characters",
+        "x",
+        "y",
+        "width",
+        "height",
+        "visible",
+        "mainComponent",
+        "interactions"
+      ],
+      "maxBytes": 6500000
+    }
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "baseline": 37,
+  "current": 37,
+  "unchanged": 37,
+  "additional": [],
+  "checks": [
+    {
+      "id": 7,
+      "name": "B01/Icon/home",
+      "identical": true
+    },
+    {
+      "id": 18,
+      "name": "B01/Icon/calendar",
+      "identical": true
+    },
+    {
+      "id": 32,
+      "name": "B01/Icon/stack",
+      "identical": true
+    },
+    {
+      "id": 43,
+      "name": "B01/Icon/user",
+      "identical": true
+    },
+    {
+      "id": 51,
+      "name": "B01/Icon/bell",
+      "identical": true
+    },
+    {
+      "id": 59,
+      "name": "B01/Icon/back",
+      "identical": true
+    },
+    {
+      "id": 70,
+      "name": "B01/Icon/forward",
+      "identical": true
+    },
+    {
+      "id": 81,
+      "name": "B01/Icon/shield",
+      "identical": true
+    },
+    {
+      "id": 92,
+      "name": "B01/Icon/check",
+      "identical": true
+    },
+    {
+      "id": 97,
+      "name": "B01/Icon/alert",
+      "identical": true
+    },
+    {
+      "id": 108,
+      "name": "B01/Icon/close",
+      "identical": true
+    },
+    {
+      "id": 116,
+      "name": "B01/Icon/pin",
+      "identical": true
+    },
+    {
+      "id": 124,
+      "name": "B01/Icon/chevron",
+      "identical": true
+    },
+    {
+      "id": 129,
+      "name": "B01/Button/primary",
+      "identical": true
+    },
+    {
+      "id": 131,
+      "name": "B01/Button/secondary",
+      "identical": true
+    },
+    {
+      "id": 133,
+      "name": "B01/Button/quiet",
+      "identical": true
+    },
+    {
+      "id": 135,
+      "name": "B01/Button/disabled",
+      "identical": true
+    },
+    {
+      "id": 137,
+      "name": "B01/Button/focus",
+      "identical": true
+    },
+    {
+      "id": 139,
+      "name": "B01/Button/loading",
+      "identical": true
+    },
+    {
+      "id": 141,
+      "name": "B01/field",
+      "identical": true
+    },
+    {
+      "id": 143,
+      "name": "B01/status",
+      "identical": true
+    },
+    {
+      "id": 145,
+      "name": "B01/KPI",
+      "identical": true
+    },
+    {
+      "id": 148,
+      "name": "B01/Table header",
+      "identical": true
+    },
+    {
+      "id": 150,
+      "name": "B01/Table cell",
+      "identical": true
+    },
+    {
+      "id": 153,
+      "name": "B01/Separator",
+      "identical": true
+    },
+    {
+      "id": 154,
+      "name": "B01/Nav item",
+      "identical": true
+    },
+    {
+      "id": 335,
+      "name": "B01/Sidebar",
+      "identical": true
+    },
+    {
+      "id": 27899,
+      "name": "B05/Sidebar/People and fleet",
+      "identical": true
+    },
+    {
+      "id": 32143,
+      "name": "B06/Sidebar/Bin operations",
+      "identical": true
+    },
+    {
+      "id": 37306,
+      "name": "B07/Sidebar/Payments",
+      "identical": true
+    },
+    {
+      "id": 37417,
+      "name": "B08/Sidebar/Expenses and purchasing",
+      "identical": true
+    },
+    {
+      "id": 42495,
+      "name": "B09/Sidebar/Payroll and accounts",
+      "identical": true
+    },
+    {
+      "id": 46849,
+      "name": "B10/Sidebar/Stock and assets",
+      "identical": true
+    },
+    {
+      "id": 403,
+      "name": "B01/Navigation rail",
+      "identical": true
+    },
+    {
+      "id": 436,
+      "name": "B01/Top navigation",
+      "identical": true
+    },
+    {
+      "id": 11457,
+      "name": "B02/Calendar day",
+      "identical": true
+    },
+    {
+      "id": 53056,
+      "name": "B11/Sidebar/Office fuel",
+      "identical": true
+    }
+  ]
+}

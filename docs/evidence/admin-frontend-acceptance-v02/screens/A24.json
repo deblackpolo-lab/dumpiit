@@ -1,0 +1,92 @@
+{
+  "id": "A24",
+  "route": "/employees",
+  "heading": "Employees",
+  "text": "EmployeesMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40EmployeesVehiclesDriversSearch employee, job or departmentEmployment statusAll employeesActive sampleInactive sampleLeft sampleClearCreate synthetic employeeEmployee / identityJob / team / pay recordsWork locationEmployment / Driver accessActionYaw OwusuEMP-007 · PERSON-007DriverOperations · Pay source on fileSpintex / BaatsonaActive sampleDRV-007 · Authorised · Employment eligibleOpen EMP-007Kwame AduEMP-008 · PERSON-008DriverOperations · Pay not loadedSpintex / BaatsonaActive sampleDRV-008 · Authorised · Employment eligibleOpen EMP-008Abena OforiEMP-DEMO-011 · PERSON-DEMO-011Washing staffWashing · Pay not loadedOffice wash stationActive sampleNo Driver account or application grantOpen EMP-DEMO-011Kwesi AsareEMP-DEMO-012 · PERSON-DEMO-012Collection assistantOperations · Pay not loadedSpintex / BaatsonaActive sampleNo Driver account or application grantOpen EMP-DEMO-012Esi BoatengEMP-DEMO-013 · PERSON-DEMO-013DispatcherDispatch · Pay not loadedOffice dispatch deskActive sampleNo Driver account or application grantOpen EMP-DEMO-013Akosua Nyarko Mensah-AdjeiEMP-DEMO-014 · PERSON-DEMO-014Office employeeOffice · Pay not loadedOfficeActive sampleNo Driver account or application grantOpen EMP-DEMO-014Kojo OpokuEMP-DEMO-015 · PERSON-DEMO-015Operations supportOther staff · Pay not loadedOfficeInactive sampleNo Driver account or application grantOpen EMP-DEMO-015",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Employees",
+      "href": "/employees"
+    },
+    {
+      "text": "Vehicles",
+      "href": "/vehicles"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Create synthetic employee",
+      "href": "/employees/new"
+    },
+    {
+      "text": "Yaw Owusu",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "Open EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "Kwame Adu",
+      "href": "/employees/EMP-008"
+    },
+    {
+      "text": "Open EMP-008",
+      "href": "/employees/EMP-008"
+    },
+    {
+      "text": "Abena Ofori",
+      "href": "/employees/EMP-DEMO-011"
+    },
+    {
+      "text": "Open EMP-DEMO-011",
+      "href": "/employees/EMP-DEMO-011"
+    },
+    {
+      "text": "Kwesi Asare",
+      "href": "/employees/EMP-DEMO-012"
+    },
+    {
+      "text": "Open EMP-DEMO-012",
+      "href": "/employees/EMP-DEMO-012"
+    },
+    {
+      "text": "Esi Boateng",
+      "href": "/employees/EMP-DEMO-013"
+    },
+    {
+      "text": "Open EMP-DEMO-013",
+      "href": "/employees/EMP-DEMO-013"
+    },
+    {
+      "text": "Akosua Nyarko Mensah-Adjei",
+      "href": "/employees/EMP-DEMO-014"
+    },
+    {
+      "text": "Open EMP-DEMO-014",
+      "href": "/employees/EMP-DEMO-014"
+    },
+    {
+      "text": "Kojo Opoku",
+      "href": "/employees/EMP-DEMO-015"
+    },
+    {
+      "text": "Open EMP-DEMO-015",
+      "href": "/employees/EMP-DEMO-015"
+    }
+  ],
+  "inputs": 2,
+  "rows": 7,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

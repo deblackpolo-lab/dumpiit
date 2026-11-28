@@ -1,0 +1,733 @@
+{
+  "main": {
+    "58": {
+      "root": 59906,
+      "body": 59922,
+      "view": 59921,
+      "back": 59915,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "main",
+      "label": "58 · Work history · normal · main",
+      "tabs": false,
+      "actions": {
+        "Filters": 60285,
+        "View collection": 60296,
+        "View return record": 60304,
+        "View earlier collection": 60312,
+        "View combined visit": 60320,
+        "Clear filters": 60325
+      }
+    },
+    "59": {
+      "root": 59923,
+      "body": 59939,
+      "view": 59938,
+      "back": 59932,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "main",
+      "label": "59 · Vehicle & fuel · normal · main",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": 60341
+      }
+    },
+    "60": {
+      "root": 59940,
+      "body": 59951,
+      "view": 59950,
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "main",
+      "label": "60 · Account · normal · main",
+      "tabs": true,
+      "actions": {
+        "Jobs": 60374,
+        "Sync": 60376,
+        "Account": 60378
+      }
+    }
+  },
+  "states": {
+    "58-empty": {
+      "root": 59952,
+      "body": 59968,
+      "view": 59967,
+      "back": 59961,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "empty",
+      "label": "58 · Work history · normal · empty",
+      "tabs": false,
+      "actions": {
+        "Back to Account": 60381
+      }
+    },
+    "58-loading": {
+      "root": 59969,
+      "body": 59985,
+      "view": 59984,
+      "back": 59978,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "loading",
+      "label": "58 · Work history · normal · loading",
+      "tabs": false,
+      "actions": {}
+    },
+    "58-failure": {
+      "root": 59986,
+      "body": 60002,
+      "view": 60001,
+      "back": 59995,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "failure",
+      "label": "58 · Work history · normal · failure",
+      "tabs": false,
+      "actions": {
+        "Retry": 60389
+      }
+    },
+    "58-record-collection": {
+      "root": 60003,
+      "body": 60019,
+      "view": 60018,
+      "back": 60012,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-collection",
+      "label": "58 · Service record · normal · record-collection",
+      "tabs": false,
+      "actions": {
+        "Back to history": 60401
+      }
+    },
+    "58-record-return": {
+      "root": 60020,
+      "body": 60036,
+      "view": 60035,
+      "back": 60029,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-return",
+      "label": "58 · Service record · normal · record-return",
+      "tabs": false,
+      "actions": {
+        "Back to history": 60413
+      }
+    },
+    "58-record-earlier": {
+      "root": 60037,
+      "body": 60053,
+      "view": 60052,
+      "back": 60046,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-earlier",
+      "label": "58 · Service record · normal · record-earlier",
+      "tabs": false,
+      "actions": {
+        "Back to history": 60422
+      }
+    },
+    "58-record-combined": {
+      "root": 60054,
+      "body": 60070,
+      "view": 60069,
+      "back": 60063,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-combined",
+      "label": "58 · Service record · normal · record-combined",
+      "tabs": false,
+      "actions": {
+        "Back to history": 60433
+      }
+    },
+    "59-no-vehicle": {
+      "root": 60071,
+      "body": 60087,
+      "view": 60086,
+      "back": 60080,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "no-vehicle",
+      "label": "59 · Vehicle & fuel · normal · no-vehicle",
+      "tabs": false,
+      "actions": {
+        "Help & support": 60436
+      }
+    },
+    "59-fuel-not-issued": {
+      "root": 60088,
+      "body": 60104,
+      "view": 60103,
+      "back": 60097,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "fuel-not-issued",
+      "label": "59 · Vehicle & fuel · normal · fuel-not-issued",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": 60449
+      }
+    },
+    "59-unavailable": {
+      "root": 60105,
+      "body": 60121,
+      "view": 60120,
+      "back": 60114,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "unavailable",
+      "label": "59 · Vehicle & fuel · normal · unavailable",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": 60465
+      }
+    },
+    "59-reported": {
+      "root": 60122,
+      "body": 60138,
+      "view": 60137,
+      "back": 60131,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "reported",
+      "label": "59 · Vehicle & fuel · normal · reported",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": 60483
+      }
+    },
+    "59-stale": {
+      "root": 60139,
+      "body": 60155,
+      "view": 60154,
+      "back": 60148,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "stale",
+      "label": "59 · Vehicle & fuel · normal · stale",
+      "tabs": false,
+      "actions": {
+        "Refresh": 60489
+      }
+    },
+    "59-failure": {
+      "root": 60156,
+      "body": 60172,
+      "view": 60171,
+      "back": 60165,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "failure",
+      "label": "59 · Vehicle & fuel · normal · failure",
+      "tabs": false,
+      "actions": {
+        "Retry": 60495
+      }
+    },
+    "60-dual-authorised": {
+      "root": 60173,
+      "body": 60184,
+      "view": 60183,
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "dual-authorised",
+      "label": "60 · Account · normal · dual-authorised",
+      "tabs": true,
+      "actions": {
+        "Jobs": 60528,
+        "Sync": 60530,
+        "Account": 60532
+      }
+    },
+    "60-unavailable-access": {
+      "root": 60185,
+      "body": 60196,
+      "view": 60195,
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "unavailable-access",
+      "label": "60 · Account · normal · unavailable-access",
+      "tabs": true,
+      "actions": {
+        "Help & support": 60537,
+        "Sign out": 60539
+      }
+    },
+    "60-revoked-access": {
+      "root": 60197,
+      "body": 60208,
+      "view": 60207,
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "revoked-access",
+      "label": "60 · Account · normal · revoked-access",
+      "tabs": true,
+      "actions": {
+        "Help & support": 60544,
+        "Sign out": 60546
+      }
+    },
+    "60-account-error": {
+      "root": 60209,
+      "body": 60220,
+      "view": 60219,
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "account-error",
+      "label": "60 · Account · normal · account-error",
+      "tabs": true,
+      "actions": {
+        "Retry": 60551,
+        "Help & support": 60553,
+        "Sign out": 60555
+      }
+    }
+  },
+  "layouts": {
+    "58": {
+      "root": 60221,
+      "body": 60237,
+      "view": 60236,
+      "back": 60230,
+      "footer": null,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 58,
+      "state": "compact-enlarged",
+      "label": "58 · Work history · compact-large · compact-enlarged",
+      "tabs": false,
+      "actions": {
+        "Filters": 60557,
+        "View collection": 60568,
+        "View return record": 60576,
+        "View earlier collection": 60584,
+        "View combined visit": 60592,
+        "Clear filters": 60597
+      }
+    },
+    "59": {
+      "root": 60238,
+      "body": 60254,
+      "view": 60253,
+      "back": 60247,
+      "footer": null,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 59,
+      "state": "compact-enlarged",
+      "label": "59 · Vehicle & fuel · compact-large · compact-enlarged",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": 60613
+      }
+    },
+    "60": {
+      "root": 60255,
+      "body": 60266,
+      "view": 60265,
+      "back": null,
+      "footer": null,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 60,
+      "state": "compact-enlarged",
+      "label": "60 · Account · compact-large · compact-enlarged",
+      "tabs": true,
+      "actions": {
+        "Jobs": 60646,
+        "Sync": 60648,
+        "Account": 60650
+      }
+    }
+  },
+  "sh": {
+    "History filters": {
+      "root": 60267,
+      "body": 60267,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "History filters",
+      "actions": {
+        "Apply filters": 60661,
+        "Cancel": 60663
+      }
+    },
+    "Report vehicle problem": {
+      "root": 60269,
+      "body": 60269,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Report vehicle problem",
+      "actions": {
+        "Submit report": 60673,
+        "Cancel": 60675
+      }
+    },
+    "Vehicle issue": {
+      "root": 60271,
+      "body": 60271,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Vehicle issue",
+      "actions": {
+        "Vehicle breakdown": 60677,
+        "Tyre problem": 60679,
+        "Mechanical fault": 60681,
+        "Vehicle unavailable": 60683,
+        "Other operational issue": 60685,
+        "Cancel": 60687
+      }
+    },
+    "Sign out?": {
+      "root": 60273,
+      "body": 60273,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Sign out?",
+      "actions": {
+        "Sign out": 60690,
+        "Cancel": 60692
+      }
+    },
+    "Edit contact details": {
+      "root": 60275,
+      "body": 60275,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Edit contact details",
+      "actions": {
+        "Save contact details": 60700,
+        "Cancel": 60702
+      }
+    },
+    "Notification preferences": {
+      "root": 60277,
+      "body": 60277,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Notification preferences",
+      "actions": {
+        "Done": 60708
+      }
+    },
+    "Help & support": {
+      "root": 60279,
+      "body": 60279,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Help & support",
+      "actions": {
+        "Done": 60713
+      }
+    },
+    "Privacy & account information": {
+      "root": 60281,
+      "body": 60281,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Privacy & account information",
+      "actions": {
+        "Done": 60718
+      }
+    },
+    "Switch to Customer?": {
+      "root": 60283,
+      "body": 60283,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Switch to Customer?",
+      "actions": {
+        "Switch workspace": 60721,
+        "Cancel": 60723
+      }
+    }
+  },
+  "board": 59905,
+  "V": {
+    "d60Customer": "VariableID:939",
+    "d60Access": "VariableID:940",
+    "d60Date": "VariableID:941",
+    "d60Type": "VariableID:942",
+    "d60Outcome": "VariableID:943",
+    "d60DateText": "VariableID:944",
+    "d60TypeText": "VariableID:945",
+    "d60OutcomeText": "VariableID:946",
+    "d60Kofi": "VariableID:947",
+    "d60Ama": "VariableID:948",
+    "d60Stores": "VariableID:949",
+    "d60Combined": "VariableID:950",
+    "d60NoMatch": "VariableID:951",
+    "d60Fault": "VariableID:952",
+    "d60Description": "VariableID:953",
+    "d60Report": "VariableID:954",
+    "d60ReportError": "VariableID:955",
+    "d60Email": "VariableID:956",
+    "d60Phone": "VariableID:957",
+    "d60EditEmail": "VariableID:958",
+    "d60EditPhone": "VariableID:959",
+    "d60ContactSaved": "VariableID:960",
+    "d60Notify": "VariableID:961",
+    "d60NotifyText": "VariableID:962"
+  },
+  "defaults": {
+    "d60Customer": false,
+    "d60Access": "active",
+    "d60Date": 0,
+    "d60Type": 0,
+    "d60Outcome": 0,
+    "d60DateText": "All dates",
+    "d60TypeText": "All job types",
+    "d60OutcomeText": "All outcomes",
+    "d60Kofi": true,
+    "d60Ama": true,
+    "d60Stores": true,
+    "d60Combined": true,
+    "d60NoMatch": false,
+    "d60Fault": "Choose issue",
+    "d60Description": "",
+    "d60Report": false,
+    "d60ReportError": false,
+    "d60Email": "yaw.owusu@example.test",
+    "d60Phone": "+233 20 000 0007",
+    "d60EditEmail": "yaw.owusu@example.test",
+    "d60EditPhone": "+233 20 000 0007",
+    "d60ContactSaved": false,
+    "d60Notify": true,
+    "d60NotifyText": "Enabled"
+  },
+  "calc": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:947"
+      },
+      "expression": "(d60Date == 0 || d60Date == 1) && (d60Type == 0 || d60Type == 1) && (d60Outcome == 0 || d60Outcome == 1 || d60Outcome == 3)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:948"
+      },
+      "expression": "(d60Date == 0 || d60Date == 1) && (d60Type == 0 || d60Type == 2 || d60Type == 3) && (d60Outcome == 0 || d60Outcome == 1)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:949"
+      },
+      "expression": "(d60Date == 0 || d60Date == 2) && (d60Type == 0 || d60Type == 1) && (d60Outcome == 0 || d60Outcome == 1)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:950"
+      },
+      "expression": "(d60Date == 0 || d60Date == 2) && (d60Type == 0 || d60Type == 4) && (d60Outcome == 0 || d60Outcome == 2 || d60Outcome == 3)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:951"
+      },
+      "expression": "!d60Kofi && !d60Ama && !d60Stores && !d60Combined"
+    }
+  ]
+}

@@ -1,0 +1,1084 @@
+{
+  "roots": [
+    {
+      "id": 45963,
+      "name": "46 · Today · normal · main",
+      "buttons": [
+        {
+          "id": 47282,
+          "name": "View assigned jobs"
+        },
+        {
+          "id": 51968,
+          "name": "Outstanding assigned return"
+        },
+        {
+          "id": 47292,
+          "name": "Today"
+        },
+        {
+          "id": 47299,
+          "name": "Tasks"
+        },
+        {
+          "id": 47306,
+          "name": "Account"
+        }
+      ]
+    },
+    {
+      "id": 45975,
+      "name": "47 · Assigned jobs · normal · main",
+      "buttons": [
+        {
+          "id": 47313,
+          "name": "Map"
+        },
+        {
+          "id": 47315,
+          "name": "Filter"
+        },
+        {
+          "id": 47318,
+          "name": "Stop 1 · Kofi Owusu"
+        },
+        {
+          "id": 47330,
+          "name": "Stop 2 · Ama Mensah"
+        },
+        {
+          "id": 47342,
+          "name": "Stop 3 · Mensah Stores"
+        },
+        {
+          "id": 47354,
+          "name": "Stop 4 · Baatsona Clinic"
+        },
+        {
+          "id": 47366,
+          "name": "Stop 5 · Esi Addo"
+        },
+        {
+          "id": 47379,
+          "name": "Today"
+        },
+        {
+          "id": 47385,
+          "name": "Tasks"
+        },
+        {
+          "id": 47393,
+          "name": "Account"
+        }
+      ]
+    },
+    {
+      "id": 45987,
+      "name": "48 · Assigned route · normal · main",
+      "buttons": [
+        {
+          "id": 45996,
+          "name": "Back"
+        },
+        {
+          "id": 47399,
+          "name": "View list"
+        },
+        {
+          "id": 47409,
+          "name": "Assigned stop 1"
+        },
+        {
+          "id": 47411,
+          "name": "Assigned stop 2"
+        },
+        {
+          "id": 47413,
+          "name": "Assigned stop 3"
+        },
+        {
+          "id": 47419,
+          "name": "Open stop"
+        },
+        {
+          "id": 47421,
+          "name": "Navigate"
+        }
+      ]
+    },
+    {
+      "id": 46005,
+      "name": "49 · Job details · normal · main",
+      "buttons": [
+        {
+          "id": 46014,
+          "name": "Back"
+        },
+        {
+          "id": 51972,
+          "name": "Assigned route"
+        },
+        {
+          "id": 47432,
+          "name": "Navigate"
+        },
+        {
+          "id": 47434,
+          "name": "Contact customer"
+        },
+        {
+          "id": 47450,
+          "name": "View pickup photo"
+        },
+        {
+          "id": 47455,
+          "name": "Arrival / collection"
+        }
+      ]
+    },
+    {
+      "id": 46023,
+      "name": "50 · Identify bin · normal · main",
+      "buttons": [
+        {
+          "id": 46032,
+          "name": "Back"
+        },
+        {
+          "id": 47475,
+          "name": "Enter bin ID"
+        },
+        {
+          "id": 47473,
+          "name": "Scan bin"
+        }
+      ]
+    },
+    {
+      "id": 46041,
+      "name": "51 · Collection checklist · normal · main",
+      "buttons": [
+        {
+          "id": 46050,
+          "name": "Back"
+        },
+        {
+          "id": 51987,
+          "name": "Report issue for bin 1"
+        },
+        {
+          "id": 51994,
+          "name": "Bin 1 next action"
+        },
+        {
+          "id": 52003,
+          "name": "Report issue for bin 2"
+        },
+        {
+          "id": 52010,
+          "name": "Bin 2 next action"
+        },
+        {
+          "id": 52013,
+          "name": "Review next steps"
+        },
+        {
+          "id": 47514,
+          "name": "Save progress"
+        }
+      ]
+    },
+    {
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main",
+      "buttons": [
+        {
+          "id": 54498,
+          "name": "Back"
+        },
+        {
+          "id": 56145,
+          "name": "Record bin taking"
+        },
+        {
+          "id": 56150,
+          "name": "Confirm stays onsite"
+        },
+        {
+          "id": 56155,
+          "name": "Review collection"
+        }
+      ]
+    },
+    {
+      "id": 54507,
+      "name": "53 · Return job · normal · main",
+      "buttons": [
+        {
+          "id": 54516,
+          "name": "Back"
+        },
+        {
+          "id": 56176,
+          "name": "Navigate"
+        },
+        {
+          "id": 56178,
+          "name": "Contact"
+        },
+        {
+          "id": 56181,
+          "name": "Report a problem"
+        },
+        {
+          "id": 56183,
+          "name": "Start return checklist"
+        }
+      ]
+    },
+    {
+      "id": 54525,
+      "name": "54 · Return & retrieval · normal · main",
+      "buttons": [
+        {
+          "id": 54534,
+          "name": "Back"
+        },
+        {
+          "id": 56191,
+          "name": "Original 1 next action"
+        },
+        {
+          "id": 56201,
+          "name": "Temporary next action"
+        },
+        {
+          "id": 56204,
+          "name": "Record included rubbish collected"
+        },
+        {
+          "id": 56206,
+          "name": "Report a problem"
+        },
+        {
+          "id": 56208,
+          "name": "Save or complete return"
+        }
+      ]
+    },
+    {
+      "id": 54543,
+      "name": "55 · Report a problem · normal · main",
+      "buttons": [
+        {
+          "id": 54552,
+          "name": "Back"
+        },
+        {
+          "id": 56213,
+          "name": "Choose issue"
+        },
+        {
+          "id": 56216,
+          "name": "Choose affected bin"
+        },
+        {
+          "id": 56219,
+          "name": "Problem description input"
+        },
+        {
+          "id": 56222,
+          "name": "Submit report"
+        }
+      ]
+    },
+    {
+      "id": 54561,
+      "name": "56 · Sync & pending · normal · main",
+      "buttons": [
+        {
+          "id": 54570,
+          "name": "Back"
+        },
+        {
+          "id": 57932,
+          "name": "Review"
+        },
+        {
+          "id": 57961,
+          "name": "Retry pending actions"
+        }
+      ]
+    },
+    {
+      "id": 54579,
+      "name": "57 · Day review · normal · main",
+      "buttons": [
+        {
+          "id": 54588,
+          "name": "Back"
+        },
+        {
+          "id": 56251,
+          "name": "Kofi · Pickup / washing handover"
+        },
+        {
+          "id": 56253,
+          "name": "Ama · Original return / temporary retrieval"
+        },
+        {
+          "id": 56255,
+          "name": "Mensah Stores · Bin delivery"
+        },
+        {
+          "id": 56261,
+          "name": "Pending actions · Review"
+        },
+        {
+          "id": 56263,
+          "name": "End day review"
+        }
+      ]
+    },
+    {
+      "id": 59906,
+      "name": "58 · Work history · normal · main",
+      "buttons": [
+        {
+          "id": 59915,
+          "name": "Back"
+        },
+        {
+          "id": 60285,
+          "name": "Filters"
+        },
+        {
+          "id": 60296,
+          "name": "View collection"
+        },
+        {
+          "id": 60304,
+          "name": "View return record"
+        },
+        {
+          "id": 60312,
+          "name": "View earlier collection"
+        },
+        {
+          "id": 60320,
+          "name": "View combined visit"
+        }
+      ]
+    },
+    {
+      "id": 59923,
+      "name": "59 · Vehicle & fuel · normal · main",
+      "buttons": [
+        {
+          "id": 59932,
+          "name": "Back"
+        },
+        {
+          "id": 60341,
+          "name": "Report vehicle problem"
+        }
+      ]
+    },
+    {
+      "id": 59940,
+      "name": "60 · Account · normal · main",
+      "buttons": [
+        {
+          "id": 60348,
+          "name": "Edit contact details"
+        },
+        {
+          "id": 60351,
+          "name": "Work history"
+        },
+        {
+          "id": 60354,
+          "name": "Assigned vehicle"
+        },
+        {
+          "id": 60357,
+          "name": "Notification preferences"
+        },
+        {
+          "id": 60360,
+          "name": "Help & support"
+        },
+        {
+          "id": 60363,
+          "name": "Privacy & account information"
+        },
+        {
+          "id": 60370,
+          "name": "Sign out"
+        },
+        {
+          "id": 61019,
+          "name": "Today"
+        },
+        {
+          "id": 61025,
+          "name": "Tasks"
+        },
+        {
+          "id": 61033,
+          "name": "Account"
+        }
+      ]
+    }
+  ],
+  "boundaryEdges": [
+    {
+      "source": {
+        "id": 47306,
+        "name": "Account",
+        "root": 45963
+      },
+      "id": 47185,
+      "name": "Driver Account boundary"
+    },
+    {
+      "source": {
+        "id": 47393,
+        "name": "Account",
+        "root": 45975
+      },
+      "id": 47185,
+      "name": "Driver Account boundary"
+    },
+    {
+      "source": {
+        "id": 47455,
+        "name": "Arrival / collection",
+        "root": 46005
+      },
+      "id": 55101,
+      "name": "52 · Complete pickup · normal · accepted"
+    },
+    {
+      "source": {
+        "id": 47455,
+        "name": "Arrival / collection",
+        "root": 46005
+      },
+      "id": 47181,
+      "name": "Return and delivery boundary"
+    },
+    {
+      "source": {
+        "id": 52013,
+        "name": "Review next steps",
+        "root": 46041
+      },
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main"
+    },
+    {
+      "source": {
+        "id": 56150,
+        "name": "Confirm stays onsite",
+        "root": 54489
+      },
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main"
+    },
+    {
+      "source": {
+        "id": 56157,
+        "name": "Complete pickup",
+        "root": 54489
+      },
+      "id": 55137,
+      "name": "52 · Complete pickup · normal · duplicate"
+    },
+    {
+      "source": {
+        "id": 56157,
+        "name": "Complete pickup",
+        "root": 54489
+      },
+      "id": 55155,
+      "name": "52 · Complete pickup · normal · offline"
+    },
+    {
+      "source": {
+        "id": 56157,
+        "name": "Complete pickup",
+        "root": 54489
+      },
+      "id": 55083,
+      "name": "52 · Complete pickup · normal · pending"
+    },
+    {
+      "source": {
+        "id": 56157,
+        "name": "Complete pickup",
+        "root": 54489
+      },
+      "id": 55047,
+      "name": "52 · Complete pickup · normal · missing-handover"
+    },
+    {
+      "source": {
+        "id": 57932,
+        "name": "Review",
+        "root": 54561
+      },
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main"
+    },
+    {
+      "source": {
+        "id": 57938,
+        "name": "Review",
+        "root": 54561
+      },
+      "id": 55101,
+      "name": "52 · Complete pickup · normal · accepted"
+    },
+    {
+      "source": {
+        "id": 57938,
+        "name": "Review",
+        "root": 54561
+      },
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main"
+    },
+    {
+      "source": {
+        "id": 57961,
+        "name": "Retry pending actions",
+        "root": 54561
+      },
+      "id": 55083,
+      "name": "52 · Complete pickup · normal · pending"
+    },
+    {
+      "source": {
+        "id": 57961,
+        "name": "Retry pending actions",
+        "root": 54561
+      },
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main"
+    },
+    {
+      "source": {
+        "id": 56251,
+        "name": "Kofi · Pickup / washing handover",
+        "root": 54579
+      },
+      "id": 54489,
+      "name": "52 · Complete pickup · normal · main"
+    },
+    {
+      "source": {
+        "id": 59915,
+        "name": "Back",
+        "root": 59906
+      },
+      "id": 59940,
+      "name": "60 · Account · normal · main"
+    },
+    {
+      "source": {
+        "id": 59915,
+        "name": "Back",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60285,
+        "name": "Filters",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60296,
+        "name": "View collection",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60304,
+        "name": "View return record",
+        "root": 59906
+      },
+      "id": 60020,
+      "name": "58 · Service record · normal · record-return"
+    },
+    {
+      "source": {
+        "id": 60304,
+        "name": "View return record",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60312,
+        "name": "View earlier collection",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60320,
+        "name": "View combined visit",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60325,
+        "name": "Clear filters",
+        "root": 59906
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 59932,
+        "name": "Back",
+        "root": 59923
+      },
+      "id": 59940,
+      "name": "60 · Account · normal · main"
+    },
+    {
+      "source": {
+        "id": 59932,
+        "name": "Back",
+        "root": 59923
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60341,
+        "name": "Report vehicle problem",
+        "root": 59923
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 59940,
+        "name": "60 · Account · normal · main",
+        "root": 59940
+      },
+      "id": 60173,
+      "name": "60 · Account · normal · dual-authorised"
+    },
+    {
+      "source": {
+        "id": 59940,
+        "name": "60 · Account · normal · main",
+        "root": 59940
+      },
+      "id": 60185,
+      "name": "60 · Account · normal · unavailable-access"
+    },
+    {
+      "source": {
+        "id": 59940,
+        "name": "60 · Account · normal · main",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 59940,
+        "name": "60 · Account · normal · main",
+        "root": 59940
+      },
+      "id": 60209,
+      "name": "60 · Account · normal · account-error"
+    },
+    {
+      "source": {
+        "id": 59940,
+        "name": "60 · Account · normal · main",
+        "root": 59940
+      },
+      "id": 60255,
+      "name": "60 · Account · compact-large · compact-enlarged"
+    },
+    {
+      "source": {
+        "id": 60348,
+        "name": "Edit contact details",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60351,
+        "name": "Work history",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60354,
+        "name": "Assigned vehicle",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60357,
+        "name": "Notification preferences",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 60367,
+        "name": "Switch to Customer",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 61019,
+        "name": "Today",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 61025,
+        "name": "Tasks",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    },
+    {
+      "source": {
+        "id": 61033,
+        "name": "Account",
+        "root": 59940
+      },
+      "id": 59940,
+      "name": "60 · Account · normal · main"
+    },
+    {
+      "source": {
+        "id": 61033,
+        "name": "Account",
+        "root": 59940
+      },
+      "id": 60197,
+      "name": "60 · Account · normal · revoked-access"
+    }
+  ],
+  "history": {
+    "returnAccepted": false,
+    "originalReturned": false,
+    "temporaryRetrieved": false,
+    "amaVisible": true,
+    "amaRow": 60299,
+    "amaRowClickable": 0
+  },
+  "variables": [
+    {
+      "id": "VariableID:369",
+      "name": "m6WashReturn",
+      "value": "Mon 15 Feb · 09:00–12:00"
+    },
+    {
+      "id": "VariableID:370",
+      "name": "m6WashReturnState",
+      "value": "Return pending"
+    },
+    {
+      "id": "VariableID:379",
+      "name": "m6WashDone0",
+      "value": true
+    },
+    {
+      "id": "VariableID:382",
+      "name": "m6WashDone1",
+      "value": true
+    },
+    {
+      "id": "VariableID:385",
+      "name": "m6WashDone2",
+      "value": true
+    },
+    {
+      "id": "VariableID:388",
+      "name": "m6WashDone3",
+      "value": true
+    },
+    {
+      "id": "VariableID:391",
+      "name": "m6WashDone4",
+      "value": false
+    },
+    {
+      "id": "VariableID:394",
+      "name": "m6WashDone5",
+      "value": false
+    },
+    {
+      "id": "VariableID:400",
+      "name": "m6PayContext",
+      "value": "Monthly plan · four collections"
+    },
+    {
+      "id": "VariableID:405",
+      "name": "m6HeldReturn",
+      "value": 0
+    },
+    {
+      "id": "VariableID:727",
+      "name": "m5Authorised",
+      "value": true
+    },
+    {
+      "id": "VariableID:731",
+      "name": "m5Selected",
+      "value": 1
+    },
+    {
+      "id": "VariableID:742",
+      "name": "m5ScanValue",
+      "value": ""
+    },
+    {
+      "id": "VariableID:743",
+      "name": "m5ScannedId",
+      "value": "DMP-M02"
+    },
+    {
+      "id": "VariableID:748",
+      "name": "m5Emptied1",
+      "value": false
+    },
+    {
+      "id": "VariableID:749",
+      "name": "m5Emptied2",
+      "value": false
+    },
+    {
+      "id": "VariableID:750",
+      "name": "m5Saved",
+      "value": false
+    },
+    {
+      "id": "VariableID:774",
+      "name": "m5ReturnTask",
+      "value": false
+    },
+    {
+      "id": "VariableID:792",
+      "name": "m5IdentifyTarget",
+      "value": 1
+    },
+    {
+      "id": "VariableID:793",
+      "name": "m5ScanMethod",
+      "value": "QR"
+    },
+    {
+      "id": "VariableID:794",
+      "name": "m5IdentifiedSummary",
+      "value": "0 of 2 bins identified"
+    },
+    {
+      "id": "VariableID:795",
+      "name": "m5EmptiedSummary",
+      "value": "0 of 2 bins emptied"
+    },
+    {
+      "id": "VariableID:817",
+      "name": "m6Ident1",
+      "value": true
+    },
+    {
+      "id": "VariableID:818",
+      "name": "m6Ident2",
+      "value": true
+    },
+    {
+      "id": "VariableID:824",
+      "name": "m6TempIdent",
+      "value": false
+    },
+    {
+      "id": "VariableID:829",
+      "name": "m6PickupPending",
+      "value": false
+    },
+    {
+      "id": "VariableID:835",
+      "name": "m6OriginalReturnComplete",
+      "value": false
+    },
+    {
+      "id": "VariableID:836",
+      "name": "m6DepotIdent",
+      "value": true
+    },
+    {
+      "id": "VariableID:846",
+      "name": "m6OrigIdent",
+      "value": false
+    },
+    {
+      "id": "VariableID:847",
+      "name": "m6OrigReturned",
+      "value": false
+    },
+    {
+      "id": "VariableID:849",
+      "name": "m6Orig2Ident",
+      "value": false
+    },
+    {
+      "id": "VariableID:850",
+      "name": "m6Orig2Returned",
+      "value": false
+    },
+    {
+      "id": "VariableID:851",
+      "name": "m6ReturnTemp",
+      "value": true
+    },
+    {
+      "id": "VariableID:852",
+      "name": "m6TmpIdent",
+      "value": false
+    },
+    {
+      "id": "VariableID:855",
+      "name": "m6ReturnReady",
+      "value": false
+    },
+    {
+      "id": "VariableID:856",
+      "name": "m6ReturnNotReady",
+      "value": true
+    },
+    {
+      "id": "VariableID:857",
+      "name": "m6ReturnDraft",
+      "value": false
+    },
+    {
+      "id": "VariableID:858",
+      "name": "m6ReturnFailed",
+      "value": false
+    },
+    {
+      "id": "VariableID:859",
+      "name": "m6ReturnPending",
+      "value": false
+    },
+    {
+      "id": "VariableID:860",
+      "name": "m6ReturnAccepted",
+      "value": false
+    },
+    {
+      "id": "VariableID:861",
+      "name": "m6ReturnCount",
+      "value": 0
+    },
+    {
+      "id": "VariableID:868",
+      "name": "m6ReportContext",
+      "value": 1
+    },
+    {
+      "id": "VariableID:874",
+      "name": "m6ReportPending",
+      "value": false
+    },
+    {
+      "id": "VariableID:892",
+      "name": "m6ShowReturnOutstanding",
+      "value": true
+    },
+    {
+      "id": "VariableID:895",
+      "name": "m6ShowPending",
+      "value": true
+    },
+    {
+      "id": "VariableID:904",
+      "name": "m6ReturnAction",
+      "value": "Save progress"
+    },
+    {
+      "id": "VariableID:922",
+      "name": "m6ReturnedCount",
+      "value": "Originals returned · 1"
+    },
+    {
+      "id": "VariableID:925",
+      "name": "m6PendingLabel",
+      "value": "Saved on device · Not submitted"
+    },
+    {
+      "id": "VariableID:932",
+      "name": "m6ShowReturnQueue",
+      "value": false
+    },
+    {
+      "id": "VariableID:935",
+      "name": "m6ReportReturn",
+      "value": false
+    },
+    {
+      "id": "VariableID:937",
+      "name": "m6ReturnQueueStatus",
+      "value": "Saved on device · Not accepted"
+    },
+    {
+      "id": "VariableID:960",
+      "name": "d60ContactSaved",
+      "value": false
+    }
+  ]
+}

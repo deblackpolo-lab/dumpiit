@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    54289,
+    55316,
+    56223
+  ],
+  "boundTo": "VariableID:2317",
+  "actualReadback": true,
+  "rule": "Same review status as count scope and history; no static Draft after acceptance",
+  "reopenedBindings": [
+    {
+      "id": 54289,
+      "correct": true
+    },
+    {
+      "id": 55316,
+      "correct": true
+    },
+    {
+      "id": 56223,
+      "correct": true
+    }
+  ],
+  "finalDocument": 12
+}

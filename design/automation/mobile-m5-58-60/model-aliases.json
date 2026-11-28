@@ -1,0 +1,733 @@
+{
+  "main": {
+    "58": {
+      "root": "z8n1",
+      "body": "z8n13",
+      "view": "z8n12",
+      "back": "z8n10",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "main",
+      "label": "58 · Work history · normal · main",
+      "tabs": false,
+      "actions": {
+        "Filters": "z8n312",
+        "View collection": "z8n322",
+        "View return record": "z8n329",
+        "View earlier collection": "z8n336",
+        "View combined visit": "z8n343",
+        "Clear filters": "z8n347"
+      }
+    },
+    "59": {
+      "root": "z8n14",
+      "body": "z8n26",
+      "view": "z8n25",
+      "back": "z8n23",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "main",
+      "label": "59 · Vehicle & fuel · normal · main",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": "z8n362"
+      }
+    },
+    "60": {
+      "root": "z8n27",
+      "body": "z8n38",
+      "view": "z8n37",
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "main",
+      "label": "60 · Account · normal · main",
+      "tabs": true,
+      "actions": {
+        "Jobs": "z8n394",
+        "Sync": "z8n395",
+        "Account": "z8n396"
+      }
+    }
+  },
+  "states": {
+    "58-empty": {
+      "root": "z8n39",
+      "body": "z8n51",
+      "view": "z8n50",
+      "back": "z8n48",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "empty",
+      "label": "58 · Work history · normal · empty",
+      "tabs": false,
+      "actions": {
+        "Back to Account": "z8n398"
+      }
+    },
+    "58-loading": {
+      "root": "z8n52",
+      "body": "z8n64",
+      "view": "z8n63",
+      "back": "z8n61",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "loading",
+      "label": "58 · Work history · normal · loading",
+      "tabs": false,
+      "actions": {}
+    },
+    "58-failure": {
+      "root": "z8n65",
+      "body": "z8n77",
+      "view": "z8n76",
+      "back": "z8n74",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "failure",
+      "label": "58 · Work history · normal · failure",
+      "tabs": false,
+      "actions": {
+        "Retry": "z8n405"
+      }
+    },
+    "58-record-collection": {
+      "root": "z8n78",
+      "body": "z8n90",
+      "view": "z8n89",
+      "back": "z8n87",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-collection",
+      "label": "58 · Service record · normal · record-collection",
+      "tabs": false,
+      "actions": {
+        "Back to history": "z8n416"
+      }
+    },
+    "58-record-return": {
+      "root": "z8n91",
+      "body": "z8n103",
+      "view": "z8n102",
+      "back": "z8n100",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-return",
+      "label": "58 · Service record · normal · record-return",
+      "tabs": false,
+      "actions": {
+        "Back to history": "z8n427"
+      }
+    },
+    "58-record-earlier": {
+      "root": "z8n104",
+      "body": "z8n116",
+      "view": "z8n115",
+      "back": "z8n113",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-earlier",
+      "label": "58 · Service record · normal · record-earlier",
+      "tabs": false,
+      "actions": {
+        "Back to history": "z8n435"
+      }
+    },
+    "58-record-combined": {
+      "root": "z8n117",
+      "body": "z8n129",
+      "view": "z8n128",
+      "back": "z8n126",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 58,
+      "state": "record-combined",
+      "label": "58 · Service record · normal · record-combined",
+      "tabs": false,
+      "actions": {
+        "Back to history": "z8n445"
+      }
+    },
+    "59-no-vehicle": {
+      "root": "z8n130",
+      "body": "z8n142",
+      "view": "z8n141",
+      "back": "z8n139",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "no-vehicle",
+      "label": "59 · Vehicle & fuel · normal · no-vehicle",
+      "tabs": false,
+      "actions": {
+        "Help & support": "z8n447"
+      }
+    },
+    "59-fuel-not-issued": {
+      "root": "z8n143",
+      "body": "z8n155",
+      "view": "z8n154",
+      "back": "z8n152",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "fuel-not-issued",
+      "label": "59 · Vehicle & fuel · normal · fuel-not-issued",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": "z8n459"
+      }
+    },
+    "59-unavailable": {
+      "root": "z8n156",
+      "body": "z8n168",
+      "view": "z8n167",
+      "back": "z8n165",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "unavailable",
+      "label": "59 · Vehicle & fuel · normal · unavailable",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": "z8n474"
+      }
+    },
+    "59-reported": {
+      "root": "z8n169",
+      "body": "z8n181",
+      "view": "z8n180",
+      "back": "z8n178",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "reported",
+      "label": "59 · Vehicle & fuel · normal · reported",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": "z8n491"
+      }
+    },
+    "59-stale": {
+      "root": "z8n182",
+      "body": "z8n194",
+      "view": "z8n193",
+      "back": "z8n191",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "stale",
+      "label": "59 · Vehicle & fuel · normal · stale",
+      "tabs": false,
+      "actions": {
+        "Refresh": "z8n496"
+      }
+    },
+    "59-failure": {
+      "root": "z8n195",
+      "body": "z8n207",
+      "view": "z8n206",
+      "back": "z8n204",
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 59,
+      "state": "failure",
+      "label": "59 · Vehicle & fuel · normal · failure",
+      "tabs": false,
+      "actions": {
+        "Retry": "z8n501"
+      }
+    },
+    "60-dual-authorised": {
+      "root": "z8n208",
+      "body": "z8n219",
+      "view": "z8n218",
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "dual-authorised",
+      "label": "60 · Account · normal · dual-authorised",
+      "tabs": true,
+      "actions": {
+        "Jobs": "z8n533",
+        "Sync": "z8n534",
+        "Account": "z8n535"
+      }
+    },
+    "60-unavailable-access": {
+      "root": "z8n220",
+      "body": "z8n231",
+      "view": "z8n230",
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "unavailable-access",
+      "label": "60 · Account · normal · unavailable-access",
+      "tabs": true,
+      "actions": {
+        "Help & support": "z8n539",
+        "Sign out": "z8n540"
+      }
+    },
+    "60-revoked-access": {
+      "root": "z8n232",
+      "body": "z8n243",
+      "view": "z8n242",
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "revoked-access",
+      "label": "60 · Account · normal · revoked-access",
+      "tabs": true,
+      "actions": {
+        "Help & support": "z8n544",
+        "Sign out": "z8n545"
+      }
+    },
+    "60-account-error": {
+      "root": "z8n244",
+      "body": "z8n255",
+      "view": "z8n254",
+      "back": null,
+      "footer": null,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "size": "normal",
+      "large": false,
+      "compact": false,
+      "android": false,
+      "num": 60,
+      "state": "account-error",
+      "label": "60 · Account · normal · account-error",
+      "tabs": true,
+      "actions": {
+        "Retry": "z8n549",
+        "Help & support": "z8n550",
+        "Sign out": "z8n551"
+      }
+    }
+  },
+  "layouts": {
+    "58": {
+      "root": "z8n256",
+      "body": "z8n268",
+      "view": "z8n267",
+      "back": "z8n265",
+      "footer": null,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 58,
+      "state": "compact-enlarged",
+      "label": "58 · Work history · compact-large · compact-enlarged",
+      "tabs": false,
+      "actions": {
+        "Filters": "z8n552",
+        "View collection": "z8n562",
+        "View return record": "z8n569",
+        "View earlier collection": "z8n576",
+        "View combined visit": "z8n583",
+        "Clear filters": "z8n587"
+      }
+    },
+    "59": {
+      "root": "z8n269",
+      "body": "z8n281",
+      "view": "z8n280",
+      "back": "z8n278",
+      "footer": null,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 59,
+      "state": "compact-enlarged",
+      "label": "59 · Vehicle & fuel · compact-large · compact-enlarged",
+      "tabs": false,
+      "actions": {
+        "Report vehicle problem": "z8n602"
+      }
+    },
+    "60": {
+      "root": "z8n282",
+      "body": "z8n293",
+      "view": "z8n292",
+      "back": null,
+      "footer": null,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "size": "compact-large",
+      "large": true,
+      "compact": true,
+      "android": false,
+      "num": 60,
+      "state": "compact-enlarged",
+      "label": "60 · Account · compact-large · compact-enlarged",
+      "tabs": true,
+      "actions": {
+        "Jobs": "z8n634",
+        "Sync": "z8n635",
+        "Account": "z8n636"
+      }
+    }
+  },
+  "sh": {
+    "History filters": {
+      "root": "z8n294",
+      "body": "z8n294",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "History filters",
+      "actions": {
+        "Apply filters": "z8n646",
+        "Cancel": "z8n647"
+      }
+    },
+    "Report vehicle problem": {
+      "root": "z8n296",
+      "body": "z8n296",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Report vehicle problem",
+      "actions": {
+        "Submit report": "z8n656",
+        "Cancel": "z8n657"
+      }
+    },
+    "Vehicle issue": {
+      "root": "z8n298",
+      "body": "z8n298",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Vehicle issue",
+      "actions": {
+        "Vehicle breakdown": "z8n658",
+        "Tyre problem": "z8n659",
+        "Mechanical fault": "z8n660",
+        "Vehicle unavailable": "z8n661",
+        "Other operational issue": "z8n662",
+        "Cancel": "z8n663"
+      }
+    },
+    "Sign out?": {
+      "root": "z8n300",
+      "body": "z8n300",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Sign out?",
+      "actions": {
+        "Sign out": "z8n665",
+        "Cancel": "z8n666"
+      }
+    },
+    "Edit contact details": {
+      "root": "z8n302",
+      "body": "z8n302",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Edit contact details",
+      "actions": {
+        "Save contact details": "z8n673",
+        "Cancel": "z8n674"
+      }
+    },
+    "Notification preferences": {
+      "root": "z8n304",
+      "body": "z8n304",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Notification preferences",
+      "actions": {
+        "Done": "z8n679"
+      }
+    },
+    "Help & support": {
+      "root": "z8n306",
+      "body": "z8n306",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Help & support",
+      "actions": {
+        "Done": "z8n683"
+      }
+    },
+    "Privacy & account information": {
+      "root": "z8n308",
+      "body": "z8n308",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Privacy & account information",
+      "actions": {
+        "Done": "z8n687"
+      }
+    },
+    "Switch to Customer?": {
+      "root": "z8n310",
+      "body": "z8n310",
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Switch to Customer?",
+      "actions": {
+        "Switch workspace": "z8n689",
+        "Cancel": "z8n690"
+      }
+    }
+  },
+  "board": "z8n0",
+  "V": {
+    "d60Customer": "z8vd60Customer",
+    "d60Access": "z8vd60Access",
+    "d60Date": "z8vd60Date",
+    "d60Type": "z8vd60Type",
+    "d60Outcome": "z8vd60Outcome",
+    "d60DateText": "z8vd60DateText",
+    "d60TypeText": "z8vd60TypeText",
+    "d60OutcomeText": "z8vd60OutcomeText",
+    "d60Kofi": "z8vd60Kofi",
+    "d60Ama": "z8vd60Ama",
+    "d60Stores": "z8vd60Stores",
+    "d60Combined": "z8vd60Combined",
+    "d60NoMatch": "z8vd60NoMatch",
+    "d60Fault": "z8vd60Fault",
+    "d60Description": "z8vd60Description",
+    "d60Report": "z8vd60Report",
+    "d60ReportError": "z8vd60ReportError",
+    "d60Email": "z8vd60Email",
+    "d60Phone": "z8vd60Phone",
+    "d60EditEmail": "z8vd60EditEmail",
+    "d60EditPhone": "z8vd60EditPhone",
+    "d60ContactSaved": "z8vd60ContactSaved",
+    "d60Notify": "z8vd60Notify",
+    "d60NotifyText": "z8vd60NotifyText"
+  },
+  "defaults": {
+    "d60Customer": false,
+    "d60Access": "active",
+    "d60Date": 0,
+    "d60Type": 0,
+    "d60Outcome": 0,
+    "d60DateText": "All dates",
+    "d60TypeText": "All job types",
+    "d60OutcomeText": "All outcomes",
+    "d60Kofi": true,
+    "d60Ama": true,
+    "d60Stores": true,
+    "d60Combined": true,
+    "d60NoMatch": false,
+    "d60Fault": "Choose issue",
+    "d60Description": "",
+    "d60Report": false,
+    "d60ReportError": false,
+    "d60Email": "yaw.owusu@example.test",
+    "d60Phone": "+233 20 000 0007",
+    "d60EditEmail": "yaw.owusu@example.test",
+    "d60EditPhone": "+233 20 000 0007",
+    "d60ContactSaved": false,
+    "d60Notify": true,
+    "d60NotifyText": "Enabled"
+  },
+  "calc": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z8vd60Kofi"
+      },
+      "expression": "(d60Date == 0 || d60Date == 1) && (d60Type == 0 || d60Type == 1) && (d60Outcome == 0 || d60Outcome == 1 || d60Outcome == 3)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z8vd60Ama"
+      },
+      "expression": "(d60Date == 0 || d60Date == 1) && (d60Type == 0 || d60Type == 2 || d60Type == 3) && (d60Outcome == 0 || d60Outcome == 1)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z8vd60Stores"
+      },
+      "expression": "(d60Date == 0 || d60Date == 2) && (d60Type == 0 || d60Type == 1) && (d60Outcome == 0 || d60Outcome == 1)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z8vd60Combined"
+      },
+      "expression": "(d60Date == 0 || d60Date == 2) && (d60Type == 0 || d60Type == 4) && (d60Outcome == 0 || d60Outcome == 2 || d60Outcome == 3)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "z8vd60NoMatch"
+      },
+      "expression": "!d60Kofi && !d60Ama && !d60Stores && !d60Combined"
+    }
+  ]
+}

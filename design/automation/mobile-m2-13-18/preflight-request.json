@@ -1,0 +1,5 @@
+[
+  {"name":"run_command","arguments":{"document":6,"command":"proto.evaluate","params":{"expression":"'GH₵ ' + (m2Location * 12 + 8)"}}},
+  {"name":"run_command","arguments":{"document":6,"command":"proto.evaluate","params":{"expression":"m2Location == 1 && m2ServiceMode == 0"}}},
+  {"name":"save_file","arguments":{"document":6,"path":"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft"}}
+]

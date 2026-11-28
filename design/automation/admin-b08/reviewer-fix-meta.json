@@ -1,0 +1,89 @@
+{
+  "bound": [
+    {
+      "id": 42231,
+      "variable": "VariableID:1459",
+      "name": "b8historyOutcome"
+    },
+    {
+      "id": 37810,
+      "variable": "VariableID:1497",
+      "name": "b8repairPaymentLine"
+    },
+    {
+      "id": 38034,
+      "variable": "VariableID:1474",
+      "name": "b8expDate"
+    },
+    {
+      "id": 38743,
+      "variable": "VariableID:1507",
+      "name": "b8baseDeliveryText"
+    },
+    {
+      "id": 38759,
+      "variable": "VariableID:1508",
+      "name": "b8newDeliveryText"
+    },
+    {
+      "id": 38775,
+      "variable": "VariableID:1509",
+      "name": "b8fuelDeliveryText"
+    },
+    {
+      "id": 39209,
+      "variable": "VariableID:1497",
+      "name": "b8repairPaymentLine"
+    },
+    {
+      "id": 39433,
+      "variable": "VariableID:1474",
+      "name": "b8expDate"
+    },
+    {
+      "id": 40142,
+      "variable": "VariableID:1507",
+      "name": "b8baseDeliveryText"
+    },
+    {
+      "id": 40158,
+      "variable": "VariableID:1508",
+      "name": "b8newDeliveryText"
+    },
+    {
+      "id": 40174,
+      "variable": "VariableID:1509",
+      "name": "b8fuelDeliveryText"
+    },
+    {
+      "id": 40577,
+      "variable": "VariableID:1497",
+      "name": "b8repairPaymentLine"
+    },
+    {
+      "id": 40765,
+      "variable": "VariableID:1474",
+      "name": "b8expDate"
+    },
+    {
+      "id": 41383,
+      "variable": "VariableID:1507",
+      "name": "b8baseDeliveryText"
+    },
+    {
+      "id": 41399,
+      "variable": "VariableID:1508",
+      "name": "b8newDeliveryText"
+    },
+    {
+      "id": 41415,
+      "variable": "VariableID:1509",
+      "name": "b8fuelDeliveryText"
+    }
+  ],
+  "edited": [
+    37591
+  ],
+  "outcome": "Original 200.00 − correction 20.00 = current 180.00; paid 180.00; outstanding 0.00. Earlier source retained.",
+  "reason": "Text formatting had detached characters bindings. Restore source bindings, not a hardcoded history patch."
+}

@@ -1,0 +1,158 @@
+{
+  "checkedAt": "2026-11-16T23:01:53.483Z",
+  "connection": {
+    "application": "FigCraft",
+    "version": "0.18.1",
+    "mode": "attached",
+    "port": 7979
+  },
+  "main": [
+    {
+      "number": "07",
+      "id": "SH-03",
+      "root": 1553,
+      "export": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-07-12-v0.1/07-sh-03.png"
+    },
+    {
+      "number": "08",
+      "id": "SH-06",
+      "root": 1577,
+      "export": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-07-12-v0.1/08-sh-06.png"
+    },
+    {
+      "number": "09",
+      "id": "CU-07",
+      "root": 1602,
+      "export": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-07-12-v0.1/09-cu-07.png"
+    },
+    {
+      "number": "10",
+      "id": "CU-03",
+      "root": 1635,
+      "export": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-07-12-v0.1/10-cu-03.png"
+    },
+    {
+      "number": "11",
+      "id": "CU-04",
+      "root": 1678,
+      "export": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-07-12-v0.1/11-cu-04.png"
+    },
+    {
+      "number": "12",
+      "id": "BK-01",
+      "root": 1728,
+      "export": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-07-12-v0.1/12-bk-01.png"
+    }
+  ],
+  "groups": {
+    "main": 6,
+    "state": 53,
+    "compact": 6,
+    "large": 6,
+    "keyboard": 3
+  },
+  "sheets": 14,
+  "reviewBoundaries": 4,
+  "missingExports": [],
+  "duplicateExportPaths": [],
+  "m1NativeUnchanged": true,
+  "m1PrimaryVisuals": [
+    {
+      "screen": "01",
+      "unchanged": true
+    },
+    {
+      "screen": "02",
+      "unchanged": true
+    },
+    {
+      "screen": "03",
+      "unchanged": true
+    },
+    {
+      "screen": "04",
+      "unchanged": true
+    },
+    {
+      "screen": "05",
+      "unchanged": true
+    },
+    {
+      "screen": "06",
+      "unchanged": true
+    }
+  ],
+  "preservedFiles": 61,
+  "preservationChanged": [],
+  "native": {
+    "pages": 10,
+    "nodes": 4643,
+    "styles": 60
+  },
+  "limits": [
+    "Static native design/export inspection and FigCraft prototype playback only.",
+    "No React Native runtime, OS keyboard, real permission dialog, screen-reader or backend test.",
+    "M2 visual approval and complete Customer acceptance remain pending."
+  ],
+  "nativeGraphChecks": {
+    "scope": "74 M2 phone frames/studies and 14 sheets, including child layers",
+    "leftoverBranding": [],
+    "missingInteractionDestinations": [],
+    "primaryMetadata": [
+      {
+        "root": 1553,
+        "number": "07",
+        "canonicalId": "SH-03"
+      },
+      {
+        "root": 1577,
+        "number": "08",
+        "canonicalId": "SH-06"
+      },
+      {
+        "root": 1602,
+        "number": "09",
+        "canonicalId": "CU-07"
+      },
+      {
+        "root": 1635,
+        "number": "10",
+        "canonicalId": "CU-03"
+      },
+      {
+        "root": 1678,
+        "number": "11",
+        "canonicalId": "CU-04"
+      },
+      {
+        "root": 1728,
+        "number": "12",
+        "canonicalId": "BK-01"
+      }
+    ]
+  },
+  "reopen": {
+    "document": 5,
+    "dirty": false,
+    "rendered": true,
+    "result": "design/automation/mobile-m2-07-12/reopen-results.json"
+  },
+  "finishReview": {
+    "disposition": "ship",
+    "findings": [
+      {
+        "finding": "Shop fallback context",
+        "status": "resolved"
+      },
+      {
+        "finding": "Multiple-location preview collision",
+        "status": "resolved"
+      },
+      {
+        "finding": "Product/design approval persistence",
+        "status": "resolved"
+      }
+    ],
+    "scope": "Static prototype reviewed fixes only; owner review pending"
+  }
+}

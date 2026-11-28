@@ -1,0 +1,1919 @@
+{
+  "19": {
+    "root": {
+      "id": 8701,
+      "name": "19 / BK-09 · Photos & videos",
+      "type": "frame",
+      "children": [
+        8703,
+        8704,
+        8705,
+        8706,
+        8707,
+        8708,
+        8709,
+        8710,
+        8711,
+        8716,
+        8717,
+        8719,
+        8721
+      ],
+      "width": 390,
+      "height": 844
+    },
+    "viewport": {
+      "id": 8717,
+      "name": "Scrollable content",
+      "type": "frame",
+      "children": [
+        8718
+      ],
+      "width": 342,
+      "height": 500
+    },
+    "body": {
+      "id": 8718,
+      "name": "Content",
+      "type": "frame",
+      "children": [
+        8723,
+        8725,
+        8727,
+        8728,
+        8735,
+        8742,
+        8746,
+        8748,
+        8749
+      ],
+      "width": 342,
+      "height": 244,
+      "layout": {
+        "mode": "vertical",
+        "wrap": false,
+        "gap": 16,
+        "cross_gap": 10,
+        "padding": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "main_align": "min",
+        "cross_align": "min",
+        "content_align": "auto",
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "column_tracks": [],
+        "row_tracks": [],
+        "strokes_included": true,
+        "reverse_z": false
+      }
+    },
+    "children": [
+      {
+        "id": 8723,
+        "name": "Add photos",
+        "type": "instance",
+        "children": [
+          8724
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8725,
+        "name": "Add short video",
+        "type": "instance",
+        "children": [
+          8726
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8727,
+        "name": "Deletion rule",
+        "type": "text",
+        "characters": "Photos and videos are automatically deleted when your pickup is completed.",
+        "width": 342,
+        "height": 40
+      },
+      {
+        "id": 8728,
+        "name": "Photo 01",
+        "type": "frame",
+        "children": [
+          8729,
+          8730,
+          8731,
+          8733
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 264
+      },
+      {
+        "id": 8735,
+        "name": "Video · 00:12",
+        "type": "frame",
+        "children": [
+          8736,
+          8737,
+          8738,
+          8740
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 264
+      },
+      {
+        "id": 8742,
+        "name": "Upload progress",
+        "type": "frame",
+        "children": [
+          8743,
+          8744,
+          8745
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 64
+      },
+      {
+        "id": 8746,
+        "name": "Check uploads",
+        "type": "instance",
+        "children": [
+          8747
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8748,
+        "name": "Media feedback",
+        "type": "text",
+        "characters": "",
+        "width": 342,
+        "height": 20
+      },
+      {
+        "id": 8749,
+        "name": "Retry upload",
+        "type": "instance",
+        "children": [
+          8750
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ],
+    "footer": [
+      {
+        "id": 8719,
+        "name": "Continue",
+        "type": "instance",
+        "children": [
+          8720
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8721,
+        "name": "Skip for now",
+        "type": "instance",
+        "children": [
+          8722
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ]
+  },
+  "20": {
+    "root": {
+      "id": 8751,
+      "name": "20 / BK-10 · Review booking",
+      "type": "frame",
+      "children": [
+        8753,
+        8754,
+        8755,
+        8756,
+        8757,
+        8758,
+        8759,
+        8760,
+        8761,
+        8766,
+        8767,
+        8769,
+        8772
+      ],
+      "width": 390,
+      "height": 844
+    },
+    "viewport": {
+      "id": 8767,
+      "name": "Scrollable content",
+      "type": "frame",
+      "children": [
+        8768
+      ],
+      "width": 342,
+      "height": 502
+    },
+    "body": {
+      "id": 8768,
+      "name": "Content",
+      "type": "frame",
+      "children": [
+        8774,
+        8775,
+        8779,
+        8780,
+        8781,
+        8785,
+        8786,
+        8787,
+        8791,
+        8792,
+        8793,
+        8794,
+        8796,
+        8801,
+        8805,
+        8806,
+        8811,
+        8814,
+        8815,
+        8817,
+        8820,
+        8823,
+        8826,
+        8829
+      ],
+      "width": 342,
+      "height": 926,
+      "layout": {
+        "mode": "vertical",
+        "wrap": false,
+        "gap": 16,
+        "cross_gap": 10,
+        "padding": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "main_align": "min",
+        "cross_align": "min",
+        "content_align": "auto",
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "column_tracks": [],
+        "row_tracks": [],
+        "strokes_included": true,
+        "reverse_z": false
+      }
+    },
+    "children": [
+      {
+        "id": 8774,
+        "name": "Review feedback",
+        "type": "text",
+        "characters": "",
+        "visible": false,
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8775,
+        "name": "Pickup location heading",
+        "type": "frame",
+        "children": [
+          8776,
+          8777
+        ],
+        "width": 342,
+        "height": 40
+      },
+      {
+        "id": 8779,
+        "name": "Location",
+        "type": "text",
+        "characters": "Home · Spintex / Baatsona\n22 Baatsona Road",
+        "width": 342,
+        "height": 48
+      },
+      {
+        "id": 8780,
+        "name": "Divider",
+        "type": "frame",
+        "width": 342,
+        "height": 1
+      },
+      {
+        "id": 8781,
+        "name": "Collection heading",
+        "type": "frame",
+        "children": [
+          8782,
+          8783
+        ],
+        "width": 342,
+        "height": 40
+      },
+      {
+        "id": 8785,
+        "name": "Collection date",
+        "type": "text",
+        "characters": "Tue 24 Nov 2026 · custom",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8786,
+        "name": "Funding",
+        "type": "text",
+        "characters": "Pay as you go",
+        "width": 342,
+        "height": 20
+      },
+      {
+        "id": 8787,
+        "name": "Bins and contents heading",
+        "type": "frame",
+        "children": [
+          8788,
+          8789
+        ],
+        "width": 342,
+        "height": 40
+      },
+      {
+        "id": 8791,
+        "name": "Bins",
+        "type": "text",
+        "characters": "1 medium",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8792,
+        "name": "Loose details",
+        "type": "text",
+        "characters": "",
+        "visible": false,
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8793,
+        "name": "Waste",
+        "type": "text",
+        "characters": "General waste",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8794,
+        "name": "Change waste contents",
+        "type": "instance",
+        "children": [
+          8795
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8796,
+        "name": "Vehicle summary",
+        "type": "frame",
+        "children": [
+          8797,
+          8798,
+          8799
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 96
+      },
+      {
+        "id": 8801,
+        "name": "Bin washing heading",
+        "type": "frame",
+        "children": [
+          8802,
+          8803
+        ],
+        "width": 342,
+        "height": 40
+      },
+      {
+        "id": 8805,
+        "name": "Washing",
+        "type": "text",
+        "characters": "1 medium · GH₵7",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8806,
+        "name": "Original return",
+        "type": "frame",
+        "children": [
+          8807,
+          8808,
+          8809
+        ],
+        "width": 342,
+        "height": 144,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 12,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8811,
+        "name": "Temporary service",
+        "type": "frame",
+        "children": [
+          8812,
+          8813
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 72,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8814,
+        "name": "Divider",
+        "type": "frame",
+        "width": 342,
+        "height": 1
+      },
+      {
+        "id": 8815,
+        "name": "Price breakdown heading",
+        "type": "frame",
+        "children": [
+          8816
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 8817,
+        "name": "Collection price",
+        "type": "frame",
+        "children": [
+          8818,
+          8819
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 8820,
+        "name": "Vehicle upgrade price",
+        "type": "frame",
+        "children": [
+          8821,
+          8822
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 8823,
+        "name": "Custom date price",
+        "type": "frame",
+        "children": [
+          8824,
+          8825
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 8826,
+        "name": "Bin washing price",
+        "type": "frame",
+        "children": [
+          8827,
+          8828
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 8829,
+        "name": "Temporary bin price",
+        "type": "frame",
+        "children": [
+          8830,
+          8831
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 28
+      }
+    ],
+    "footer": [
+      {
+        "id": 8769,
+        "name": "Amount due summary",
+        "type": "frame",
+        "children": [
+          8770,
+          8771
+        ],
+        "width": 342,
+        "height": 60
+      },
+      {
+        "id": 8772,
+        "name": "Continue to payment",
+        "type": "instance",
+        "children": [
+          8773
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ]
+  },
+  "21": {
+    "root": {
+      "id": 8832,
+      "name": "21 / BK-12 · Payment",
+      "type": "frame",
+      "children": [
+        8834,
+        8835,
+        8836,
+        8837,
+        8838,
+        8839,
+        8840,
+        8841,
+        8842,
+        8847,
+        8848,
+        8850,
+        8852
+      ],
+      "width": 390,
+      "height": 844
+    },
+    "viewport": {
+      "id": 8848,
+      "name": "Scrollable content",
+      "type": "frame",
+      "children": [
+        8849
+      ],
+      "width": 342,
+      "height": 500
+    },
+    "body": {
+      "id": 8849,
+      "name": "Content",
+      "type": "frame",
+      "children": [
+        8854,
+        8855,
+        8856,
+        8857,
+        8858,
+        8859
+      ],
+      "width": 342,
+      "height": 254,
+      "layout": {
+        "mode": "vertical",
+        "wrap": false,
+        "gap": 16,
+        "cross_gap": 10,
+        "padding": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "main_align": "min",
+        "cross_align": "min",
+        "content_align": "auto",
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "column_tracks": [],
+        "row_tracks": [],
+        "strokes_included": true,
+        "reverse_z": false
+      }
+    },
+    "children": [
+      {
+        "id": 8854,
+        "name": "Payment state",
+        "type": "text",
+        "characters": "Ready to pay",
+        "width": 342,
+        "height": 30
+      },
+      {
+        "id": 8855,
+        "name": "Payment amount",
+        "type": "text",
+        "characters": "GH₵42",
+        "width": 342,
+        "height": 44
+      },
+      {
+        "id": 8856,
+        "name": "Provider",
+        "type": "text",
+        "characters": "Paystack",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8857,
+        "name": "Payment information",
+        "type": "text",
+        "characters": "Continue to the simulated Paystack checkout.",
+        "width": 342,
+        "height": 48
+      },
+      {
+        "id": 8858,
+        "name": "Simulation boundary",
+        "type": "text",
+        "characters": "Prototype checkout · no charge",
+        "width": 342,
+        "height": 20
+      },
+      {
+        "id": 8859,
+        "name": "Review feedback",
+        "type": "text",
+        "characters": "",
+        "visible": false,
+        "width": 342,
+        "height": 24
+      }
+    ],
+    "footer": [
+      {
+        "id": 8852,
+        "name": "Review booking",
+        "type": "instance",
+        "children": [
+          8853
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ]
+  },
+  "22": {
+    "root": {
+      "id": 8860,
+      "name": "22 / BK-13 · Booking confirmed",
+      "type": "frame",
+      "children": [
+        8862,
+        8863,
+        8864,
+        8865,
+        8866,
+        8867,
+        8868,
+        8869,
+        8870,
+        8875,
+        8876,
+        8878,
+        8880
+      ],
+      "width": 390,
+      "height": 844
+    },
+    "viewport": {
+      "id": 8876,
+      "name": "Scrollable content",
+      "type": "frame",
+      "children": [
+        8877
+      ],
+      "width": 342,
+      "height": 500
+    },
+    "body": {
+      "id": 8877,
+      "name": "Content",
+      "type": "frame",
+      "children": [
+        8882,
+        8886,
+        8887,
+        8888,
+        8889,
+        8890,
+        8891
+      ],
+      "width": 342,
+      "height": 351,
+      "layout": {
+        "mode": "vertical",
+        "wrap": false,
+        "gap": 16,
+        "cross_gap": 10,
+        "padding": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "main_align": "min",
+        "cross_align": "min",
+        "content_align": "auto",
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "column_tracks": [],
+        "row_tracks": [],
+        "strokes_included": true,
+        "reverse_z": false
+      }
+    },
+    "children": [
+      {
+        "id": 8882,
+        "name": "Confirmed result",
+        "type": "frame",
+        "children": [
+          8883,
+          8884
+        ],
+        "width": 64,
+        "height": 64
+      },
+      {
+        "id": 8886,
+        "name": "Booking reference",
+        "type": "text",
+        "characters": "DEMO-0042",
+        "width": 342,
+        "height": 26
+      },
+      {
+        "id": 8887,
+        "name": "Date",
+        "type": "text",
+        "characters": "Tue 24 Nov 2026 · custom",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 8888,
+        "name": "Service location",
+        "type": "text",
+        "characters": "Home · Spintex / Baatsona\n22 Baatsona Road",
+        "width": 342,
+        "height": 48
+      },
+      {
+        "id": 8889,
+        "name": "Divider",
+        "type": "frame",
+        "width": 342,
+        "height": 1
+      },
+      {
+        "id": 8890,
+        "name": "Booked services",
+        "type": "text",
+        "characters": "1 medium · General waste\nWashing · original bin return",
+        "width": 342,
+        "height": 48
+      },
+      {
+        "id": 8891,
+        "name": "Payment basis",
+        "type": "text",
+        "characters": "Payment confirmed · simulated",
+        "width": 342,
+        "height": 20
+      }
+    ],
+    "footer": [
+      {
+        "id": 8878,
+        "name": "View booking",
+        "type": "instance",
+        "children": [
+          8879
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8880,
+        "name": "Return Home",
+        "type": "instance",
+        "children": [
+          8881
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ]
+  },
+  "23": {
+    "root": {
+      "id": 8892,
+      "name": "23 / HI-01 · My bookings",
+      "type": "frame",
+      "children": [
+        8894,
+        8895,
+        8896,
+        8897,
+        8898,
+        8899,
+        8900,
+        8901,
+        8902,
+        8907,
+        8908,
+        8972
+      ],
+      "width": 390,
+      "height": 844
+    },
+    "viewport": {
+      "id": 8908,
+      "name": "Scrollable content",
+      "type": "frame",
+      "children": [
+        8909
+      ],
+      "width": 342,
+      "height": 568
+    },
+    "body": {
+      "id": 8909,
+      "name": "Content",
+      "type": "frame",
+      "children": [
+        13555,
+        8912,
+        8936,
+        8940,
+        8948,
+        8956,
+        8964
+      ],
+      "width": 342,
+      "height": 190,
+      "layout": {
+        "mode": "vertical",
+        "wrap": false,
+        "gap": 16,
+        "cross_gap": 10,
+        "padding": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "main_align": "min",
+        "cross_align": "min",
+        "content_align": "auto",
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "column_tracks": [],
+        "row_tracks": [],
+        "strokes_included": true,
+        "reverse_z": false
+      }
+    },
+    "children": [
+      {
+        "id": 13555,
+        "name": "Booking toolbar",
+        "type": "frame",
+        "children": [
+          8910,
+          13556,
+          13558,
+          13560,
+          13562,
+          13564
+        ],
+        "width": 342,
+        "height": 48
+      },
+      {
+        "id": 8912,
+        "name": "Booking filters",
+        "type": "frame",
+        "children": [
+          8913,
+          8922,
+          8931
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 160,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8936,
+        "name": "No matching bookings",
+        "type": "frame",
+        "children": [
+          8937,
+          8938
+        ],
+        "width": 342,
+        "height": 102,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 16,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8940,
+        "name": "Upcoming booking",
+        "type": "frame",
+        "children": [
+          8941,
+          8942,
+          8943,
+          8944,
+          8945,
+          8947
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 189,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8948,
+        "name": "Completed booking",
+        "type": "frame",
+        "children": [
+          8949,
+          8950,
+          8951,
+          8952,
+          8953,
+          8955
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 209,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8956,
+        "name": "Cancelled booking",
+        "type": "frame",
+        "children": [
+          8957,
+          8958,
+          8959,
+          8960,
+          8961,
+          8963
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 189,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8964,
+        "name": "Pending booking",
+        "type": "frame",
+        "children": [
+          8965,
+          8966,
+          8967,
+          8968,
+          8969,
+          8971
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 189,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ],
+    "footer": [
+      {
+        "id": 8945,
+        "name": "View booking",
+        "type": "instance",
+        "children": [
+          8946
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8953,
+        "name": "View booking",
+        "type": "instance",
+        "children": [
+          8954
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8961,
+        "name": "View booking",
+        "type": "instance",
+        "children": [
+          8962
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 8969,
+        "name": "View booking",
+        "type": "instance",
+        "children": [
+          8970
+        ],
+        "width": 342,
+        "height": 48,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 0,
+          "cross_gap": 10,
+          "padding": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ]
+  },
+  "24": {
+    "root": {
+      "id": 8998,
+      "name": "24 / HI-02 · Booking details",
+      "type": "frame",
+      "children": [
+        9000,
+        9001,
+        9002,
+        9003,
+        9004,
+        9005,
+        9006,
+        9007,
+        9008,
+        9013,
+        9014,
+        9016
+      ],
+      "width": 390,
+      "height": 844
+    },
+    "viewport": {
+      "id": 9014,
+      "name": "Scrollable content",
+      "type": "frame",
+      "children": [
+        9015
+      ],
+      "width": 342,
+      "height": 568
+    },
+    "body": {
+      "id": 9015,
+      "name": "Content",
+      "type": "frame",
+      "children": [
+        9018,
+        9019,
+        9020,
+        9022,
+        9023,
+        9035,
+        9041,
+        9024,
+        9025,
+        9027,
+        9028,
+        9029,
+        9031,
+        9032,
+        9033,
+        9034,
+        9045,
+        9046,
+        9048,
+        9049,
+        9052,
+        9054
+      ],
+      "width": 342,
+      "height": 1032,
+      "layout": {
+        "mode": "vertical",
+        "wrap": false,
+        "gap": 16,
+        "cross_gap": 10,
+        "padding": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "main_align": "min",
+        "cross_align": "min",
+        "content_align": "auto",
+        "grid_columns": 2,
+        "grid_rows": 2,
+        "column_tracks": [],
+        "row_tracks": [],
+        "strokes_included": true,
+        "reverse_z": false
+      }
+    },
+    "children": [
+      {
+        "id": 9018,
+        "name": "Booking reference",
+        "type": "text",
+        "characters": "DEMO-0042",
+        "width": 342,
+        "height": 26
+      },
+      {
+        "id": 9019,
+        "name": "Booking state",
+        "type": "text",
+        "characters": "Booking confirmed",
+        "width": 342,
+        "height": 20
+      },
+      {
+        "id": 9020,
+        "name": "Collection heading",
+        "type": "frame",
+        "children": [
+          9021
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 9022,
+        "name": "Collection progress",
+        "type": "text",
+        "characters": "Scheduled",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9023,
+        "name": "Collection date",
+        "type": "text",
+        "characters": "Tue 24 Nov 2026 · custom",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9035,
+        "name": "Washing and return stages",
+        "type": "frame",
+        "children": [
+          9036,
+          9037,
+          9038,
+          9039,
+          9040
+        ],
+        "width": 342,
+        "height": 208,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 16,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 9041,
+        "name": "Temporary-bin stage",
+        "type": "frame",
+        "children": [
+          9042,
+          12641,
+          9043,
+          9044
+        ],
+        "visible": false,
+        "width": 342,
+        "height": 172,
+        "layout": {
+          "mode": "vertical",
+          "wrap": false,
+          "gap": 12,
+          "cross_gap": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "main_align": "min",
+          "cross_align": "min",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 9024,
+        "name": "Divider",
+        "type": "frame",
+        "width": 342,
+        "height": 1
+      },
+      {
+        "id": 9025,
+        "name": "Pickup location heading",
+        "type": "frame",
+        "children": [
+          9026
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 9027,
+        "name": "Location",
+        "type": "text",
+        "characters": "Home · Spintex / Baatsona\n22 Baatsona Road",
+        "width": 342,
+        "height": 48
+      },
+      {
+        "id": 9028,
+        "name": "Map/access",
+        "type": "text",
+        "characters": "Pin saved · Baatsona Road\nLandmark: community pharmacy\nAccess: leave gate unlocked",
+        "width": 342,
+        "height": 60
+      },
+      {
+        "id": 9029,
+        "name": "Bins and waste heading",
+        "type": "frame",
+        "children": [
+          9030
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 9031,
+        "name": "Bins",
+        "type": "text",
+        "characters": "1 medium",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9032,
+        "name": "Waste",
+        "type": "text",
+        "characters": "General waste",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9033,
+        "name": "Loose load",
+        "type": "text",
+        "characters": "",
+        "visible": false,
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9034,
+        "name": "Transport",
+        "type": "text",
+        "characters": "Open-bed truck · included transport",
+        "visible": false,
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9045,
+        "name": "Divider",
+        "type": "frame",
+        "width": 342,
+        "height": 1
+      },
+      {
+        "id": 9046,
+        "name": "Payment heading",
+        "type": "frame",
+        "children": [
+          9047
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 9048,
+        "name": "Payment status",
+        "type": "text",
+        "characters": "Payment confirmed · simulated",
+        "width": 342,
+        "height": 24
+      },
+      {
+        "id": 9049,
+        "name": "Total price",
+        "type": "frame",
+        "children": [
+          9050,
+          9051
+        ],
+        "width": 342,
+        "height": 28
+      },
+      {
+        "id": 9052,
+        "name": "Receipt and payment details",
+        "type": "instance",
+        "children": [
+          9053
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      },
+      {
+        "id": 9054,
+        "name": "Pickup media",
+        "type": "text",
+        "characters": "Pickup photos/videos available until collection completes",
+        "width": 342,
+        "height": 40
+      }
+    ],
+    "footer": [
+      {
+        "id": 9016,
+        "name": "Report an issue",
+        "type": "instance",
+        "children": [
+          9017
+        ],
+        "width": 342,
+        "height": 56,
+        "layout": {
+          "mode": "horizontal",
+          "wrap": false,
+          "gap": 8,
+          "cross_gap": 10,
+          "padding": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "main_align": "center",
+          "cross_align": "center",
+          "content_align": "auto",
+          "grid_columns": 2,
+          "grid_rows": 2,
+          "column_tracks": [],
+          "row_tracks": [],
+          "strokes_included": true,
+          "reverse_z": false
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1071 @@
+{
+  "source": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft",
+  "sourceSHA256": "e0176a2242ff0b5713d08a1467e44c91c32517ae37fd9cafe914a217a98eee82",
+  "outputPath": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143,
+    "b07Sidebar": 37306,
+    "b08Sidebar": 37417,
+    "b09Sidebar": 42495,
+    "b10Sidebar": 46849,
+    "b11Sidebar": 53056
+  },
+  "document": 9,
+  "names": {
+    "56": "Office fuel balances",
+    "57": "Fuel purchases and receipts",
+    "58": "Fuel issues to vehicles",
+    "59": "Fuel count and variances"
+  },
+  "regs": {
+    "56": "AW-18.01",
+    "57": "AW-18.02",
+    "58": "AW-18.03",
+    "59": "AW-18.04"
+  },
+  "pages": {
+    "main": "bqpageB11main",
+    "layouts": "bqpageB11layouts",
+    "dialogs": "bqpageB11dialogs",
+    "review": "bqpageB11review"
+  },
+  "main": {
+    "56": {
+      "num": 56,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn0",
+      "sidebar": "bqn124",
+      "view": "bqn126",
+      "body": "bqn127",
+      "content": "bqn180"
+    },
+    "57": {
+      "num": 57,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn1",
+      "sidebar": "bqn372",
+      "view": "bqn374",
+      "body": "bqn375",
+      "content": "bqn428"
+    },
+    "58": {
+      "num": 58,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn2",
+      "sidebar": "bqn493",
+      "view": "bqn495",
+      "body": "bqn496",
+      "content": "bqn549"
+    },
+    "59": {
+      "num": 59,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn3",
+      "sidebar": "bqn620",
+      "view": "bqn622",
+      "body": "bqn623",
+      "content": "bqn676"
+    }
+  },
+  "screens": [
+    {
+      "num": 56,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn0",
+      "sidebar": "bqn124",
+      "view": "bqn126",
+      "body": "bqn127",
+      "content": "bqn180"
+    },
+    {
+      "num": 57,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn1",
+      "sidebar": "bqn372",
+      "view": "bqn374",
+      "body": "bqn375",
+      "content": "bqn428"
+    },
+    {
+      "num": 58,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn2",
+      "sidebar": "bqn493",
+      "view": "bqn495",
+      "body": "bqn496",
+      "content": "bqn549"
+    },
+    {
+      "num": 59,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": "bqn3",
+      "sidebar": "bqn620",
+      "view": "bqn622",
+      "body": "bqn623",
+      "content": "bqn676"
+    },
+    {
+      "num": 56,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn4",
+      "sidebar": "bqn738",
+      "view": "bqn740",
+      "body": "bqn741",
+      "content": "bqn794"
+    },
+    {
+      "num": 57,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn5",
+      "sidebar": "bqn986",
+      "view": "bqn988",
+      "body": "bqn989",
+      "content": "bqn1042"
+    },
+    {
+      "num": 58,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn6",
+      "sidebar": "bqn1107",
+      "view": "bqn1109",
+      "body": "bqn1110",
+      "content": "bqn1163"
+    },
+    {
+      "num": 59,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": "bqn7",
+      "sidebar": "bqn1234",
+      "view": "bqn1236",
+      "body": "bqn1237",
+      "content": "bqn1290"
+    },
+    {
+      "num": 56,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn8",
+      "sidebar": "bqn1352",
+      "view": "bqn1354",
+      "body": "bqn1355",
+      "content": "bqn1408"
+    },
+    {
+      "num": 57,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn9",
+      "sidebar": "bqn1614",
+      "view": "bqn1616",
+      "body": "bqn1617",
+      "content": "bqn1670"
+    },
+    {
+      "num": 58,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn10",
+      "sidebar": "bqn1742",
+      "view": "bqn1744",
+      "body": "bqn1745",
+      "content": "bqn1798"
+    },
+    {
+      "num": 59,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": "bqn11",
+      "sidebar": "bqn1876",
+      "view": "bqn1878",
+      "body": "bqn1879",
+      "content": "bqn1932"
+    }
+  ],
+  "dialogs": {
+    "Container and store": {
+      "root": "bqn12",
+      "body": "bqn14",
+      "view": "bqn13",
+      "w": 732
+    },
+    "Purchase and payment source": {
+      "root": "bqn19",
+      "body": "bqn21",
+      "view": "bqn20",
+      "w": 772
+    },
+    "Fuel receipt": {
+      "root": "bqn26",
+      "body": "bqn28",
+      "view": "bqn27",
+      "w": 752
+    },
+    "Vehicle fuel issue": {
+      "root": "bqn33",
+      "body": "bqn35",
+      "view": "bqn34",
+      "w": 752
+    },
+    "Select vehicle": {
+      "root": "bqn40",
+      "body": "bqn42",
+      "view": "bqn41",
+      "w": 752
+    },
+    "Vehicle fuel history": {
+      "root": "bqn47",
+      "body": "bqn49",
+      "view": "bqn48",
+      "w": 772
+    },
+    "Fuel movement": {
+      "root": "bqn54",
+      "body": "bqn56",
+      "view": "bqn55",
+      "w": 772
+    },
+    "Return or transfer fuel": {
+      "root": "bqn61",
+      "body": "bqn63",
+      "view": "bqn62",
+      "w": 752
+    },
+    "Count review": {
+      "root": "bqn68",
+      "body": "bqn70",
+      "view": "bqn69",
+      "w": 752
+    },
+    "Count history": {
+      "root": "bqn75",
+      "body": "bqn77",
+      "view": "bqn76",
+      "w": 732
+    },
+    "Audit trail": {
+      "root": "bqn82",
+      "body": "bqn84",
+      "view": "bqn83",
+      "w": 732
+    },
+    "Fuel filters": {
+      "root": "bqn89",
+      "body": "bqn91",
+      "view": "bqn90",
+      "w": 672
+    },
+    "Dirty draft": {
+      "root": "bqn96",
+      "body": "bqn98",
+      "view": "bqn97",
+      "w": 552
+    },
+    "Access unavailable": {
+      "root": "bqn103",
+      "body": "bqn105",
+      "view": "bqn104",
+      "w": 592
+    },
+    "Related workspace": {
+      "root": "bqn110",
+      "body": "bqn112",
+      "view": "bqn111",
+      "w": 692
+    },
+    "B11 scenarios": {
+      "root": "bqn117",
+      "body": "bqn119",
+      "view": "bqn118",
+      "w": 852
+    }
+  },
+  "launcher": "bqn2515",
+  "V": {
+    "b11read": "bqvB11read",
+    "b11receive": "bqvB11receive",
+    "b11issue": "bqvB11issue",
+    "b11count": "bqvB11count",
+    "b11adjust": "bqvB11adjust",
+    "b11finRead": "bqvB11finRead",
+    "b11audit": "bqvB11audit",
+    "b11driverOnly": "bqvB11driverOnly",
+    "b11screen": "bqvB11screen",
+    "b11load": "bqvB11load",
+    "b11fresh": "bqvB11fresh",
+    "b11query": "bqvB11query",
+    "b11typeFilter": "bqvB11typeFilter",
+    "b11dateFilter": "bqvB11dateFilter",
+    "b11locationFilter": "bqvB11locationFilter",
+    "b11queryText": "bqvB11queryText",
+    "b11info": "bqvB11info",
+    "b11infoShow": "bqvB11infoShow",
+    "b11error": "bqvB11error",
+    "b11errorShow": "bqvB11errorShow",
+    "b11dirty": "bqvB11dirty",
+    "b11openingKnown": "bqvB11openingKnown",
+    "b11thresholdSet": "bqvB11thresholdSet",
+    "b11threshold": "bqvB11threshold",
+    "b11received": "bqvB11received",
+    "b11issuedA": "bqvB11issuedA",
+    "b11issuedB": "bqvB11issuedB",
+    "b11returned": "bqvB11returned",
+    "b11transferred": "bqvB11transferred",
+    "b11adjustment": "bqvB11adjustment",
+    "b11reversedB": "bqvB11reversedB",
+    "b11receiptBooked": "bqvB11receiptBooked",
+    "b11receiptQty": "bqvB11receiptQty",
+    "b11receiptReviewQty": "bqvB11receiptReviewQty",
+    "b11receiptEvidence": "bqvB11receiptEvidence",
+    "b11receiptConfirmed": "bqvB11receiptConfirmed",
+    "b11receiptStage": "bqvB11receiptStage",
+    "b11receiptFail": "bqvB11receiptFail",
+    "b11receiptUnit": "bqvB11receiptUnit",
+    "b11capacity": "bqvB11capacity",
+    "b11capacityKnown": "bqvB11capacityKnown",
+    "b11receiptRef": "bqvB11receiptRef",
+    "b11receiptEffects": "bqvB11receiptEffects",
+    "b11paid": "bqvB11paid",
+    "b11expenseEffects": "bqvB11expenseEffects",
+    "b11financialLoss": "bqvB11financialLoss",
+    "b11salaryEffects": "bqvB11salaryEffects",
+    "b11consumed": "bqvB11consumed",
+    "b11consumptionKnown": "bqvB11consumptionKnown",
+    "b11vehicle": "bqvB11vehicle",
+    "b11vehicleReady": "bqvB11vehicleReady",
+    "b11driverPresent": "bqvB11driverPresent",
+    "b11fuelCompatible": "bqvB11fuelCompatible",
+    "b11eligibilityCase": "bqvB11eligibilityCase",
+    "b11issueQty": "bqvB11issueQty",
+    "b11issueReviewQty": "bqvB11issueReviewQty",
+    "b11issueVehicleAtReview": "bqvB11issueVehicleAtReview",
+    "b11issueReason": "bqvB11issueReason",
+    "b11issueEvidence": "bqvB11issueEvidence",
+    "b11issueConfirmed": "bqvB11issueConfirmed",
+    "b11issueStage": "bqvB11issueStage",
+    "b11issueFail": "bqvB11issueFail",
+    "b11issueUnit": "bqvB11issueUnit",
+    "b11issueEffects": "bqvB11issueEffects",
+    "b11returnQty": "bqvB11returnQty",
+    "b11returnBooked": "bqvB11returnBooked",
+    "b11transferQty": "bqvB11transferQty",
+    "b11transferBooked": "bqvB11transferBooked",
+    "b11handover": "bqvB11handover",
+    "b11moveReason": "bqvB11moveReason",
+    "b11correctionReason": "bqvB11correctionReason",
+    "b11correctionAuthority": "bqvB11correctionAuthority",
+    "b11sourceKind": "bqvB11sourceKind",
+    "b11countExpected": "bqvB11countExpected",
+    "b11measured": "bqvB11measured",
+    "b11countReason": "bqvB11countReason",
+    "b11countUnit": "bqvB11countUnit",
+    "b11countStage": "bqvB11countStage",
+    "b11countAuthority": "bqvB11countAuthority",
+    "b11countBooked": "bqvB11countBooked",
+    "b11countFail": "bqvB11countFail",
+    "b11countBaseFresh": "bqvB11countBaseFresh",
+    "b11countReviewExpected": "bqvB11countReviewExpected",
+    "b11countReviewMeasured": "bqvB11countReviewMeasured",
+    "b11countReasonAccepted": "bqvB11countReasonAccepted",
+    "b11countEffects": "bqvB11countEffects",
+    "b11office": "bqvB11office",
+    "b11storeA": "bqvB11storeA",
+    "b11storeB": "bqvB11storeB",
+    "b11issued": "bqvB11issued",
+    "b11vehicleA": "bqvB11vehicleA",
+    "b11vehicleB": "bqvB11vehicleB",
+    "b11difference": "bqvB11difference",
+    "b11receiptValid": "bqvB11receiptValid",
+    "b11issueValid": "bqvB11issueValid",
+    "b11countValid": "bqvB11countValid",
+    "b11ready": "bqvB11ready",
+    "b11loading": "bqvB11loading",
+    "b11empty": "bqvB11empty",
+    "b11failed": "bqvB11failed",
+    "b11denied": "bqvB11denied",
+    "b11noResults": "bqvB11noResults",
+    "b11stale": "bqvB11stale",
+    "b11low": "bqvB11low",
+    "b11unconfigured": "bqvB11unconfigured",
+    "b11hasReceipt": "bqvB11hasReceipt",
+    "b11hasIssueA": "bqvB11hasIssueA",
+    "b11hasIssueB": "bqvB11hasIssueB",
+    "b11hasReturn": "bqvB11hasReturn",
+    "b11hasTransfer": "bqvB11hasTransfer",
+    "b11hasAdjustment": "bqvB11hasAdjustment",
+    "b11hasReversal": "bqvB11hasReversal",
+    "b11receiptIdle": "bqvB11receiptIdle",
+    "b11receiptReview": "bqvB11receiptReview",
+    "b11receiptPending": "bqvB11receiptPending",
+    "b11receiptFailed": "bqvB11receiptFailed",
+    "b11receiptDone": "bqvB11receiptDone",
+    "b11issueIdle": "bqvB11issueIdle",
+    "b11issueReview": "bqvB11issueReview",
+    "b11issuePending": "bqvB11issuePending",
+    "b11issueFailed": "bqvB11issueFailed",
+    "b11issueDone": "bqvB11issueDone",
+    "b11countReview": "bqvB11countReview",
+    "b11countPending": "bqvB11countPending",
+    "b11countDone": "bqvB11countDone",
+    "b11countRejected": "bqvB11countRejected",
+    "b11countConflict": "bqvB11countConflict",
+    "b11costVisible": "bqvB11costVisible",
+    "b11costHidden": "bqvB11costHidden",
+    "b11canReceive": "bqvB11canReceive",
+    "b11offReceive": "bqvB11offReceive",
+    "b11canIssue": "bqvB11canIssue",
+    "b11offIssue": "bqvB11offIssue",
+    "b11canCount": "bqvB11canCount",
+    "b11offCount": "bqvB11offCount",
+    "b11canAdjust": "bqvB11canAdjust",
+    "b11offAdjust": "bqvB11offAdjust",
+    "b11officeText": "bqvB11officeText",
+    "b11aText": "bqvB11aText",
+    "b11bText": "bqvB11bText",
+    "b11receivedText": "bqvB11receivedText",
+    "b11issuedText": "bqvB11issuedText",
+    "b11aIssueText": "bqvB11aIssueText",
+    "b11bIssueText": "bqvB11bIssueText",
+    "b11returnedText": "bqvB11returnedText",
+    "b11transferText": "bqvB11transferText",
+    "b11adjustText": "bqvB11adjustText",
+    "b11vehicleAText": "bqvB11vehicleAText",
+    "b11vehicleBText": "bqvB11vehicleBText",
+    "b11expectedText": "bqvB11expectedText",
+    "b11measuredText": "bqvB11measuredText",
+    "b11differenceText": "bqvB11differenceText",
+    "b11thresholdText": "bqvB11thresholdText",
+    "b11receiptStatus": "bqvB11receiptStatus",
+    "b11countStatus": "bqvB11countStatus",
+    "b11paidText": "bqvB11paidText",
+    "b11dueText": "bqvB11dueText",
+    "b11paymentStatus": "bqvB11paymentStatus",
+    "b11vehicleText": "bqvB11vehicleText",
+    "b11driverText": "bqvB11driverText",
+    "b11eligibleText": "bqvB11eligibleText",
+    "b11issueQtyText": "bqvB11issueQtyText",
+    "b11receiptQtyText": "bqvB11receiptQtyText",
+    "b11measuredDisplay": "bqvB11measuredDisplay",
+    "b11issueReasonText": "bqvB11issueReasonText",
+    "b11countReasonText": "bqvB11countReasonText",
+    "b11moveReasonText": "bqvB11moveReasonText",
+    "b11correctionReasonText": "bqvB11correctionReasonText",
+    "b11evidenceText": "bqvB11evidenceText",
+    "b11confirmText": "bqvB11confirmText",
+    "b11issueEvidenceText": "bqvB11issueEvidenceText",
+    "b11issueConfirmText": "bqvB11issueConfirmText",
+    "b11issueRefText": "bqvB11issueRefText",
+    "b11routeText": "bqvB11routeText",
+    "b11selectedIssuedText": "bqvB11selectedIssuedText",
+    "b11selectedVehicleText": "bqvB11selectedVehicleText",
+    "b11historyExpectedText": "bqvB11historyExpectedText",
+    "b11historyMeasuredText": "bqvB11historyMeasuredText",
+    "b11historyReasonText": "bqvB11historyReasonText",
+    "b11historyAdjustmentText": "bqvB11historyAdjustmentText",
+    "b11authorityText": "bqvB11authorityText",
+    "b11sourceRef": "bqvB11sourceRef",
+    "b11sourceType": "bqvB11sourceType",
+    "b11sourceQty": "bqvB11sourceQty",
+    "b11sourceFlow": "bqvB11sourceFlow",
+    "b11sourceLink": "bqvB11sourceLink",
+    "b11sourceActor": "bqvB11sourceActor"
+  },
+  "defaults": {
+    "b11read": true,
+    "b11receive": true,
+    "b11issue": true,
+    "b11count": true,
+    "b11adjust": true,
+    "b11finRead": true,
+    "b11audit": true,
+    "b11driverOnly": false,
+    "b11screen": 56,
+    "b11load": 0,
+    "b11fresh": true,
+    "b11query": 0,
+    "b11typeFilter": 0,
+    "b11dateFilter": 0,
+    "b11locationFilter": 0,
+    "b11queryText": "Search reference",
+    "b11info": "",
+    "b11infoShow": false,
+    "b11error": "",
+    "b11errorShow": false,
+    "b11dirty": false,
+    "b11openingKnown": true,
+    "b11thresholdSet": false,
+    "b11threshold": 10,
+    "b11received": 60,
+    "b11issuedA": 12,
+    "b11issuedB": 8,
+    "b11returned": 0,
+    "b11transferred": 0,
+    "b11adjustment": 0,
+    "b11reversedB": false,
+    "b11receiptBooked": true,
+    "b11receiptQty": 60,
+    "b11receiptReviewQty": 60,
+    "b11receiptEvidence": false,
+    "b11receiptConfirmed": false,
+    "b11receiptStage": 0,
+    "b11receiptFail": false,
+    "b11receiptUnit": "L",
+    "b11capacity": 60,
+    "b11capacityKnown": true,
+    "b11receiptRef": "FR-B11-DEMO-01",
+    "b11receiptEffects": 1,
+    "b11paid": 300,
+    "b11expenseEffects": 0,
+    "b11financialLoss": 0,
+    "b11salaryEffects": 0,
+    "b11consumed": 0,
+    "b11consumptionKnown": false,
+    "b11vehicle": 0,
+    "b11vehicleReady": true,
+    "b11driverPresent": true,
+    "b11fuelCompatible": true,
+    "b11eligibilityCase": true,
+    "b11issueQty": 12,
+    "b11issueReviewQty": 12,
+    "b11issueVehicleAtReview": 0,
+    "b11issueReason": "",
+    "b11issueEvidence": false,
+    "b11issueConfirmed": false,
+    "b11issueStage": 0,
+    "b11issueFail": false,
+    "b11issueUnit": "L",
+    "b11issueEffects": 2,
+    "b11returnQty": 2,
+    "b11returnBooked": false,
+    "b11transferQty": 5,
+    "b11transferBooked": false,
+    "b11handover": false,
+    "b11moveReason": "",
+    "b11correctionReason": "",
+    "b11correctionAuthority": false,
+    "b11sourceKind": 0,
+    "b11countExpected": 40,
+    "b11measured": 38,
+    "b11countReason": "",
+    "b11countUnit": "L",
+    "b11countStage": 0,
+    "b11countAuthority": false,
+    "b11countBooked": false,
+    "b11countFail": false,
+    "b11countBaseFresh": true,
+    "b11countReviewExpected": 40,
+    "b11countReviewMeasured": 38,
+    "b11countReasonAccepted": "",
+    "b11countEffects": 0,
+    "b11office": 40,
+    "b11storeA": 40,
+    "b11storeB": 0,
+    "b11issued": 20,
+    "b11vehicleA": 12,
+    "b11vehicleB": 8,
+    "b11difference": -2,
+    "b11receiptValid": false,
+    "b11issueValid": false,
+    "b11countValid": false,
+    "b11ready": false,
+    "b11loading": false,
+    "b11empty": false,
+    "b11failed": false,
+    "b11denied": false,
+    "b11noResults": false,
+    "b11stale": false,
+    "b11low": false,
+    "b11unconfigured": false,
+    "b11hasReceipt": false,
+    "b11hasIssueA": false,
+    "b11hasIssueB": false,
+    "b11hasReturn": false,
+    "b11hasTransfer": false,
+    "b11hasAdjustment": false,
+    "b11hasReversal": false,
+    "b11receiptIdle": false,
+    "b11receiptReview": false,
+    "b11receiptPending": false,
+    "b11receiptFailed": false,
+    "b11receiptDone": false,
+    "b11issueIdle": false,
+    "b11issueReview": false,
+    "b11issuePending": false,
+    "b11issueFailed": false,
+    "b11issueDone": false,
+    "b11countReview": false,
+    "b11countPending": false,
+    "b11countDone": false,
+    "b11countRejected": false,
+    "b11countConflict": false,
+    "b11costVisible": false,
+    "b11costHidden": false,
+    "b11canReceive": false,
+    "b11offReceive": false,
+    "b11canIssue": false,
+    "b11offIssue": false,
+    "b11canCount": false,
+    "b11offCount": false,
+    "b11canAdjust": false,
+    "b11offAdjust": false,
+    "b11officeText": "",
+    "b11aText": "",
+    "b11bText": "",
+    "b11receivedText": "",
+    "b11issuedText": "",
+    "b11aIssueText": "",
+    "b11bIssueText": "",
+    "b11returnedText": "",
+    "b11transferText": "",
+    "b11adjustText": "",
+    "b11vehicleAText": "",
+    "b11vehicleBText": "",
+    "b11expectedText": "",
+    "b11measuredText": "",
+    "b11differenceText": "",
+    "b11thresholdText": "",
+    "b11receiptStatus": "",
+    "b11countStatus": "",
+    "b11paidText": "",
+    "b11dueText": "",
+    "b11paymentStatus": "",
+    "b11vehicleText": "",
+    "b11driverText": "",
+    "b11eligibleText": "",
+    "b11issueQtyText": "",
+    "b11receiptQtyText": "",
+    "b11measuredDisplay": "",
+    "b11issueReasonText": "",
+    "b11countReasonText": "",
+    "b11moveReasonText": "",
+    "b11correctionReasonText": "",
+    "b11evidenceText": "",
+    "b11confirmText": "",
+    "b11issueEvidenceText": "",
+    "b11issueConfirmText": "",
+    "b11issueRefText": "",
+    "b11routeText": "",
+    "b11selectedIssuedText": "",
+    "b11selectedVehicleText": "",
+    "b11historyExpectedText": "",
+    "b11historyMeasuredText": "",
+    "b11historyReasonText": "",
+    "b11historyAdjustmentText": "",
+    "b11authorityText": "",
+    "b11sourceRef": "",
+    "b11sourceType": "",
+    "b11sourceQty": "",
+    "b11sourceFlow": "",
+    "b11sourceLink": "",
+    "b11sourceActor": ""
+  },
+  "scenarios": [
+    [
+      "Baseline40 L",
+      56,
+      {}
+    ],
+    [
+      "JourneyA · Paid purchase / fuel not received",
+      57,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0
+      }
+    ],
+    [
+      "JourneyB–F · Received60 L before issues",
+      58,
+      {
+        "received": 60,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": true,
+        "receiptEffects": 1,
+        "issueEffects": 0,
+        "countExpected": 60,
+        "measured": 58
+      }
+    ],
+    [
+      "Insufficient fuel ·41 L request",
+      58,
+      {
+        "issueQty": 41,
+        "issuedA": 0,
+        "issuedB": 20
+      }
+    ],
+    [
+      "Read-only records",
+      56,
+      {
+        "receive": false,
+        "issue": false,
+        "count": false,
+        "adjust": false
+      }
+    ],
+    [
+      "Permission denied",
+      56,
+      {
+        "read": false
+      }
+    ],
+    [
+      "Driver cannot edit office stock",
+      56,
+      {
+        "driverOnly": true
+      }
+    ],
+    [
+      "Loading",
+      56,
+      {
+        "load": 1
+      }
+    ],
+    [
+      "Empty workspace",
+      56,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "load": 2
+      }
+    ],
+    [
+      "Load failure / retained filters",
+      57,
+      {
+        "load": 3
+      }
+    ],
+    [
+      "No matching fuel type",
+      56,
+      {
+        "typeFilter": 1
+      }
+    ],
+    [
+      "Unconfigured opening balance",
+      56,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "openingKnown": false
+      }
+    ],
+    [
+      "Stale measurement",
+      59,
+      {
+        "fresh": false
+      }
+    ],
+    [
+      "Low stock · Demo threshold",
+      56,
+      {
+        "thresholdSet": true,
+        "threshold": 45
+      }
+    ],
+    [
+      "Partial receipt40 of60 L",
+      57,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "receiptQty": 40
+      }
+    ],
+    [
+      "Invalid receipt unit",
+      57,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "receiptUnit": "gallon"
+      }
+    ],
+    [
+      "Unmeasured capacity",
+      57,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "capacityKnown": false
+      }
+    ],
+    [
+      "Receipt exceeds capacity",
+      57,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "receiptQty": 61
+      }
+    ],
+    [
+      "Receipt fails once",
+      57,
+      {
+        "received": 0,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": false,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "receiptFail": true
+      }
+    ],
+    [
+      "Negative issue quantity",
+      58,
+      {
+        "received": 60,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": true,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "issueQty": -1
+      }
+    ],
+    [
+      "Vehicle under maintenance",
+      58,
+      {
+        "vehicle": 2,
+        "vehicleReady": false
+      }
+    ],
+    [
+      "Missing driver",
+      58,
+      {
+        "vehicle": 3,
+        "driverPresent": false
+      }
+    ],
+    [
+      "Real fuel eligibility unverified",
+      58,
+      {
+        "fuelCompatible": false,
+        "eligibilityCase": false
+      }
+    ],
+    [
+      "Incompatible fuel type",
+      58,
+      {
+        "fuelCompatible": false
+      }
+    ],
+    [
+      "Wrong issue unit",
+      58,
+      {
+        "issueUnit": "gallon"
+      }
+    ],
+    [
+      "Issue fails once",
+      58,
+      {
+        "received": 60,
+        "issuedA": 0,
+        "issuedB": 0,
+        "returned": 0,
+        "transferred": 0,
+        "adjustment": 0,
+        "receiptBooked": true,
+        "receiptEffects": 0,
+        "issueEffects": 0,
+        "countExpected": 0,
+        "measured": 0,
+        "issueFail": true
+      }
+    ],
+    [
+      "Matching count",
+      59,
+      {
+        "measured": 40
+      }
+    ],
+    [
+      "Shortage40 /38 L",
+      59,
+      {}
+    ],
+    [
+      "Surplus40 /42 L",
+      59,
+      {
+        "measured": 42
+      }
+    ],
+    [
+      "Unexplained count variance",
+      59,
+      {
+        "countReason": ""
+      }
+    ],
+    [
+      "Stale count baseline",
+      59,
+      {
+        "countBaseFresh": false
+      }
+    ],
+    [
+      "Adjustment fails once",
+      59,
+      {
+        "countFail": true
+      }
+    ],
+    [
+      "Financial source restricted",
+      57,
+      {
+        "finRead": false
+      }
+    ]
+  ]
+}

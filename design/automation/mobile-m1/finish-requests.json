@@ -1,0 +1,148 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": 2,
+      "label": "M1 matched storyboard layer names",
+      "commands": [
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              1103
+            ],
+            "props": {
+              "name": "Illustration"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              1105
+            ],
+            "props": {
+              "name": "Rubbish bag"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              1121
+            ],
+            "props": {
+              "name": "Illustration"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              1123
+            ],
+            "props": {
+              "name": "Rubbish bag"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              562
+            ],
+            "props": {
+              "name": "Illustration"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              564
+            ],
+            "props": {
+              "name": "Rubbish bag"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              1485
+            ],
+            "props": {
+              "name": "Bin foreground"
+            }
+          }
+        },
+        {
+          "command": "node.create",
+          "as": "releaseRim",
+          "params": {
+            "type": "frame",
+            "name": "Bin foreground",
+            "parent": 1092,
+            "x": 164,
+            "y": 346,
+            "width": 170,
+            "height": 168,
+            "props": {
+              "fill": "none",
+              "clip": true
+            },
+            "select": false
+          }
+        },
+        {
+          "command": "image.place",
+          "params": {
+            "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/dumpit-verification-character-v2.png",
+            "parent": {
+              "$ref": "releaseRim"
+            },
+            "x": -140,
+            "y": -174,
+            "width": 342,
+            "height": 342,
+            "mode": "fit",
+            "name": "Exact foreground rim and bin body"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 2
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1092
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/05-sh-05-animation-1-release.png"
+    }
+  },
+  {
+    "name": "inspect_ui",
+    "arguments": {}
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "depth": 1,
+      "allPages": true
+    }
+  }
+]

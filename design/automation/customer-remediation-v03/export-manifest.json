@@ -1,0 +1,745 @@
+{
+  "native": "design/DumpIt-mobile-M4-43-45-v0.3.figcraft",
+  "exports": [
+    {
+      "name": "Delete-44-compact-full.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-compact-full.png",
+      "bytes": 288394,
+      "sha256": "3c57814d0714ee091becf5d99f3ae9f0f86fd42dbe2612863a0a0342562d38bb"
+    },
+    {
+      "name": "Delete-44-compact-Outstanding-services.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-compact-Outstanding-services.png",
+      "bytes": 154007,
+      "sha256": "e55c3128943e90335b14d06895d4d8c363db2169000f5ed32b7b6732acec19d5"
+    },
+    {
+      "name": "Delete-44-full.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-full.png",
+      "bytes": 290069,
+      "sha256": "742b0fcda9c57e791bde4f6ce5ce3f579a9ea634fd770373659d7d4f35d60560"
+    },
+    {
+      "name": "Delete-44-large-full.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-large-full.png",
+      "bytes": 341786,
+      "sha256": "532c6d59ffb76d82bbe3b6399def1b4432895dc99b2ae635bd77626b6906eed1"
+    },
+    {
+      "name": "Delete-44-large-Outstanding-services.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-large-Outstanding-services.png",
+      "bytes": 198589,
+      "sha256": "f09c922ee432601497682272cb86a8f999a859908bfbac1e3fb6bdc66506bbf6"
+    },
+    {
+      "name": "Delete-44-main.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-main.png",
+      "bytes": 211851,
+      "sha256": "a1f0967f1a5513bc8e66c8d9f8c8e6229a804ce76b047ff871e81cdafcb2e98a"
+    },
+    {
+      "name": "Delete-44-return-state.png",
+      "path": "design/exports/customer-acceptance-v0.2/Delete-44-return-state.png",
+      "bytes": 226097,
+      "sha256": "a21dd97bc675ec3703e670e521f9ee7ce02e40f3eb59382c7c19fe62c07b0b47"
+    },
+    {
+      "name": "Enlarged-entry-overview.png",
+      "path": "design/exports/customer-acceptance-v0.2/Enlarged-entry-overview.png",
+      "bytes": 210324,
+      "sha256": "e96140760115feccb1c884d79cd877e360ad8b42a785674e3a474eefaab538aa"
+    },
+    {
+      "name": "Entry-02-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-02-compact-large.png",
+      "bytes": 195310,
+      "sha256": "d9e2bc85f7a6c05390d156b7fc61f72f5cb092196ecd90d80687f6ec324fa4ff"
+    },
+    {
+      "name": "Entry-02-compact-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-02-compact-normal.png",
+      "bytes": 151966,
+      "sha256": "834fd9e0390b11bfcb97d5cc73cc7acc8c792ad4f67a375471f827932a5b8368"
+    },
+    {
+      "name": "Entry-02-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-02-large.png",
+      "bytes": 219411,
+      "sha256": "605b65d84fa2ba892370c2631226e20a3fa1350ec3873b4b7f059e06e03c5d5a"
+    },
+    {
+      "name": "Entry-04-compact-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-compact-normal.png",
+      "bytes": 75148,
+      "sha256": "3fae910fdba6b12f8b652670eb3ed85013184f84b8bc93a35f733c6847164a04"
+    },
+    {
+      "name": "Entry-04-empty-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-empty-compact-large.png",
+      "bytes": 88264,
+      "sha256": "d8c7e6447d31ecae81d35b4c1c1dfe71ed5a875e39b92b336c5242fd4c3e6b9b"
+    },
+    {
+      "name": "Entry-04-empty-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-empty-large.png",
+      "bytes": 95362,
+      "sha256": "afb80743d8749934779bbe4701ed8fd16e3faa1d8d867547524b865950b24c4d"
+    },
+    {
+      "name": "Entry-04-entered-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-entered-compact-large.png",
+      "bytes": 93708,
+      "sha256": "4e51988032072b5cd69969730e4a99416077b027673b52a4f75b6d5e4ad6a7f2"
+    },
+    {
+      "name": "Entry-04-entered-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-entered-large.png",
+      "bytes": 100814,
+      "sha256": "051773b9e16e01dbd480b151628f575bce4623fc79cecefd3286e9d0041f5fc6"
+    },
+    {
+      "name": "Entry-04-expired-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-expired-compact-large.png",
+      "bytes": 109479,
+      "sha256": "cfa283eee0808478786396f1acfcc3e9385b056619b3c38798cc3f5db9abf25f"
+    },
+    {
+      "name": "Entry-04-expired-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-expired-large.png",
+      "bytes": 122748,
+      "sha256": "e5e503d84116ded1b483d078882c4b7eb01e28405eb27cdbf673fd3fe81802c2"
+    },
+    {
+      "name": "Entry-04-failure-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-failure-compact-large.png",
+      "bytes": 108051,
+      "sha256": "f9449a519820d7123a13db248ca4758bd8722ee1efbfd6a023dc799a39768b24"
+    },
+    {
+      "name": "Entry-04-failure-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-failure-large.png",
+      "bytes": 121293,
+      "sha256": "1533e66706af6198574e53555b9ae092f6f36f250f35ff07a0e88c328bf3789e"
+    },
+    {
+      "name": "Entry-04-resent-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-resent-compact-large.png",
+      "bytes": 90150,
+      "sha256": "e0ef8b5a82e4053111be7e981b749a692cb02ba83499a8cc61890ec8b18d2584"
+    },
+    {
+      "name": "Entry-04-resent-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-resent-large.png",
+      "bytes": 103386,
+      "sha256": "f362e1a337383acf2a84e91fcf8bf2f0a7bb34c4bead7bf64039c3390f837ae4"
+    },
+    {
+      "name": "Entry-04-wrong-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-wrong-compact-large.png",
+      "bytes": 101758,
+      "sha256": "f279790fd5146de49ffbf53636fcb4224d3b702adc06ed7166dd15f4aaed3b01"
+    },
+    {
+      "name": "Entry-04-wrong-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-04-wrong-large.png",
+      "bytes": 115064,
+      "sha256": "ff72c09935ad79e35d91e641b8c0d57ec9290191e4b470137d7e12479a697a18"
+    },
+    {
+      "name": "Entry-05-compact-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-05-compact-large.png",
+      "bytes": 267141,
+      "sha256": "a59509d1666e78fec050683847084d2cf477224dc4ec757e99ec437a4e7803dc"
+    },
+    {
+      "name": "Entry-05-compact-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-05-compact-normal.png",
+      "bytes": 164090,
+      "sha256": "3462664b29986852f5e6f862a266399bca9e459e8ea902daec71bca47c3eb062"
+    },
+    {
+      "name": "Entry-05-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Entry-05-large.png",
+      "bytes": 283695,
+      "sha256": "fc9fd67419724bd58355610ff6aec8da5a9853a36a71a90d980ab2012fb8c051"
+    },
+    {
+      "name": "Home-06-newly-registered.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-newly-registered.png",
+      "bytes": 198527,
+      "sha256": "4f9c4a0130d7299723386580d87f1f8231c8679da36c86e1ae4c2652531d4f5a"
+    },
+    {
+      "name": "Home-06-none-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-none-compact.png",
+      "bytes": 98502,
+      "sha256": "97f2969af1cd2c5d07eb67837bd5c4187846ffb9b8a1952a943013cf35dfca0c"
+    },
+    {
+      "name": "Home-06-none-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-none-large.png",
+      "bytes": 112776,
+      "sha256": "d1d784b266e9884c7eb91519181fa69b4a28f0fa0e249cc5b3c95813a58ba231"
+    },
+    {
+      "name": "Home-06-none-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-none-normal.png",
+      "bytes": 105688,
+      "sha256": "b546c91a847373f4bebe8751138a303f0387d89f98d2fbf46e0a36d1dd1bc254"
+    },
+    {
+      "name": "Home-06-noUpcomingReturn-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-noUpcomingReturn-compact.png",
+      "bytes": 144816,
+      "sha256": "68942b62246be58aac03e0643ca11f16dbb74bd30a9b4d2fae76599e901e8503"
+    },
+    {
+      "name": "Home-06-noUpcomingReturn-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-noUpcomingReturn-large.png",
+      "bytes": 176619,
+      "sha256": "893b6c1c33d01f08700887bc0d1989d3d00aa318de29b64f4dad87db69aff374"
+    },
+    {
+      "name": "Home-06-noUpcomingReturn-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-noUpcomingReturn-normal.png",
+      "bytes": 158997,
+      "sha256": "7a7477d3a67d2b9b54359281d6254831bde479403a4ef51b76a708108dc123c6"
+    },
+    {
+      "name": "Home-06-payment-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-payment-compact.png",
+      "bytes": 124027,
+      "sha256": "41c5fec0dc032f3118281c0b3f099d0a8abf4dc900993f529d1524d4a6770352"
+    },
+    {
+      "name": "Home-06-payment-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-payment-large.png",
+      "bytes": 147376,
+      "sha256": "a03c00493bdc15bb436352d0821e54adb8d02857fa568a1f2c29e39f16f35a34"
+    },
+    {
+      "name": "Home-06-payment-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-payment-normal.png",
+      "bytes": 138340,
+      "sha256": "0ce57868ad53de98d506dc71fb7608a8ec5a53a1d218d024863785508c58aa28"
+    },
+    {
+      "name": "Home-06-plan-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-plan-compact.png",
+      "bytes": 121843,
+      "sha256": "7cff155cceee721b6da0c1d6cae24adc6d38c4fe1910fcecc9d5fad2d12d79a3"
+    },
+    {
+      "name": "Home-06-plan-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-plan-large.png",
+      "bytes": 138513,
+      "sha256": "6cae413e286d2741a4374c655fe4f0e4beb7f520b206ddb6da9752d0e41f0a47"
+    },
+    {
+      "name": "Home-06-plan-newly-active.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-plan-newly-active.png",
+      "bytes": 128603,
+      "sha256": "16788c977a5f35e240d01476cc59cf949a2d009273343da3b1cf935135e94864"
+    },
+    {
+      "name": "Home-06-plan-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-plan-normal.png",
+      "bytes": 129263,
+      "sha256": "7481086ec74693de8c9502a7627866e83853db09df17a852f7a169335f6a56ff"
+    },
+    {
+      "name": "Home-06-return-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-return-compact.png",
+      "bytes": 132144,
+      "sha256": "0ce3a17d714947e0d43e9dfc29f737dac96c2a5468adb30f8cbfcb33afb3f684"
+    },
+    {
+      "name": "Home-06-return-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-return-large.png",
+      "bytes": 158314,
+      "sha256": "d5c86e25c199ec7d3fe9fba0981714cf801c05e01d0aad06340fe2d44d199636"
+    },
+    {
+      "name": "Home-06-return-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-return-normal.png",
+      "bytes": 151146,
+      "sha256": "bd9814fedf7102f472dc6acf84181db3ba47bf1e01d89eeea201d713cfc0c4c2"
+    },
+    {
+      "name": "Home-06-temporary-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-temporary-compact.png",
+      "bytes": 135136,
+      "sha256": "5fcaef6f3e7ac2d129dba0ee6393ddecd1151a9adcaf42e3138283d36a0d671d"
+    },
+    {
+      "name": "Home-06-temporary-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-temporary-large.png",
+      "bytes": 161391,
+      "sha256": "e9f2937c3fc8e3d126d0a414e496a3647ba3f81e54e40158f20e1875d4815a7e"
+    },
+    {
+      "name": "Home-06-temporary-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-temporary-normal.png",
+      "bytes": 150598,
+      "sha256": "6a6132003352427c539a067a667a4d1b8a5586b18076084a14ddd6e8ed4052d0"
+    },
+    {
+      "name": "Home-06-upcoming-paygo.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-upcoming-paygo.png",
+      "bytes": 212906,
+      "sha256": "2df9c9b0373ad4cbf8729de676f639939defb4026c1d9896fae665a837cb2a82"
+    },
+    {
+      "name": "Home-06-washing-compact.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-washing-compact.png",
+      "bytes": 135055,
+      "sha256": "55ac8bf789d8b410d1c0724f330d47a23bdf7f053419e8afab5a57acc37c3a0e"
+    },
+    {
+      "name": "Home-06-washing-large.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-washing-large.png",
+      "bytes": 161330,
+      "sha256": "56c062dcd1e2b06f290843cde079bde39274d80a73ef1ed0bf4e8920286445d5"
+    },
+    {
+      "name": "Home-06-washing-normal.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-06-washing-normal.png",
+      "bytes": 150544,
+      "sha256": "e0fe792d75c6c0a3e2159757bad6b3e9533157638c1fe6a2f0c012af65333770"
+    },
+    {
+      "name": "Home-states-overview.png",
+      "path": "design/exports/customer-acceptance-v0.2/Home-states-overview.png",
+      "bytes": 610098,
+      "sha256": "636b9103e2d9050ee16c498a4f3b1b5254945dd737f57845942bc9ec9f902211"
+    },
+    {
+      "name": "Picker-Authorised-Shop-empty-bins.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Authorised-Shop-empty-bins.png",
+      "bytes": 74718,
+      "sha256": "a862d78fffc85a46260dead58ce45986f405a268850fde8833d57e7ab913bb16"
+    },
+    {
+      "name": "Picker-Fresh-account-empty.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Fresh-account-empty.png",
+      "bytes": 74503,
+      "sha256": "5898bc685ad4cc9267206b05ecc5bcb7306bae9e43ce102ce141ac50e08ba12f"
+    },
+    {
+      "name": "Picker-Load-failure.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Load-failure.png",
+      "bytes": 69211,
+      "sha256": "11cda383849b6bf2f4a3a0037a719f33ee626eb61ebdb677349e8286f537f2cb"
+    },
+    {
+      "name": "Picker-Loading.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Loading.png",
+      "bytes": 58234,
+      "sha256": "daa39fecdee8f125960bd7a0d98d92695d2d9b0fdb2f5950a78d5f455326ccee"
+    },
+    {
+      "name": "Picker-Owned-bins.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Owned-bins.png",
+      "bytes": 68637,
+      "sha256": "4a6fffaa0b3a15bf3eb3c2acf1ade943be6b29653f5f18815cb26f37f8d5963f"
+    },
+    {
+      "name": "Picker-Owned-booking.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Owned-booking.png",
+      "bytes": 59586,
+      "sha256": "3c88a2ce00b6073c7d8eeb88311c8ab52e385eb735ba2fa617ada4112cfa2cc4"
+    },
+    {
+      "name": "Picker-Owned-payment.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Owned-payment.png",
+      "bytes": 60867,
+      "sha256": "9186a0a2ba5c730e330a41bb468f7fd50c4cd5c177ae937ffa5e623fad9926fe"
+    },
+    {
+      "name": "Picker-Owned-plan.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Owned-plan.png",
+      "bytes": 60224,
+      "sha256": "560d122558711c3d1b2897a172b266264ec36e132580ce66bbdf0c6dd153e3d0"
+    },
+    {
+      "name": "Picker-Stale-Home-bin-in-Shop.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Stale-Home-bin-in-Shop.png",
+      "bytes": 74718,
+      "sha256": "a862d78fffc85a46260dead58ce45986f405a268850fde8833d57e7ab913bb16"
+    },
+    {
+      "name": "Picker-Unavailable-record.png",
+      "path": "design/exports/customer-acceptance-v0.2/Picker-Unavailable-record.png",
+      "bytes": 80542,
+      "sha256": "90489d572cb884d6d0acedf96c34b69e379c6e67fa07e12b8a192dd4d598de3d"
+    },
+    {
+      "name": "Record-eligibility-overview.png",
+      "path": "design/exports/customer-acceptance-v0.2/Record-eligibility-overview.png",
+      "bytes": 200897,
+      "sha256": "b1ea6078984267b49f5edf256f7fbb7a807336371ed6c8184a16424fa741d161"
+    }
+  ],
+  "playback": [
+    {
+      "name": "01-home-scenario-launcher.png",
+      "path": "design/automation/customer-remediation-v03/playback/01-home-scenario-launcher.png",
+      "bytes": 60215,
+      "sha256": "b302b15de25cac509c3056cf4ad834f14f6b92c8f998039b34d8111010ae3277"
+    },
+    {
+      "name": "02-plan-home-two-completed-two-remaining.png",
+      "path": "design/automation/customer-remediation-v03/playback/02-plan-home-two-completed-two-remaining.png",
+      "bytes": 60395,
+      "sha256": "e321af3e2ee7327449c9f288229b99994d2d406c87aa4a8c4eb806fedebc7405"
+    },
+    {
+      "name": "02b-home-plan-after-click.png",
+      "path": "design/automation/customer-remediation-v03/playback/02b-home-plan-after-click.png",
+      "bytes": 64932,
+      "sha256": "8dadab55024f0f7e29c591a6fc162ff5c9ce92fdf987c3b8c3ca39a04a1edb8e"
+    },
+    {
+      "name": "03-home-opens-same-four-collection-plan.png",
+      "path": "design/automation/customer-remediation-v03/playback/03-home-opens-same-four-collection-plan.png",
+      "bytes": 69145,
+      "sha256": "8ebc56e6c608f685d460fda08e7c764ac37b6f4a0007df9948ae2abf132ca833"
+    },
+    {
+      "name": "04-plan-back-home-retains-progress.png",
+      "path": "design/automation/customer-remediation-v03/playback/04-plan-back-home-retains-progress.png",
+      "bytes": 64829,
+      "sha256": "5f0cf41b9daf55ad43fd15a4643f690b4aa4fff326f5e25b2afbd0eea6086d17"
+    },
+    {
+      "name": "05-washing-home-collection-complete.png",
+      "path": "design/automation/customer-remediation-v03/playback/05-washing-home-collection-complete.png",
+      "bytes": 67769,
+      "sha256": "47a9d8e17b256357863120d145fb9eb39e9b2620da231b5eaa4b5c5f93cb7ac7"
+    },
+    {
+      "name": "06-home-opens-washing-record.png",
+      "path": "design/automation/customer-remediation-v03/playback/06-home-opens-washing-record.png",
+      "bytes": 64315,
+      "sha256": "7b12a7ad28202ce0a151fe068ad56b595e46682b7a3f5d7f2b2641bf79152c55"
+    },
+    {
+      "name": "07-washing-back-retains-home-obligation.png",
+      "path": "design/automation/customer-remediation-v03/playback/07-washing-back-retains-home-obligation.png",
+      "bytes": 67878,
+      "sha256": "9c8309fb3cfa3e37b3e0999d7743a1d4010052974fee69d7067c23ce22da5980"
+    },
+    {
+      "name": "08-record-eligibility-scenarios.png",
+      "path": "design/automation/customer-remediation-v03/playback/08-record-eligibility-scenarios.png",
+      "bytes": 67733,
+      "sha256": "e65ae0c3deb7b7f5d4b066429d27f255490d6186f516bc41e333da1366920a82"
+    },
+    {
+      "name": "09-owned-record-report-context.png",
+      "path": "design/automation/customer-remediation-v03/playback/09-owned-record-report-context.png",
+      "bytes": 61830,
+      "sha256": "ca24cd954f48d822a2b9d71501f0b5b95e6305bd856200418ffcc0b0b295d5a2"
+    },
+    {
+      "name": "10-picker-only-owned-bins.png",
+      "path": "design/automation/customer-remediation-v03/playback/10-picker-only-owned-bins.png",
+      "bytes": 56403,
+      "sha256": "61efda4897380126f3728d1fa6c81faadde9e9195ac8eaeac70740bcb9eb8d48"
+    },
+    {
+      "name": "11-original-bin-selected-with-matching-context.png",
+      "path": "design/automation/customer-remediation-v03/playback/11-original-bin-selected-with-matching-context.png",
+      "bytes": 65251,
+      "sha256": "306c7542b4da29465a274e38c1b574293283b4e44efbfad0a6848e4da1708718"
+    },
+    {
+      "name": "12-picker-submit-validation-visible.png",
+      "path": "design/automation/customer-remediation-v03/playback/12-picker-submit-validation-visible.png",
+      "bytes": 62759,
+      "sha256": "2e99baf337295417134345762142a902ea488fdf08caaf7f983afa13b9843ed7"
+    },
+    {
+      "name": "13-eligible-bin-report-received.png",
+      "path": "design/automation/customer-remediation-v03/playback/13-eligible-bin-report-received.png",
+      "bytes": 59485,
+      "sha256": "d46e3495b28f6f653a1942e3feddee4329b1fcc90b633842df6a12467a1a9752"
+    },
+    {
+      "name": "14-submitted-issue-retains-original-bin-and-booking.png",
+      "path": "design/automation/customer-remediation-v03/playback/14-submitted-issue-retains-original-bin-and-booking.png",
+      "bytes": 65203,
+      "sha256": "3e944679a73483219615ff0ec24c5d3366a89bac8e05e4f520be9dd5b4489ff1"
+    },
+    {
+      "name": "15-fresh-account-has-no-eligible-bin-record.png",
+      "path": "design/automation/customer-remediation-v03/playback/15-fresh-account-has-no-eligible-bin-record.png",
+      "bytes": 55836,
+      "sha256": "31ac68edf1b9889be456e89301c8ba182f7e4f1725d1676a81c6f31130428b67"
+    },
+    {
+      "name": "16-context-change-clears-stale-home-bin.png",
+      "path": "design/automation/customer-remediation-v03/playback/16-context-change-clears-stale-home-bin.png",
+      "bytes": 63372,
+      "sha256": "7d0bda92309fb19d0ad67ec2bd57178e31734e36c4c3bd0c64b023594a457578"
+    },
+    {
+      "name": "17-invalid-context-cannot-submit.png",
+      "path": "design/automation/customer-remediation-v03/playback/17-invalid-context-cannot-submit.png",
+      "bytes": 59642,
+      "sha256": "025f3240fce4ebfbea91b6e7d990c8b75e98e2e69de975d3854276998090c355"
+    },
+    {
+      "name": "18-stale-record-rejected-after-valid-category.png",
+      "path": "design/automation/customer-remediation-v03/playback/18-stale-record-rejected-after-valid-category.png",
+      "bytes": 60605,
+      "sha256": "bc64b18d3b6a53f3e9a651192930b7cf03c63ee5bcf9c1d95f3e4562307371e1"
+    },
+    {
+      "name": "19-shop-picker-excludes-household-records.png",
+      "path": "design/automation/customer-remediation-v03/playback/19-shop-picker-excludes-household-records.png",
+      "bytes": 56143,
+      "sha256": "5a25d45c3dd16175e42a1512b6ecea52f9cb57f2a8d34d1f0d4eb3d3d60dedd5"
+    },
+    {
+      "name": "20-record-loading-failure.png",
+      "path": "design/automation/customer-remediation-v03/playback/20-record-loading-failure.png",
+      "bytes": 55087,
+      "sha256": "ea6e888d63daa1a9f8e52148e1c2b4b417facdc5599b663b82bac44e75b99276"
+    },
+    {
+      "name": "21-retry-loads-only-eligible-bookings.png",
+      "path": "design/automation/customer-remediation-v03/playback/21-retry-loads-only-eligible-bookings.png",
+      "bytes": 53493,
+      "sha256": "a1c71be174247d2270e9aa9e25a0b7b6cb05b5b5299a761a4dc09f1fb7023e8f"
+    },
+    {
+      "name": "22-enlarged-welcome-compact-initial.png",
+      "path": "design/automation/customer-remediation-v03/playback/22-enlarged-welcome-compact-initial.png",
+      "bytes": 53756,
+      "sha256": "b4fdcb630371f6729cef2699069737acc34e7126668a2f96ac8285804677c27d"
+    },
+    {
+      "name": "23-enlarged-welcome-compact-all-entry-actions.png",
+      "path": "design/automation/customer-remediation-v03/playback/23-enlarged-welcome-compact-all-entry-actions.png",
+      "bytes": 54436,
+      "sha256": "931064190468de6ece4d72f5566f8cbb5f5a4351124788ba3354f17ecd51fd23"
+    },
+    {
+      "name": "24-enlarged-welcome-starts-customer-registration.png",
+      "path": "design/automation/customer-remediation-v03/playback/24-enlarged-welcome-starts-customer-registration.png",
+      "bytes": 53563,
+      "sha256": "36d70f147a2a6ade2135e7c73015158e9012b2ea8a9c98a02e11f588bf068e4d"
+    },
+    {
+      "name": "25-first-use-finishes-at-empty-home.png",
+      "path": "design/automation/customer-remediation-v03/playback/25-first-use-finishes-at-empty-home.png",
+      "bytes": 56413,
+      "sha256": "4f4ab7344338eebbfcc4860a6bbde91dd9c417740b2aff5a62a7c474bf436d2f"
+    },
+    {
+      "name": "26-enlarged-wrong-code-compact.png",
+      "path": "design/automation/customer-remediation-v03/playback/26-enlarged-wrong-code-compact.png",
+      "bytes": 59515,
+      "sha256": "b2c31ac03fe91f732bbd8a2da05b05bf9dee6d60cd162376c485730cbe5e8e44"
+    },
+    {
+      "name": "27-wrong-code-does-not-advance.png",
+      "path": "design/automation/customer-remediation-v03/playback/27-wrong-code-does-not-advance.png",
+      "bytes": 59311,
+      "sha256": "1b859e7ef0c052c00c5fd715a84f27cf9d9bd2a508584f665e5de4790d20731b"
+    },
+    {
+      "name": "28-compact-enlarged-static-success.png",
+      "path": "design/automation/customer-remediation-v03/playback/28-compact-enlarged-static-success.png",
+      "bytes": 53689,
+      "sha256": "edb599374113bc89c0503b32ef2425310c6d6d6594f54a0725c3414b4c4b8203"
+    },
+    {
+      "name": "29-enlarged-success-opens-home.png",
+      "path": "design/automation/customer-remediation-v03/playback/29-enlarged-success-opens-home.png",
+      "bytes": 56640,
+      "sha256": "2ea4c69ab1762f3109e8404bec30307ec0e6f677d80b8aca2327d497ce91e6bd"
+    },
+    {
+      "name": "30-compact-home-return-state.png",
+      "path": "design/automation/customer-remediation-v03/playback/30-compact-home-return-state.png",
+      "bytes": 61834,
+      "sha256": "1fd354c639a204d6a090dd56bd2de5ed013dbea1d3512bb7e28b64e81d2e2f42"
+    },
+    {
+      "name": "31-compact-home-booking-action-reachable-above-tabs.png",
+      "path": "design/automation/customer-remediation-v03/playback/31-compact-home-booking-action-reachable-above-tabs.png",
+      "bytes": 58429,
+      "sha256": "b5b4d547f3dc8c06d0234910f9153735eba61f41d3823c9afc97a6ced818036d"
+    },
+    {
+      "name": "32-home-return-opens-original-and-temporary-obligations.png",
+      "path": "design/automation/customer-remediation-v03/playback/32-home-return-opens-original-and-temporary-obligations.png",
+      "bytes": 66740,
+      "sha256": "8eaac92ba90ea467ffae074c490ad350aabc8ac345283dffd69c5b4630b7ea1d"
+    },
+    {
+      "name": "33-temporary-bin-home-state.png",
+      "path": "design/automation/customer-remediation-v03/playback/33-temporary-bin-home-state.png",
+      "bytes": 68718,
+      "sha256": "ed932370ca13fbb4e3bb5ea8de9df09a7432125e49904933e26702e316e7c6e7"
+    },
+    {
+      "name": "34-home-opens-correct-temporary-bin.png",
+      "path": "design/automation/customer-remediation-v03/playback/34-home-opens-correct-temporary-bin.png",
+      "bytes": 69808,
+      "sha256": "e9bcee5bda7fa4e48fb5af639d7e7b4a78c3b68e8b33ae3aa6b1aca34ba279c6"
+    },
+    {
+      "name": "35-no-upcoming-collection-return-still-owed-home.png",
+      "path": "design/automation/customer-remediation-v03/playback/35-no-upcoming-collection-return-still-owed-home.png",
+      "bytes": 67839,
+      "sha256": "15163a23c6cc19d11a5dbd7a3cad100c4d9f91cd10ffca7ad000706ed678c538"
+    },
+    {
+      "name": "36-return-stays-actionable-without-paid-collection.png",
+      "path": "design/automation/customer-remediation-v03/playback/36-return-stays-actionable-without-paid-collection.png",
+      "bytes": 69524,
+      "sha256": "ad0fa74475fb7743ba7e284a7f3622f08eb76b0aa20b62411cd6242e6ab68e27"
+    },
+    {
+      "name": "37-payment-issue-home-current-package-unchanged.png",
+      "path": "design/automation/customer-remediation-v03/playback/37-payment-issue-home-current-package-unchanged.png",
+      "bytes": 66725,
+      "sha256": "f438ef976b190019368525f8d273f2edd0550c15a9d8b0def1d6e191630277da"
+    },
+    {
+      "name": "38-home-opens-matching-renewal-attempt.png",
+      "path": "design/automation/customer-remediation-v03/playback/38-home-opens-matching-renewal-attempt.png",
+      "bytes": 68306,
+      "sha256": "5911cf944c07f15ea5fc611a925347c631e6cd0b01542d58866f3d7cafa37c3a"
+    },
+    {
+      "name": "39-no-upcoming-home-four-collections-already-used.png",
+      "path": "design/automation/customer-remediation-v03/playback/39-no-upcoming-home-four-collections-already-used.png",
+      "bytes": 58525,
+      "sha256": "b575559e716f2a05b8d6435e7348b9d182d09cfae4acedd7484adf1dbab1586b"
+    },
+    {
+      "name": "40-no-upcoming-home-opens-completed-subscription.png",
+      "path": "design/automation/customer-remediation-v03/playback/40-no-upcoming-home-opens-completed-subscription.png",
+      "bytes": 70629,
+      "sha256": "dfeb2879a51e3d3e5514fae2d148ce6a0a056d91d9bb975943f890050a61f911"
+    },
+    {
+      "name": "41-completed-plan-back-has-no-fictional-next-date.png",
+      "path": "design/automation/customer-remediation-v03/playback/41-completed-plan-back-has-no-fictional-next-date.png",
+      "bytes": 58422,
+      "sha256": "9c52dbe4dce5d824389d09c35951661f41ffc5772c8f6cec76deecb562908697"
+    },
+    {
+      "name": "42-C1-shop-review-eight-market-lane.png",
+      "path": "design/automation/customer-remediation-v03/playback/42-C1-shop-review-eight-market-lane.png",
+      "bytes": 66041,
+      "sha256": "f1903186713ee64fee98a823f8ac8f73086c59c3dcfeadae0e49b31bd1341803"
+    },
+    {
+      "name": "42b-C1-shop-booking-before-review-recalculation.png",
+      "path": "design/automation/customer-remediation-v03/playback/42b-C1-shop-booking-before-review-recalculation.png",
+      "bytes": 57255,
+      "sha256": "25323a5d2f37db90c15f4e651a30984627e3e46958ec8aecf174a7c791d8171c"
+    },
+    {
+      "name": "43-C1-shop-address-retained-by-live-booking-action.png",
+      "path": "design/automation/customer-remediation-v03/playback/43-C1-shop-address-retained-by-live-booking-action.png",
+      "bytes": 67719,
+      "sha256": "a4c023b9b7dac1ecc6675dbb532eb205e8c72666591ee2c6361cd0b28aca8a12"
+    },
+    {
+      "name": "44-C3-selected-booking-washing-record.png",
+      "path": "design/automation/customer-remediation-v03/playback/44-C3-selected-booking-washing-record.png",
+      "bytes": 68539,
+      "sha256": "89d7f192c989150f9df6b94b74ac6bfb4f786d162092c6f75b3108e675385bb3"
+    },
+    {
+      "name": "45-C3-washing-preserves-demo0042.png",
+      "path": "design/automation/customer-remediation-v03/playback/45-C3-washing-preserves-demo0042.png",
+      "bytes": 63769,
+      "sha256": "c83ef0ce4e6741237b922ed61340ec284367349c401f03419bd8f7d8a465cebd"
+    },
+    {
+      "name": "46-C3-back-preserves-demo0042.png",
+      "path": "design/automation/customer-remediation-v03/playback/46-C3-back-preserves-demo0042.png",
+      "bytes": 68223,
+      "sha256": "9e2866518cf815c41f2bd11bc83966f24501131933bbba02cdbb1392c293917c"
+    },
+    {
+      "name": "47-C2-report-retains-selected-booking.png",
+      "path": "design/automation/customer-remediation-v03/playback/47-C2-report-retains-selected-booking.png",
+      "bytes": 64378,
+      "sha256": "7411301c92000386b16b5653e1a9f14fc0bb72c7cf43be275581cc0e87623696"
+    },
+    {
+      "name": "48-C2-report-back-retains-selected-booking.png",
+      "path": "design/automation/customer-remediation-v03/playback/48-C2-report-back-retains-selected-booking.png",
+      "bytes": 68162,
+      "sha256": "51f3a3add86ab30a9f3abe3cbdfa8b6c0c134f6860665660ddef5d101c74bff0"
+    },
+    {
+      "name": "49-C5-paid-plan-keeps-four-reviewed-dates.png",
+      "path": "design/automation/customer-remediation-v03/playback/49-C5-paid-plan-keeps-four-reviewed-dates.png",
+      "bytes": 68722,
+      "sha256": "e47eb4978fd17fdfbca7d7d8a676bac7feee1633324b74e99cf8219ab894f34d"
+    },
+    {
+      "name": "50-C5-paid-plan-does-not-create-bin-handover.png",
+      "path": "design/automation/customer-remediation-v03/playback/50-C5-paid-plan-does-not-create-bin-handover.png",
+      "bytes": 48869,
+      "sha256": "a6c5940aa7fd3ef2f89172bf6d9a8a512a5f6de4fd5e4000dc2a78ecffda1dc6"
+    },
+    {
+      "name": "51-C6-owned-support-notification.png",
+      "path": "design/automation/customer-remediation-v03/playback/51-C6-owned-support-notification.png",
+      "bytes": 60324,
+      "sha256": "5b086068c1a05fd856c183e4854414bf250df2cd24c8b2327a49d59400a29322"
+    },
+    {
+      "name": "52-C6-notification-opens-matching-issue021.png",
+      "path": "design/automation/customer-remediation-v03/playback/52-C6-notification-opens-matching-issue021.png",
+      "bytes": 67644,
+      "sha256": "30b4cb8e620599401a6fd618cc4c135ed3a548ff435494dfa596f23b326e906a"
+    },
+    {
+      "name": "53-delete-account-corrected-section.png",
+      "path": "design/automation/customer-remediation-v03/playback/53-delete-account-corrected-section.png",
+      "bytes": 77005,
+      "sha256": "86c345464b47fd843e2cfa97387ec32e2df6d05c16a5b671513532f2de7c77aa"
+    },
+    {
+      "name": "54-company-return-retrieval-responsibilities-without-orphan-heading.png",
+      "path": "design/automation/customer-remediation-v03/playback/54-company-return-retrieval-responsibilities-without-orphan-heading.png",
+      "bytes": 77699,
+      "sha256": "8d014ff0a8cb96adec9d6d0a5e2b41b7e457e6b8a36cf8d077a67be17ec6a326"
+    },
+    {
+      "name": "55-identity-verified-not-yet-submitted.png",
+      "path": "design/automation/customer-remediation-v03/playback/55-identity-verified-not-yet-submitted.png",
+      "bytes": 67700,
+      "sha256": "4d1d18c1118f4534f71781a2c56b76a376e92d3a9ec95fc93ec353ff14d93c84"
+    },
+    {
+      "name": "56-request-submission-pending.png",
+      "path": "design/automation/customer-remediation-v03/playback/56-request-submission-pending.png",
+      "bytes": 60221,
+      "sha256": "3bede66190c34b4711412cdb6852dc0782f2e011565b8c71ce5eebb84595370c"
+    },
+    {
+      "name": "57-request-received-account-not-deleted.png",
+      "path": "design/automation/customer-remediation-v03/playback/57-request-received-account-not-deleted.png",
+      "bytes": 67497,
+      "sha256": "d3eaf4afaedf226332d6440cafba2dfcc230fd72bc4d21855f850b3cd0d5b63e"
+    },
+    {
+      "name": "58-check-status-keeps-services-outstanding.png",
+      "path": "design/automation/customer-remediation-v03/playback/58-check-status-keeps-services-outstanding.png",
+      "bytes": 74749,
+      "sha256": "6fe1493dd9d90afef89dc029c68488c65c5cddcbfb623aa8e40891b6ad0dd615"
+    }
+  ]
+}

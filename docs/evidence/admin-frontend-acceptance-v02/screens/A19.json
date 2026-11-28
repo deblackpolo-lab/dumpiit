@@ -1,0 +1,79 @@
+{
+  "id": "A19",
+  "route": "/subscriptions/SUB-FEB-AMA",
+  "heading": "Subscription detail and entitlement ledger",
+  "text": "Subscription detail and entitlement ledgerMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40SubscriptionsCustomersDriversBack to subscriptionsCustomer profileOriginal plan versionReview management proposalAma MensahSUB-FEB-AMA · Active sample · Agreed 4 included collections2 fulfilled · 1 reserved · 1 available · 0 unresolvedFulfilled service is distinct from commercial consumption/release under O1. Paid coverage is distinct from completed collection and earned-service revenue.EntitlementsPaid periodHistoryPP-FEB-AMAFour reviewed February Friday service dates · not billing boundariesMonthly · four collections · Exactly 4 collections · Accepted package amount Amount not recorded · Pricing reference not loadedSlot / service dateAllocation / fulfilmentBooked collectionAction1 · 2027-02-05ENT-AMA-1FulfilledCommercial disposition unresolved · O1COL-SUB-AMA01CompletedOpen covered booking COL-SUB-AMA012 · 2027-02-12ENT-AMA-2FulfilledCommercial disposition unresolved · O1COL-SUB-AMA02CompletedOpen covered booking COL-SUB-AMA023 · 2027-02-19ENT-AMA-3ReservedCommercial disposition unresolved · O1COL-SUB-AMA03Not startedOpen covered booking COL-SUB-AMA034 · 2027-02-26ENT-AMA-4AvailableCommercial disposition unresolved · O1No visit reservedNo collection promisedInspect date availabilityReview independent bin obligations ",
+  "buttons": [
+    {
+      "text": "Review management proposal",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Entitlements",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Paid period",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "History",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Back to subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customer profile",
+      "href": "/customers/CUS-AMA"
+    },
+    {
+      "text": "Original plan version",
+      "href": "/plans/PLAN-MONTHLY-01"
+    },
+    {
+      "text": "Open covered booking COL-SUB-AMA01",
+      "href": "/bookings/COL-SUB-AMA01"
+    },
+    {
+      "text": "Open covered booking COL-SUB-AMA02",
+      "href": "/bookings/COL-SUB-AMA02"
+    },
+    {
+      "text": "Open covered booking COL-SUB-AMA03",
+      "href": "/bookings/COL-SUB-AMA03"
+    },
+    {
+      "text": "Inspect date availability",
+      "href": "/calendar?area=SUB-BA01&date=2027-02-26"
+    },
+    {
+      "text": "Review independent bin obligations",
+      "href": "/customers/CUS-AMA?tab=Bins"
+    }
+  ],
+  "inputs": 0,
+  "rows": 4,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 6,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft"
+    }
+  },
+  {
+    "name": "open_file",
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "reload": true
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "allPages": true,
+      "depth": 2,
+      "maxBytes": 600000
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "ids": [
+        7816,
+        7878,
+        7879,
+        7925,
+        7926,
+        7966,
+        7967,
+        8011,
+        8012,
+        8080,
+        8081,
+        8119
+      ],
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.1/M2-13-18-six-screen-overview.png"
+    }
+  }
+]

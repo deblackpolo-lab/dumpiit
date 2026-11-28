@@ -1,0 +1,35 @@
+{
+  "result": "BLOCKED",
+  "method": "Visible Windows FigCraft presenter, existing window 1311742, connected document27",
+  "observed": [
+    {
+      "at": "2026-11-25T08:19:32.394Z",
+      "action": {
+        "x": 579,
+        "y": 246
+      },
+      "note": "Start A: fresh operations cohort",
+      "screenshot": "playback/001.png"
+    }
+  ],
+  "followup": {
+    "operationsDestinationReached": false,
+    "escapeLeftPresenter": false,
+    "inspectionRequests": [
+      "get_node document27 root71959",
+      "list_commands proto.present"
+    ],
+    "attachedError": "timed out after 60 s before the app started this request (it was busy, or its window isn't drawing): it was not applied",
+    "screenshot": "playback/stalled-launcher-after-escape.png"
+  },
+  "completedJourneys": [],
+  "notRun": [
+    "six completed connected UI journeys",
+    "permission-denied UI path",
+    "session-recovery UI path",
+    "Back/scrolling UI checks",
+    "final-state PNG export review"
+  ],
+  "safety": "No app killed/restarted, no existing document closed. Separate dirty B08 window untouched.",
+  "hypothesis": "The operations launcher has 3031 top-level reset/route actions in a 3077-variable assembly; runtime evaluation cost is a candidate cause, not a proven engine limit."
+}

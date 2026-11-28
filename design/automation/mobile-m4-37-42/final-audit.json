@@ -1,0 +1,821 @@
+{
+  "native": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+  "reopenedClean": true,
+  "preservedFiles": 169,
+  "preservationFailures": [],
+  "oldVariableChanges": [],
+  "changedOldGeometry": [],
+  "defaults": 105,
+  "defaultsMismatch": [],
+  "uniqueExports": 96,
+  "invalidPngs": [],
+  "mains": [
+    {
+      "n": 37,
+      "id": 29834,
+      "w": 390,
+      "h": 844,
+      "clip": true,
+      "overflow": "vertical"
+    },
+    {
+      "n": 38,
+      "id": 29960,
+      "w": 390,
+      "h": 844,
+      "clip": true,
+      "overflow": "vertical"
+    },
+    {
+      "n": 39,
+      "id": 30042,
+      "w": 390,
+      "h": 844,
+      "clip": true,
+      "overflow": "vertical"
+    },
+    {
+      "n": 40,
+      "id": 30129,
+      "w": 390,
+      "h": 844,
+      "clip": true,
+      "overflow": "vertical"
+    },
+    {
+      "n": 41,
+      "id": 30168,
+      "w": 390,
+      "h": 844,
+      "clip": true,
+      "overflow": "vertical"
+    },
+    {
+      "n": 42,
+      "id": 30233,
+      "w": 390,
+      "h": 844,
+      "clip": true,
+      "overflow": "vertical"
+    }
+  ],
+  "arrowBounds": [
+    {
+      "id": 34343,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34347,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34351,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34355,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34359,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34363,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34367,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34371,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34375,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34379,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34383,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34387,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34391,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34395,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34399,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34403,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34407,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34411,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34415,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34419,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34423,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34427,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34431,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34435,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34439,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34443,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34447,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34451,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 34455,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 34459,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 34463,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34467,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34471,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34475,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34479,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34483,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34812,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34820,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 34828,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 35554,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 35562,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 35570,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 35603,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 35611,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 35619,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        326,
+        18
+      ],
+      "expectedAnchor": 326,
+      "anchor": 326,
+      "textWidth": 278
+    },
+    {
+      "id": 35882,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 35890,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    },
+    {
+      "id": 35898,
+      "absolute": false,
+      "rotation": [
+        6.123233995736766e-17,
+        1,
+        -1,
+        6.123233995736766e-17,
+        319,
+        18
+      ],
+      "expectedAnchor": 319,
+      "anchor": 319,
+      "textWidth": 271
+    }
+  ],
+  "playbackFiles": [
+    "01-account.jpg",
+    "02-contact-edited.jpg",
+    "03-unsaved-confirmation.jpg",
+    "04-contact-saved.jpg",
+    "05-preference-saved.jpg",
+    "06-permission-denied.jpg",
+    "07-help.jpg",
+    "08-report-return.jpg",
+    "09-issue-received.jpg",
+    "10-my-issues-new-report.jpg",
+    "11-open-issue-full-scroll.jpg",
+    "12-issue014-correct-context.jpg",
+    "13-issue014-response-prompt.jpg",
+    "14-issue014-reply-saved.jpg",
+    "15-list-retains-replied-status.jpg",
+    "16-reopened-issue014-retained-reply.jpg",
+    "17-payment-complaint-form.jpg",
+    "18-payment-reopened-correct-context.jpg",
+    "19-notifications-final-row-clear.jpg",
+    "20-compact-report-end-clear.jpg",
+    "21-enlarged-report-end-clear.jpg"
+  ],
+  "counts": {
+    "mainScreens": 6,
+    "states": 36,
+    "compactEnlarged": 12,
+    "fullStudies": 18,
+    "overviewCopies": 6,
+    "globalMainLedger": 60,
+    "globalSheetFamilies": 22
+  },
+  "limits": [
+    "Static/FigCraft prototype only",
+    "No native-device,OS keyboard,screen-reader,provider or backend tests",
+    "Support channel unconfigured; O1–O8 unresolved;43+held"
+  ]
+}

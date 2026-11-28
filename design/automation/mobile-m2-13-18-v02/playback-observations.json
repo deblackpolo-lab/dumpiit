@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-17",
+  "application": "Installed Windows FigCraft 0.18.1, existing attached port 7979",
+  "method": "Actual stored interactions clicked and inspected in the visible FigCraft presenter via Sky. Rendered scenario PNGs are separately identified; no raw full-desktop screenshot is supplied.",
+  "initialDiagnosis": "v0.1 overview used different frozen fixtures. Its differences were not evidence of a broken linked flow. Stored recalculation retains Date when washing is removed and clears only dependent washing/replacement/return data.",
+  "correctionFoundDuringRevision": "Editing the seven live subtotal text layers detached characters bindings. Playback exposed a selected custom date with a stale GH₵20 label. All seven original PriceText bindings were restored; scenarios below were observed after the repair.",
+  "scenarios": [
+    {
+      "id": "A",
+      "path": "One Medium → general contents → collection date → choose 24 Nov custom → no washing → boundary",
+      "observed": [
+        "Frame 12 enters zero-count frame 13; selecting Medium gives collection GH₵20.",
+        "Ordinary binned contents skip vehicle selection.",
+        "Custom 24 November is selected in chronological 20/21/24/27 list. Subtotal GH₵35.",
+        "17 shows no washing, no replacement, GH₵35. Continue skips 18 to outside-phone frame-19 boundary."
+      ],
+      "subtotal": 35
+    },
+    {
+      "id": "B",
+      "path": "Available-custom-date reviewer start → 17, click wash Medium plus → 18, select Mon30",
+      "observed": [
+        "The reviewer launcher is outside customer UI and seeds one Medium/custom date; washing and replacement remain zero.",
+        "Clicking washing plus gives wash quantity1, wash fee GH₵7 and subtotal GH₵42.",
+        "18 retains the same Medium DMP-M01 and no temporary replacement.",
+        "Mon30 return can be selected. No Available line or repeated selected date appears; no further paid collection is required.",
+        "Back preserves washing, date and GH₵42."
+      ],
+      "subtotal": 42
+    },
+    {
+      "id": "C",
+      "path": "From B, open BK07 → click replacement plus → Use replacements → 18",
+      "observed": [
+        "BK07 initially shows quantity0, fee0, disabled Use, and exact included-rubbish explanation.",
+        "Choose one Medium replacement: quantity1, fee GH₵8.",
+        "17 then shows wash1, replacement1 and subtotal GH₵50.",
+        "18 retains previously valid Mon30 selection, original DMP-M01, replacement1 and explicit temporary-bin collection at return, GH₵50.",
+        "No additional retrieval-rubbish charge or new paid collection is introduced."
+      ],
+      "subtotal": 50
+    },
+    {
+      "id": "R-date",
+      "observed": [
+        "Select Wed2Dec return while custom24Nov is selected; Back retains both service quantities and custom date.",
+        "Changing collection to regular27Nov changes subtotal50→35 and shows return-time-changed feedback.",
+        "17 retains wash1 and temporary1. 18 clears the return selection and shows Dec2 Unavailable.",
+        "Restoring custom24Nov gives subtotal50 without silently restoring the invalidated return selection."
+      ]
+    },
+    {
+      "id": "R-addons",
+      "observed": [
+        "Back reopens BK07 with selected quantity1/fee8. Continue without clears quantity and fee; washing remains1, subtotal50→42.",
+        "18 still requires return of DMP-M01 without a temporary bin. Mon30 can be selected again.",
+        "Back then No washing clears washing/replacement/return, shows clearing feedback and changes subtotal42→35.",
+        "Back to16 confirms custom24Nov remains selected at GH₵35. Forward through17 skips18 to boundary."
+      ]
+    },
+    {
+      "id": "L-separate",
+      "observed": [
+        "Loose fixture has six boxes/60cm, No bins, subtotal60.",
+        "14 retains No bins/loose details and notes. 15 shows Open-bed truck included and Box truck upgrade+24, subtotal60.",
+        "Custom24Nov gives75. Clicking unavailable21Nov preserves selected24Nov and75 with unavailable feedback.",
+        "Continue goes directly to boundary, skipping washing/return."
+      ]
+    }
+  ],
+  "limits": [
+    "Prototype simulation only, not approved commercial terms.",
+    "Not every stock, error, included-plan, Shop or enlarged-layout interaction branch was click-replayed in this focused pass.",
+    "Static compact/enlarged studies are not native system text scaling.",
+    "No Android/iOS runtime, OS-keyboard, screen-reader, provider, backend, payment or actual booking tests performed.",
+    "O1–O8 remain unresolved; 19 onward/Driver/Admin/implementation remain held."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variants": [
+    [
+      "shopDenied",
+      "Shop permission denied",
+      1,
+      908,
+      11328,
+      "Location access is off. Use a pin or address."
+    ],
+    [
+      "shopAmbiguous",
+      "Shop coverage mismatch",
+      2,
+      1362,
+      11328,
+      "Pickup point and subarea do not match."
+    ],
+    [
+      "shopOutside",
+      "Shop outside coverage",
+      3,
+      0,
+      12272,
+      "Outside the service area."
+    ]
+  ]
+}

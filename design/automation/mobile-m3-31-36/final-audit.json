@@ -1,0 +1,231 @@
+{
+  "approvedSource": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+  "current": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+  "nativeSha256": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190",
+  "preservedFileCount": 154,
+  "preservedFailures": [],
+  "removedPreviousNodes": [],
+  "previousNodeChanges": [
+    {
+      "id": 583,
+      "name": "s93/Notifications",
+      "fields": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 9008,
+      "name": "Back",
+      "fields": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 12597,
+      "name": "s93/Notifications",
+      "fields": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 14935,
+      "name": "Back",
+      "fields": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 15057,
+      "name": "Contact support",
+      "fields": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 15134,
+      "name": "Active plan status",
+      "fields": [
+        "interactions"
+      ]
+    },
+    {
+      "id": 19809,
+      "name": "View subscription",
+      "fields": [
+        "interactions"
+      ]
+    }
+  ],
+  "previousVariableChanges": [],
+  "newVariableCount": 146,
+  "defaultMismatches": [],
+  "mainIDs": [
+    {
+      "number": "31",
+      "id": "PL-04",
+      "node": 21523
+    },
+    {
+      "number": "32",
+      "id": "PL-06",
+      "node": 21594
+    },
+    {
+      "number": "33",
+      "id": "BN-01",
+      "node": 21636
+    },
+    {
+      "number": "34",
+      "id": "BN-02",
+      "node": 21688
+    },
+    {
+      "number": "35",
+      "id": "BN-03",
+      "node": 21737
+    },
+    {
+      "number": "36",
+      "id": "CU-02",
+      "node": 21785
+    }
+  ],
+  "screens": {
+    "main": 6,
+    "state": 50,
+    "compactEnlarged": 12,
+    "overviewCopies": 6,
+    "fullContent": 23
+  },
+  "geometry": [
+    {
+      "number": "31",
+      "id": 21523,
+      "width": 390,
+      "height": 844,
+      "viewportFooterGap": 16,
+      "actionHeight": 56,
+      "bottomInset": 36,
+      "back": [
+        48,
+        48
+      ],
+      "endPadding": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "number": "32",
+      "id": 21594,
+      "width": 390,
+      "height": 844,
+      "viewportFooterGap": 16,
+      "actionHeight": 56,
+      "bottomInset": 36,
+      "back": [
+        48,
+        48
+      ],
+      "endPadding": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "number": "33",
+      "id": 21636,
+      "width": 390,
+      "height": 844,
+      "viewportFooterGap": 16,
+      "actionHeight": 56,
+      "bottomInset": 36,
+      "back": [
+        48,
+        48
+      ],
+      "endPadding": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "number": "34",
+      "id": 21688,
+      "width": 390,
+      "height": 844,
+      "viewportFooterGap": 16,
+      "actionHeight": 56,
+      "bottomInset": 36,
+      "back": [
+        48,
+        48
+      ],
+      "endPadding": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "number": "35",
+      "id": 21737,
+      "width": 390,
+      "height": 844,
+      "viewportFooterGap": 16,
+      "actionHeight": 56,
+      "bottomInset": 36,
+      "back": [
+        48,
+        48
+      ],
+      "endPadding": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "number": "36",
+      "id": 21785,
+      "width": 390,
+      "height": 844,
+      "viewportFooterGap": 16,
+      "actionHeight": 56,
+      "bottomInset": 36,
+      "back": [
+        48,
+        48
+      ],
+      "endPadding": [
+        0,
+        0,
+        64,
+        0
+      ]
+    }
+  ],
+  "exports": {
+    "count": 104,
+    "validPng": true
+  },
+  "reviewer": {
+    "disposition": "ship",
+    "materialFindingsResolved": 6,
+    "ownerAcceptance": false
+  },
+  "evidence": {
+    "validCaptureCount": 2,
+    "excludedStaleCaptureCount": 27
+  },
+  "runtimeTests": "Not performed; native mobile frontend does not exist"
+}

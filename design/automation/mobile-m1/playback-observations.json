@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-16",
+  "surface": "Existing FigCraft desktop prototype presenter",
+  "nature": "Observed prototype navigation with predefined synthetic input states; not native app or authentication tests",
+  "observations": [
+    {"action":"Present M1 from 01 / SH-01", "observed":"02 / SH-02 Welcome after the session-restoration prototype delay", "result":"passed"},
+    {"action":"Click Get started", "observed":"03 / SH-03 Customer registration", "result":"passed"},
+    {"action":"Click the prototype email field", "observed":"Email-entered state with ama@example.com", "result":"passed"},
+    {"action":"Click Send verification code", "observed":"Sending-code feedback then 04 / SH-04 verification", "result":"passed"},
+    {"action":"Click Paste code", "observed":"Preset 123456 state and enabled Verify email action", "result":"passed"},
+    {"action":"Click Verify email", "observed":"Verifying-email feedback, followed automatically by 06 / CU-01 Empty Customer Home with no plan or booking", "result":"passed"}
+  ],
+  "storyboardEvidence": "Release/drop/green-check scenes exported and visually reviewed; after-delay connections and stable layer names inspected. Frame-by-frame timing and device motion preferences were not tested.",
+  "notRun": ["browser/DOM tests", "React Native runtime", "OS keyboard/IME", "screen-reader traversal", "actual Dynamic Type", "OS permissions", "real authentication/email/payment/provider integration"]
+}

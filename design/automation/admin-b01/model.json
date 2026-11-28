@@ -1,0 +1,1920 @@
+{
+  "main": {
+    "1": {
+      "num": 1,
+      "w": 1440,
+      "root": 161,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 521,
+      "body": 522
+    },
+    "2": {
+      "num": 2,
+      "w": 1440,
+      "root": 163,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 602,
+      "body": 603,
+      "table": {
+        "root": 3552,
+        "rows": [
+          3573,
+          3601,
+          3629,
+          3657,
+          3685,
+          3713
+        ],
+        "inner": 3553,
+        "tw": 1036
+      }
+    },
+    "3": {
+      "num": 3,
+      "w": 1440,
+      "root": 165,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 683,
+      "body": 684
+    },
+    "4": {
+      "num": 4,
+      "w": 1440,
+      "root": 167,
+      "state": "main",
+      "actions": {
+        "Select Adjoa Asare": 3879,
+        "Select Abena Addo": 3888,
+        "review": 3916
+      },
+      "c": 1136,
+      "view": 764,
+      "body": 765
+    },
+    "5": {
+      "num": 5,
+      "w": 1440,
+      "root": 169,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 845,
+      "body": 846
+    },
+    "6": {
+      "num": 6,
+      "w": 1440,
+      "root": 171,
+      "state": "main",
+      "actions": {
+        "email": 4086,
+        "code": 4094,
+        "verify": 4096
+      }
+    }
+  },
+  "layouts": {
+    "1-1366": {
+      "num": 1,
+      "w": 1366,
+      "root": 173,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 926,
+      "body": 927
+    },
+    "2-1366": {
+      "num": 2,
+      "w": 1366,
+      "root": 175,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 1007,
+      "body": 1008,
+      "table": {
+        "root": 4200,
+        "rows": [
+          4221,
+          4249,
+          4277,
+          4305,
+          4333,
+          4361
+        ],
+        "inner": 4201,
+        "tw": 968.5140845070423
+      }
+    },
+    "3-1366": {
+      "num": 3,
+      "w": 1366,
+      "root": 177,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 1088,
+      "body": 1089
+    },
+    "4-1366": {
+      "num": 4,
+      "w": 1366,
+      "root": 179,
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": 4527,
+        "Select Abena Addo": 4536,
+        "review": 4564
+      },
+      "c": 1062,
+      "view": 1169,
+      "body": 1170
+    },
+    "5-1366": {
+      "num": 5,
+      "w": 1366,
+      "root": 181,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 1250,
+      "body": 1251
+    },
+    "6-1366": {
+      "num": 6,
+      "w": 1366,
+      "root": 183,
+      "state": "layout-study",
+      "actions": {
+        "email": 4734,
+        "code": 4742,
+        "verify": 4744
+      }
+    },
+    "1-1024": {
+      "num": 1,
+      "w": 1024,
+      "root": 185,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1301,
+      "body": 1302
+    },
+    "2-1024": {
+      "num": 2,
+      "w": 1024,
+      "root": 187,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1352,
+      "body": 1353,
+      "table": {
+        "root": 4848,
+        "rows": [
+          4869,
+          4897,
+          4925,
+          4953,
+          4981,
+          5009
+        ],
+        "inner": 4849,
+        "tw": 968.5140845070423
+      }
+    },
+    "3-1024": {
+      "num": 3,
+      "w": 1024,
+      "root": 189,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1403,
+      "body": 1404
+    },
+    "4-1024": {
+      "num": 4,
+      "w": 1024,
+      "root": 191,
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": 5175,
+        "Select Abena Addo": 5184,
+        "review": 5212
+      },
+      "c": 888,
+      "view": 1454,
+      "body": 1455
+    },
+    "5-1024": {
+      "num": 5,
+      "w": 1024,
+      "root": 193,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1505,
+      "body": 1506
+    },
+    "6-1024": {
+      "num": 6,
+      "w": 1024,
+      "root": 195,
+      "state": "layout-study",
+      "actions": {
+        "email": 5382,
+        "code": 5390,
+        "verify": 5392
+      }
+    }
+  },
+  "states": {
+    "1-loading": {
+      "num": 1,
+      "w": 1440,
+      "root": 197,
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": 1586,
+      "body": 1587
+    },
+    "1-empty": {
+      "num": 1,
+      "w": 1440,
+      "root": 199,
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": 1667,
+      "body": 1668
+    },
+    "1-failure": {
+      "num": 1,
+      "w": 1440,
+      "root": 201,
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": 1748,
+      "body": 1749
+    },
+    "1-partial-data": {
+      "num": 1,
+      "w": 1440,
+      "root": 203,
+      "state": "partial-data",
+      "actions": {},
+      "c": 1136,
+      "view": 1829,
+      "body": 1830
+    },
+    "2-loading": {
+      "num": 2,
+      "w": 1440,
+      "root": 205,
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": 1910,
+      "body": 1911
+    },
+    "2-empty": {
+      "num": 2,
+      "w": 1440,
+      "root": 207,
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": 1991,
+      "body": 1992
+    },
+    "2-no-results": {
+      "num": 2,
+      "w": 1440,
+      "root": 209,
+      "state": "no-results",
+      "actions": {},
+      "c": 1136,
+      "view": 2072,
+      "body": 2073
+    },
+    "2-failure": {
+      "num": 2,
+      "w": 1440,
+      "root": 211,
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": 2153,
+      "body": 2154
+    },
+    "3-clinic": {
+      "num": 3,
+      "w": 1440,
+      "root": 213,
+      "state": "clinic",
+      "actions": {},
+      "c": 1136,
+      "view": 2234,
+      "body": 2235
+    },
+    "3-kwesi": {
+      "num": 3,
+      "w": 1440,
+      "root": 215,
+      "state": "kwesi",
+      "actions": {},
+      "c": 1136,
+      "view": 2315,
+      "body": 2316
+    },
+    "3-abena": {
+      "num": 3,
+      "w": 1440,
+      "root": 217,
+      "state": "abena",
+      "actions": {},
+      "c": 1136,
+      "view": 2396,
+      "body": 2397
+    },
+    "3-kofi-completed": {
+      "num": 3,
+      "w": 1440,
+      "root": 219,
+      "state": "kofi-completed",
+      "actions": {},
+      "c": 1136,
+      "view": 2477,
+      "body": 2478
+    },
+    "3-partial-collection": {
+      "num": 3,
+      "w": 1440,
+      "root": 221,
+      "state": "partial-collection",
+      "actions": {},
+      "c": 1136,
+      "view": 2558,
+      "body": 2559
+    },
+    "3-paid-resolution": {
+      "num": 3,
+      "w": 1440,
+      "root": 223,
+      "state": "paid-resolution",
+      "actions": {},
+      "c": 1136,
+      "view": 2639,
+      "body": 2640
+    },
+    "3-load-failure": {
+      "num": 3,
+      "w": 1440,
+      "root": 225,
+      "state": "load-failure",
+      "actions": {},
+      "c": 1136,
+      "view": 2720,
+      "body": 2721
+    },
+    "3-amendment-failure": {
+      "num": 3,
+      "w": 1440,
+      "root": 227,
+      "state": "amendment-failure",
+      "actions": {},
+      "c": 1136,
+      "view": 2801,
+      "body": 2802
+    },
+    "4-resource-unavailable": {
+      "num": 4,
+      "w": 1440,
+      "root": 229,
+      "state": "resource-unavailable",
+      "actions": {
+        "Select Adjoa Asare": 6133,
+        "Select Abena Addo": 6142,
+        "review": 6170
+      },
+      "c": 1136,
+      "view": 2882,
+      "body": 2883
+    },
+    "4-incomplete": {
+      "num": 4,
+      "w": 1440,
+      "root": 231,
+      "state": "incomplete",
+      "actions": {
+        "Select Adjoa Asare": 6193,
+        "Select Abena Addo": 6202,
+        "review": 6230
+      },
+      "c": 1136,
+      "view": 2963,
+      "body": 2964
+    },
+    "4-stale-assignment": {
+      "num": 4,
+      "w": 1440,
+      "root": 233,
+      "state": "stale-assignment",
+      "actions": {
+        "Select Adjoa Asare": 6253,
+        "Select Abena Addo": 6262,
+        "review": 6290
+      },
+      "c": 1136,
+      "view": 3044,
+      "body": 3045
+    },
+    "4-partial-bulk": {
+      "num": 4,
+      "w": 1440,
+      "root": 235,
+      "state": "partial-bulk",
+      "actions": {
+        "Select Adjoa Asare": 6313,
+        "Select Abena Addo": 6322,
+        "review": 6350
+      },
+      "c": 1136,
+      "view": 3125,
+      "body": 3126
+    },
+    "4-save-failure": {
+      "num": 4,
+      "w": 1440,
+      "root": 237,
+      "state": "save-failure",
+      "actions": {
+        "Select Adjoa Asare": 6373,
+        "Select Abena Addo": 6382,
+        "review": 6410
+      },
+      "c": 1136,
+      "view": 3206,
+      "body": 3207
+    },
+    "5-map-failure": {
+      "num": 5,
+      "w": 1440,
+      "root": 239,
+      "state": "map-failure",
+      "actions": {},
+      "c": 1136,
+      "view": 3287,
+      "body": 3288
+    },
+    "5-location-denied": {
+      "num": 5,
+      "w": 1440,
+      "root": 241,
+      "state": "location-denied",
+      "actions": {},
+      "c": 1136,
+      "view": 3368,
+      "body": 3369
+    },
+    "5-stale-updates": {
+      "num": 5,
+      "w": 1440,
+      "root": 243,
+      "state": "stale-updates",
+      "actions": {},
+      "c": 1136,
+      "view": 3449,
+      "body": 3450
+    },
+    "6-invalid-code": {
+      "num": 6,
+      "w": 1440,
+      "root": 245,
+      "state": "invalid-code",
+      "actions": {
+        "email": 6898,
+        "code": 6906,
+        "verify": 6908
+      }
+    },
+    "6-expired-session": {
+      "num": 6,
+      "w": 1440,
+      "root": 247,
+      "state": "expired-session",
+      "actions": {
+        "email": 6923,
+        "code": 6931,
+        "verify": 6933
+      }
+    },
+    "6-unavailable": {
+      "num": 6,
+      "w": 1440,
+      "root": 249,
+      "state": "unavailable",
+      "actions": {}
+    },
+    "6-revoked": {
+      "num": 6,
+      "w": 1440,
+      "root": 251,
+      "state": "revoked",
+      "actions": {}
+    },
+    "6-unauthorised-link": {
+      "num": 6,
+      "w": 1440,
+      "root": 253,
+      "state": "unauthorised-link",
+      "actions": {}
+    }
+  },
+  "dialogs": {
+    "Search workspace": {
+      "root": 255,
+      "body": 255,
+      "w": 632,
+      "drawer": false,
+      "actions": {}
+    },
+    "Date and service area": {
+      "root": 260,
+      "body": 260,
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Notifications": {
+      "root": 265,
+      "body": 265,
+      "w": 432,
+      "drawer": true,
+      "actions": {}
+    },
+    "Account": {
+      "root": 270,
+      "body": 270,
+      "w": 352,
+      "drawer": false,
+      "actions": {}
+    },
+    "Select company driver": {
+      "root": 275,
+      "body": 275,
+      "w": 432,
+      "drawer": true,
+      "actions": {}
+    },
+    "Select company vehicle": {
+      "root": 280,
+      "body": 280,
+      "w": 432,
+      "drawer": true,
+      "actions": {}
+    },
+    "Review assignment": {
+      "root": 285,
+      "body": 285,
+      "w": 532,
+      "drawer": false,
+      "actions": {
+        "confirm": 7019
+      }
+    },
+    "Stop details": {
+      "root": 290,
+      "body": 290,
+      "w": 472,
+      "drawer": true,
+      "actions": {}
+    },
+    "Change booking": {
+      "root": 295,
+      "body": 295,
+      "w": 532,
+      "drawer": true,
+      "actions": {}
+    },
+    "Review cancellation": {
+      "root": 300,
+      "body": 300,
+      "w": 532,
+      "drawer": false,
+      "actions": {}
+    },
+    "Retained receipt": {
+      "root": 305,
+      "body": 305,
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Filter bookings": {
+      "root": 310,
+      "body": 310,
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Review bulk work": {
+      "root": 315,
+      "body": 315,
+      "w": 532,
+      "drawer": false,
+      "actions": {}
+    },
+    "Session expired": {
+      "root": 320,
+      "body": 320,
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "Sign out": {
+      "root": 325,
+      "body": 325,
+      "w": 472,
+      "drawer": false,
+      "actions": {}
+    },
+    "B01 review boundary": {
+      "root": 330,
+      "body": 330,
+      "w": 672,
+      "drawer": false,
+      "actions": {}
+    }
+  },
+  "launcher": 7107,
+  "calc": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adAssigned && adOtherAssigned",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:21"
+              },
+              "value": "0"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:22"
+              },
+              "value": "7 stops · 3 recorded · 4 remaining"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "adAssigned || adOtherAssigned",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "VariableID:21"
+                      },
+                      "value": "1"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "VariableID:22"
+                      },
+                      "value": "6 stops · 3 recorded · 3 remaining"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "VariableID:21"
+                      },
+                      "value": "2"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "VariableID:22"
+                      },
+                      "value": "5 stops · 3 recorded · 2 remaining"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adAssigned",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:23"
+              },
+              "value": "Yaw Owusu"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:25"
+              },
+              "value": "GA-2418-24"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:23"
+              },
+              "value": "Unassigned"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:25"
+              },
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adOtherAssigned",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:24"
+              },
+              "value": "Yaw Owusu"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:26"
+              },
+              "value": "GA-2418-24"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:24"
+              },
+              "value": "Unassigned"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:26"
+              },
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adSel1 && adSel2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:20"
+              },
+              "value": "2 jobs selected · Adjoa and Abena"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "adSel1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": {
+                        "$ref": "VariableID:20"
+                      },
+                      "value": "1 job selected · Adjoa Asare"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "adSel2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "VariableID:20"
+                              },
+                              "value": "1 job selected · Abena Addo"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": {
+                                "$ref": "VariableID:20"
+                              },
+                              "value": "No jobs selected"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:56"
+      },
+      "expression": "!adAssigned"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:57"
+      },
+      "expression": "!adOtherAssigned"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "adMoved",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:58"
+              },
+              "value": "5 · Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:59"
+              },
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:58"
+              },
+              "value": "6 · Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "VariableID:59"
+              },
+              "value": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:75"
+      },
+      "expression": "adSel1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:76"
+      },
+      "expression": "adSel2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:39"
+      },
+      "expression": "false"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:41"
+      },
+      "expression": "adTab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:42"
+      },
+      "expression": "adTab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:43"
+      },
+      "expression": "adTab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:45"
+      },
+      "expression": "adRouteView == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:46"
+      },
+      "expression": "adRouteView == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:47"
+      },
+      "expression": "adRouteView == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:49"
+      },
+      "expression": "!adMoved"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:66"
+      },
+      "expression": "adAuthStep == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:67"
+      },
+      "expression": "adAuthStep == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:71"
+      },
+      "expression": "adPage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:72"
+      },
+      "expression": "adPage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:73"
+      },
+      "expression": "adPage == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:74"
+      },
+      "expression": "adPage == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:33"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 2)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:34"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 2)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:35"
+      },
+      "expression": "(!adQuery || true) && (adFilter == 0 || adFilter == 4 || (adFilter == 1 && !adAssigned))"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:36"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 5)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:37"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 4 || (adFilter == 1 && !adOtherAssigned))"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:38"
+      },
+      "expression": "(!adQuery || false) && (adFilter == 0 || adFilter == 3)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "VariableID:39"
+      },
+      "expression": "!adShow1 && !adShow2 && !adShow3 && !adShow4 && !adShow5 && !adShow6"
+    }
+  ],
+  "defaults": {
+    "adAuthorised": true,
+    "adStaffAllowed": true,
+    "adFinanceAllowed": true,
+    "adPage": 1,
+    "adAssigned": false,
+    "adOtherAssigned": false,
+    "adSel1": false,
+    "adSel2": false,
+    "adDriver": false,
+    "adVehicle": false,
+    "adVehicleAvailable": true,
+    "adStale": false,
+    "adFailAssign": false,
+    "adPartial": false,
+    "adGrouped": false,
+    "adAssignError": false,
+    "adAssignMessage": "",
+    "adDriverLabel": "Select company driver",
+    "adVehicleLabel": "Select company vehicle",
+    "adSelectedLabel": "No jobs selected",
+    "adUnassignedLabel": "2",
+    "adRouteLabel": "5 stops · 3 recorded · 2 remaining",
+    "adAssignmentLabel": "Unassigned",
+    "adOtherLabel": "Unassigned",
+    "adPlate": "",
+    "adOtherPlate": "",
+    "adOutcome": "",
+    "adShowOutcome": false,
+    "adFilter": 0,
+    "adFilterLabel": "All bookings",
+    "adQuery": false,
+    "adSearchLabel": "Search name or reference",
+    "adShow1": true,
+    "adShow2": true,
+    "adShow3": true,
+    "adShow4": true,
+    "adShow5": true,
+    "adShow6": true,
+    "adNoResults": false,
+    "adTab": 0,
+    "adServiceTab": true,
+    "adPaymentTab": false,
+    "adHistoryTab": false,
+    "adRouteView": 0,
+    "adStopsView": true,
+    "adBinsView": false,
+    "adMapView": false,
+    "adMoved": false,
+    "adNotMoved": true,
+    "adAmendDraft": false,
+    "adAmendError": false,
+    "adAuthStep": 0,
+    "adEmail": false,
+    "adCode": false,
+    "adCodeLabel": "Enter code",
+    "adAdjoaPending": true,
+    "adAbenaPending": true,
+    "adAdjoaOrder": "6 · Not started",
+    "adEsiOrder": "5",
+    "adStopTitle": "Ama Mensah · RET-FEB-02",
+    "adStopAddress": "22 Baatsona Road · Spintex / Baatsona",
+    "adStopOriginal": "DMP-M01 · Ready to return",
+    "adStopTemporary": "TMP-M01 · Retrieval outstanding",
+    "adStopOutcome": "Original handback, physical temporary retrieval and included rubbish remain separate outcomes.",
+    "adEmailLabel": "staff@example.test",
+    "adEmailStep": true,
+    "adCodeStep": false,
+    "adAuthError": false,
+    "adReturnTo": 1,
+    "adKeyboardFocus": false,
+    "adNav1": true,
+    "adNav2": false,
+    "adNav4": false,
+    "adNav5": false,
+    "adRowChecked1": false,
+    "adRowChecked2": false
+  },
+  "records": [
+    [
+      "Kofi Owusu",
+      "COL-M5-01",
+      "18 Baatsona Road",
+      "Spintex / Baatsona",
+      "Collection + wash",
+      "2 medium",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Verified",
+      "Completed",
+      "Yaw Owusu",
+      "GA-2418-24"
+    ],
+    [
+      "Baatsona Clinic",
+      "COL-M5-04",
+      "4 Clinic Road",
+      "Spintex / Baatsona",
+      "Collection",
+      "1 medium",
+      "Completed08:10",
+      "15 Feb 2027",
+      "Confirmed",
+      "Covered",
+      "Completed",
+      "Yaw Owusu",
+      "GA-2418-24"
+    ],
+    [
+      "Adjoa Asare",
+      "COL-B01-03",
+      "16 Community Road",
+      "Spintex / Baatsona",
+      "Collection + wash",
+      "1 medium",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Paid GH₵42.00",
+      "Not started",
+      "Unassigned",
+      ""
+    ],
+    [
+      "Kwesi Appiah",
+      "COL-B01-04",
+      "6 Community Road",
+      "Spintex / Baatsona",
+      "Collection",
+      "1 medium",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Paid GH₵20.00",
+      "In progress",
+      "Kwame Adu",
+      "GA-3260-24"
+    ],
+    [
+      "Abena Addo",
+      "COL-B01-05",
+      "10 Baatsona Road",
+      "Spintex / Baatsona",
+      "Collection",
+      "Monthly included",
+      "09:00–12:00",
+      "15 Feb 2027",
+      "Confirmed",
+      "Covered",
+      "Not started",
+      "Unassigned",
+      ""
+    ],
+    [
+      "Kojo Addy",
+      "PAY-B01-06",
+      "3 Market Lane",
+      "Spintex / Baatsona",
+      "Collection",
+      "Capacity unresolved",
+      "Requested11:00",
+      "15 Feb 2027",
+      "Needs resolution",
+      "Paid GH₵20.00",
+      "Not confirmed",
+      "Not eligible",
+      ""
+    ]
+  ],
+  "guardKind": "Already authorised staff; synthetic fixtures only",
+  "firstViewport": "1440 desktop; 1366 and1024 authored studies",
+  "V": {
+    "adAuthorised": "VariableID:1",
+    "adStaffAllowed": "VariableID:2",
+    "adFinanceAllowed": "VariableID:3",
+    "adPage": "VariableID:4",
+    "adAssigned": "VariableID:5",
+    "adOtherAssigned": "VariableID:6",
+    "adSel1": "VariableID:7",
+    "adSel2": "VariableID:8",
+    "adDriver": "VariableID:9",
+    "adVehicle": "VariableID:10",
+    "adVehicleAvailable": "VariableID:11",
+    "adStale": "VariableID:12",
+    "adFailAssign": "VariableID:13",
+    "adPartial": "VariableID:14",
+    "adGrouped": "VariableID:15",
+    "adAssignError": "VariableID:16",
+    "adAssignMessage": "VariableID:17",
+    "adDriverLabel": "VariableID:18",
+    "adVehicleLabel": "VariableID:19",
+    "adSelectedLabel": "VariableID:20",
+    "adUnassignedLabel": "VariableID:21",
+    "adRouteLabel": "VariableID:22",
+    "adAssignmentLabel": "VariableID:23",
+    "adOtherLabel": "VariableID:24",
+    "adPlate": "VariableID:25",
+    "adOtherPlate": "VariableID:26",
+    "adOutcome": "VariableID:27",
+    "adShowOutcome": "VariableID:28",
+    "adFilter": "VariableID:29",
+    "adFilterLabel": "VariableID:30",
+    "adQuery": "VariableID:31",
+    "adSearchLabel": "VariableID:32",
+    "adShow1": "VariableID:33",
+    "adShow2": "VariableID:34",
+    "adShow3": "VariableID:35",
+    "adShow4": "VariableID:36",
+    "adShow5": "VariableID:37",
+    "adShow6": "VariableID:38",
+    "adNoResults": "VariableID:39",
+    "adTab": "VariableID:40",
+    "adServiceTab": "VariableID:41",
+    "adPaymentTab": "VariableID:42",
+    "adHistoryTab": "VariableID:43",
+    "adRouteView": "VariableID:44",
+    "adStopsView": "VariableID:45",
+    "adBinsView": "VariableID:46",
+    "adMapView": "VariableID:47",
+    "adMoved": "VariableID:48",
+    "adNotMoved": "VariableID:49",
+    "adAmendDraft": "VariableID:50",
+    "adAmendError": "VariableID:51",
+    "adAuthStep": "VariableID:52",
+    "adEmail": "VariableID:53",
+    "adCode": "VariableID:54",
+    "adCodeLabel": "VariableID:55",
+    "adAdjoaPending": "VariableID:56",
+    "adAbenaPending": "VariableID:57",
+    "adAdjoaOrder": "VariableID:58",
+    "adEsiOrder": "VariableID:59",
+    "adStopTitle": "VariableID:60",
+    "adStopAddress": "VariableID:61",
+    "adStopOriginal": "VariableID:62",
+    "adStopTemporary": "VariableID:63",
+    "adStopOutcome": "VariableID:64",
+    "adEmailLabel": "VariableID:65",
+    "adEmailStep": "VariableID:66",
+    "adCodeStep": "VariableID:67",
+    "adAuthError": "VariableID:68",
+    "adReturnTo": "VariableID:69",
+    "adKeyboardFocus": "VariableID:70",
+    "adNav1": "VariableID:71",
+    "adNav2": "VariableID:72",
+    "adNav4": "VariableID:73",
+    "adNav5": "VariableID:74",
+    "adRowChecked1": "VariableID:75",
+    "adRowChecked2": "VariableID:76"
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436
+  },
+  "screens": [
+    {
+      "num": 1,
+      "w": 1440,
+      "root": 161,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 521,
+      "body": 522
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": 163,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 602,
+      "body": 603,
+      "table": {
+        "root": 3552,
+        "rows": [
+          3573,
+          3601,
+          3629,
+          3657,
+          3685,
+          3713
+        ],
+        "inner": 3553,
+        "tw": 1036
+      }
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 165,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 683,
+      "body": 684
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": 167,
+      "state": "main",
+      "actions": {
+        "Select Adjoa Asare": 3879,
+        "Select Abena Addo": 3888,
+        "review": 3916
+      },
+      "c": 1136,
+      "view": 764,
+      "body": 765
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": 169,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 845,
+      "body": 846
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": 171,
+      "state": "main",
+      "actions": {
+        "email": 4086,
+        "code": 4094,
+        "verify": 4096
+      }
+    },
+    {
+      "num": 1,
+      "w": 1366,
+      "root": 173,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 926,
+      "body": 927
+    },
+    {
+      "num": 2,
+      "w": 1366,
+      "root": 175,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 1007,
+      "body": 1008,
+      "table": {
+        "root": 4200,
+        "rows": [
+          4221,
+          4249,
+          4277,
+          4305,
+          4333,
+          4361
+        ],
+        "inner": 4201,
+        "tw": 968.5140845070423
+      }
+    },
+    {
+      "num": 3,
+      "w": 1366,
+      "root": 177,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 1088,
+      "body": 1089
+    },
+    {
+      "num": 4,
+      "w": 1366,
+      "root": 179,
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": 4527,
+        "Select Abena Addo": 4536,
+        "review": 4564
+      },
+      "c": 1062,
+      "view": 1169,
+      "body": 1170
+    },
+    {
+      "num": 5,
+      "w": 1366,
+      "root": 181,
+      "state": "layout-study",
+      "actions": {},
+      "c": 1062,
+      "view": 1250,
+      "body": 1251
+    },
+    {
+      "num": 6,
+      "w": 1366,
+      "root": 183,
+      "state": "layout-study",
+      "actions": {
+        "email": 4734,
+        "code": 4742,
+        "verify": 4744
+      }
+    },
+    {
+      "num": 1,
+      "w": 1024,
+      "root": 185,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1301,
+      "body": 1302
+    },
+    {
+      "num": 2,
+      "w": 1024,
+      "root": 187,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1352,
+      "body": 1353,
+      "table": {
+        "root": 4848,
+        "rows": [
+          4869,
+          4897,
+          4925,
+          4953,
+          4981,
+          5009
+        ],
+        "inner": 4849,
+        "tw": 968.5140845070423
+      }
+    },
+    {
+      "num": 3,
+      "w": 1024,
+      "root": 189,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1403,
+      "body": 1404
+    },
+    {
+      "num": 4,
+      "w": 1024,
+      "root": 191,
+      "state": "layout-study",
+      "actions": {
+        "Select Adjoa Asare": 5175,
+        "Select Abena Addo": 5184,
+        "review": 5212
+      },
+      "c": 888,
+      "view": 1454,
+      "body": 1455
+    },
+    {
+      "num": 5,
+      "w": 1024,
+      "root": 193,
+      "state": "layout-study",
+      "actions": {},
+      "c": 888,
+      "view": 1505,
+      "body": 1506
+    },
+    {
+      "num": 6,
+      "w": 1024,
+      "root": 195,
+      "state": "layout-study",
+      "actions": {
+        "email": 5382,
+        "code": 5390,
+        "verify": 5392
+      }
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": 197,
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": 1586,
+      "body": 1587
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": 199,
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": 1667,
+      "body": 1668
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": 201,
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": 1748,
+      "body": 1749
+    },
+    {
+      "num": 1,
+      "w": 1440,
+      "root": 203,
+      "state": "partial-data",
+      "actions": {},
+      "c": 1136,
+      "view": 1829,
+      "body": 1830
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": 205,
+      "state": "loading",
+      "actions": {},
+      "c": 1136,
+      "view": 1910,
+      "body": 1911
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": 207,
+      "state": "empty",
+      "actions": {},
+      "c": 1136,
+      "view": 1991,
+      "body": 1992
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": 209,
+      "state": "no-results",
+      "actions": {},
+      "c": 1136,
+      "view": 2072,
+      "body": 2073
+    },
+    {
+      "num": 2,
+      "w": 1440,
+      "root": 211,
+      "state": "failure",
+      "actions": {},
+      "c": 1136,
+      "view": 2153,
+      "body": 2154
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 213,
+      "state": "clinic",
+      "actions": {},
+      "c": 1136,
+      "view": 2234,
+      "body": 2235
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 215,
+      "state": "kwesi",
+      "actions": {},
+      "c": 1136,
+      "view": 2315,
+      "body": 2316
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 217,
+      "state": "abena",
+      "actions": {},
+      "c": 1136,
+      "view": 2396,
+      "body": 2397
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 219,
+      "state": "kofi-completed",
+      "actions": {},
+      "c": 1136,
+      "view": 2477,
+      "body": 2478
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 221,
+      "state": "partial-collection",
+      "actions": {},
+      "c": 1136,
+      "view": 2558,
+      "body": 2559
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 223,
+      "state": "paid-resolution",
+      "actions": {},
+      "c": 1136,
+      "view": 2639,
+      "body": 2640
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 225,
+      "state": "load-failure",
+      "actions": {},
+      "c": 1136,
+      "view": 2720,
+      "body": 2721
+    },
+    {
+      "num": 3,
+      "w": 1440,
+      "root": 227,
+      "state": "amendment-failure",
+      "actions": {},
+      "c": 1136,
+      "view": 2801,
+      "body": 2802
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": 229,
+      "state": "resource-unavailable",
+      "actions": {
+        "Select Adjoa Asare": 6133,
+        "Select Abena Addo": 6142,
+        "review": 6170
+      },
+      "c": 1136,
+      "view": 2882,
+      "body": 2883
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": 231,
+      "state": "incomplete",
+      "actions": {
+        "Select Adjoa Asare": 6193,
+        "Select Abena Addo": 6202,
+        "review": 6230
+      },
+      "c": 1136,
+      "view": 2963,
+      "body": 2964
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": 233,
+      "state": "stale-assignment",
+      "actions": {
+        "Select Adjoa Asare": 6253,
+        "Select Abena Addo": 6262,
+        "review": 6290
+      },
+      "c": 1136,
+      "view": 3044,
+      "body": 3045
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": 235,
+      "state": "partial-bulk",
+      "actions": {
+        "Select Adjoa Asare": 6313,
+        "Select Abena Addo": 6322,
+        "review": 6350
+      },
+      "c": 1136,
+      "view": 3125,
+      "body": 3126
+    },
+    {
+      "num": 4,
+      "w": 1440,
+      "root": 237,
+      "state": "save-failure",
+      "actions": {
+        "Select Adjoa Asare": 6373,
+        "Select Abena Addo": 6382,
+        "review": 6410
+      },
+      "c": 1136,
+      "view": 3206,
+      "body": 3207
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": 239,
+      "state": "map-failure",
+      "actions": {},
+      "c": 1136,
+      "view": 3287,
+      "body": 3288
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": 241,
+      "state": "location-denied",
+      "actions": {},
+      "c": 1136,
+      "view": 3368,
+      "body": 3369
+    },
+    {
+      "num": 5,
+      "w": 1440,
+      "root": 243,
+      "state": "stale-updates",
+      "actions": {},
+      "c": 1136,
+      "view": 3449,
+      "body": 3450
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": 245,
+      "state": "invalid-code",
+      "actions": {
+        "email": 6898,
+        "code": 6906,
+        "verify": 6908
+      }
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": 247,
+      "state": "expired-session",
+      "actions": {
+        "email": 6923,
+        "code": 6931,
+        "verify": 6933
+      }
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": 249,
+      "state": "unavailable",
+      "actions": {}
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": 251,
+      "state": "revoked",
+      "actions": {}
+    },
+    {
+      "num": 6,
+      "w": 1440,
+      "root": 253,
+      "state": "unauthorised-link",
+      "actions": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-23",
+  "application": "Installed FigCraft 0.18.1, attached port 7979",
+  "method": "Observed native presenter through CUA in the existing visible B09 window; synthetic click-to-fill fixtures only",
+  "journeys": [
+    {
+      "name": "Salary period to partial payment and history",
+      "pass": true,
+      "observed": "February → EMP-007 salary detail → payment 500, source Bank A, reference SAL-YAW-FEB-01 → attached evidence and confirmed allocation → pending with no paid effect → confirmed paid 500 / remaining 1150 → recorded payment and source history. Close returned to period with 500 / 1150 retained."
+    },
+    {
+      "name": "Authorised advance issue and voluntary repayment",
+      "pass": true,
+      "observed": "Requested 300 → awaiting approval → synthetic authorised approval, not issued → evidenced simulated issue pending → issued 300 separately from wages → evidenced voluntary cash repayment 100 pending → confirmed recovery 100 / outstanding 200. History retained authority, handover and repayment references; no wage deduction."
+    },
+    {
+      "name": "Internal transfer with retained cross-module balances",
+      "pass": true,
+      "observed": "Accounts after salary and advance/recovery: Bank 7639, MoMo 1650, cash 400, total 9689. Evidenced 500 MoMo-to-bank transfer remained unchanged while pending; confirmed record showed Bank 8139, MoMo 1150, cash 400, total 9689. After clean reopen, explicitly selected Business MoMo and scrolled its repair payment 150, existing Abena salary 1200 and unmatched70/not-applied records; fixed shell stayed in place and lower history was accessible."
+    },
+    {
+      "name": "Duplicate transfer recovery",
+      "pass": true,
+      "observed": "Reused TRF-MOMO-BANK-01 was rejected, original movement stayed accessible and balances were unchanged. Initial playback found the accepted record incorrectly inherited Draft from the separate draft stage. Corrected its status to Confirmed · Reconciled once; actual node readback, export and focused native replay confirmed the original accepted status. Focused replay used the isolated transfer fixture: 8639 / 1150 / 600, total 10389."
+    }
+  ],
+  "scopeLimit": "FigCraft prototype playback only. No frontend browser, native product runtime, OS-keyboard, screen-reader, financial provider, payroll or backend verification. No real money, employment decision or permission changed."
+}

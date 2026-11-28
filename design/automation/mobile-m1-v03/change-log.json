@@ -1,0 +1,2532 @@
+[
+  {
+    "id": 466,
+    "name": "s15/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 467,
+    "name": "s15/Heading",
+    "before": {
+      "y": 128
+    },
+    "after": {
+      "y": 80
+    }
+  },
+  {
+    "id": 468,
+    "name": "s15/Feedback 224",
+    "before": {
+      "y": 224
+    },
+    "after": {
+      "y": 176
+    }
+  },
+  {
+    "id": 469,
+    "name": "s15/Illustration",
+    "before": {
+      "y": 272
+    },
+    "after": {
+      "y": 240
+    }
+  },
+  {
+    "id": 471,
+    "name": "s15/Get started",
+    "before": {
+      "y": 594
+    },
+    "after": {
+      "y": 568
+    }
+  },
+  {
+    "id": 473,
+    "name": "s15/Customer sign in",
+    "before": {
+      "y": 658
+    },
+    "after": {
+      "y": 632
+    }
+  },
+  {
+    "id": 475,
+    "name": "s15/Driver entry",
+    "before": {
+      "y": 722
+    },
+    "after": {
+      "y": 696
+    }
+  },
+  {
+    "id": 497,
+    "name": "s35/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 498,
+    "name": "s35/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 499,
+    "name": "s35/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 500,
+    "name": "s35/Email field",
+    "before": {
+      "y": 264
+    },
+    "after": {
+      "y": 248
+    }
+  },
+  {
+    "id": 504,
+    "name": "s35/Feedback 368",
+    "before": {
+      "y": 368
+    },
+    "after": {
+      "y": 352
+    }
+  },
+  {
+    "id": 505,
+    "name": "s35/Send code",
+    "before": {
+      "y": 428
+    },
+    "after": {
+      "y": 412
+    }
+  },
+  {
+    "id": 507,
+    "name": "s35/Customer sign in",
+    "before": {
+      "y": 504
+    },
+    "after": {
+      "y": 488
+    }
+  },
+  {
+    "id": 524,
+    "name": "s53/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 525,
+    "name": "s53/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 526,
+    "name": "s53/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 527,
+    "name": "s53/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 528,
+    "name": "s53/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 530,
+    "name": "s53/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 531,
+    "name": "s53/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 544,
+    "name": "s53/Feedback 420",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 545,
+    "name": "s53/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 547,
+    "name": "s53/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 549,
+    "name": "s53/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 561,
+    "name": "s75/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 570,
+    "name": "s75/Welcome",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 562,
+    "name": "Illustration",
+    "before": {
+      "y": 172
+    },
+    "after": {
+      "y": 160
+    }
+  },
+  {
+    "id": 564,
+    "name": "Rubbish bag",
+    "before": {
+      "y": 282
+    },
+    "after": {
+      "y": 270
+    }
+  },
+  {
+    "id": 566,
+    "name": "s75/Success check",
+    "before": {
+      "y": 284
+    },
+    "after": {
+      "y": 272
+    }
+  },
+  {
+    "id": 569,
+    "name": "s75/Heading",
+    "before": {
+      "y": 548
+    },
+    "after": {
+      "y": 536
+    }
+  },
+  {
+    "id": 571,
+    "name": "s75/Opening",
+    "before": {
+      "y": 748
+    },
+    "after": {
+      "y": 656
+    }
+  },
+  {
+    "id": 582,
+    "name": "s93/Wordmark",
+    "before": {
+      "characters": "DumpIt",
+      "name": "s93/Wordmark"
+    },
+    "after": {
+      "characters": "Home",
+      "name": "s93/Page title"
+    }
+  },
+  {
+    "id": 587,
+    "name": "s93/Heading",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 588,
+    "name": "s93/Intro",
+    "before": {
+      "y": 180
+    },
+    "after": {
+      "y": 112
+    }
+  },
+  {
+    "id": 589,
+    "name": "s93/Illustration",
+    "before": {
+      "y": 238
+    },
+    "after": {
+      "y": 200
+    }
+  },
+  {
+    "id": 591,
+    "name": "s93/Empty title",
+    "before": {
+      "y": 510
+    },
+    "after": {
+      "y": 474
+    }
+  },
+  {
+    "id": 592,
+    "name": "s93/Empty explanation",
+    "before": {
+      "y": 554
+    },
+    "after": {
+      "y": 518
+    }
+  },
+  {
+    "id": 593,
+    "name": "s93/Book first pickup",
+    "before": {
+      "y": 636
+    },
+    "after": {
+      "y": 610
+    }
+  },
+  {
+    "id": 654,
+    "name": "s142/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 655,
+    "name": "s142/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 656,
+    "name": "s142/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 657,
+    "name": "s142/Email field",
+    "before": {
+      "y": 264
+    },
+    "after": {
+      "y": 248
+    }
+  },
+  {
+    "id": 661,
+    "name": "s142/Feedback 368",
+    "before": {
+      "y": 368
+    },
+    "after": {
+      "y": 352
+    }
+  },
+  {
+    "id": 662,
+    "name": "s142/Send code",
+    "before": {
+      "y": 428
+    },
+    "after": {
+      "y": 412
+    }
+  },
+  {
+    "id": 664,
+    "name": "s142/Customer sign in",
+    "before": {
+      "y": 504
+    },
+    "after": {
+      "y": 488
+    }
+  },
+  {
+    "id": 681,
+    "name": "s160/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 682,
+    "name": "s160/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 683,
+    "name": "s160/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 684,
+    "name": "s160/Email field",
+    "before": {
+      "y": 264
+    },
+    "after": {
+      "y": 248
+    }
+  },
+  {
+    "id": 688,
+    "name": "s160/Error icon",
+    "before": {
+      "y": 366
+    },
+    "after": {
+      "y": 350
+    }
+  },
+  {
+    "id": 692,
+    "name": "s160/Inline error",
+    "before": {
+      "y": 368
+    },
+    "after": {
+      "y": 352
+    }
+  },
+  {
+    "id": 693,
+    "name": "s160/Send code",
+    "before": {
+      "y": 428
+    },
+    "after": {
+      "y": 412
+    }
+  },
+  {
+    "id": 695,
+    "name": "s160/Customer sign in",
+    "before": {
+      "y": 504
+    },
+    "after": {
+      "y": 488
+    }
+  },
+  {
+    "id": 712,
+    "name": "s179/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 713,
+    "name": "s179/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 714,
+    "name": "s179/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 715,
+    "name": "s179/Email field",
+    "before": {
+      "y": 264
+    },
+    "after": {
+      "y": 248
+    }
+  },
+  {
+    "id": 719,
+    "name": "s179/Error icon",
+    "before": {
+      "y": 366
+    },
+    "after": {
+      "y": 350
+    }
+  },
+  {
+    "id": 723,
+    "name": "s179/Inline error",
+    "before": {
+      "y": 368
+    },
+    "after": {
+      "y": 352
+    }
+  },
+  {
+    "id": 724,
+    "name": "s179/Send code",
+    "before": {
+      "y": 428
+    },
+    "after": {
+      "y": 412
+    }
+  },
+  {
+    "id": 726,
+    "name": "s179/Customer sign in",
+    "before": {
+      "y": 504
+    },
+    "after": {
+      "y": 488
+    }
+  },
+  {
+    "id": 743,
+    "name": "s198/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 744,
+    "name": "s198/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 745,
+    "name": "s198/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 746,
+    "name": "s198/Email field",
+    "before": {
+      "y": 264
+    },
+    "after": {
+      "y": 248
+    }
+  },
+  {
+    "id": 750,
+    "name": "s198/Error icon",
+    "before": {
+      "y": 366
+    },
+    "after": {
+      "y": 350
+    }
+  },
+  {
+    "id": 754,
+    "name": "s198/Inline error",
+    "before": {
+      "y": 368
+    },
+    "after": {
+      "y": 352
+    }
+  },
+  {
+    "id": 755,
+    "name": "s198/Send code",
+    "before": {
+      "y": 440
+    },
+    "after": {
+      "y": 424
+    }
+  },
+  {
+    "id": 757,
+    "name": "s198/Customer sign in",
+    "before": {
+      "y": 516
+    },
+    "after": {
+      "y": 500
+    }
+  },
+  {
+    "id": 774,
+    "name": "s217/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 775,
+    "name": "s217/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 776,
+    "name": "s217/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 777,
+    "name": "s217/Email field",
+    "before": {
+      "y": 264
+    },
+    "after": {
+      "y": 248
+    }
+  },
+  {
+    "id": 781,
+    "name": "s217/Feedback 368",
+    "before": {
+      "y": 368
+    },
+    "after": {
+      "y": 352
+    }
+  },
+  {
+    "id": 782,
+    "name": "s217/Send code",
+    "before": {
+      "y": 428
+    },
+    "after": {
+      "y": 412
+    }
+  },
+  {
+    "id": 784,
+    "name": "s217/Customer sign in",
+    "before": {
+      "y": 504
+    },
+    "after": {
+      "y": 488
+    }
+  },
+  {
+    "id": 801,
+    "name": "s235/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 802,
+    "name": "s235/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 803,
+    "name": "s235/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 804,
+    "name": "s235/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 805,
+    "name": "s235/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 807,
+    "name": "s235/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 808,
+    "name": "s235/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 821,
+    "name": "s235/Feedback 420",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 822,
+    "name": "s235/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 824,
+    "name": "s235/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 826,
+    "name": "s235/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 843,
+    "name": "s257/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 844,
+    "name": "s257/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 845,
+    "name": "s257/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 846,
+    "name": "s257/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 847,
+    "name": "s257/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 849,
+    "name": "s257/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 850,
+    "name": "s257/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 863,
+    "name": "s257/Error icon",
+    "before": {
+      "y": 418
+    },
+    "after": {
+      "y": 402
+    }
+  },
+  {
+    "id": 867,
+    "name": "s257/Inline error",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 868,
+    "name": "s257/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 870,
+    "name": "s257/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 872,
+    "name": "s257/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 889,
+    "name": "s280/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 890,
+    "name": "s280/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 891,
+    "name": "s280/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 892,
+    "name": "s280/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 893,
+    "name": "s280/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 895,
+    "name": "s280/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 896,
+    "name": "s280/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 909,
+    "name": "s280/Error icon",
+    "before": {
+      "y": 418
+    },
+    "after": {
+      "y": 402
+    }
+  },
+  {
+    "id": 913,
+    "name": "s280/Inline error",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 914,
+    "name": "s280/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 916,
+    "name": "s280/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 918,
+    "name": "s280/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 935,
+    "name": "s303/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 936,
+    "name": "s303/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 937,
+    "name": "s303/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 938,
+    "name": "s303/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 939,
+    "name": "s303/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 941,
+    "name": "s303/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 942,
+    "name": "s303/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 955,
+    "name": "s303/Error icon",
+    "before": {
+      "y": 418
+    },
+    "after": {
+      "y": 402
+    }
+  },
+  {
+    "id": 959,
+    "name": "s303/Inline error",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 960,
+    "name": "s303/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 962,
+    "name": "s303/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 964,
+    "name": "s303/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 981,
+    "name": "s326/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 982,
+    "name": "s326/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 983,
+    "name": "s326/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 984,
+    "name": "s326/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 985,
+    "name": "s326/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 987,
+    "name": "s326/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 988,
+    "name": "s326/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 1001,
+    "name": "s326/Feedback 420",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 1002,
+    "name": "s326/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 1004,
+    "name": "s326/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1006,
+    "name": "s326/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1023,
+    "name": "s348/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1024,
+    "name": "s348/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1025,
+    "name": "s348/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 1026,
+    "name": "s348/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 1027,
+    "name": "s348/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 1029,
+    "name": "s348/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 1030,
+    "name": "s348/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 1043,
+    "name": "s348/Feedback 420",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 1044,
+    "name": "s348/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 1046,
+    "name": "s348/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1048,
+    "name": "s348/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1065,
+    "name": "s370/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1066,
+    "name": "s370/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1067,
+    "name": "s370/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 1068,
+    "name": "s370/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 1069,
+    "name": "s370/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 1071,
+    "name": "s370/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 1072,
+    "name": "s370/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 1085,
+    "name": "s370/Feedback 420",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 1086,
+    "name": "s370/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 1088,
+    "name": "s370/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1090,
+    "name": "s370/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1102,
+    "name": "s392/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1108,
+    "name": "s392/Welcome",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1103,
+    "name": "Illustration",
+    "before": {
+      "y": 172
+    },
+    "after": {
+      "y": 160
+    }
+  },
+  {
+    "id": 1105,
+    "name": "Rubbish bag",
+    "before": {
+      "y": 282
+    },
+    "after": {
+      "y": 270
+    }
+  },
+  {
+    "id": 1487,
+    "name": "Bin foreground",
+    "before": {
+      "y": 346
+    },
+    "after": {
+      "y": 334
+    }
+  },
+  {
+    "id": 1107,
+    "name": "s392/Heading",
+    "before": {
+      "y": 548
+    },
+    "after": {
+      "y": 536
+    }
+  },
+  {
+    "id": 1109,
+    "name": "s392/Opening",
+    "before": {
+      "y": 748
+    },
+    "after": {
+      "y": 656
+    }
+  },
+  {
+    "id": 1120,
+    "name": "s408/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1126,
+    "name": "s408/Welcome",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1121,
+    "name": "Illustration",
+    "before": {
+      "y": 172
+    },
+    "after": {
+      "y": 160
+    }
+  },
+  {
+    "id": 1123,
+    "name": "Rubbish bag",
+    "before": {
+      "y": 338
+    },
+    "after": {
+      "y": 326
+    }
+  },
+  {
+    "id": 1485,
+    "name": "Bin foreground",
+    "before": {
+      "y": 346
+    },
+    "after": {
+      "y": 334
+    }
+  },
+  {
+    "id": 1125,
+    "name": "s408/Heading",
+    "before": {
+      "y": 548
+    },
+    "after": {
+      "y": 536
+    }
+  },
+  {
+    "id": 1127,
+    "name": "s408/Opening",
+    "before": {
+      "y": 748
+    },
+    "after": {
+      "y": 656
+    }
+  },
+  {
+    "id": 1138,
+    "name": "s424/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1147,
+    "name": "s424/Welcome",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1139,
+    "name": "s424/Illustration",
+    "before": {
+      "y": 172
+    },
+    "after": {
+      "y": 160
+    }
+  },
+  {
+    "id": 1141,
+    "name": "s424/Rubbish bag",
+    "before": {
+      "y": 282
+    },
+    "after": {
+      "y": 270
+    }
+  },
+  {
+    "id": 1143,
+    "name": "s424/Success check",
+    "before": {
+      "y": 284
+    },
+    "after": {
+      "y": 272
+    }
+  },
+  {
+    "id": 1146,
+    "name": "s424/Heading",
+    "before": {
+      "y": 548
+    },
+    "after": {
+      "y": 536
+    }
+  },
+  {
+    "id": 1148,
+    "name": "s424/Open Home",
+    "before": {
+      "y": 710
+    },
+    "after": {
+      "y": 632
+    }
+  },
+  {
+    "id": 1165,
+    "name": "s442/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1166,
+    "name": "s442/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1167,
+    "name": "s442/Feedback 188",
+    "before": {
+      "y": 188
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 1168,
+    "name": "s442/Email",
+    "before": {
+      "y": 218
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 1169,
+    "name": "s442/Change email",
+    "before": {
+      "y": 248
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 1171,
+    "name": "s442/Code label",
+    "before": {
+      "y": 312
+    },
+    "after": {
+      "y": 296
+    }
+  },
+  {
+    "id": 1172,
+    "name": "s442/Verification code",
+    "before": {
+      "y": 344
+    },
+    "after": {
+      "y": 328
+    }
+  },
+  {
+    "id": 1185,
+    "name": "s442/Feedback 420",
+    "before": {
+      "y": 420
+    },
+    "after": {
+      "y": 404
+    }
+  },
+  {
+    "id": 1186,
+    "name": "s442/Verify",
+    "before": {
+      "y": 496
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 1188,
+    "name": "s442/Paste code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1190,
+    "name": "s442/Resend code",
+    "before": {
+      "y": 560
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1202,
+    "name": "s464/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1211,
+    "name": "s464/Welcome",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1207,
+    "name": "s464/Success check",
+    "before": {
+      "y": 322
+    },
+    "after": {
+      "y": 312
+    }
+  },
+  {
+    "id": 1210,
+    "name": "s464/Heading",
+    "before": {
+      "y": 404
+    },
+    "after": {
+      "y": 376
+    }
+  },
+  {
+    "id": 1212,
+    "name": "s464/Open Home",
+    "before": {
+      "y": 572
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 1246,
+    "name": "s502/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1247,
+    "name": "s502/Heading",
+    "before": {
+      "y": 118
+    },
+    "after": {
+      "y": 72
+    }
+  },
+  {
+    "id": 1248,
+    "name": "s502/Feedback 204",
+    "before": {
+      "y": 204
+    },
+    "after": {
+      "y": 160
+    }
+  },
+  {
+    "id": 1249,
+    "name": "s502/Illustration",
+    "before": {
+      "y": 238
+    },
+    "after": {
+      "y": 208
+    }
+  },
+  {
+    "id": 1251,
+    "name": "s502/Get started",
+    "before": {
+      "y": 428
+    },
+    "after": {
+      "y": 416
+    }
+  },
+  {
+    "id": 1253,
+    "name": "s502/Customer sign in",
+    "before": {
+      "y": 492
+    },
+    "after": {
+      "y": 480
+    }
+  },
+  {
+    "id": 1255,
+    "name": "s502/Driver entry",
+    "before": {
+      "y": 556
+    },
+    "after": {
+      "y": 544
+    }
+  },
+  {
+    "id": 1277,
+    "name": "s522/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1278,
+    "name": "s522/Heading",
+    "before": {
+      "y": 120
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1279,
+    "name": "s522/Feedback 172",
+    "before": {
+      "y": 172
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 1280,
+    "name": "s522/Email field",
+    "before": {
+      "y": 242
+    },
+    "after": {
+      "y": 242
+    }
+  },
+  {
+    "id": 1284,
+    "name": "s522/Feedback 346",
+    "before": {
+      "y": 346
+    },
+    "after": {
+      "y": 346
+    }
+  },
+  {
+    "id": 1285,
+    "name": "s522/Send code",
+    "before": {
+      "y": 406
+    },
+    "after": {
+      "y": 406
+    }
+  },
+  {
+    "id": 1287,
+    "name": "s522/Customer sign in",
+    "before": {
+      "y": 482
+    },
+    "after": {
+      "y": 482
+    }
+  },
+  {
+    "id": 1304,
+    "name": "s540/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1305,
+    "name": "s540/Heading",
+    "before": {
+      "y": 120
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1306,
+    "name": "s540/Feedback 172",
+    "before": {
+      "y": 172
+    },
+    "after": {
+      "y": 172
+    }
+  },
+  {
+    "id": 1307,
+    "name": "s540/Email",
+    "before": {
+      "y": 202
+    },
+    "after": {
+      "y": 202
+    }
+  },
+  {
+    "id": 1308,
+    "name": "s540/Change email",
+    "before": {
+      "y": 232
+    },
+    "after": {
+      "y": 232
+    }
+  },
+  {
+    "id": 1310,
+    "name": "s540/Code label",
+    "before": {
+      "y": 284
+    },
+    "after": {
+      "y": 284
+    }
+  },
+  {
+    "id": 1311,
+    "name": "s540/Verification code",
+    "before": {
+      "y": 316
+    },
+    "after": {
+      "y": 316
+    }
+  },
+  {
+    "id": 1324,
+    "name": "s540/Feedback 392",
+    "before": {
+      "y": 392
+    },
+    "after": {
+      "y": 392
+    }
+  },
+  {
+    "id": 1325,
+    "name": "s540/Verify",
+    "before": {
+      "y": 468
+    },
+    "after": {
+      "y": 468
+    }
+  },
+  {
+    "id": 1327,
+    "name": "s540/Paste code",
+    "before": {
+      "y": 532
+    },
+    "after": {
+      "y": 532
+    }
+  },
+  {
+    "id": 1329,
+    "name": "s540/Resend code",
+    "before": {
+      "y": 532
+    },
+    "after": {
+      "y": 532
+    }
+  },
+  {
+    "id": 1341,
+    "name": "s562/Wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1350,
+    "name": "s562/Welcome",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1342,
+    "name": "s562/Illustration",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 128
+    }
+  },
+  {
+    "id": 1344,
+    "name": "s562/Rubbish bag",
+    "before": {
+      "y": 213.84
+    },
+    "after": {
+      "y": 205.84
+    }
+  },
+  {
+    "id": 1346,
+    "name": "s562/Success check",
+    "before": {
+      "y": 215.25
+    },
+    "after": {
+      "y": 207.25
+    }
+  },
+  {
+    "id": 1349,
+    "name": "s562/Heading",
+    "before": {
+      "y": 418
+    },
+    "after": {
+      "y": 410
+    }
+  },
+  {
+    "id": 1351,
+    "name": "s562/Opening",
+    "before": {
+      "y": 576
+    },
+    "after": {
+      "y": 526
+    }
+  },
+  {
+    "id": 1362,
+    "name": "s580/Wordmark",
+    "before": {
+      "characters": "DumpIt",
+      "name": "s580/Wordmark"
+    },
+    "after": {
+      "characters": "Home",
+      "name": "s580/Page title"
+    }
+  },
+  {
+    "id": 1367,
+    "name": "s580/Heading",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1368,
+    "name": "s580/Intro",
+    "before": {
+      "y": 168
+    },
+    "after": {
+      "y": 112
+    }
+  },
+  {
+    "id": 1369,
+    "name": "s580/Illustration",
+    "before": {
+      "y": 212
+    },
+    "after": {
+      "y": 164
+    }
+  },
+  {
+    "id": 1371,
+    "name": "s580/Empty title",
+    "before": {
+      "y": 390
+    },
+    "after": {
+      "y": 354
+    }
+  },
+  {
+    "id": 1372,
+    "name": "s580/Empty explanation",
+    "before": {
+      "y": 434
+    },
+    "after": {
+      "y": 398
+    }
+  },
+  {
+    "id": 1373,
+    "name": "s580/Book first pickup",
+    "before": {
+      "y": 488
+    },
+    "after": {
+      "y": 470
+    }
+  },
+  {
+    "id": 1418,
+    "name": "s615/Small wordmark",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1419,
+    "name": "s615/Heading",
+    "before": {
+      "y": 136
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1420,
+    "name": "s615/Feedback 238",
+    "before": {
+      "y": 238
+    },
+    "after": {
+      "y": 222
+    }
+  },
+  {
+    "id": 1421,
+    "name": "s615/Email field",
+    "before": {
+      "y": 314
+    },
+    "after": {
+      "y": 298
+    }
+  },
+  {
+    "id": 1425,
+    "name": "s615/Feedback 418",
+    "before": {
+      "y": 436
+    },
+    "after": {
+      "y": 420
+    }
+  },
+  {
+    "id": 1426,
+    "name": "s615/Send code",
+    "before": {
+      "y": 520
+    },
+    "after": {
+      "y": 504
+    }
+  },
+  {
+    "id": 1428,
+    "name": "s615/Customer sign in",
+    "before": {
+      "y": 608
+    },
+    "after": {
+      "y": 592
+    }
+  },
+  {
+    "id": 1440,
+    "name": "s633/Wordmark",
+    "before": {
+      "characters": "DumpIt",
+      "name": "s633/Wordmark",
+      "fontSize": 30,
+      "lineHeight": "40",
+      "height": 40
+    },
+    "after": {
+      "characters": "Home",
+      "name": "s633/Page title",
+      "fontSize": 32,
+      "lineHeight": 44,
+      "height": 44
+    }
+  },
+  {
+    "id": 1445,
+    "name": "s633/Heading",
+    "before": {
+      "visible": true
+    },
+    "after": {
+      "visible": false
+    }
+  },
+  {
+    "id": 1446,
+    "name": "s633/Intro",
+    "before": {
+      "y": 228
+    },
+    "after": {
+      "y": 120
+    }
+  },
+  {
+    "id": 1447,
+    "name": "s633/Illustration",
+    "before": {
+      "y": 310
+    },
+    "after": {
+      "y": 216
+    }
+  },
+  {
+    "id": 1449,
+    "name": "s633/Empty title",
+    "before": {
+      "y": 506
+    },
+    "after": {
+      "y": 418
+    }
+  },
+  {
+    "id": 1450,
+    "name": "s633/Empty explanation",
+    "before": {
+      "y": 550
+    },
+    "after": {
+      "y": 470
+    }
+  },
+  {
+    "id": 1451,
+    "name": "s633/Book first pickup",
+    "before": {
+      "y": 650
+    },
+    "after": {
+      "y": 600
+    }
+  },
+  {
+    "id": 481,
+    "name": "s31/Context",
+    "before": {
+      "characters": "Authorised DumpIt staff only"
+    },
+    "after": {
+      "characters": "Authorised staff only."
+    }
+  },
+  {
+    "id": 1216,
+    "name": "s482/Explanation",
+    "before": {
+      "characters": "Driver accounts are authorised by DumpIt.\nUse the email your company approved."
+    },
+    "after": {
+      "characters": "Driver accounts require company authorisation.\nUse the email your company approved."
+    }
+  },
+  {
+    "id": 1261,
+    "name": "s518/Context",
+    "before": {
+      "characters": "Authorised DumpIt staff only"
+    },
+    "after": {
+      "characters": "Authorised staff only."
+    }
+  },
+  {
+    "id": 436,
+    "name": "M1/Illustration/Verification character",
+    "before": {},
+    "after": {
+      "description": "Monochrome unbranded character/bin illustration. Owner rule: decorative DumpIt wordmark appears only on Splash. Original branded artwork preserved on disk and in v0.2."
+    }
+  },
+  {
+    "id": 437,
+    "name": "Approved-direction illustration",
+    "before": {
+      "name": "Approved-direction illustration"
+    },
+    "after": {
+      "name": "Unbranded character illustration · derivative v1"
+    }
+  }
+]

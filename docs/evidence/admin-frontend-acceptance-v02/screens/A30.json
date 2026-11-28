@@ -1,0 +1,56 @@
+{
+  "id": "A30",
+  "route": "/washing",
+  "heading": "Washing queue",
+  "text": "Washing queueMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Company binsWashingReturns & retrievalsSearch washing bin or customerWashing stageAll stagesAwaiting collectionAwaiting depot intakeAwaiting washingWashing in progressWashing completedReady for returnReleased · handover owedOriginal return fulfilledBlocked / investigationClearOriginal / customerPickup / custodyWashing stageReturn / replacementActionDMP-M02Kofi OwusuCOL-M5-01Company depotWashing in progressComplete washingOriginal still owedNo temporary selectedOpen wash DMP-M02DMP-M01Ama MensahSource pickup not loadedReady at depot · return owedReady for returnPlan depot releaseOriginal still owedTMP-M01Open wash DMP-M01DMP-M04Adjoa AsareCOL-B01-03With Adjoa AsareAwaiting collectionAwait actual collectionOriginal still owedNo temporary selectedOpen wash DMP-M04",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Company bins",
+      "href": "/bins"
+    },
+    {
+      "text": "Washing",
+      "href": "/washing"
+    },
+    {
+      "text": "Returns & retrievals",
+      "href": "/returns"
+    },
+    {
+      "text": "DMP-M02",
+      "href": "/washing/DMP-M02"
+    },
+    {
+      "text": "Open wash DMP-M02",
+      "href": "/washing/DMP-M02"
+    },
+    {
+      "text": "DMP-M01",
+      "href": "/washing/DMP-M01"
+    },
+    {
+      "text": "Open wash DMP-M01",
+      "href": "/washing/DMP-M01"
+    },
+    {
+      "text": "DMP-M04",
+      "href": "/washing/DMP-M04"
+    },
+    {
+      "text": "Open wash DMP-M04",
+      "href": "/washing/DMP-M04"
+    }
+  ],
+  "inputs": 2,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

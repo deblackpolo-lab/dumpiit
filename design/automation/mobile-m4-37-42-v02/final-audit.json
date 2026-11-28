@@ -1,0 +1,148 @@
+{
+  "native": "design/DumpIt-mobile-M4-37-42-v0.2.figcraft",
+  "reopenedClean": true,
+  "preservedFiles": 150,
+  "preservationFailures": [],
+  "changedPriorVariables": [],
+  "priorGeometry": [],
+  "canonicalExports": 50,
+  "uniquePaths": 50,
+  "invalidPngs": [],
+  "layout": [
+    {
+      "n": 37,
+      "top": 152,
+      "bottom": 708,
+      "clip": true,
+      "overflow": "vertical",
+      "bodySizing": "hug",
+      "inset": 112,
+      "footerTop": 732,
+      "gap": 24
+    },
+    {
+      "n": 38,
+      "top": 152,
+      "bottom": 808,
+      "clip": true,
+      "overflow": "vertical",
+      "bodySizing": "hug",
+      "inset": 112,
+      "gap": null
+    },
+    {
+      "n": 39,
+      "top": 152,
+      "bottom": 808,
+      "clip": true,
+      "overflow": "vertical",
+      "bodySizing": "hug",
+      "inset": 112,
+      "gap": null
+    },
+    {
+      "n": 40,
+      "top": 152,
+      "bottom": 728,
+      "clip": true,
+      "overflow": "vertical",
+      "bodySizing": "hug",
+      "inset": 112,
+      "footerTop": 752,
+      "gap": 24
+    },
+    {
+      "n": 41,
+      "top": 152,
+      "bottom": 728,
+      "clip": true,
+      "overflow": "vertical",
+      "bodySizing": "hug",
+      "inset": 112,
+      "footerTop": 752,
+      "gap": 24
+    },
+    {
+      "n": 42,
+      "top": 152,
+      "bottom": 808,
+      "clip": true,
+      "overflow": "vertical",
+      "bodySizing": "hug",
+      "inset": 112,
+      "gap": null
+    }
+  ],
+  "topics": [
+    {
+      "id": 30067,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30074,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30081,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30088,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30095,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30102,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30109,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    },
+    {
+      "id": 30116,
+      "hasRelevantTitle": true,
+      "hasRelevantBody": true,
+      "dest": 33846
+    }
+  ],
+  "long": [
+    {
+      "group": "main",
+      "root": 35972,
+      "issues": 10
+    },
+    {
+      "group": "compact",
+      "root": 36079,
+      "issues": 10
+    },
+    {
+      "group": "large",
+      "root": 36186,
+      "issues": 10
+    }
+  ],
+  "mainNextVisibilityBinding": "VariableID:674",
+  "receivedLineHidden": true,
+  "playback": 18,
+  "globalMainCount": 60,
+  "globalSheetFamilies": 22
+}

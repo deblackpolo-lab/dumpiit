@@ -1,0 +1,107 @@
+{
+  "scope": "Actual native action ASTs; no artificial afterDelay tick between in-place actions",
+  "checks": 25,
+  "passed": 25,
+  "results": [
+    {
+      "name": "Opening and accepted receipt explain20 detergent containers with18 available",
+      "pass": true
+    },
+    {
+      "name": "Issue pending does not change stock or expense",
+      "pass": true
+    },
+    {
+      "name": "Confirmed issue4 reduces stock to16 and available14 without a second expense",
+      "pass": true
+    },
+    {
+      "name": "Repeated issue result and reused reference cannot create another movement",
+      "pass": true
+    },
+    {
+      "name": "Insufficient, nonpositive, missing-reference and wrong-unit issues retain stock",
+      "pass": true
+    },
+    {
+      "name": "Failed issue keeps evidence and values; retained retry applies once",
+      "pass": true
+    },
+    {
+      "name": "Returning2 previously issued containers restores quantity once",
+      "pass": true
+    },
+    {
+      "name": "Unissued or excessive return is rejected",
+      "pass": true
+    },
+    {
+      "name": "Partial receipt pending makes no stock or financial change",
+      "pass": true
+    },
+    {
+      "name": "Duplicate or missing receipt reference cannot accept another delivery",
+      "pass": true
+    },
+    {
+      "name": "Failed receipt retains draft and retry accepts the same source once",
+      "pass": true
+    },
+    {
+      "name": "Receipt uses reviewed quantities and reference while pending",
+      "pass": true
+    },
+    {
+      "name": "Count discrepancy is visible but submission has no stock or financial effect",
+      "pass": true
+    },
+    {
+      "name": "Count without reason, partial count and wrong unit cannot submit",
+      "pass": true
+    },
+    {
+      "name": "Unapproved and rejected corrections leave recorded stock unchanged",
+      "pass": true
+    },
+    {
+      "name": "Matching and surplus counts do not infer financial loss",
+      "pass": true
+    },
+    {
+      "name": "Failed count correction can retry retained authority without duplicate effect",
+      "pass": true
+    },
+    {
+      "name": "Repeated adjustment and later draft cannot rewrite accepted count history",
+      "pass": true
+    },
+    {
+      "name": "Issue followed by count shares current baseline rather than resetting stock",
+      "pass": true
+    },
+    {
+      "name": "Damaged equipment becomes unavailable without changing custody or salary",
+      "pass": true
+    },
+    {
+      "name": "Physical write-off requires authority and does not invent a financial posting",
+      "pass": true
+    },
+    {
+      "name": "Separate financial read scope masks asset costs and estimated loss",
+      "pass": true
+    },
+    {
+      "name": "Archived supplies preserve quantity but are unavailable for a new issue",
+      "pass": true
+    },
+    {
+      "name": "Quarantine and write-off source rows retain their own item, reference and no second expense",
+      "pass": true
+    },
+    {
+      "name": "Recovered asset availability and unassigned custody are visible without invented permissions",
+      "pass": true
+    }
+  ]
+}

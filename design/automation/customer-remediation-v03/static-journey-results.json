@@ -1,0 +1,1463 @@
+{
+  "method": "Local read-only evaluation of saved native action AST; not FigCraft playback, device testing or service execution.",
+  "results": [
+    {
+      "name": "J01 First use and no fictional paid services",
+      "result": "PASS — static action evaluation",
+      "end": 15114,
+      "trace": [
+        {
+          "navigate": 456,
+          "name": "02 · SH-02 · Welcome"
+        },
+        {
+          "click": 471,
+          "name": "s15/Get started"
+        },
+        {
+          "navigate": 482,
+          "name": "03 · SH-03 · Customer registration"
+        },
+        {
+          "click": 500,
+          "name": "s35/Email field"
+        },
+        {
+          "navigate": 639,
+          "name": "03 · SH-03 · Customer registration / email entered"
+        },
+        {
+          "click": 662,
+          "name": "s142/Send code"
+        },
+        {
+          "navigate": 759,
+          "name": "03 · SH-03 · Customer registration / sending code"
+        },
+        {
+          "navigate": 509,
+          "name": "04 · SH-04 · Email-code verification"
+        },
+        {
+          "click": 547,
+          "name": "s53/Paste code"
+        },
+        {
+          "navigate": 786,
+          "name": "04 · SH-04 · Email-code verification / code entered"
+        },
+        {
+          "click": 822,
+          "name": "s235/Verify"
+        },
+        {
+          "navigate": 1050,
+          "name": "04 · SH-04 · Email-code verification / verification accepted simulation"
+        },
+        {
+          "navigate": 1092,
+          "name": "05 · SH-05 · Verification celebration / animation 1 - release"
+        },
+        {
+          "navigate": 1110,
+          "name": "05 · SH-05 · Verification celebration / animation 2 - drop"
+        },
+        {
+          "navigate": 551,
+          "name": "05 · SH-05 · Verification celebration"
+        },
+        {
+          "navigate": 572,
+          "name": "06 · CU-01 · Empty Customer Home"
+        },
+        {
+          "click": 616,
+          "name": "s93/Tab Account"
+        },
+        {
+          "navigate": 29834,
+          "name": "37 / AC-01 · Account"
+        },
+        {
+          "click": 29895,
+          "name": "My subscriptions"
+        },
+        {
+          "navigate": 21523,
+          "name": "31 / PL-04 · My subscription"
+        },
+        {
+          "click": 21542,
+          "name": "Continue"
+        },
+        {
+          "navigate": 15114,
+          "name": "28 / PL-01 · Plans"
+        }
+      ]
+    },
+    {
+      "name": "J02 Returning sign in",
+      "result": "PASS — static action evaluation",
+      "end": 572,
+      "trace": [
+        {
+          "click": 1569,
+          "name": "07 / SH-03 · empty/Email address"
+        },
+        {
+          "navigate": 1758,
+          "name": "07 / SH-03 · filled · Sign in"
+        },
+        {
+          "click": 1778,
+          "name": "07 / SH-03 · filled/Send verification code"
+        },
+        {
+          "navigate": 1840,
+          "name": "07 / SH-03 · sending · Sign in"
+        },
+        {
+          "navigate": 509,
+          "name": "04 · SH-04 · Email-code verification"
+        },
+        {
+          "click": 547,
+          "name": "s53/Paste code"
+        },
+        {
+          "navigate": 786,
+          "name": "04 · SH-04 · Email-code verification / code entered"
+        },
+        {
+          "click": 822,
+          "name": "s235/Verify"
+        },
+        {
+          "navigate": 1050,
+          "name": "04 · SH-04 · Email-code verification / verification accepted simulation"
+        },
+        {
+          "navigate": 572,
+          "name": "06 · CU-01 · Empty Customer Home"
+        }
+      ]
+    },
+    {
+      "name": "J02 Session recovery",
+      "result": "PASS — static action evaluation",
+      "end": 3226,
+      "trace": [
+        {
+          "click": 1600,
+          "name": "08 / SH-06 · expired/Send verification code"
+        },
+        {
+          "navigate": 1994,
+          "name": "08 / SH-06 · sending · Session expired"
+        },
+        {
+          "navigate": 509,
+          "name": "04 · SH-04 · Email-code verification"
+        },
+        {
+          "click": 547,
+          "name": "s53/Paste code"
+        },
+        {
+          "navigate": 786,
+          "name": "04 · SH-04 · Email-code verification / code entered"
+        },
+        {
+          "click": 822,
+          "name": "s235/Verify"
+        },
+        {
+          "navigate": 1050,
+          "name": "04 · SH-04 · Email-code verification / verification accepted simulation"
+        },
+        {
+          "navigate": 3226,
+          "name": "12 / BK-01 · restored · Start a pickup"
+        }
+      ]
+    },
+    {
+      "name": "J03 Saved Shop location through bins/contents/date",
+      "result": "PASS — static action evaluation",
+      "end": 5078,
+      "trace": [
+        {
+          "click": 1674,
+          "name": "Shop select target"
+        },
+        {
+          "navigate": 2434,
+          "name": "10 · CU-03 · multiple · Shop selected"
+        },
+        {
+          "click": 2475,
+          "name": "10 / CU-03 · multiple/Use this location"
+        },
+        {
+          "navigate": 3287,
+          "name": "12 / BK-01 · loading · Start a pickup"
+        },
+        {
+          "navigate": 3257,
+          "name": "12 / BK-01 · shop · Start a pickup"
+        },
+        {
+          "click": 3285,
+          "name": "12 / BK-01 · shop/Choose bins"
+        },
+        {
+          "navigate": 4882,
+          "name": "13 / BK-02 · bins"
+        },
+        {
+          "click": 4931,
+          "name": "Increase Medium"
+        },
+        {
+          "click": 4903,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        },
+        {
+          "click": 5067,
+          "name": "Tue 24 Nov"
+        },
+        {
+          "click": 5054,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        }
+      ]
+    },
+    {
+      "name": "J04 Loose-load vehicle branch",
+      "result": "PASS — static action evaluation",
+      "end": 5033,
+      "trace": [
+        {
+          "click": 4908,
+          "name": "Loose load"
+        },
+        {
+          "navigate": 5183,
+          "name": "13 / BK-02 · loose"
+        },
+        {
+          "click": 5225,
+          "name": "Loose load only"
+        },
+        {
+          "click": 5204,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4988,
+          "name": "Load notes"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4992,
+          "name": "15 / BK-04 · base"
+        },
+        {
+          "click": 5023,
+          "name": "Box vehicle"
+        },
+        {
+          "click": 5013,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        }
+      ]
+    },
+    {
+      "name": "J05 Washing optional default/none/all/subset and return",
+      "result": "PASS — static action evaluation",
+      "end": 8701,
+      "trace": [
+        {
+          "click": 1756,
+          "name": "12 / BK-01 · paygo/Choose bins"
+        },
+        {
+          "navigate": 4882,
+          "name": "13 / BK-02 · bins"
+        },
+        {
+          "click": 4931,
+          "name": "Increase Medium"
+        },
+        {
+          "click": 4903,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        },
+        {
+          "click": 5067,
+          "name": "Tue 24 Nov"
+        },
+        {
+          "click": 5054,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        },
+        {
+          "click": 5104,
+          "name": "All eligible bins"
+        },
+        {
+          "click": 5099,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5144,
+          "name": "18 / BK-08 · base"
+        },
+        {
+          "click": 5170,
+          "name": "Mon 30 Nov"
+        },
+        {
+          "click": 5165,
+          "name": "Continue"
+        },
+        {
+          "navigate": 8701,
+          "name": "19 / BK-09 · Photos & videos"
+        }
+      ]
+    },
+    {
+      "name": "J06 Booking verified payment and one confirmation",
+      "result": "PASS — static action evaluation",
+      "end": 8860,
+      "trace": [
+        {
+          "click": 1756,
+          "name": "12 / BK-01 · paygo/Choose bins"
+        },
+        {
+          "navigate": 4882,
+          "name": "13 / BK-02 · bins"
+        },
+        {
+          "click": 4931,
+          "name": "Increase Medium"
+        },
+        {
+          "click": 4903,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        },
+        {
+          "click": 5067,
+          "name": "Tue 24 Nov"
+        },
+        {
+          "click": 5054,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        },
+        {
+          "click": 5104,
+          "name": "All eligible bins"
+        },
+        {
+          "click": 5099,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5144,
+          "name": "18 / BK-08 · base"
+        },
+        {
+          "click": 5170,
+          "name": "Mon 30 Nov"
+        },
+        {
+          "click": 5165,
+          "name": "Continue"
+        },
+        {
+          "navigate": 8701,
+          "name": "19 / BK-09 · Photos & videos"
+        },
+        {
+          "click": 13679,
+          "name": "Skip for now"
+        },
+        {
+          "navigate": 8751,
+          "name": "20 / BK-10 · Review booking"
+        },
+        {
+          "click": 8772,
+          "name": "Continue to payment"
+        },
+        {
+          "navigate": 8832,
+          "name": "21 / BK-12 · Payment"
+        },
+        {
+          "click": 8850,
+          "name": "Continue to Paystack"
+        },
+        {
+          "navigate": 12555,
+          "name": "Simulated Paystack handoff"
+        },
+        {
+          "click": 12559,
+          "name": "Return success"
+        },
+        {
+          "navigate": 8832,
+          "name": "21 / BK-12 · Payment"
+        },
+        {
+          "click": 8850,
+          "name": "Continue to Paystack"
+        },
+        {
+          "click": 8850,
+          "name": "Continue to Paystack"
+        },
+        {
+          "navigate": 8860,
+          "name": "22 / BK-13 · Booking confirmed"
+        }
+      ]
+    },
+    {
+      "name": "J07 Confirmed record through history/details/washing/back/report",
+      "result": "PASS — static action evaluation",
+      "end": 8998,
+      "trace": [
+        {
+          "click": 1756,
+          "name": "12 / BK-01 · paygo/Choose bins"
+        },
+        {
+          "navigate": 4882,
+          "name": "13 / BK-02 · bins"
+        },
+        {
+          "click": 4931,
+          "name": "Increase Medium"
+        },
+        {
+          "click": 4903,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        },
+        {
+          "click": 5067,
+          "name": "Tue 24 Nov"
+        },
+        {
+          "click": 5054,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        },
+        {
+          "click": 5104,
+          "name": "All eligible bins"
+        },
+        {
+          "click": 5099,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5144,
+          "name": "18 / BK-08 · base"
+        },
+        {
+          "click": 5170,
+          "name": "Mon 30 Nov"
+        },
+        {
+          "click": 5165,
+          "name": "Continue"
+        },
+        {
+          "navigate": 8701,
+          "name": "19 / BK-09 · Photos & videos"
+        },
+        {
+          "click": 13679,
+          "name": "Skip for now"
+        },
+        {
+          "navigate": 8751,
+          "name": "20 / BK-10 · Review booking"
+        },
+        {
+          "click": 8772,
+          "name": "Continue to payment"
+        },
+        {
+          "navigate": 8832,
+          "name": "21 / BK-12 · Payment"
+        },
+        {
+          "click": 8850,
+          "name": "Continue to Paystack"
+        },
+        {
+          "navigate": 12555,
+          "name": "Simulated Paystack handoff"
+        },
+        {
+          "click": 12559,
+          "name": "Return success"
+        },
+        {
+          "navigate": 8832,
+          "name": "21 / BK-12 · Payment"
+        },
+        {
+          "click": 8850,
+          "name": "Continue to Paystack"
+        },
+        {
+          "click": 8850,
+          "name": "Continue to Paystack"
+        },
+        {
+          "navigate": 8860,
+          "name": "22 / BK-13 · Booking confirmed"
+        },
+        {
+          "click": 8878,
+          "name": "View booking"
+        },
+        {
+          "navigate": 8998,
+          "name": "24 / HI-02 · Booking details"
+        },
+        {
+          "click": 9008,
+          "name": "Back"
+        },
+        {
+          "navigate": 8892,
+          "name": "23 / HI-01 · My bookings"
+        },
+        {
+          "click": 8940,
+          "name": "Upcoming booking"
+        },
+        {
+          "navigate": 8998,
+          "name": "24 / HI-02 · Booking details"
+        },
+        {
+          "click": 9035,
+          "name": "Bin washing group"
+        },
+        {
+          "navigate": 14990,
+          "name": "26 / HI-04 · Bin washing"
+        },
+        {
+          "click": 15009,
+          "name": "View booking"
+        },
+        {
+          "navigate": 8998,
+          "name": "24 / HI-02 · Booking details"
+        },
+        {
+          "click": 13699,
+          "name": "Report an issue"
+        },
+        {
+          "navigate": 30129,
+          "name": "40 / AC-05 · Report an issue"
+        },
+        {
+          "click": 30139,
+          "name": "Back"
+        },
+        {
+          "navigate": 8998,
+          "name": "24 / HI-02 · Booking details"
+        }
+      ]
+    },
+    {
+      "name": "J08 Monthly purchase retains reviewed selection without bin events",
+      "result": "PASS — static action evaluation",
+      "end": 21523,
+      "trace": [
+        {
+          "click": 15157,
+          "name": "Choose monthly"
+        },
+        {
+          "navigate": 15186,
+          "name": "29 / PL-02 · Configure plan"
+        },
+        {
+          "click": 15234,
+          "name": "Increase Small"
+        },
+        {
+          "click": 15208,
+          "name": "Review plan"
+        },
+        {
+          "navigate": 15280,
+          "name": "30 / PL-03 · Review plan"
+        },
+        {
+          "click": 15302,
+          "name": "Continue to payment"
+        },
+        {
+          "overlay": 19794,
+          "name": "Payment"
+        },
+        {
+          "click": 19796,
+          "name": "Continue with Paystack"
+        },
+        {
+          "navigate": 19746,
+          "name": "Simulated Paystack · plan or amendment"
+        },
+        {
+          "click": 19750,
+          "name": "Return success"
+        },
+        {
+          "navigate": 15280,
+          "name": "30 / PL-03 · Review plan"
+        },
+        {
+          "overlay": 19794,
+          "name": "Payment"
+        },
+        {
+          "click": 19796,
+          "name": "Continue with Paystack"
+        },
+        {
+          "click": 19796,
+          "name": "Continue with Paystack"
+        },
+        {
+          "overlay": 19805,
+          "name": "Payment confirmed"
+        },
+        {
+          "click": 19809,
+          "name": "View subscription"
+        },
+        {
+          "navigate": 21523,
+          "name": "31 / PL-04 · My subscription"
+        }
+      ]
+    },
+    {
+      "name": "J09 Active allowance and renewal unavailable-date guard",
+      "result": "PASS — static action evaluation",
+      "end": 21594,
+      "trace": [
+        {
+          "click": 21542,
+          "name": "Continue"
+        },
+        {
+          "navigate": 21594,
+          "name": "32 / PL-06 · Renew subscription"
+        },
+        {
+          "click": 27892,
+          "name": "Review dates"
+        },
+        {
+          "overlay": 28012,
+          "name": "Collection dates unavailable"
+        }
+      ]
+    },
+    {
+      "name": "J10 Company original/temporary/washing/return stay separate",
+      "result": "PASS — static action evaluation",
+      "end": 21737,
+      "trace": [
+        {
+          "click": 21668,
+          "name": "Open original details"
+        },
+        {
+          "navigate": 21688,
+          "name": "34 / BN-02 · Bin details"
+        },
+        {
+          "click": 28097,
+          "name": "View washing progress"
+        },
+        {
+          "navigate": 14990,
+          "name": "26 / HI-04 · Bin washing"
+        },
+        {
+          "click": 15009,
+          "name": "View booking"
+        },
+        {
+          "navigate": 21737,
+          "name": "35 / BN-03 · Bin return"
+        }
+      ]
+    },
+    {
+      "name": "J11 All notification destinations resolve to owned records",
+      "result": "PASS — static action evaluation",
+      "end": 21737,
+      "trace": [
+        {
+          "click": 21900,
+          "name": "Temporary bin retrieved"
+        },
+        {
+          "overlay": 26255,
+          "name": "Service notification"
+        },
+        {
+          "click": 26257,
+          "name": "View record"
+        },
+        {
+          "navigate": 21737,
+          "name": "35 / BN-03 · Bin return"
+        }
+      ]
+    },
+    {
+      "name": "J12 Account/preferences/help/report/detail",
+      "result": "PASS — static action evaluation",
+      "end": 30233,
+      "trace": [
+        {
+          "click": 29918,
+          "name": "Notification preferences"
+        },
+        {
+          "navigate": 29960,
+          "name": "38 / AC-03 · Preferences"
+        },
+        {
+          "click": 29987,
+          "name": "Collection reminders preference"
+        },
+        {
+          "click": 29970,
+          "name": "Back"
+        },
+        {
+          "navigate": 29834,
+          "name": "37 / AC-01 · Account"
+        },
+        {
+          "click": 29925,
+          "name": "Help & support"
+        },
+        {
+          "navigate": 30042,
+          "name": "39 / AC-04 · Help & support"
+        },
+        {
+          "click": 30061,
+          "name": "Report an issue"
+        },
+        {
+          "navigate": 30129,
+          "name": "40 / AC-05 · Report an issue"
+        },
+        {
+          "click": 30147,
+          "name": "Submit issue"
+        },
+        {
+          "overlay": 33800,
+          "name": "Issue received"
+        },
+        {
+          "click": 33802,
+          "name": "View issue"
+        },
+        {
+          "navigate": 30233,
+          "name": "42 / AC-06 · Issue details"
+        }
+      ]
+    },
+    {
+      "name": "J13 Account/privacy/deletion/cancel/verify/submit/status",
+      "result": "PASS — static action evaluation",
+      "end": 38176,
+      "trace": [
+        {
+          "click": 29932,
+          "name": "Privacy & service information"
+        },
+        {
+          "navigate": 37503,
+          "name": "43 / AC-07 · Privacy & service information"
+        },
+        {
+          "click": 37513,
+          "name": "Back"
+        },
+        {
+          "navigate": 29834,
+          "name": "37 / AC-01 · Account"
+        },
+        {
+          "click": 29947,
+          "name": "Delete account"
+        },
+        {
+          "navigate": 37578,
+          "name": "44 / AC-08 · Delete account"
+        },
+        {
+          "click": 37597,
+          "name": "Request account deletion"
+        },
+        {
+          "overlay": 38835,
+          "name": "AC-09 · confirm · normal"
+        },
+        {
+          "click": 38844,
+          "name": "Cancel"
+        },
+        {
+          "click": 37597,
+          "name": "Request account deletion"
+        },
+        {
+          "overlay": 38835,
+          "name": "AC-09 · confirm · normal"
+        },
+        {
+          "click": 38846,
+          "name": "Verify identity"
+        },
+        {
+          "overlay": 38848,
+          "name": "AC-09 · code · normal"
+        },
+        {
+          "click": 38856,
+          "name": "Email code input"
+        },
+        {
+          "click": 38863,
+          "name": "Verify code"
+        },
+        {
+          "overlay": 38865,
+          "name": "AC-09 · verified · normal"
+        },
+        {
+          "click": 38877,
+          "name": "Submit deletion request"
+        },
+        {
+          "overlay": 38879,
+          "name": "AC-09 · pending · normal"
+        },
+        {
+          "navigate": 37626,
+          "name": "45 / AC-10 · Deletion request"
+        },
+        {
+          "click": 37645,
+          "name": "Check status"
+        },
+        {
+          "navigate": 38176,
+          "name": "45 / AC-10 · action"
+        }
+      ]
+    },
+    {
+      "name": "C1 Shop review literal regression",
+      "result": "PASS — static action evaluation",
+      "end": 8832,
+      "trace": [
+        {
+          "click": 1756,
+          "name": "12 / BK-01 · paygo/Choose bins"
+        },
+        {
+          "navigate": 4882,
+          "name": "13 / BK-02 · bins"
+        },
+        {
+          "click": 4931,
+          "name": "Increase Medium"
+        },
+        {
+          "click": 4903,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        },
+        {
+          "click": 5067,
+          "name": "Tue 24 Nov"
+        },
+        {
+          "click": 5054,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        },
+        {
+          "click": 5104,
+          "name": "All eligible bins"
+        },
+        {
+          "click": 5099,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5144,
+          "name": "18 / BK-08 · base"
+        },
+        {
+          "click": 5170,
+          "name": "Mon 30 Nov"
+        },
+        {
+          "click": 5165,
+          "name": "Continue"
+        },
+        {
+          "navigate": 8701,
+          "name": "19 / BK-09 · Photos & videos"
+        },
+        {
+          "click": 13679,
+          "name": "Skip for now"
+        },
+        {
+          "navigate": 8751,
+          "name": "20 / BK-10 · Review booking"
+        },
+        {
+          "click": 8772,
+          "name": "Continue to payment"
+        },
+        {
+          "navigate": 8832,
+          "name": "21 / BK-12 · Payment"
+        }
+      ]
+    },
+    {
+      "name": "J05 Optional temporary replacement adds its sample fee once",
+      "result": "PASS — static action evaluation",
+      "end": 5078,
+      "trace": [
+        {
+          "click": 1756,
+          "name": "12 / BK-01 · paygo/Choose bins"
+        },
+        {
+          "navigate": 4882,
+          "name": "13 / BK-02 · bins"
+        },
+        {
+          "click": 4931,
+          "name": "Increase Medium"
+        },
+        {
+          "click": 4903,
+          "name": "Continue"
+        },
+        {
+          "navigate": 4945,
+          "name": "14 / BK-03 · base"
+        },
+        {
+          "click": 4966,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5033,
+          "name": "16 / BK-05 · base"
+        },
+        {
+          "click": 5067,
+          "name": "Tue 24 Nov"
+        },
+        {
+          "click": 5054,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        },
+        {
+          "click": 5104,
+          "name": "All eligible bins"
+        },
+        {
+          "click": 5099,
+          "name": "Continue"
+        },
+        {
+          "navigate": 5144,
+          "name": "18 / BK-08 · base"
+        },
+        {
+          "click": 5170,
+          "name": "Mon 30 Nov"
+        },
+        {
+          "click": 5165,
+          "name": "Continue"
+        },
+        {
+          "navigate": 8701,
+          "name": "19 / BK-09 · Photos & videos"
+        },
+        {
+          "click": 8711,
+          "name": "Back"
+        },
+        {
+          "navigate": 5144,
+          "name": "18 / BK-08 · base"
+        },
+        {
+          "click": 5154,
+          "name": "Back"
+        },
+        {
+          "navigate": 5078,
+          "name": "17 / BK-06 · none"
+        },
+        {
+          "click": 5141,
+          "name": "Temporary replacement"
+        },
+        {
+          "overlay": 7413,
+          "name": "BK-07 · optional"
+        },
+        {
+          "click": 7439,
+          "name": "Increase TempM"
+        },
+        {
+          "click": 7454,
+          "name": "Use replacements"
+        }
+      ]
+    },
+    {
+      "name": "C4 First-use help does not preselect an unassigned bin",
+      "result": "PASS — static action evaluation",
+      "end": 30129,
+      "trace": [
+        {
+          "navigate": 456,
+          "name": "02 · SH-02 · Welcome"
+        },
+        {
+          "click": 471,
+          "name": "s15/Get started"
+        },
+        {
+          "navigate": 482,
+          "name": "03 · SH-03 · Customer registration"
+        },
+        {
+          "click": 500,
+          "name": "s35/Email field"
+        },
+        {
+          "navigate": 639,
+          "name": "03 · SH-03 · Customer registration / email entered"
+        },
+        {
+          "click": 662,
+          "name": "s142/Send code"
+        },
+        {
+          "navigate": 759,
+          "name": "03 · SH-03 · Customer registration / sending code"
+        },
+        {
+          "navigate": 509,
+          "name": "04 · SH-04 · Email-code verification"
+        },
+        {
+          "click": 547,
+          "name": "s53/Paste code"
+        },
+        {
+          "navigate": 786,
+          "name": "04 · SH-04 · Email-code verification / code entered"
+        },
+        {
+          "click": 822,
+          "name": "s235/Verify"
+        },
+        {
+          "navigate": 1050,
+          "name": "04 · SH-04 · Email-code verification / verification accepted simulation"
+        },
+        {
+          "navigate": 1092,
+          "name": "05 · SH-05 · Verification celebration / animation 1 - release"
+        },
+        {
+          "navigate": 1110,
+          "name": "05 · SH-05 · Verification celebration / animation 2 - drop"
+        },
+        {
+          "navigate": 551,
+          "name": "05 · SH-05 · Verification celebration"
+        },
+        {
+          "navigate": 572,
+          "name": "06 · CU-01 · Empty Customer Home"
+        },
+        {
+          "click": 616,
+          "name": "s93/Tab Account"
+        },
+        {
+          "navigate": 29834,
+          "name": "37 / AC-01 · Account"
+        },
+        {
+          "click": 29925,
+          "name": "Help & support"
+        },
+        {
+          "navigate": 30042,
+          "name": "39 / AC-04 · Help & support"
+        },
+        {
+          "click": 30061,
+          "name": "Report an issue"
+        },
+        {
+          "navigate": 30129,
+          "name": "40 / AC-05 · Report an issue"
+        }
+      ]
+    },
+    {
+      "name": "C4 First-use deletion reflects a subsequently purchased plan",
+      "result": "PASS — static action evaluation",
+      "end": 39258,
+      "trace": [
+        {
+          "navigate": 456,
+          "name": "02 · SH-02 · Welcome"
+        },
+        {
+          "click": 471,
+          "name": "s15/Get started"
+        },
+        {
+          "navigate": 482,
+          "name": "03 · SH-03 · Customer registration"
+        },
+        {
+          "click": 500,
+          "name": "s35/Email field"
+        },
+        {
+          "navigate": 639,
+          "name": "03 · SH-03 · Customer registration / email entered"
+        },
+        {
+          "click": 662,
+          "name": "s142/Send code"
+        },
+        {
+          "navigate": 759,
+          "name": "03 · SH-03 · Customer registration / sending code"
+        },
+        {
+          "navigate": 509,
+          "name": "04 · SH-04 · Email-code verification"
+        },
+        {
+          "click": 547,
+          "name": "s53/Paste code"
+        },
+        {
+          "navigate": 786,
+          "name": "04 · SH-04 · Email-code verification / code entered"
+        },
+        {
+          "click": 822,
+          "name": "s235/Verify"
+        },
+        {
+          "navigate": 1050,
+          "name": "04 · SH-04 · Email-code verification / verification accepted simulation"
+        },
+        {
+          "navigate": 1092,
+          "name": "05 · SH-05 · Verification celebration / animation 1 - release"
+        },
+        {
+          "navigate": 1110,
+          "name": "05 · SH-05 · Verification celebration / animation 2 - drop"
+        },
+        {
+          "navigate": 551,
+          "name": "05 · SH-05 · Verification celebration"
+        },
+        {
+          "navigate": 572,
+          "name": "06 · CU-01 · Empty Customer Home"
+        },
+        {
+          "click": 616,
+          "name": "s93/Tab Account"
+        },
+        {
+          "navigate": 29834,
+          "name": "37 / AC-01 · Account"
+        },
+        {
+          "click": 29895,
+          "name": "My subscriptions"
+        },
+        {
+          "navigate": 21523,
+          "name": "31 / PL-04 · My subscription"
+        },
+        {
+          "click": 21542,
+          "name": "Continue"
+        },
+        {
+          "navigate": 15114,
+          "name": "28 / PL-01 · Plans"
+        },
+        {
+          "click": 15157,
+          "name": "Choose monthly"
+        },
+        {
+          "navigate": 15186,
+          "name": "29 / PL-02 · Configure plan"
+        },
+        {
+          "click": 15208,
+          "name": "Review plan"
+        },
+        {
+          "navigate": 15280,
+          "name": "30 / PL-03 · Review plan"
+        },
+        {
+          "click": 15302,
+          "name": "Continue to payment"
+        },
+        {
+          "overlay": 19794,
+          "name": "Payment"
+        },
+        {
+          "click": 19796,
+          "name": "Continue with Paystack"
+        },
+        {
+          "navigate": 19746,
+          "name": "Simulated Paystack · plan or amendment"
+        },
+        {
+          "click": 19750,
+          "name": "Return success"
+        },
+        {
+          "navigate": 15280,
+          "name": "30 / PL-03 · Review plan"
+        },
+        {
+          "overlay": 19794,
+          "name": "Payment"
+        },
+        {
+          "click": 19796,
+          "name": "Continue with Paystack"
+        },
+        {
+          "click": 19796,
+          "name": "Continue with Paystack"
+        },
+        {
+          "overlay": 19805,
+          "name": "Payment confirmed"
+        },
+        {
+          "click": 19809,
+          "name": "View subscription"
+        },
+        {
+          "navigate": 21523,
+          "name": "31 / PL-04 · My subscription"
+        },
+        {
+          "click": 21534,
+          "name": "Back"
+        },
+        {
+          "navigate": 29834,
+          "name": "37 / AC-01 · Account"
+        },
+        {
+          "click": 29947,
+          "name": "Delete account"
+        },
+        {
+          "navigate": 37951,
+          "name": "44 / AC-08 · subscription"
+        },
+        {
+          "click": 37970,
+          "name": "Request account deletion"
+        },
+        {
+          "overlay": 38835,
+          "name": "AC-09 · confirm · normal"
+        },
+        {
+          "click": 38846,
+          "name": "Verify identity"
+        },
+        {
+          "overlay": 38848,
+          "name": "AC-09 · code · normal"
+        },
+        {
+          "click": 38856,
+          "name": "Email code input"
+        },
+        {
+          "click": 38863,
+          "name": "Verify code"
+        },
+        {
+          "overlay": 38865,
+          "name": "AC-09 · verified · normal"
+        },
+        {
+          "click": 38877,
+          "name": "Submit deletion request"
+        },
+        {
+          "overlay": 38879,
+          "name": "AC-09 · pending · normal"
+        },
+        {
+          "navigate": 39258,
+          "name": "45 / AC-10 · Request received · subscription"
+        }
+      ]
+    }
+  ]
+}

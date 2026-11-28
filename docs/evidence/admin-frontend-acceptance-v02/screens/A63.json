@@ -1,0 +1,98 @@
+{
+  "id": "A63",
+  "route": "/profit-loss",
+  "heading": "Provisional profit and loss",
+  "text": "Provisional profit and loss28 Feb · Spintex / Baatsona · Updated 10:40OverviewIncomeAdjustmentsProfit & lossReportsSynthetic sources · 2027-02-01 to 2027-02-28 · Recorded/provisional basis · O7 unresolvedReporting periodReporting period presetCustomTodayThis weekThis monthThis yearSelected fixture dayFixture dayReport start dateReport end dateInclude undated source snapshots separatelyToday/week/month/year use the current clock. Future 2027 fixtures retain their actual dates. Undated snapshots are not attributed to a transaction period.Provisional basis — incompleteProfit: Not calculated — required costing or recognition policies unresolved.Earned service revenueNot calculated — O1/O7Fuel consumedNot measuredStock consumed / asset depreciationNot calculatedRecognised financial lossesNot calculated — physical investigations are separateReporting basisSource-backed partial information; no verified net-profit figureProfit area contextAll area contextsBaatsonaProfit vehicle contextAll vehicle contextsGA-2418-24GA-3260-24GA-DEMO-10GA-DEMO-11Profit service contextAccepted price components — not earned revenuePAY-B01-03Operational source · Collection · GH₵20.00Earned amount not calculated.PAY-B01-03Operational source · Special date · GH₵15.00Earned amount not calculated.PAY-B01-03Operational source · Washing · GH₵7.00Earned amount not calculated.PAY-B01-04Operational source · Collection · GH₵20.00Earned amount not calculated.PAY-B01-06Operational source · Received payment snapshot · GH₵20.00Earned amount not calculated.PAY-DEMO-FULL-07B07 financial study · Pre-service financial study · GH₵100.00Earned amount not calculated.Provisional cost sourcesB08 purchasing source · Vehicle maintenance · Accepted provisionalGH₵450.00 known subtotal · 1 source recordsB08 purchasing source · Communication and software · Accepted provisionalGH₵180.00 known subtotal · 1 source recordsB09 supported expenditure source · Waste disposal · Accepted provisionalGH₵120.00 known subtotal · 1 source recordsScroll horizontally for more columns.Source / cohortDate / basisCategory / statusRecorded amount / unitSource evidenceEXP-REPAIR-DEMO-01B08 purchasing source2027-02-17Original expense source date; O7 recognition provisionalVehicle maintenanceAccepted provisionalGH₵450.00Provisional source costSource detailsOriginal 45000; current 45000; paid 15000 pesewas. Invoice INV-REPAIR-DEMO-01; payment is not another cost.repair-receipt-demo.pdfSUP-DEMO-02EXP-NET-DEMO-01B08 purchasing source2027-02-16Original expense source date; O7 recognition provisionalCommunication and softwareAccepted provisionalGH₵180.00Provisional source costSource detailsOriginal 20000; current 18000; paid 18000 pesewas. Invoice none; payment is not another cost.internet-receipt-demo.pdfEXP-FLOAT-120B09 supported expenditure source2027-02-17Original expense source date; O7 recognition provisionalWaste disposalAccepted provisionalGH₵120.00Provisional source costSource detailsOriginal 12000; current 12000; paid 0 pesewas. Invoice none; payment is not another cost.B09-SPEND-120EMP-007Salary terms — payment is not another expenseScroll horizontally for more columns.Source / cohortDate / basisCategory / statusRecorded amount / unitSource evidenceSAL-YAW-FEBB09 payroll sourceDate not loaded2027-02-01 to 2027-02-28Full overlapping salary period; not prorated daily expenseSalary obligationSource reviewGH₵1,650.00Recorded terms; O7 recognition provisionalSource detailsOriginal 170000; current 165000; paid 0; outstanding 165000 pesewas. Salary payment does not add expense.B09 agreed synthetic terms; original 1,700 corrected onceEMP-007SAL-ABENA-FEBB09 payroll sourceDate not loaded2027-02-01 to 2027-02-28Full overlapping salary period; not prorated daily expenseSalary obligationSource reviewGH₵1,200.00Recorded terms; O7 recognition provisionalSource detailsOriginal 120000; current 120000; paid 120000; outstanding 0 pesewas. Salary payment does not add expense.B09 agreed synthetic 1,200; no Driver access impliedEMP-DEMO-011Unallocated operating costsNo precise service, area, vehicle or route profit is inferred. These dated costs lack supported area/vehicle attribution.Scroll horizontally for more columns.Source / cohortDate / basisCategory / statusRecorded amount / unitSource evidenceEXP-REPAIR-DEMO-01B08 purchasing source2027-02-17Original expense source date; O7 recognition provisionalVehicle maintenanceAccepted provisionalGH₵450.00Provisional source costSource detailsOriginal 45000; current 45000; paid 15000 pesewas. Invoice INV-REPAIR-DEMO-01; payment is not another cost.repair-receipt-demo.pdfSUP-DEMO-02EXP-NET-DEMO-01B08 purchasing source2027-02-16Original expense source date; O7 recognition provisionalCommunication and softwareAccepted provisionalGH₵180.00Provisional source costSource detailsOriginal 20000; current 18000; paid 18000 pesewas. Invoice none; payment is not another cost.internet-receipt-demo.pdfEXP-FLOAT-120B09 supported expenditure source2027-02-17Original expense source date; O7 recognition provisionalWaste disposalAccepted provisionalGH₵120.00Provisional source costSource detailsOriginal 12000; current 12000; paid 0 pesewas. Invoice none; payment is not another cost.B09-SPEND-120EMP-007Physical fuel context — consumption and financial loss unmeasuredInspect fuel sourcesNo dated source rows match this scope. Undated sources remain separate.Asset and incident context — no assumed depreciation or lossB10 property investigation · Suspected missing · Investigation / financial treatment unresolvedNot calculated · 1 amounts unavailable · 1 source recordsInspect assets and incidents sources",
+  "buttons": [],
+  "links": [
+    {
+      "text": "Overview",
+      "href": "/financial-overview"
+    },
+    {
+      "text": "Income",
+      "href": "/income-ledger"
+    },
+    {
+      "text": "Adjustments",
+      "href": "/financial-adjustments"
+    },
+    {
+      "text": "Profit & loss",
+      "href": "/profit-loss"
+    },
+    {
+      "text": "Reports",
+      "href": "/reports"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "PAY-B01-04",
+      "href": "/payments/PAY-B01-04"
+    },
+    {
+      "text": "PAY-B01-06",
+      "href": "/payments/PAY-B01-06"
+    },
+    {
+      "text": "PAY-DEMO-FULL-07",
+      "href": "/payments/PAY-DEMO-FULL-07"
+    },
+    {
+      "text": "EXP-REPAIR-DEMO-01",
+      "href": "/expenses/EXP-REPAIR-DEMO-01"
+    },
+    {
+      "text": "EXP-NET-DEMO-01",
+      "href": "/expenses/EXP-NET-DEMO-01"
+    },
+    {
+      "text": "EXP-FLOAT-120",
+      "href": "/expenses/EXP-FLOAT-120"
+    },
+    {
+      "text": "SAL-YAW-FEB",
+      "href": "/salary-periods/SAL-FEB-DEMO-01"
+    },
+    {
+      "text": "SAL-ABENA-FEB",
+      "href": "/salary-periods/SAL-FEB-DEMO-01"
+    },
+    {
+      "text": "EXP-REPAIR-DEMO-01",
+      "href": "/expenses/EXP-REPAIR-DEMO-01"
+    },
+    {
+      "text": "EXP-NET-DEMO-01",
+      "href": "/expenses/EXP-NET-DEMO-01"
+    },
+    {
+      "text": "EXP-FLOAT-120",
+      "href": "/expenses/EXP-FLOAT-120"
+    },
+    {
+      "text": "Inspect fuel sources",
+      "href": "/reports?start=2027-02-01&end=2027-02-28&cohort=&service=&areaId=&customerId=&employeeId=&driverId=&vehicleId=&supplierId=&status=&includeUndated=false&kind=Fuel"
+    },
+    {
+      "text": "Inspect assets and incidents sources",
+      "href": "/reports?start=2027-02-01&end=2027-02-28&cohort=&service=&areaId=&customerId=&employeeId=&driverId=&vehicleId=&supplierId=&status=&includeUndated=false&kind=Assets+and+incidents"
+    }
+  ],
+  "inputs": 8,
+  "rows": 8,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

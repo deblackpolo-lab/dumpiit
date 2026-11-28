@@ -1,0 +1,14 @@
+{
+  "ids": [
+    5030,
+    5818,
+    5857,
+    5896,
+    5935,
+    5974,
+    6963,
+    7262,
+    7959
+  ],
+  "reason": "Live vehicle body and fixed footer used the same feedback binding. Hide redundant body message consistently; preserve one visible footer recovery message and disabled Continue where appropriate."
+}

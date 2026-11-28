@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-17",
+  "application": "Installed Windows FigCraft0.18.1, attached7979",
+  "method": "Actual Sky clicks and wheel scrolling in visible FigCraft presenters. Reviewer fixture starts and explicitly sized studies are prototype aids, not mobile runtimes.",
+  "checks": [
+    {
+      "name": "Normal13 quantities",
+      "observed": "Small plus/minus:0→1→0 and20→32→20. Medium plus/minus:1→2→1 and20→40→20. Scroll down exposes the complete Large card, both controls and clearance above the fixed summary. Large plus/minus:0→1→0 and20→52→20. Heading/location and footer stay fixed."
+    },
+    {
+      "name": "Binned forward path",
+      "observed": "Continue13→14 retains one Medium/general waste/20. Continue14 skips15 to16. Choose custom24Nov:35. Continue17 starts with No washing highlighted, qty0 and35."
+    },
+    {
+      "name": "One eligible bin / all selected",
+      "observed": "Medium washing plus givesqty1, washing7, subtotal42 and All bins highlighted. No washing becomes neutral. Back16 retains selected24Nov and42; Continue17 retainsqty1/42 and All bins."
+    },
+    {
+      "name": "Partial and all multi-bin washing",
+      "observed": "Existing outside-phone Multiple bins/wash subset launcher seeds Small1/Medium2 with wash0/1: neither preset highlighted, washing7 and59. Click All bins: Small1/Medium2 selected, washing18 and70, All bins highlighted. No washing:qty0/0 and52, No washing highlighted, replacement/return-cleared feedback. Selecting All again confirms qty1/2,18 and70 agree."
+    },
+    {
+      "name": "Compact13 study6815",
+      "observed": "375×667 design study: actual wheel scrolling reaches the end and exposes the full Large card and plus/minus above the fixed footer. Large plus/minus changes0→1→0 and20→52→20. All three options can be reached through the scroll region."
+    },
+    {
+      "name": "Enlarged13 study7114",
+      "observed": "390×844 explicit enlarged-text study: wheel scrolling reaches the complete172-high Large card, including both52-high quantity targets and24 bottom padding. Large plus/minus changes0→1→0 and20→52→20."
+    },
+    {
+      "name": "Static visual review",
+      "observed": "Inspected actual13/15 exports, full-Large focus, All/partial/No-washing focus, compact/enlarged overviews and final six-screen overview. Vehicle illustrations larger with retained radio and included/upgrade wording. Confirmed scrolled13 overview shows all three complete cards. Final No-washing capture checked after confirmation export."
+    }
+  ],
+  "notClaimed": [
+    "The compact/enlarged quantity studies exercise scroll and quantity actions; their other static controls do not constitute a complete size-specific journey.",
+    "Vehicle branch logic was source-compared against v0.3; no new full loose-load click replay in this pass.",
+    "Not every error, stock, included-plan, Shop or return branch was click-replayed in v0.4.",
+    "No native Android/iOS runtime, OS keyboard, Dynamic Type, screen-reader, provider, booking or backend tests."
+  ]
+}

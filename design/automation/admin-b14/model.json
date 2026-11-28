@@ -1,0 +1,1349 @@
+{
+  "source": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft",
+  "outputPath": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+  "sourceSHA256": "b7e32f734e82c891276f75cdf5d40a9e781be318c3b8829d602125ef91f7edda",
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143,
+    "b07Sidebar": 37306,
+    "b08Sidebar": 37417,
+    "b09Sidebar": 42495,
+    "b10Sidebar": 46849,
+    "b11Sidebar": 53056,
+    "financeSidebar": 37306,
+    "supportSidebar": 61476
+  },
+  "priorPages": {
+    "main": 61540,
+    "layouts": 61541,
+    "dialogs": 61542,
+    "review": 61543
+  },
+  "document": 23,
+  "names": {
+    "70": "Roles and permissions",
+    "71": "Audit history",
+    "72": "Settings and policy configuration",
+    "73": "Imports and opening balances",
+    "74": "System recovery and background jobs",
+    "75": "Pickup-media deletion monitor"
+  },
+  "regs": {
+    "70": "AW-21.01",
+    "71": "AW-21.02",
+    "72": "AW-21.03",
+    "73": "AW-21.04",
+    "74": "AW-21.05",
+    "75": "AW-21.06"
+  },
+  "pages": {
+    "main": 65919,
+    "layouts": 65920,
+    "dialogs": 65921,
+    "review": 65922
+  },
+  "main": {
+    "70": {
+      "num": 70,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65923,
+      "view": 66184,
+      "body": 66185,
+      "content": 66257
+    },
+    "71": {
+      "num": 71,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65924,
+      "view": 66406,
+      "body": 66407,
+      "content": 66479
+    },
+    "72": {
+      "num": 72,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65925,
+      "view": 66655,
+      "body": 66656,
+      "content": 66728
+    },
+    "73": {
+      "num": 73,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65926,
+      "view": 66870,
+      "body": 66871,
+      "content": 66943
+    },
+    "74": {
+      "num": 74,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65927,
+      "view": 67172,
+      "body": 67173,
+      "content": 67245
+    },
+    "75": {
+      "num": 75,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65928,
+      "view": 67413,
+      "body": 67414,
+      "content": 67486
+    }
+  },
+  "screens": [
+    {
+      "num": 70,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65923,
+      "view": 66184,
+      "body": 66185,
+      "content": 66257
+    },
+    {
+      "num": 71,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65924,
+      "view": 66406,
+      "body": 66407,
+      "content": 66479
+    },
+    {
+      "num": 72,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65925,
+      "view": 66655,
+      "body": 66656,
+      "content": 66728
+    },
+    {
+      "num": 73,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65926,
+      "view": 66870,
+      "body": 66871,
+      "content": 66943
+    },
+    {
+      "num": 74,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65927,
+      "view": 67172,
+      "body": 67173,
+      "content": 67245
+    },
+    {
+      "num": 75,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 65928,
+      "view": 67413,
+      "body": 67414,
+      "content": 67486
+    },
+    {
+      "num": 70,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 65929,
+      "view": 67618,
+      "body": 67619,
+      "content": 67691
+    },
+    {
+      "num": 71,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 65930,
+      "view": 67840,
+      "body": 67841,
+      "content": 67913
+    },
+    {
+      "num": 72,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 65931,
+      "view": 68089,
+      "body": 68090,
+      "content": 68162
+    },
+    {
+      "num": 73,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 65932,
+      "view": 68304,
+      "body": 68305,
+      "content": 68377
+    },
+    {
+      "num": 74,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 65933,
+      "view": 68606,
+      "body": 68607,
+      "content": 68679
+    },
+    {
+      "num": 75,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 65934,
+      "view": 68847,
+      "body": 68848,
+      "content": 68920
+    },
+    {
+      "num": 70,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 65935,
+      "view": 69021,
+      "body": 69022,
+      "content": 69094
+    },
+    {
+      "num": 71,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 65936,
+      "view": 69221,
+      "body": 69222,
+      "content": 69294
+    },
+    {
+      "num": 72,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 65937,
+      "view": 69448,
+      "body": 69449,
+      "content": 69521
+    },
+    {
+      "num": 73,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 65938,
+      "view": 69632,
+      "body": 69633,
+      "content": 69705
+    },
+    {
+      "num": 74,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 65939,
+      "view": 69921,
+      "body": 69922,
+      "content": 69994
+    },
+    {
+      "num": 75,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 65940,
+      "view": 70140,
+      "body": 70141,
+      "content": 70213
+    }
+  ],
+  "dialogs": {
+    "Dirty draft": {
+      "root": 65941,
+      "body": 65943,
+      "view": 65942,
+      "w": 552
+    },
+    "Staff access": {
+      "root": 65949,
+      "body": 65951,
+      "view": 65950,
+      "w": 772
+    },
+    "Permission change": {
+      "root": 65957,
+      "body": 65959,
+      "view": 65958,
+      "w": 772
+    },
+    "Invitation review": {
+      "root": 65965,
+      "body": 65967,
+      "view": 65966,
+      "w": 712
+    },
+    "Audit event": {
+      "root": 65973,
+      "body": 65975,
+      "view": 65974,
+      "w": 792
+    },
+    "Audit filters": {
+      "root": 65981,
+      "body": 65983,
+      "view": 65982,
+      "w": 672
+    },
+    "Audit export preview": {
+      "root": 65989,
+      "body": 65991,
+      "view": 65990,
+      "w": 732
+    },
+    "Setting editor": {
+      "root": 65997,
+      "body": 65999,
+      "view": 65998,
+      "w": 752
+    },
+    "Setting impact review": {
+      "root": 66005,
+      "body": 66007,
+      "view": 66006,
+      "w": 752
+    },
+    "Import source and mapping": {
+      "root": 66013,
+      "body": 66015,
+      "view": 66014,
+      "w": 812
+    },
+    "Import row review": {
+      "root": 66021,
+      "body": 66023,
+      "view": 66022,
+      "w": 772
+    },
+    "Import confirmation": {
+      "root": 66029,
+      "body": 66031,
+      "view": 66030,
+      "w": 772
+    },
+    "Background job": {
+      "root": 66037,
+      "body": 66039,
+      "view": 66038,
+      "w": 792
+    },
+    "Retry review": {
+      "root": 66045,
+      "body": 66047,
+      "view": 66046,
+      "w": 752
+    },
+    "Backup status": {
+      "root": 66053,
+      "body": 66055,
+      "view": 66054,
+      "w": 752
+    },
+    "Cleanup task": {
+      "root": 66061,
+      "body": 66063,
+      "view": 66062,
+      "w": 792
+    },
+    "Cleanup retry": {
+      "root": 66069,
+      "body": 66071,
+      "view": 66070,
+      "w": 752
+    },
+    "Source record": {
+      "root": 66077,
+      "body": 66079,
+      "view": 66078,
+      "w": 792
+    },
+    "Related configuration": {
+      "root": 66085,
+      "body": 66087,
+      "view": 66086,
+      "w": 712
+    },
+    "Access unavailable": {
+      "root": 66093,
+      "body": 66095,
+      "view": 66094,
+      "w": 632
+    },
+    "B14 scenarios": {
+      "root": 66101,
+      "body": 66103,
+      "view": 66102,
+      "w": 852
+    },
+    "Existing-grant proposal review": {
+      "root": 71302,
+      "body": 71304,
+      "view": 71303,
+      "w": 752
+    }
+  },
+  "launcher": 71086,
+  "V": {
+    "b14screen": "VariableID:2789",
+    "b14viewportWidth": "VariableID:2790",
+    "b14session": "VariableID:2791",
+    "b14read": "VariableID:2792",
+    "b14write": "VariableID:2793",
+    "b14roles": "VariableID:2794",
+    "b14audit": "VariableID:2795",
+    "b14settings": "VariableID:2796",
+    "b14imports": "VariableID:2797",
+    "b14system": "VariableID:2798",
+    "b14media": "VariableID:2799",
+    "b14sensitive": "VariableID:2800",
+    "b14fresh": "VariableID:2801",
+    "b14sourceAvailable": "VariableID:2802",
+    "b14load": "VariableID:2803",
+    "b14query": "VariableID:2804",
+    "b14filter": "VariableID:2805",
+    "b14concurrent": "VariableID:2806",
+    "b14dirty": "VariableID:2807",
+    "b14errorShow": "VariableID:2808",
+    "b14error": "VariableID:2809",
+    "b14infoShow": "VariableID:2810",
+    "b14info": "VariableID:2811",
+    "b14staff": "VariableID:2812",
+    "b14driverActive": "VariableID:2813",
+    "b14permissionStage": "VariableID:2814",
+    "b14permissionReason": "VariableID:2815",
+    "b14reauth": "VariableID:2816",
+    "b14authorityKnown": "VariableID:2817",
+    "b14permissionFail": "VariableID:2818",
+    "b14permissionEffects": "VariableID:2819",
+    "b14proposalCancelled": "VariableID:2820",
+    "b14inviteExpired": "VariableID:2821",
+    "b14inviteStage": "VariableID:2822",
+    "b14eventKind": "VariableID:2823",
+    "b14eventClass": "VariableID:2824",
+    "b14settingStage": "VariableID:2825",
+    "b14settingContact": "VariableID:2826",
+    "b14settingDraft": "VariableID:2827",
+    "b14settingValid": "VariableID:2828",
+    "b14settingFail": "VariableID:2829",
+    "b14settingEffects": "VariableID:2830",
+    "b14settingReauth": "VariableID:2831",
+    "b14importType": "VariableID:2832",
+    "b14importStage": "VariableID:2833",
+    "b14sourceChosen": "VariableID:2834",
+    "b14mappingValid": "VariableID:2835",
+    "b14rowCorrected": "VariableID:2836",
+    "b14partialAck": "VariableID:2837",
+    "b14importFail": "VariableID:2838",
+    "b14importEffects": "VariableID:2839",
+    "b14importUsed": "VariableID:2840",
+    "b14importedCount": "VariableID:2841",
+    "b14openingBasis": "VariableID:2842",
+    "b14wrongFile": "VariableID:2843",
+    "b14job": "VariableID:2844",
+    "b14jobStage": "VariableID:2845",
+    "b14jobReason": "VariableID:2846",
+    "b14jobFail": "VariableID:2847",
+    "b14jobEvidence": "VariableID:2848",
+    "b14jobUsed": "VariableID:2849",
+    "b14jobEffects": "VariableID:2850",
+    "b14jobAttempts": "VariableID:2851",
+    "b14backupAvailable": "VariableID:2852",
+    "b14cleanupStage": "VariableID:2853",
+    "b14cleanupReason": "VariableID:2854",
+    "b14cleanupFail": "VariableID:2855",
+    "b14storageEvidence": "VariableID:2856",
+    "b14originalDeleted": "VariableID:2857",
+    "b14derivativeDeleted": "VariableID:2858",
+    "b14cacheAck": "VariableID:2859",
+    "b14lateUpload": "VariableID:2860",
+    "b14sourceKind": "VariableID:2861",
+    "b14newPayments": "VariableID:2862",
+    "b14newBookings": "VariableID:2863",
+    "b14newEntitlements": "VariableID:2864",
+    "b14newCompletions": "VariableID:2865",
+    "b14binMovements": "VariableID:2866",
+    "b14stockMovements": "VariableID:2867",
+    "b14salaryPayments": "VariableID:2868",
+    "b14refunds": "VariableID:2869",
+    "b14notificationDuplicates": "VariableID:2870",
+    "b14openingPosted": "VariableID:2871",
+    "b14incomeEffects": "VariableID:2872",
+    "b14expenseEffects": "VariableID:2873",
+    "b14employmentChanged": "VariableID:2874",
+    "b14historyErased": "VariableID:2875",
+    "b14assignmentsReassigned": "VariableID:2876",
+    "b14bookingsCancelled": "VariableID:2877",
+    "b14custodyErased": "VariableID:2878",
+    "b14mediaRestored": "VariableID:2879",
+    "b14retentionExtended": "VariableID:2880",
+    "b14policyFinalised": "VariableID:2881",
+    "b14binsUsed": "VariableID:2882",
+    "b14employeesUsed": "VariableID:2883",
+    "b14binsCount": "VariableID:2884",
+    "b14employeesCount": "VariableID:2885",
+    "b14canRead": "VariableID:2886",
+    "b14ready": "VariableID:2887",
+    "b14denied": "VariableID:2888",
+    "b14loading": "VariableID:2889",
+    "b14empty": "VariableID:2890",
+    "b14failed": "VariableID:2891",
+    "b14noResults": "VariableID:2892",
+    "b14stale": "VariableID:2893",
+    "b14canRoles": "VariableID:2894",
+    "b14canAudit": "VariableID:2895",
+    "b14canSettings": "VariableID:2896",
+    "b14canImports": "VariableID:2897",
+    "b14canSystem": "VariableID:2898",
+    "b14canMedia": "VariableID:2899",
+    "b14offRoles": "VariableID:2900",
+    "b14offSettings": "VariableID:2901",
+    "b14offImports": "VariableID:2902",
+    "b14offSystem": "VariableID:2903",
+    "b14offMedia": "VariableID:2904",
+    "b14staffYaw": "VariableID:2905",
+    "b14staffInactive": "VariableID:2906",
+    "b14canRevoke": "VariableID:2907",
+    "b14permissionIdle": "VariableID:2908",
+    "b14permissionReview": "VariableID:2909",
+    "b14permissionPending": "VariableID:2910",
+    "b14permissionDone": "VariableID:2911",
+    "b14permissionFailed": "VariableID:2912",
+    "b14permissionApproval": "VariableID:2913",
+    "b14settingIdle": "VariableID:2914",
+    "b14settingReview": "VariableID:2915",
+    "b14settingPending": "VariableID:2916",
+    "b14settingDone": "VariableID:2917",
+    "b14settingFailed": "VariableID:2918",
+    "b14importReview": "VariableID:2919",
+    "b14importPending": "VariableID:2920",
+    "b14importDone": "VariableID:2921",
+    "b14importFailed": "VariableID:2922",
+    "b14importBins": "VariableID:2923",
+    "b14importEmployees": "VariableID:2924",
+    "b14importOpening": "VariableID:2925",
+    "b14importUnitError": "VariableID:2926",
+    "b14importRows": "VariableID:2927",
+    "b14canApplyImport": "VariableID:2928",
+    "b14jobIdle": "VariableID:2929",
+    "b14jobReview": "VariableID:2930",
+    "b14jobPending": "VariableID:2931",
+    "b14jobProcessing": "VariableID:2932",
+    "b14jobDone": "VariableID:2933",
+    "b14jobFailed": "VariableID:2934",
+    "b14jobConflict": "VariableID:2935",
+    "b14cleanupIdle": "VariableID:2936",
+    "b14cleanupReview": "VariableID:2937",
+    "b14cleanupPending": "VariableID:2938",
+    "b14cleanupProcessing": "VariableID:2939",
+    "b14cleanupDone": "VariableID:2940",
+    "b14cleanupFailed": "VariableID:2941",
+    "b14allDeleted": "VariableID:2942",
+    "b14sourceMasked": "VariableID:2943",
+    "b14staffName": "VariableID:2944",
+    "b14staffRef": "VariableID:2945",
+    "b14employment": "VariableID:2946",
+    "b14driverState": "VariableID:2947",
+    "b14staffScope": "VariableID:2948",
+    "b14permissionBefore": "VariableID:2949",
+    "b14permissionAfter": "VariableID:2950",
+    "b14permissionResult": "VariableID:2951",
+    "b14auditRef": "VariableID:2952",
+    "b14auditActor": "VariableID:2953",
+    "b14auditAction": "VariableID:2954",
+    "b14auditSource": "VariableID:2955",
+    "b14auditBefore": "VariableID:2956",
+    "b14auditAfter": "VariableID:2957",
+    "b14auditReason": "VariableID:2958",
+    "b14auditOutcome": "VariableID:2959",
+    "b14auditCorrelation": "VariableID:2960",
+    "b14auditEvidence": "VariableID:2961",
+    "b14auditScope": "VariableID:2962",
+    "b14settingState": "VariableID:2963",
+    "b14importCategory": "VariableID:2964",
+    "b14importSource": "VariableID:2965",
+    "b14importBasis": "VariableID:2966",
+    "b14importTotals": "VariableID:2967",
+    "b14rowOneState": "VariableID:2968",
+    "b14rowTwoState": "VariableID:2969",
+    "b14rowThreeState": "VariableID:2970",
+    "b14importResult": "VariableID:2971",
+    "b14jobRef": "VariableID:2972",
+    "b14jobType": "VariableID:2973",
+    "b14jobSource": "VariableID:2974",
+    "b14jobState": "VariableID:2975",
+    "b14jobAttempt": "VariableID:2976",
+    "b14jobResult": "VariableID:2977",
+    "b14cleanupState": "VariableID:2978",
+    "b14originalState": "VariableID:2979",
+    "b14derivativeState": "VariableID:2980",
+    "b14cacheState": "VariableID:2981",
+    "b14cleanupResult": "VariableID:2982",
+    "b14sourceTitle": "VariableID:2983",
+    "b14sourceRef": "VariableID:2984",
+    "b14sourceFacts": "VariableID:2985",
+    "b14sourceStatus": "VariableID:2986",
+    "b14sourceEvidence": "VariableID:2987",
+    "b14yawAccess": "VariableID:2988",
+    "b14scheduleState": "VariableID:2989",
+    "b14rowReviewRef": "VariableID:2990",
+    "b14rowReviewFacts": "VariableID:2991",
+    "b14rowReviewState": "VariableID:2992",
+    "b14rowInvalid": "VariableID:2993",
+    "b14eventRow0": "VariableID:2994",
+    "b14eventRow1": "VariableID:2995",
+    "b14eventRow2": "VariableID:2996",
+    "b14eventRow3": "VariableID:2997",
+    "b14eventRow4": "VariableID:2998",
+    "b14eventRow5": "VariableID:2999",
+    "b14importApplyOff": "VariableID:3000",
+    "b14auditCancelVisible": "VariableID:3001",
+    "b14auditRevokeVisible": "VariableID:3002",
+    "b14auditConfigVisible": "VariableID:3003",
+    "b14auditJobVisible": "VariableID:3004",
+    "b14cancelledPermissionReason": "VariableID:3005",
+    "b14revokedPermissionReason": "VariableID:3006",
+    "b14publishedContactValue": "VariableID:3007",
+    "b14recordedJobReason": "VariableID:3008",
+    "b14grantReason": "VariableID:3009",
+    "b14grantIdle": "VariableID:3010",
+    "b14grantPending": "VariableID:3011"
+  },
+  "raw": {
+    "screen": 70,
+    "viewportWidth": 1440,
+    "session": true,
+    "read": true,
+    "write": true,
+    "roles": true,
+    "audit": true,
+    "settings": true,
+    "imports": true,
+    "system": true,
+    "media": true,
+    "sensitive": false,
+    "fresh": true,
+    "sourceAvailable": true,
+    "load": 0,
+    "query": 0,
+    "filter": 0,
+    "concurrent": false,
+    "dirty": false,
+    "errorShow": false,
+    "error": "",
+    "infoShow": false,
+    "info": "",
+    "staff": 0,
+    "driverActive": true,
+    "permissionStage": 0,
+    "permissionReason": "",
+    "reauth": false,
+    "authorityKnown": true,
+    "permissionFail": false,
+    "permissionEffects": 0,
+    "proposalCancelled": false,
+    "inviteExpired": false,
+    "inviteStage": 0,
+    "eventKind": 0,
+    "eventClass": 0,
+    "settingStage": 0,
+    "settingContact": "support@example.test",
+    "settingDraft": "support@example.test",
+    "settingValid": true,
+    "settingFail": false,
+    "settingEffects": 0,
+    "settingReauth": false,
+    "importType": 0,
+    "importStage": 0,
+    "sourceChosen": true,
+    "mappingValid": true,
+    "rowCorrected": false,
+    "partialAck": false,
+    "importFail": false,
+    "importEffects": 0,
+    "importUsed": false,
+    "importedCount": 0,
+    "openingBasis": false,
+    "wrongFile": false,
+    "job": 0,
+    "jobStage": 0,
+    "jobReason": "",
+    "jobFail": false,
+    "jobEvidence": true,
+    "jobUsed": false,
+    "jobEffects": 0,
+    "jobAttempts": 0,
+    "backupAvailable": true,
+    "cleanupStage": 0,
+    "cleanupReason": "",
+    "cleanupFail": false,
+    "storageEvidence": true,
+    "originalDeleted": true,
+    "derivativeDeleted": false,
+    "cacheAck": false,
+    "lateUpload": true,
+    "sourceKind": 0,
+    "newPayments": 0,
+    "newBookings": 0,
+    "newEntitlements": 0,
+    "newCompletions": 0,
+    "binMovements": 0,
+    "stockMovements": 0,
+    "salaryPayments": 0,
+    "refunds": 0,
+    "notificationDuplicates": 0,
+    "openingPosted": 0,
+    "incomeEffects": 0,
+    "expenseEffects": 0,
+    "employmentChanged": false,
+    "historyErased": false,
+    "assignmentsReassigned": false,
+    "bookingsCancelled": false,
+    "custodyErased": false,
+    "mediaRestored": false,
+    "retentionExtended": false,
+    "policyFinalised": false,
+    "binsUsed": false,
+    "employeesUsed": false,
+    "binsCount": 0,
+    "employeesCount": 0
+  },
+  "defaults": {
+    "b14screen": 70,
+    "b14viewportWidth": 1440,
+    "b14session": true,
+    "b14read": true,
+    "b14write": true,
+    "b14roles": true,
+    "b14audit": true,
+    "b14settings": true,
+    "b14imports": true,
+    "b14system": true,
+    "b14media": true,
+    "b14sensitive": false,
+    "b14fresh": true,
+    "b14sourceAvailable": true,
+    "b14load": 0,
+    "b14query": 0,
+    "b14filter": 0,
+    "b14concurrent": false,
+    "b14dirty": false,
+    "b14errorShow": false,
+    "b14error": "",
+    "b14infoShow": false,
+    "b14info": "",
+    "b14staff": 0,
+    "b14driverActive": true,
+    "b14permissionStage": 0,
+    "b14permissionReason": "",
+    "b14reauth": false,
+    "b14authorityKnown": true,
+    "b14permissionFail": false,
+    "b14permissionEffects": 0,
+    "b14proposalCancelled": false,
+    "b14inviteExpired": false,
+    "b14inviteStage": 0,
+    "b14eventKind": 0,
+    "b14eventClass": 0,
+    "b14settingStage": 0,
+    "b14settingContact": "support@example.test",
+    "b14settingDraft": "support@example.test",
+    "b14settingValid": true,
+    "b14settingFail": false,
+    "b14settingEffects": 0,
+    "b14settingReauth": false,
+    "b14importType": 0,
+    "b14importStage": 0,
+    "b14sourceChosen": true,
+    "b14mappingValid": true,
+    "b14rowCorrected": false,
+    "b14partialAck": false,
+    "b14importFail": false,
+    "b14importEffects": 0,
+    "b14importUsed": false,
+    "b14importedCount": 0,
+    "b14openingBasis": false,
+    "b14wrongFile": false,
+    "b14job": 0,
+    "b14jobStage": 0,
+    "b14jobReason": "",
+    "b14jobFail": false,
+    "b14jobEvidence": true,
+    "b14jobUsed": false,
+    "b14jobEffects": 0,
+    "b14jobAttempts": 0,
+    "b14backupAvailable": true,
+    "b14cleanupStage": 0,
+    "b14cleanupReason": "",
+    "b14cleanupFail": false,
+    "b14storageEvidence": true,
+    "b14originalDeleted": true,
+    "b14derivativeDeleted": false,
+    "b14cacheAck": false,
+    "b14lateUpload": true,
+    "b14sourceKind": 0,
+    "b14newPayments": 0,
+    "b14newBookings": 0,
+    "b14newEntitlements": 0,
+    "b14newCompletions": 0,
+    "b14binMovements": 0,
+    "b14stockMovements": 0,
+    "b14salaryPayments": 0,
+    "b14refunds": 0,
+    "b14notificationDuplicates": 0,
+    "b14openingPosted": 0,
+    "b14incomeEffects": 0,
+    "b14expenseEffects": 0,
+    "b14employmentChanged": false,
+    "b14historyErased": false,
+    "b14assignmentsReassigned": false,
+    "b14bookingsCancelled": false,
+    "b14custodyErased": false,
+    "b14mediaRestored": false,
+    "b14retentionExtended": false,
+    "b14policyFinalised": false,
+    "b14binsUsed": false,
+    "b14employeesUsed": false,
+    "b14binsCount": 0,
+    "b14employeesCount": 0,
+    "b14canRead": false,
+    "b14ready": false,
+    "b14denied": false,
+    "b14loading": false,
+    "b14empty": false,
+    "b14failed": false,
+    "b14noResults": false,
+    "b14stale": false,
+    "b14canRoles": false,
+    "b14canAudit": false,
+    "b14canSettings": false,
+    "b14canImports": false,
+    "b14canSystem": false,
+    "b14canMedia": false,
+    "b14offRoles": false,
+    "b14offSettings": false,
+    "b14offImports": false,
+    "b14offSystem": false,
+    "b14offMedia": false,
+    "b14staffYaw": false,
+    "b14staffInactive": false,
+    "b14canRevoke": false,
+    "b14permissionIdle": false,
+    "b14permissionReview": false,
+    "b14permissionPending": false,
+    "b14permissionDone": false,
+    "b14permissionFailed": false,
+    "b14permissionApproval": false,
+    "b14settingIdle": false,
+    "b14settingReview": false,
+    "b14settingPending": false,
+    "b14settingDone": false,
+    "b14settingFailed": false,
+    "b14importReview": false,
+    "b14importPending": false,
+    "b14importDone": false,
+    "b14importFailed": false,
+    "b14importBins": false,
+    "b14importEmployees": false,
+    "b14importOpening": false,
+    "b14importUnitError": false,
+    "b14importRows": false,
+    "b14canApplyImport": false,
+    "b14jobIdle": false,
+    "b14jobReview": false,
+    "b14jobPending": false,
+    "b14jobProcessing": false,
+    "b14jobDone": false,
+    "b14jobFailed": false,
+    "b14jobConflict": false,
+    "b14cleanupIdle": false,
+    "b14cleanupReview": false,
+    "b14cleanupPending": false,
+    "b14cleanupProcessing": false,
+    "b14cleanupDone": false,
+    "b14cleanupFailed": false,
+    "b14allDeleted": false,
+    "b14sourceMasked": false,
+    "b14staffName": "",
+    "b14staffRef": "",
+    "b14employment": "",
+    "b14driverState": "",
+    "b14staffScope": "",
+    "b14permissionBefore": "",
+    "b14permissionAfter": "",
+    "b14permissionResult": "",
+    "b14auditRef": "",
+    "b14auditActor": "",
+    "b14auditAction": "",
+    "b14auditSource": "",
+    "b14auditBefore": "",
+    "b14auditAfter": "",
+    "b14auditReason": "",
+    "b14auditOutcome": "",
+    "b14auditCorrelation": "",
+    "b14auditEvidence": "",
+    "b14auditScope": "",
+    "b14settingState": "",
+    "b14importCategory": "",
+    "b14importSource": "",
+    "b14importBasis": "",
+    "b14importTotals": "",
+    "b14rowOneState": "",
+    "b14rowTwoState": "",
+    "b14rowThreeState": "",
+    "b14importResult": "",
+    "b14jobRef": "",
+    "b14jobType": "",
+    "b14jobSource": "",
+    "b14jobState": "",
+    "b14jobAttempt": "",
+    "b14jobResult": "",
+    "b14cleanupState": "",
+    "b14originalState": "",
+    "b14derivativeState": "",
+    "b14cacheState": "",
+    "b14cleanupResult": "",
+    "b14sourceTitle": "",
+    "b14sourceRef": "",
+    "b14sourceFacts": "",
+    "b14sourceStatus": "",
+    "b14sourceEvidence": "",
+    "b14yawAccess": "",
+    "b14scheduleState": "",
+    "b14rowReviewRef": "",
+    "b14rowReviewFacts": "",
+    "b14rowReviewState": "",
+    "b14rowInvalid": false,
+    "b14eventRow0": true,
+    "b14eventRow1": true,
+    "b14eventRow2": true,
+    "b14eventRow3": true,
+    "b14eventRow4": true,
+    "b14eventRow5": true,
+    "b14importApplyOff": false,
+    "b14auditCancelVisible": false,
+    "b14auditRevokeVisible": false,
+    "b14auditConfigVisible": false,
+    "b14auditJobVisible": false,
+    "b14cancelledPermissionReason": "",
+    "b14revokedPermissionReason": "",
+    "b14publishedContactValue": "",
+    "b14recordedJobReason": "",
+    "b14grantReason": "",
+    "b14grantIdle": true,
+    "b14grantPending": false
+  },
+  "scenarios": [
+    [
+      "Baseline · Access review",
+      70,
+      {}
+    ],
+    [
+      "Journey A · Permission proposal",
+      70,
+      {}
+    ],
+    [
+      "Journey B · Driver revocation",
+      70,
+      {}
+    ],
+    [
+      "Journey C · Existing-bin import",
+      73,
+      {}
+    ],
+    [
+      "Journey D · Background recovery",
+      74,
+      {}
+    ],
+    [
+      "Journey E · Media cleanup failure",
+      75,
+      {}
+    ],
+    [
+      "Journey F · Contact configuration",
+      72,
+      {}
+    ],
+    [
+      "Read-only access management",
+      70,
+      {
+        "write": false
+      }
+    ],
+    [
+      "Permission denied · Existing scope",
+      70,
+      {
+        "roles": false
+      }
+    ],
+    [
+      "Expired authorised session",
+      70,
+      {
+        "session": false
+      }
+    ],
+    [
+      "Inactive employee / app access",
+      70,
+      {
+        "staff": 1
+      }
+    ],
+    [
+      "Expired invitation",
+      70,
+      {
+        "inviteExpired": true
+      }
+    ],
+    [
+      "Stale permission matrix",
+      70,
+      {
+        "fresh": false
+      }
+    ],
+    [
+      "Conflicting permission source",
+      70,
+      {
+        "concurrent": true
+      }
+    ],
+    [
+      "Approval authority unresolved",
+      70,
+      {
+        "authorityKnown": false
+      }
+    ],
+    [
+      "Access save fails once",
+      70,
+      {
+        "permissionFail": true
+      }
+    ],
+    [
+      "Driver revoked · Work retained",
+      70,
+      {
+        "driverActive": false,
+        "permissionEffects": 1,
+        "permissionStage": 3,
+        "permissionReason": "Synthetic revocation; retain all unfinished work and records."
+      }
+    ],
+    [
+      "Audit history",
+      71,
+      {}
+    ],
+    [
+      "Audit restricted event",
+      71,
+      {
+        "eventKind": 5
+      }
+    ],
+    [
+      "Audit source unavailable",
+      71,
+      {
+        "sourceAvailable": false
+      }
+    ],
+    [
+      "Audit query fails",
+      71,
+      {
+        "load": 3
+      }
+    ],
+    [
+      "Invalid contact draft",
+      72,
+      {
+        "settingDraft": "invalid-address",
+        "settingValid": false
+      }
+    ],
+    [
+      "Settings conflict",
+      72,
+      {
+        "concurrent": true
+      }
+    ],
+    [
+      "Settings save fails once",
+      72,
+      {
+        "settingFail": true
+      }
+    ],
+    [
+      "Opening balances · O7 unset",
+      73,
+      {
+        "importType": 2
+      }
+    ],
+    [
+      "Employee / Driver identity import",
+      73,
+      {
+        "importType": 1
+      }
+    ],
+    [
+      "Wrong measured fuel unit",
+      73,
+      {
+        "importType": 3
+      }
+    ],
+    [
+      "Wrong import file type",
+      73,
+      {
+        "wrongFile": true
+      }
+    ],
+    [
+      "Missing mapping",
+      73,
+      {
+        "mappingValid": false
+      }
+    ],
+    [
+      "Import fails once",
+      73,
+      {
+        "importFail": true
+      }
+    ],
+    [
+      "Background retry fails once",
+      74,
+      {
+        "jobFail": true
+      }
+    ],
+    [
+      "Background result unknown",
+      74,
+      {
+        "jobEvidence": false
+      }
+    ],
+    [
+      "Stale background task",
+      74,
+      {
+        "fresh": false
+      }
+    ],
+    [
+      "Conflicting job source",
+      74,
+      {
+        "concurrent": true
+      }
+    ],
+    [
+      "Payment verification uncertain",
+      74,
+      {
+        "job": 2
+      }
+    ],
+    [
+      "Offline acceptance conflict",
+      74,
+      {
+        "job": 3
+      }
+    ],
+    [
+      "Backup status unavailable",
+      74,
+      {
+        "backupAvailable": false
+      }
+    ],
+    [
+      "Cleanup retry fails once",
+      75,
+      {
+        "cleanupFail": true
+      }
+    ],
+    [
+      "Cleanup storage result unknown",
+      75,
+      {
+        "storageEvidence": false
+      }
+    ],
+    [
+      "Cleanup storage acknowledged / cache pending",
+      75,
+      {
+        "derivativeDeleted": true,
+        "cleanupStage": 4
+      }
+    ],
+    [
+      "Cleanup all acknowledgements · Isolated fixture",
+      75,
+      {
+        "derivativeDeleted": true,
+        "cacheAck": true,
+        "cleanupStage": 4
+      }
+    ],
+    [
+      "Cleanup original + derivative unconfirmed",
+      75,
+      {
+        "originalDeleted": false
+      }
+    ],
+    [
+      "Source unavailable",
+      75,
+      {
+        "sourceAvailable": false
+      }
+    ],
+    [
+      "Current workspace · Loading",
+      0,
+      {
+        "load": 1
+      }
+    ],
+    [
+      "Current workspace · Truly empty",
+      0,
+      {
+        "load": 2
+      }
+    ],
+    [
+      "Current workspace · Load failure",
+      0,
+      {
+        "load": 3
+      }
+    ],
+    [
+      "Current workspace · No results",
+      0,
+      {
+        "query": 1
+      }
+    ],
+    [
+      "Current workspace · Clear states",
+      0,
+      {
+        "load": 0,
+        "query": 0,
+        "fresh": true
+      }
+    ]
+  ],
+  "additionalHandlerIDs": [
+    71144,
+    71157,
+    71170,
+    71183,
+    71196,
+    71209,
+    71222,
+    71235,
+    71248,
+    71261,
+    71274,
+    71287,
+    71307,
+    71326,
+    71328,
+    71334,
+    71337
+  ],
+  "refinementApplied": true,
+  "coverageFinalApplied": true
+}

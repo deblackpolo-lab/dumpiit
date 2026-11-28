@@ -1,0 +1,72 @@
+{
+  "id": "A20",
+  "route": "/customers",
+  "heading": "Customer and business accounts",
+  "text": "Customer and business accountsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40SubscriptionsCustomersDriversSearch accountsAccount typeAll typesHouseholdBusinessStatusAll statusesActive sampleInactive sampleClearCreate synthetic accountAccount / identityContactLocations / statusLinked workActionKofi OwusuCUS-B01-1 · Householdkofi.owusu@example.testPhone not recorded1 locationsActive sample1 bookings1 company bin allocations0 subscription recordsOpen Kofi OwusuBaatsona ClinicCUS-B01-2 · Businessbaatsona.clinic@example.testPhone not recorded1 locationsActive sample1 bookings0 company bin allocations1 subscription recordsOpen Baatsona ClinicAdjoa AsareCUS-B01-3 · Householdadjoa.asare@example.testPhone not recorded1 locationsActive sample1 bookings1 company bin allocations0 subscription recordsOpen Adjoa AsareKwesi AppiahCUS-B01-4 · Householdkwesi.appiah@example.testPhone not recorded1 locationsActive sample1 bookings0 company bin allocations0 subscription recordsOpen Kwesi AppiahAbena AddoCUS-B01-5 · Householdabena.addo@example.testPhone not recorded1 locationsActive sample1 bookings0 company bin allocations1 subscription recordsOpen Abena AddoKojo AddyCUS-B01-6 · Householdkojo.addy@example.testPhone not recorded1 locationsActive sample1 bookings0 company bin allocations0 subscription recordsOpen Kojo AddyAma MensahCUS-AMA · Householdama.mensah@example.testPhone not recorded1 locationsActive sample3 bookings2 company bin allocations1 subscription recordsOpen Ama MensahMensah StoresCUS-MENSAH · Businessmensah.stores@example.testPhone not recorded2 locationsActive sample0 bookings2 company bin allocations0 subscription recordsOpen Mensah StoresEsi AddoCUS-ESI · Householdesi.addo@example.testPhone not recorded1 locationsActive sample0 bookings0 company bin allocations0 subscription recordsOpen Esi Addo",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Create synthetic account",
+      "href": "/customers/new"
+    },
+    {
+      "text": "Open Kofi Owusu",
+      "href": "/customers/CUS-B01-1"
+    },
+    {
+      "text": "Open Baatsona Clinic",
+      "href": "/customers/CUS-B01-2"
+    },
+    {
+      "text": "Open Adjoa Asare",
+      "href": "/customers/CUS-B01-3"
+    },
+    {
+      "text": "Open Kwesi Appiah",
+      "href": "/customers/CUS-B01-4"
+    },
+    {
+      "text": "Open Abena Addo",
+      "href": "/customers/CUS-B01-5"
+    },
+    {
+      "text": "Open Kojo Addy",
+      "href": "/customers/CUS-B01-6"
+    },
+    {
+      "text": "Open Ama Mensah",
+      "href": "/customers/CUS-AMA"
+    },
+    {
+      "text": "Open Mensah Stores",
+      "href": "/customers/CUS-MENSAH"
+    },
+    {
+      "text": "Open Esi Addo",
+      "href": "/customers/CUS-ESI"
+    }
+  ],
+  "inputs": 3,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

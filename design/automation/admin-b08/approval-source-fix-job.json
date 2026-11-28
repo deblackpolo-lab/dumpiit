@@ -1,0 +1,1 @@
+{"name":"batch","arguments":{"document":3,"label":"B08 · Keep approval evidence linked to its order","commands":[{"command":"variable.bind","params":{"ids":[41992],"field":"characters","variable":"VariableID:1428"}}],"onError":"abort"}}

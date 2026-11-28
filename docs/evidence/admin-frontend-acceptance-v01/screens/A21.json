@@ -1,0 +1,103 @@
+{
+  "id": "A21",
+  "route": "/customers/CUS-AMA",
+  "heading": "Customer account details",
+  "text": "Customer account detailsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40SubscriptionsCustomersDriversBack to accountsEdit account / addressesReview related issuesAma Mensah · HouseholdCUS-AMA · Active sample · Verification simulatedOverviewLocationsBookingsPlansBinsPaymentsHistorySupport coordinationView customer support casesSUP-B13-DEMO-01 · OpenDEL-027 · Request receivedAccount-deletion coordinationAccount and contactama.mensah@example.testPhone not recordedSynthetic account · identity verification simulated.No staff privileges are granted by this account.Service addressesPrimary service location · Primary22 Baatsona Road · Spintex / BaatsonaAccepted booking and handover addresses retain their snapshots.SubscriptionsSUB-FEB-AMA · Active sample · 4 included collectionsCompany-owned bin custodyDMP-M01 · Ready at depot · return owedWashing: Washed · Original return owed · 15 Feb · 09:00–12:00TMP-M01 · With Ama Mensah · retrieval and included rubbish owedAccepted location: 22 Baatsona RoadOpen physical return workflowInspect shared operational bin recordsPhysical handovers use the shared bin workflow. The same original, replacement and included rubbish are tracked separately. ",
+  "buttons": [
+    {
+      "text": "Edit account / addresses",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Overview",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Locations",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Bookings",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Plans",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Bins",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Payments",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "History",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Back to accounts",
+      "href": "/customers"
+    },
+    {
+      "text": "Review related issues",
+      "href": "/attention?q=Ama%20Mensah"
+    },
+    {
+      "text": "View customer support cases",
+      "href": "/support?customer=CUS-AMA"
+    },
+    {
+      "text": "SUP-B13-DEMO-01",
+      "href": "/support/SUP-B13-DEMO-01"
+    },
+    {
+      "text": "DEL-027",
+      "href": "/deletion-requests?request=DEL-027"
+    },
+    {
+      "text": "Account-deletion coordination",
+      "href": "/deletion-requests?customer=CUS-AMA"
+    },
+    {
+      "text": "SUB-FEB-AMA",
+      "href": "/subscriptions/SUB-FEB-AMA"
+    },
+    {
+      "text": "Open physical return workflow",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Inspect shared operational bin records",
+      "href": "/routes?view=bins"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

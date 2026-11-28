@@ -1,0 +1,89 @@
+[
+  {
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b06/checks.mjs",
+    "passed": 22,
+    "total": 22,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b07/checks.mjs",
+    "passed": 27,
+    "total": 27,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+    "sourceAssertions": "design/automation/admin-b08/checks.mjs",
+    "passed": 26,
+    "total": 26,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B09",
+    "native": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b09/checks.mjs",
+    "passed": 25,
+    "total": 25,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b10/checks.mjs",
+    "passed": 25,
+    "total": 25,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B11",
+    "native": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b11/checks.mjs",
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder",
+    "passed": 28,
+    "total": 28
+  },
+  {
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b12/checks.mjs",
+    "passed": 28,
+    "total": 28,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b13/checks.mjs",
+    "passed": 20,
+    "total": 20,
+    "failures": [],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  },
+  {
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+    "sourceAssertions": "design/automation/admin-b14/checks.mjs",
+    "passed": 33,
+    "total": 34,
+    "failures": [
+      {
+        "name": "All actual action references resolve and important workflows are reachable",
+        "pass": false,
+        "error": "The expression evaluated to a falsy value:\n\n  assert(ids.has(a.dest))\n"
+      }
+    ],
+    "method": "Selected prior assertions executed anew against actual saved native archive actions; original evidence writes suppressed/remapped to audit folder"
+  }
+]

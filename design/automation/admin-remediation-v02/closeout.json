@@ -1,0 +1,794 @@
+{
+  "at": "2026-11-25T08:25:39.164Z",
+  "artifact": {
+    "path": "design/DumpIt-Admin-Acceptance-v0.2.figcraft",
+    "bytes": 59539998,
+    "sha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded",
+    "document": 27
+  },
+  "primaries": 75,
+  "widthStudies": 150,
+  "masters": 38,
+  "variables": 3077,
+  "dialogs": 243,
+  "mappings": [
+    {
+      "original": 161,
+      "assembly": 779,
+      "name": "A01 · Dashboard · 1440 · main"
+    },
+    {
+      "original": 163,
+      "assembly": 959,
+      "name": "A02 · Bookings · 1440 · main"
+    },
+    {
+      "original": 165,
+      "assembly": 1444,
+      "name": "A03 · Booking details · 1440 · main"
+    },
+    {
+      "original": 167,
+      "assembly": 1649,
+      "name": "A04 · Dispatch and assignment · 1440 · main"
+    },
+    {
+      "original": 169,
+      "assembly": 1791,
+      "name": "A05 · Routes and collection monitoring · 1440 · main"
+    },
+    {
+      "original": 171,
+      "assembly": 2091,
+      "name": "A06 · Admin access and session recovery · 1440 · main"
+    },
+    {
+      "original": 19192,
+      "assembly": 20130,
+      "name": "A21 · Customer account details · 1440 · main"
+    },
+    {
+      "original": 20222,
+      "assembly": 20325,
+      "name": "Value"
+    },
+    {
+      "original": 28061,
+      "assembly": 29246,
+      "name": "A33 · Return task details · 1440"
+    },
+    {
+      "original": 32239,
+      "assembly": 33565,
+      "name": "A39 · Settlement details · 1440"
+    },
+    {
+      "original": 42576,
+      "assembly": 43026,
+      "name": "A49 · Business accounts and cashbook · 1440"
+    },
+    {
+      "original": 66114,
+      "assembly": 65311,
+      "name": "Dashboard"
+    },
+    {
+      "original": 66124,
+      "assembly": 65321,
+      "name": "Bookings"
+    }
+  ],
+  "roots": [
+    {
+      "screen": "A01",
+      "canonical": 161,
+      "assembly": 779,
+      "batch": "B01",
+      "represented": true
+    },
+    {
+      "screen": "A02",
+      "canonical": 163,
+      "assembly": 959,
+      "batch": "B01",
+      "represented": true
+    },
+    {
+      "screen": "A03",
+      "canonical": 165,
+      "assembly": 1444,
+      "batch": "B01",
+      "represented": true
+    },
+    {
+      "screen": "A04",
+      "canonical": 167,
+      "assembly": 1649,
+      "batch": "B01",
+      "represented": true
+    },
+    {
+      "screen": "A05",
+      "canonical": 169,
+      "assembly": 1791,
+      "batch": "B01",
+      "represented": true
+    },
+    {
+      "screen": "A06",
+      "canonical": 171,
+      "assembly": 2091,
+      "batch": "B01",
+      "represented": true
+    },
+    {
+      "screen": "A07",
+      "canonical": 9260,
+      "assembly": 9700,
+      "batch": "B02",
+      "represented": true
+    },
+    {
+      "screen": "A08",
+      "canonical": 9262,
+      "assembly": 9958,
+      "batch": "B02",
+      "represented": true
+    },
+    {
+      "screen": "A09",
+      "canonical": 9264,
+      "assembly": 10279,
+      "batch": "B02",
+      "represented": true
+    },
+    {
+      "screen": "A10",
+      "canonical": 9266,
+      "assembly": 10539,
+      "batch": "B02",
+      "represented": true
+    },
+    {
+      "screen": "A11",
+      "canonical": 9268,
+      "assembly": 10773,
+      "batch": "B02",
+      "represented": true
+    },
+    {
+      "screen": "A12",
+      "canonical": 14287,
+      "assembly": 14494,
+      "batch": "B03",
+      "represented": true
+    },
+    {
+      "screen": "A13",
+      "canonical": 14288,
+      "assembly": 14844,
+      "batch": "B03",
+      "represented": true
+    },
+    {
+      "screen": "A14",
+      "canonical": 14289,
+      "assembly": 15041,
+      "batch": "B03",
+      "represented": true
+    },
+    {
+      "screen": "A15",
+      "canonical": 14290,
+      "assembly": 15244,
+      "batch": "B03",
+      "represented": true
+    },
+    {
+      "screen": "A16",
+      "canonical": 14291,
+      "assembly": 15451,
+      "batch": "B03",
+      "represented": true
+    },
+    {
+      "screen": "A17",
+      "canonical": 14292,
+      "assembly": 15710,
+      "batch": "B03",
+      "represented": true
+    },
+    {
+      "screen": "A18",
+      "canonical": 19189,
+      "assembly": 19377,
+      "batch": "B04",
+      "represented": true
+    },
+    {
+      "screen": "A19",
+      "canonical": 19190,
+      "assembly": 19591,
+      "batch": "B04",
+      "represented": true
+    },
+    {
+      "screen": "A20",
+      "canonical": 19191,
+      "assembly": 19914,
+      "batch": "B04",
+      "represented": true
+    },
+    {
+      "screen": "A21",
+      "canonical": 19192,
+      "assembly": 20130,
+      "batch": "B04",
+      "represented": true
+    },
+    {
+      "screen": "A22",
+      "canonical": 19193,
+      "assembly": 20574,
+      "batch": "B04",
+      "represented": true
+    },
+    {
+      "screen": "A23",
+      "canonical": 19194,
+      "assembly": 20790,
+      "batch": "B04",
+      "represented": true
+    },
+    {
+      "screen": "A24",
+      "canonical": 24489,
+      "assembly": 24658,
+      "batch": "B05",
+      "represented": true
+    },
+    {
+      "screen": "A25",
+      "canonical": 24490,
+      "assembly": 24930,
+      "batch": "B05",
+      "represented": true
+    },
+    {
+      "screen": "A26",
+      "canonical": 24491,
+      "assembly": 25220,
+      "batch": "B05",
+      "represented": true
+    },
+    {
+      "screen": "A27",
+      "canonical": 24492,
+      "assembly": 25445,
+      "batch": "B05",
+      "represented": true
+    },
+    {
+      "screen": "A28",
+      "canonical": 28056,
+      "assembly": 28138,
+      "batch": "B06",
+      "represented": true
+    },
+    {
+      "screen": "A29",
+      "canonical": 28057,
+      "assembly": 28408,
+      "batch": "B06",
+      "represented": true
+    },
+    {
+      "screen": "A30",
+      "canonical": 28058,
+      "assembly": 28657,
+      "batch": "B06",
+      "represented": true
+    },
+    {
+      "screen": "A31",
+      "canonical": 28059,
+      "assembly": 28857,
+      "batch": "B06",
+      "represented": true
+    },
+    {
+      "screen": "A32",
+      "canonical": 28060,
+      "assembly": 29041,
+      "batch": "B06",
+      "represented": true
+    },
+    {
+      "screen": "A33",
+      "canonical": 28061,
+      "assembly": 29246,
+      "batch": "B06",
+      "represented": true
+    },
+    {
+      "screen": "A34",
+      "canonical": 32234,
+      "assembly": 32225,
+      "batch": "B07",
+      "represented": true
+    },
+    {
+      "screen": "A35",
+      "canonical": 32235,
+      "assembly": 32569,
+      "batch": "B07",
+      "represented": true
+    },
+    {
+      "screen": "A36",
+      "canonical": 32236,
+      "assembly": 32791,
+      "batch": "B07",
+      "represented": true
+    },
+    {
+      "screen": "A37",
+      "canonical": 32237,
+      "assembly": 32989,
+      "batch": "B07",
+      "represented": true
+    },
+    {
+      "screen": "A38",
+      "canonical": 32238,
+      "assembly": 33264,
+      "batch": "B07",
+      "represented": true
+    },
+    {
+      "screen": "A39",
+      "canonical": 32239,
+      "assembly": 33565,
+      "batch": "B07",
+      "represented": true
+    },
+    {
+      "screen": "A40",
+      "canonical": 37493,
+      "assembly": 37321,
+      "batch": "B08",
+      "represented": true
+    },
+    {
+      "screen": "A41",
+      "canonical": 37494,
+      "assembly": 37557,
+      "batch": "B08",
+      "represented": true
+    },
+    {
+      "screen": "A42",
+      "canonical": 37495,
+      "assembly": 37773,
+      "batch": "B08",
+      "represented": true
+    },
+    {
+      "screen": "A43",
+      "canonical": 37496,
+      "assembly": 38003,
+      "batch": "B08",
+      "represented": true
+    },
+    {
+      "screen": "A44",
+      "canonical": 37497,
+      "assembly": 38273,
+      "batch": "B08",
+      "represented": true
+    },
+    {
+      "screen": "A45",
+      "canonical": 37498,
+      "assembly": 38493,
+      "batch": "B08",
+      "represented": true
+    },
+    {
+      "screen": "A46",
+      "canonical": 42573,
+      "assembly": 42300,
+      "batch": "B09",
+      "represented": true
+    },
+    {
+      "screen": "A47",
+      "canonical": 42574,
+      "assembly": 42531,
+      "batch": "B09",
+      "represented": true
+    },
+    {
+      "screen": "A48",
+      "canonical": 42575,
+      "assembly": 42794,
+      "batch": "B09",
+      "represented": true
+    },
+    {
+      "screen": "A49",
+      "canonical": 42576,
+      "assembly": 43026,
+      "batch": "B09",
+      "represented": true
+    },
+    {
+      "screen": "A50",
+      "canonical": 46927,
+      "assembly": 46561,
+      "batch": "B10",
+      "represented": true
+    },
+    {
+      "screen": "A51",
+      "canonical": 46928,
+      "assembly": 46854,
+      "batch": "B10",
+      "represented": true
+    },
+    {
+      "screen": "A52",
+      "canonical": 46929,
+      "assembly": 47194,
+      "batch": "B10",
+      "represented": true
+    },
+    {
+      "screen": "A53",
+      "canonical": 46930,
+      "assembly": 47561,
+      "batch": "B10",
+      "represented": true
+    },
+    {
+      "screen": "A54",
+      "canonical": 46931,
+      "assembly": 47798,
+      "batch": "B10",
+      "represented": true
+    },
+    {
+      "screen": "A55",
+      "canonical": 46932,
+      "assembly": 48054,
+      "batch": "B10",
+      "represented": true
+    },
+    {
+      "screen": "A56",
+      "canonical": 53134,
+      "assembly": 52669,
+      "batch": "B11",
+      "represented": true
+    },
+    {
+      "screen": "A57",
+      "canonical": 53135,
+      "assembly": 53025,
+      "batch": "B11",
+      "represented": true
+    },
+    {
+      "screen": "A58",
+      "canonical": 53136,
+      "assembly": 53250,
+      "batch": "B11",
+      "represented": true
+    },
+    {
+      "screen": "A59",
+      "canonical": 53137,
+      "assembly": 53481,
+      "batch": "B11",
+      "represented": true
+    },
+    {
+      "screen": "A60",
+      "canonical": 56918,
+      "assembly": 56434,
+      "batch": "B12",
+      "represented": true
+    },
+    {
+      "screen": "A61",
+      "canonical": 56919,
+      "assembly": 56649,
+      "batch": "B12",
+      "represented": true
+    },
+    {
+      "screen": "A62",
+      "canonical": 56920,
+      "assembly": 56892,
+      "batch": "B12",
+      "represented": true
+    },
+    {
+      "screen": "A63",
+      "canonical": 56921,
+      "assembly": 57126,
+      "batch": "B12",
+      "represented": true
+    },
+    {
+      "screen": "A64",
+      "canonical": 56922,
+      "assembly": 57395,
+      "batch": "B12",
+      "represented": true
+    },
+    {
+      "screen": "A65",
+      "canonical": 61544,
+      "assembly": 60961,
+      "batch": "B13",
+      "represented": true
+    },
+    {
+      "screen": "A66",
+      "canonical": 61545,
+      "assembly": 61185,
+      "batch": "B13",
+      "represented": true
+    },
+    {
+      "screen": "A67",
+      "canonical": 61546,
+      "assembly": 61434,
+      "batch": "B13",
+      "represented": true
+    },
+    {
+      "screen": "A68",
+      "canonical": 61547,
+      "assembly": 61663,
+      "batch": "B13",
+      "represented": true
+    },
+    {
+      "screen": "A69",
+      "canonical": 61548,
+      "assembly": 61883,
+      "batch": "B13",
+      "represented": true
+    },
+    {
+      "screen": "A70",
+      "canonical": 65923,
+      "assembly": 65305,
+      "batch": "B14",
+      "represented": true
+    },
+    {
+      "screen": "A71",
+      "canonical": 65924,
+      "assembly": 65528,
+      "batch": "B14",
+      "represented": true
+    },
+    {
+      "screen": "A72",
+      "canonical": 65925,
+      "assembly": 65830,
+      "batch": "B14",
+      "represented": true
+    },
+    {
+      "screen": "A73",
+      "canonical": 65926,
+      "assembly": 66046,
+      "batch": "B14",
+      "represented": true
+    },
+    {
+      "screen": "A74",
+      "canonical": 65927,
+      "assembly": 66349,
+      "batch": "B14",
+      "represented": true
+    },
+    {
+      "screen": "A75",
+      "canonical": 65928,
+      "assembly": 66591,
+      "batch": "B14",
+      "represented": true
+    }
+  ],
+  "controls": {
+    "A21": [
+      {
+        "id": 20484,
+        "name": "Row DMP-M01 · Original"
+      },
+      {
+        "id": 20497,
+        "name": "Row TMP-M01 · Temporary"
+      }
+    ],
+    "A33": [
+      {
+        "id": 71934,
+        "name": "Customer record"
+      },
+      {
+        "id": 71935,
+        "name": "Label",
+        "characters": "Customer record"
+      },
+      {
+        "id": 29404,
+        "name": "Prepare depot release"
+      },
+      {
+        "id": 29405,
+        "name": "Label",
+        "characters": "Prepare depot release"
+      },
+      {
+        "id": 29415,
+        "name": "Confirm original return"
+      },
+      {
+        "id": 29416,
+        "name": "Label",
+        "characters": "Confirm original return"
+      }
+    ],
+    "A39": [],
+    "A49": [
+      {
+        "id": 71916,
+        "name": "Financial overview"
+      },
+      {
+        "id": 71917,
+        "name": "Label",
+        "characters": "Financial overview"
+      }
+    ],
+    "A66": [
+      {
+        "id": 61391,
+        "name": "Open owning record"
+      },
+      {
+        "id": 61392,
+        "name": "Label",
+        "characters": "Open owning record"
+      }
+    ]
+  },
+  "launcher": 71959,
+  "journeys": [
+    {
+      "id": 71962,
+      "label": "A · Operations",
+      "num": 1,
+      "actionCount": 3031
+    },
+    {
+      "id": 71964,
+      "label": "B · Settlement → accounts → reporting",
+      "num": 39,
+      "actionCount": 3032
+    },
+    {
+      "id": 71966,
+      "label": "C · Purchase → stock → payment → reporting",
+      "num": 44,
+      "actionCount": 3033
+    },
+    {
+      "id": 71968,
+      "label": "D · Employee → salary → accounts → reporting",
+      "num": 25,
+      "actionCount": 3033
+    },
+    {
+      "id": 71970,
+      "label": "E · Fuel receipt → issues → count → reporting",
+      "num": 57,
+      "actionCount": 3038
+    },
+    {
+      "id": 71972,
+      "label": "F · Support → return → customer → custody",
+      "num": 66,
+      "actionCount": 3034
+    }
+  ],
+  "savedActionChecks": {
+    "pass": 33,
+    "fail": 0
+  },
+  "historicalRegression": {
+    "pass": 235,
+    "total": 235,
+    "failures": []
+  },
+  "canonicalFiles": [
+    {
+      "batch": "B01",
+      "path": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft",
+      "sha256": "2db69ba8f361432036e63e9a43aaf2887ddd1fe82b9c16a952b2e3bfa9586e1a"
+    },
+    {
+      "batch": "B02",
+      "path": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft",
+      "sha256": "7e7ea49b3c8e4f2002d39e35f73fae3dc87206bec6f886e21d70daa3a42386ab"
+    },
+    {
+      "batch": "B03",
+      "path": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft",
+      "sha256": "ec9194d4c7bc39763bc0fe561fef33f23958a7bb25c759c41e8f871067f3a666"
+    },
+    {
+      "batch": "B04",
+      "path": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft",
+      "sha256": "008673963062040e97a6dbde5ad0862b0676ba8c6d8d772af53d928e9b657355"
+    },
+    {
+      "batch": "B05",
+      "path": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+      "sha256": "0aada341fcda4c170b152e002ab6c67bf6fdff65c6fa2d2f850c16e1b152a511"
+    },
+    {
+      "batch": "B06",
+      "path": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft",
+      "sha256": "89bf23ec4a162606a75aee9419e5ca76ed8064bdb663e611b33016af3f0fba75"
+    },
+    {
+      "batch": "B07",
+      "path": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft",
+      "sha256": "e6d975d1c12bdab64e133c0629f9c8831b8e9c3a739d9650f0969d963044fccb"
+    },
+    {
+      "batch": "B08",
+      "path": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+      "sha256": "05255b727c14c54c4b9ff6cfa629f63e7b5f57e16fbd3485ade03e543efa42c7"
+    },
+    {
+      "batch": "B09",
+      "path": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft",
+      "sha256": "5fb294f1112e612fc5c9ebde7bdbf110b01047f45239b9e9d4fdcfc64bdf6f05"
+    },
+    {
+      "batch": "B10",
+      "path": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft",
+      "sha256": "e0176a2242ff0b5713d08a1467e44c91c32517ae37fd9cafe914a217a98eee82"
+    },
+    {
+      "batch": "B11",
+      "path": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+      "sha256": "fffa8c30a240c4b0190c897526482950fcaa29b9b1411839a1d2f83885028175"
+    },
+    {
+      "batch": "B12",
+      "path": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+      "sha256": "efa91da1f0278e77240708aaa656ce5c277532a045fee103f198ebf386479f55"
+    },
+    {
+      "batch": "B13",
+      "path": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft",
+      "sha256": "b7e32f734e82c891276f75cdf5d40a9e781be318c3b8829d602125ef91f7edda"
+    },
+    {
+      "batch": "B14",
+      "path": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+      "sha256": "7883c8fe1684f876359569b1e08997bdc7f82dc6a0ddd51f50506ddad125e1ba"
+    }
+  ],
+  "visiblePlayback": "BLOCKED: first operations launcher click did not navigate; app stopped answering attached inspection requests. No new journey completion claimed.",
+  "finalExports": "NOT COMPLETED: final-state native export/inspection blocked by the same app responsiveness issue. Earlier inspection PNGs are explicitly intermediate."
+}

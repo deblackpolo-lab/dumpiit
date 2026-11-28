@@ -1,0 +1,89 @@
+{
+  "id": "A07",
+  "route": "/attention",
+  "heading": "Attention and exceptions",
+  "text": "Attention and exceptionsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / BaatsonaStock and property follow-up3 inventory exceptions · no automatic financial loss or operational completionDisposable work gloves · 0 pairs available · threshold 10Cleaning cloths · 3 packs available · threshold 5INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains openOpen stock and assetsOffice fuel follow-up0 fuel exceptions · physical stock and consumption remain separateOpen office fuelSearch issue, customer or sourceCategoryAll categoriesBin workAssignmentUnassignedPayment / capacityClearOpen daily handoverIssue / sourceCustomer / categoryStatusFollow-up ownerNext actionActionBIN-CONDITION-DMP-DEMO-03DMP-DEMO-03OperationsBin workPhysical condition unresolvedOffice operationsInspect the physical bin and retained custodyInspect BIN-CONDITION-DMP-DEMO-03BIN-CONDITION-DMP-DEMO-04DMP-DEMO-04OperationsBin workPhysical condition unresolvedOffice operationsInspect the physical bin and retained custodyInspect BIN-CONDITION-DMP-DEMO-04VEHICLE-ACCESS-GA-3260-24GA-3260-24OperationsAssignmentVehicle restriction with retained workFleet operationsReview recorded work and restriction; no automatic reassignmentInspect VEHICLE-ACCESS-GA-3260-24UNASSIGNED-COL-B01-03COL-B01-03Adjoa AsareUnassignedEligible, unassignedOffice operationsAllocate company workInspect UNASSIGNED-COL-B01-03UNASSIGNED-COL-B01-05COL-B01-05Abena AddoUnassignedEligible, unassignedOffice operationsAllocate company workInspect UNASSIGNED-COL-B01-05EXC-B01-06PAY-B01-06Kojo AddyPayment / capacityNeeds resolutionUnassignedRevalidate payment, capacity and scheduleInspect EXC-B01-06UNASSIGNED-COL-SUB-AMA03COL-SUB-AMA03Ama MensahUnassignedEligible, unassignedOffice operationsAllocate company workInspect UNASSIGNED-COL-SUB-AMA03FUP-M5-01COL-M5-01Kofi OwusuBin workOriginal still owedOffice operationsWash and return DMP-M02Inspect FUP-M5-01FUP-RET-02RET-FEB-02Ama MensahBin workOriginal still owedYaw OwusuReturn DMP-M01; Retrieve TMP-M01 with included rubbishInspect FUP-RET-02",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect BIN-CONDITION-DMP-DEMO-03",
+      "label": "Inspect issue BIN-CONDITION-DMP-DEMO-03",
+      "disabled": false
+    },
+    {
+      "text": "Inspect BIN-CONDITION-DMP-DEMO-04",
+      "label": "Inspect issue BIN-CONDITION-DMP-DEMO-04",
+      "disabled": false
+    },
+    {
+      "text": "Inspect VEHICLE-ACCESS-GA-3260-24",
+      "label": "Inspect issue VEHICLE-ACCESS-GA-3260-24",
+      "disabled": false
+    },
+    {
+      "text": "Inspect UNASSIGNED-COL-B01-03",
+      "label": "Inspect issue UNASSIGNED-COL-B01-03",
+      "disabled": false
+    },
+    {
+      "text": "Inspect UNASSIGNED-COL-B01-05",
+      "label": "Inspect issue UNASSIGNED-COL-B01-05",
+      "disabled": false
+    },
+    {
+      "text": "Inspect EXC-B01-06",
+      "label": "Inspect issue EXC-B01-06",
+      "disabled": false
+    },
+    {
+      "text": "Inspect UNASSIGNED-COL-SUB-AMA03",
+      "label": "Inspect issue UNASSIGNED-COL-SUB-AMA03",
+      "disabled": false
+    },
+    {
+      "text": "Inspect FUP-M5-01",
+      "label": "Inspect issue FUP-M5-01",
+      "disabled": false
+    },
+    {
+      "text": "Inspect FUP-RET-02",
+      "label": "Inspect issue FUP-RET-02",
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Disposable work gloves · 0 pairs available · threshold 10",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "Cleaning cloths · 3 packs available · threshold 5",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains open",
+      "href": "/incidents?incident=INC-TOOL-DEMO-01"
+    },
+    {
+      "text": "Open stock and assets",
+      "href": "/stock"
+    },
+    {
+      "text": "Open office fuel",
+      "href": "/fuel"
+    },
+    {
+      "text": "Open daily handover",
+      "href": "/handover"
+    }
+  ],
+  "inputs": 2,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

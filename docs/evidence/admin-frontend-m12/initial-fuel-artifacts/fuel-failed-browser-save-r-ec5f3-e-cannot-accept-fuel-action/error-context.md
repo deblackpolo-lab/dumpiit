@@ -1,0 +1,281 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: fuel.spec.ts >> failed browser save retains pending source and read-only profile cannot accept fuel action
+- Location: e2e\fuel.spec.ts:625:1
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f2e1]:
+  - generic [ref=f2e3]:
+    - link "Skip to content" [ref=f2e4] [cursor=pointer]:
+      - /url: "#main"
+    - complementary "Admin navigation" [ref=f2e5]:
+      - generic [ref=f2e6]: Dumpiit
+      - navigation [ref=f2e7]:
+        - link "Dashboard" [ref=f2e8] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f2e12]:
+          - paragraph [ref=f2e13]: Operations
+          - link "Bookings" [ref=f2e14] [cursor=pointer]:
+            - /url: /bookings
+          - link "Dispatch" [ref=f2e18] [cursor=pointer]:
+            - /url: /dispatch
+          - link "Routes & monitoring" [ref=f2e22] [cursor=pointer]:
+            - /url: /routes
+          - link "Attention" [ref=f2e26] [cursor=pointer]:
+            - /url: /attention
+          - link "Daily handover" [ref=f2e30] [cursor=pointer]:
+            - /url: /handover
+        - generic [ref=f2e34]:
+          - paragraph [ref=f2e35]: Services
+          - link "Areas & calendar" [ref=f2e36] [cursor=pointer]:
+            - /url: /areas
+          - link "Catalogue & pricing" [ref=f2e40] [cursor=pointer]:
+            - /url: /catalogue
+          - link "Subscriptions" [ref=f2e44] [cursor=pointer]:
+            - /url: /subscriptions
+        - generic [ref=f2e48]:
+          - paragraph [ref=f2e49]: People & resources
+          - link "Customers" [ref=f2e50] [cursor=pointer]:
+            - /url: /customers
+          - link "Employees" [ref=f2e54] [cursor=pointer]:
+            - /url: /employees
+          - link "Drivers & vehicles" [ref=f2e58] [cursor=pointer]:
+            - /url: /drivers
+          - link "Vehicles" [ref=f2e62] [cursor=pointer]:
+            - /url: /vehicles
+          - link "Bins & washing" [ref=f2e66] [cursor=pointer]:
+            - /url: /bins
+        - generic [ref=f2e70]:
+          - paragraph [ref=f2e71]: Finance
+          - link "Payments & reports" [ref=f2e72] [cursor=pointer]:
+            - /url: /payments
+          - link "Expenses & purchasing" [ref=f2e76] [cursor=pointer]:
+            - /url: /expenses
+          - link "Payroll & accounts" [ref=f2e80] [cursor=pointer]:
+            - /url: /salary-periods
+        - generic [ref=f2e84]:
+          - paragraph [ref=f2e85]: Inventory & fuel
+          - link "Stock & assets" [ref=f2e86] [cursor=pointer]:
+            - /url: /stock
+          - link "Office fuel" [ref=f2e90] [cursor=pointer]:
+            - /url: /fuel
+        - generic [ref=f2e94]:
+          - paragraph [ref=f2e95]: Administration
+          - generic "Support & settings — not implemented in this milestone" [ref=f2e96]:
+            - button "Support & settings" [disabled] [ref=f2e97]:
+              - generic [aria-hidden] [ref=f2e99]: —
+      - generic [ref=f2e100]:
+        - paragraph [ref=f2e101]: Other modules unavailable
+        - button "Super Admin" [ref=f2e102] [cursor=pointer]
+    - banner [ref=f2e104]:
+      - search [ref=f2e105]:
+        - generic [ref=f2e106]: Search bookings
+        - textbox "Search bookings" [ref=f2e107]:
+          - /placeholder: Search bookings…
+        - generic [ref=f2e108]: Ctrl K
+      - generic [ref=f2e109]: Mock workspace
+      - button "Notifications" [ref=f2e110] [cursor=pointer]
+      - button "Super Admin" [ref=f2e113] [cursor=pointer]
+    - main [ref=f2e114]:
+      - generic [ref=f2e115]:
+        - generic [ref=f2e117]:
+          - heading "Fuel issues to vehicles" [level=1] [ref=f2e118]
+          - paragraph [ref=f2e119]: 19 Feb · Spintex / Baatsona · Updated 10:40
+        - navigation "Office fuel navigation" [ref=f2e120]:
+          - link "Balances" [ref=f2e121] [cursor=pointer]:
+            - /url: /fuel
+          - link "Purchases & receipts" [ref=f2e122] [cursor=pointer]:
+            - /url: /fuel-purchases
+          - link "Vehicle issues" [ref=f2e123] [cursor=pointer]:
+            - /url: /fuel-issues
+          - link "Count & variances" [ref=f2e124] [cursor=pointer]:
+            - /url: /fuel-counts
+        - paragraph [ref=f2e125]: Isolated B11 study · test-only containers and compatibility. Actual office openings, vehicle fuel eligibility and O7 costing remain unresolved.
+        - generic [ref=f2e126]:
+          - button "Record fuel issue" [ref=f2e127] [cursor=pointer]
+          - button "Record fuel return" [ref=f2e128] [cursor=pointer]
+          - button "Record fuel transfer" [ref=f2e129] [cursor=pointer]
+        - generic [ref=f2e130]:
+          - heading "Fuel issue draft" [level=2] [ref=f2e131]
+          - generic [ref=f2e132]:
+            - generic [ref=f2e133]:
+              - text: Fuel movement reference
+              - textbox "Fuel movement reference" [ref=f2e134]: SAVE-FAIL
+            - generic [ref=f2e135]:
+              - text: Fuel movement date
+              - textbox "Fuel movement date" [ref=f2e136]: 2027-02-19
+            - generic [ref=f2e137]:
+              - text: Movement fuel product
+              - combobox "Movement fuel product" [ref=f2e138] [cursor=pointer]:
+                - option "Diesel" [selected]
+                - option "Petrol"
+            - generic [ref=f2e139]:
+              - text: Source fuel container
+              - combobox "Source fuel container" [ref=f2e140] [cursor=pointer]:
+                - option "FC-DEMO-01 · DIESEL" [selected]
+                - option "FC-DEMO-02 · DIESEL"
+                - option "FC-UNCONFIGURED · Unconfigured"
+            - generic [ref=f2e141]:
+              - text: Measured litres
+              - textbox "Measured litres" [ref=f2e142]: "12"
+            - generic [ref=f2e143]:
+              - text: Fuel issue vehicle
+              - combobox "Fuel issue vehicle" [ref=f2e144] [cursor=pointer]:
+                - option "GA-2418-24 · Available"
+                - option "GA-3260-24 · Requires review"
+                - option "GA-DEMO-10 · Draft"
+                - option "GA-DEMO-11 · Under maintenance"
+                - option "FUEL-TEST-A · Available" [selected]
+                - option "FUEL-TEST-B · Available"
+            - generic [ref=f2e145]:
+              - text: Responsible Driver
+              - combobox "Responsible Driver" [ref=f2e146] [cursor=pointer]:
+                - option "Yaw Owusu · DRV-007" [selected]
+                - option "Kwame Adu · DRV-008"
+            - generic [ref=f2e147]:
+              - text: Responsible employee
+              - combobox "Responsible employee" [ref=f2e148] [cursor=pointer]:
+                - option "EMP-007 · Active sample" [selected]
+                - option "EMP-008 · Active sample"
+                - option "EMP-DEMO-011 · Active sample"
+                - option "EMP-DEMO-012 · Active sample"
+                - option "EMP-DEMO-013 · Active sample"
+                - option "EMP-DEMO-014 · Active sample"
+                - option "EMP-DEMO-015 · Inactive sample"
+          - paragraph [ref=f2e149]: Current available 60 L. Real vehicle fuel eligibility remains unresolved.
+          - generic [ref=f2e150]:
+            - checkbox "Use isolated test-only Diesel compatibility for the selected eligible study vehicle" [checked] [ref=f2e151]
+            - text: Use isolated test-only Diesel compatibility for the selected eligible study vehicle
+          - generic [ref=f2e152]:
+            - text: Fuel source evidence
+            - textbox "Fuel source evidence" [ref=f2e153]: ISSUE-SAVE-FAIL
+          - generic [ref=f2e154]:
+            - text: Fuel movement reason
+            - textbox "Fuel movement reason" [ref=f2e155]: Synthetic physical vehicle handover; consumption remains unmeasured
+          - button "Review fuel request" [ref=f2e156] [cursor=pointer]
+        - generic [ref=f2e157]:
+          - heading "Fuel issues, returns and transfers" [level=2] [ref=f2e158]
+          - generic [ref=f2e159]:
+            - generic [ref=f2e160]:
+              - text: Find fuel request or vehicle
+              - textbox "Find fuel request or vehicle" [ref=f2e161]
+            - generic [ref=f2e162]:
+              - text: Fuel request date filter
+              - textbox "Fuel request date filter" [ref=f2e163]
+            - generic [ref=f2e164]:
+              - text: Fuel request status filter
+              - combobox "Fuel request status filter" [ref=f2e165] [cursor=pointer]:
+                - option "All statuses" [selected]
+                - option "Pending"
+                - option "Confirmed"
+                - option "Failed"
+                - option "Uncertain"
+                - option "Rejected"
+                - option "Pending retry"
+          - paragraph [ref=f2e166]: Scroll horizontally for more columns.
+          - region "Fuel request table" [ref=f2e167]:
+            - table [ref=f2e168]:
+              - rowgroup [ref=f2e169]:
+                - row [ref=f2e170]:
+                  - columnheader "Reference / date" [ref=f2e171]
+                  - columnheader "Fuel / measured quantity" [ref=f2e172]
+                  - columnheader "Storage / vehicle / employee" [ref=f2e173]
+                  - columnheader "Status / outcome" [ref=f2e174]
+              - rowgroup
+          - paragraph [ref=f2e175]: No matching fuel request.
+          - generic [ref=f2e176]:
+            - text: Fuel outcome evidence
+            - textbox "Fuel outcome evidence" [ref=f2e177]
+          - generic [ref=f2e178]:
+            - text: Fuel outcome reason
+            - textbox "Fuel outcome reason" [ref=f2e179]
+        - generic [ref=f2e180]:
+          - heading "Consumption" [level=2] [ref=f2e181]
+          - paragraph [ref=f2e182]: Issued litres are physical vehicle handover records. Actual consumption, mileage, efficiency and route-cost allocation remain unmeasured.
+        - generic [ref=f2e183]:
+          - heading "Accepted fuel movements" [level=2] [ref=f2e184]
+          - generic [ref=f2e185]:
+            - text: Find accepted fuel movement
+            - textbox "Find accepted fuel movement" [ref=f2e186]
+          - paragraph [ref=f2e187]: Scroll horizontally for more columns.
+          - region "Accepted fuel movement table" [ref=f2e188]:
+            - table [ref=f2e189]:
+              - rowgroup [ref=f2e190]:
+                - row [ref=f2e191]:
+                  - columnheader "Source / movement" [ref=f2e192]
+                  - columnheader "Fuel / litres" [ref=f2e193]
+                  - columnheader "From / to" [ref=f2e194]
+                  - columnheader "Vehicle / employee" [ref=f2e195]
+                  - columnheader "Actor / time" [ref=f2e196]
+              - rowgroup [ref=f2e197]:
+                - row [ref=f2e198]:
+                  - cell [ref=f2e199]:
+                    - strong [ref=f2e200]: FR-B11-60
+                    - paragraph [ref=f2e201]: Receipt · c06dd291-d6a2-4d2d-ae96-ff94eff45404
+                    - group [ref=f2e202]:
+                      - generic "Fuel source details" [ref=f2e203]
+                  - cell [ref=f2e204]:
+                    - text: DIESEL
+                    - paragraph [ref=f2e205]: 60 L
+                  - cell "Supplier → FC-DEMO-01" [ref=f2e206]
+                  - cell [ref=f2e207]:
+                    - text: Not applicable
+                    - paragraph [ref=f2e208]: EMP-DEMO-011
+                    - text: Test-only
+                  - cell [ref=f2e209]:
+                    - text: staff@example.test
+                    - paragraph [ref=f2e210]: 2027-02-19T10:40:02.000Z
+  - dialog "Review fuel action" [ref=f2e211]:
+    - generic [ref=f2e212]:
+      - heading "Review fuel action" [level=2] [ref=f2e213]
+      - button "Close dialog" [active] [ref=f2e214] [cursor=pointer]
+    - heading "SAVE-FAIL" [level=3] [ref=f2e217]
+    - paragraph [ref=f2e218]: request-propose
+    - generic [ref=f2e219]:
+      - generic [ref=f2e220]:
+        - term [ref=f2e221]: Measured quantity
+        - definition [ref=f2e222]: 12 L
+      - generic [ref=f2e223]:
+        - term [ref=f2e224]: Rejected
+        - definition [ref=f2e225]: 0 L
+      - generic [ref=f2e226]:
+        - term [ref=f2e227]: Fuel
+        - definition [ref=f2e228]: DIESEL
+      - generic [ref=f2e229]:
+        - term [ref=f2e230]: From / to
+        - definition [ref=f2e231]: FC-DEMO-01 / FUEL-TEST-A
+      - generic [ref=f2e232]:
+        - term [ref=f2e233]: Employee / Driver
+        - definition [ref=f2e234]: EMP-007 / DRV-007
+      - generic [ref=f2e235]:
+        - term [ref=f2e236]: Purchase / receipt
+        - definition [ref=f2e237]: Not applicable / SAVE-FAIL
+      - generic [ref=f2e238]:
+        - term [ref=f2e239]: Compatibility
+        - definition [ref=f2e240]: Explicit test-only Diesel fixture; real eligibility unresolved
+      - generic [ref=f2e241]:
+        - term [ref=f2e242]: Evidence
+        - definition [ref=f2e243]: ISSUE-SAVE-FAIL
+    - paragraph [ref=f2e244]: Synthetic physical vehicle handover; consumption remains unmeasured
+    - paragraph [ref=f2e245]: Physical receipt, office issue and actual consumption are separate. No new salary deduction, customer charge, financial loss or cash payment is generated by fuel movements.
+    - generic [ref=f2e246]:
+      - checkbox "I reviewed this synthetic fuel action and its source evidence" [ref=f2e247]
+      - text: I reviewed this synthetic fuel action and its source evidence
+    - generic [ref=f2e248]:
+      - button "Back to fuel source" [ref=f2e249] [cursor=pointer]
+      - button "Accept fuel action" [disabled] [ref=f2e250]
+```

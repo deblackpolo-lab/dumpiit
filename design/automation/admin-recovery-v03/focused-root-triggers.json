@@ -1,0 +1,177 @@
+[
+  {
+    "num": 1,
+    "id": 779,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 6
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "Ctrl+K"
+        },
+        "topLevel": 1
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "E"
+        },
+        "topLevel": 1
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "R"
+        },
+        "topLevel": 1
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 2,
+    "id": 959,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 6
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "Ctrl+K"
+        },
+        "topLevel": 1
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "E"
+        },
+        "topLevel": 1
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "R"
+        },
+        "topLevel": 1
+      },
+      {
+        "trigger": {
+          "type": "keyPress",
+          "key": "Tab"
+        },
+        "topLevel": 1
+      }
+    ],
+    "children": 4
+  },
+  {
+    "num": 21,
+    "id": 20130,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 12
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 33,
+    "id": 29246,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 6
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 39,
+    "id": 33565,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 6
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 49,
+    "id": 43026,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 9
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 60,
+    "id": 56434,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 7
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 66,
+    "id": 61185,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 6
+      }
+    ],
+    "children": 3
+  },
+  {
+    "num": 70,
+    "id": 65305,
+    "interactions": [
+      {
+        "trigger": {
+          "type": "afterDelay",
+          "ms": 1
+        },
+        "topLevel": 6
+      }
+    ],
+    "children": 3
+  }
+]

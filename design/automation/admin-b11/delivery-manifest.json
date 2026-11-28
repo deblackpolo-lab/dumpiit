@@ -1,0 +1,263 @@
+{
+  "native": {
+    "path": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+    "bytes": 76534120,
+    "sha256": "fffa8c30a240c4b0190c897526482950fcaa29b9b1411839a1d2f83885028175"
+  },
+  "pngs": [
+    {
+      "path": "design/exports/admin-B11-v0.1/A56-container-transfer.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 189429,
+      "sha256": "682d70ab12b41507ba6786f0b09f1e1ce4ee74112392d84825734da32784d008"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A56-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 138326,
+      "sha256": "00adcb480161901164440fe42600bf3b6344fcfb39497d282f36e4e648adb87b"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A56-opening-unconfigured.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 192189,
+      "sha256": "0cb89d7be1bb57950d6491696b5880a14d24784a146aef7bfa8fdd956cdbf664"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A56-permission-denied.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 118228,
+      "sha256": "157e93d163e7bbd83233fc3fc840a44a134efe8074fc75ed3df521d79691c8f8"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A56.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 189155,
+      "sha256": "de2a95c1ffb081a313783b4b26361e4d9ed578096fb0de68d909090b1ab05916"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A57-accepted-receipt.png",
+      "width": 800,
+      "height": 472,
+      "bytes": 52319,
+      "sha256": "bbeb1eb79f0698fc1842bbcb1a72b00cf868604d3631bbdc3c922e5cc6882603"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A57-paid-not-received.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 195163,
+      "sha256": "647ac146a73f2e15193b7ac264948ada845ae0437b4af705b7e0383998b5bd7e"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A57-partial-receipt.png",
+      "width": 800,
+      "height": 472,
+      "bytes": 52168,
+      "sha256": "1ffb893e5928e2ec1c1051176500a29c633017744c8da8e5609eae11c693b42c"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A57-receipt-pending.png",
+      "width": 800,
+      "height": 472,
+      "bytes": 49804,
+      "sha256": "f5fb8ea2df1b682175bf7120a5ebe783fbb367a43ae83cf0c2ba6d686301004c"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A57.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 195286,
+      "sha256": "62f1bc109e5e7649223c5322d51b31dd0779a72c1fa1f1d857407941759e3224"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A58-duplicate-recovery.png",
+      "width": 800,
+      "height": 820,
+      "bytes": 109454,
+      "sha256": "27d0fd13f2af25b341caa8dd1c700abdd12e3439daccadc44b4a077a3c397716"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A58-insufficient-fuel.png",
+      "width": 800,
+      "height": 820,
+      "bytes": 111405,
+      "sha256": "c2d8880f9af98e240850f584f649defa2bae23b47cd761219c0f9ba44c1ca202"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A58-issue-pending.png",
+      "width": 800,
+      "height": 580,
+      "bytes": 65898,
+      "sha256": "6900733171900154520cad737d8751007958c8f6e25ab49d76757ff7e4f93493"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A58-second-vehicle-history.png",
+      "width": 820,
+      "height": 594,
+      "bytes": 90385,
+      "sha256": "25684746030dd14f8bc4af9b3fc418b721f9653c20d730fe5b55ab5c887fd97f"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A58-vehicle-history.png",
+      "width": 820,
+      "height": 594,
+      "bytes": 89446,
+      "sha256": "326db4a53204af6bd7cd6d765acc6c343d79cc38885faac66a0789731e3647d7"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A58.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 195533,
+      "sha256": "418448154081faf5036faa6a1e7c76c40753e76c4c57fea2c0b2a814eddc9462"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A59-accepted-count.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 203862,
+      "sha256": "b62ee0222d60b0a5a2eadbad0c69c4f683fa2de8a535da6cacadcc2e5836f524"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A59-authorised-history.png",
+      "width": 780,
+      "height": 538,
+      "bytes": 77493,
+      "sha256": "e750cc35f217612c9042c5af8915d7b410f0ff30fc945c9c28043ae618a0d565"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A59-shortage-review.png",
+      "width": 800,
+      "height": 578,
+      "bytes": 68636,
+      "sha256": "32e5587c9d57a468ed77e900fabff4919d125262cbb0b97c6b22f2f83897a2ce"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A59-spill-report-unadjusted.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 195656,
+      "sha256": "51cf138a657b454dc9e6558afc9f89cebc5ee9469b121884f48a72fc871d2a7e"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/A59.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 186041,
+      "sha256": "ad8af83d42f2c56eefc921eece45b8c602a9960e4cbcc6ae4b451594bb0132d6"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/B11-A56-59-overview.png",
+      "width": 1512,
+      "height": 1252,
+      "bytes": 412705,
+      "sha256": "3147f91fc2a7fabfe90e0fdd1052f212daf25996cb5b7ac81b53c078fb22457f"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/Container-and-store.png",
+      "width": 780,
+      "height": 558,
+      "bytes": 64814,
+      "sha256": "ce72a07fda88a9d67937181f57362ac62dade39c044a3f693120362f1195e6b3"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/Fuel-receipt.png",
+      "width": 800,
+      "height": 710,
+      "bytes": 74406,
+      "sha256": "087d33b3861485a6ccc4945004c243a60668da67da05315e294225327cac261a"
+    },
+    {
+      "path": "design/exports/admin-B11-v0.1/Vehicle-fuel-issue.png",
+      "width": 800,
+      "height": 820,
+      "bytes": 102631,
+      "sha256": "b9956aeb43b9520abeeb8906ce56a72c29636c7774abe5e21ceb84dfc23e03fe"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A56-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 188119,
+      "sha256": "b4f8de15e91c8717c0be16b3ba99887766fd388189d6d49e9e4efdc2765c0d1f"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A57-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 142883,
+      "sha256": "cf0b99f98712a7d5e087c4c98a0fe0f725cfb689a59c91c528f93610989ab66c"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A57-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 194266,
+      "sha256": "36bc7742a115d51d7b52089ccd4b2aebcf3cef713b2d71413545bb7a172963b2"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A58-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 134103,
+      "sha256": "a5f023fcc74b5704e692d8fe0540846eb145309a686125968b1273e7cd88eea7"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A58-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 194503,
+      "sha256": "18bc3ee87e164ac18d7f1bdd754c98e3a59866cb837e4c509f912f975e0b2d16"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A59-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 139415,
+      "sha256": "08ab40f3b32ec528e7f676799e623fb0f7ad9e0855baa113d7441511fb51d7e6"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A59-1366.png",
+      "width": 1366,
+      "height": 900,
+      "bytes": 184741,
+      "sha256": "676e18c93bc193cd64affb15a9b56689e5d76bac955b4939a59267f647b8ff2f"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/A59-accepted-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 143391,
+      "sha256": "20b49b7d9e09ef022d9595b66f85d3f14b09179c90c61522e9cce31944d45890"
+    },
+    {
+      "path": ".impeccable/review/admin-b11/reopened-A56.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 189151,
+      "sha256": "45f77d5b8fa66304dd4bea8268c43b9cb50f83ca1fac3b37ab70544536d15d92"
+    }
+  ],
+  "publicPNGs": 25,
+  "internalPNGs": 9,
+  "preservation": {
+    "checked": 2571,
+    "unchanged": 2571,
+    "changed": []
+  },
+  "reopen": {
+    "savedBytes": 76534120,
+    "reopenedDocument": 12,
+    "pages": 5,
+    "cleanReload": true,
+    "warnings": [],
+    "nativePath": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+    "pixelDataIdentical": true
+  }
+}

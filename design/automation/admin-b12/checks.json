@@ -1,0 +1,198 @@
+{
+  "passed": 48,
+  "total": 48,
+  "checks": [
+    {
+      "name": "Exactly A60–A64, five main screens, ten width studies and no later primary",
+      "pass": true
+    },
+    {
+      "name": "Synthetic month receipts222 less refunded7 equals earned55 plus unrecognised160",
+      "pass": true
+    },
+    {
+      "name": "Today retains valid zero customer cohort activity without turning missing costs into zero",
+      "pass": true
+    },
+    {
+      "name": "Week excludes monthly source and retains prepaid100",
+      "pass": true
+    },
+    {
+      "name": "Monthly filter includes80 receipt, one20 proposed service and60 remaining",
+      "pass": true
+    },
+    {
+      "name": "Pay-as-you-go filter retains42 plus100 distinct sources",
+      "pass": true
+    },
+    {
+      "name": "Year and custom ranges preserve defined synthetic source scope",
+      "pass": true
+    },
+    {
+      "name": "Unknown recognition basis withholds earned and unrecognised totals",
+      "pass": true
+    },
+    {
+      "name": "Settlement142 gross minus3 fee equals139 and never increases sales",
+      "pass": true
+    },
+    {
+      "name": "Included visit does not add a receipt or separate charge",
+      "pass": true
+    },
+    {
+      "name": "Pre-service100 remains unfulfilled with no invented earned result",
+      "pass": true
+    },
+    {
+      "name": "Known source costs3483 are not another cash-payment cost",
+      "pass": true
+    },
+    {
+      "name": "Salary payment settles1200 of2850 without second salary expense",
+      "pass": true
+    },
+    {
+      "name": "Selected supplier due6100 retains bin, repair and fuel invoice context",
+      "pass": true
+    },
+    {
+      "name": "B11 fuel60 received20 issued40 recorded38 measured is no financial loss",
+      "pass": true
+    },
+    {
+      "name": "Cash account cohort balances opening13800 +139 −3850 =10089",
+      "pass": true
+    },
+    {
+      "name": "Internal MoMo to bank500 has no income expense or combined-money effect",
+      "pass": true
+    },
+    {
+      "name": "Today cash includes only recorded fuel300 out and closing10089",
+      "pass": true
+    },
+    {
+      "name": "Profit always withheld under incomplete costing and O7",
+      "pass": true
+    },
+    {
+      "name": "Correction requires reason and preserves unposted original",
+      "pass": true
+    },
+    {
+      "name": "Correction blocks missing source",
+      "pass": true
+    },
+    {
+      "name": "Correction blocks unbalanced lines",
+      "pass": true
+    },
+    {
+      "name": "Correction blocks unapproved valuation",
+      "pass": true
+    },
+    {
+      "name": "Correction blocks stale source",
+      "pass": true
+    },
+    {
+      "name": "Correction blocks unavailable source",
+      "pass": true
+    },
+    {
+      "name": "Pending correction has no effect until reviewed result",
+      "pass": true
+    },
+    {
+      "name": "Accepted reporting-only correction posts once and retains original history",
+      "pass": true
+    },
+    {
+      "name": "Duplicate correction cannot repost the same original reference",
+      "pass": true
+    },
+    {
+      "name": "Failed correction retains source reason and retries same reference once",
+      "pass": true
+    },
+    {
+      "name": "Permission revoked while pending blocks result",
+      "pass": true
+    },
+    {
+      "name": "Reject keeps source and mapping unchanged",
+      "pass": true
+    },
+    {
+      "name": "Linked reversal requires review and retains original correction",
+      "pass": true
+    },
+    {
+      "name": "Dirty correction is retained or discarded explicitly",
+      "pass": true
+    },
+    {
+      "name": "Read-only uses visible disabled controls and cannot mutate correction",
+      "pass": true
+    },
+    {
+      "name": "Denied report never reveals loaded financial sections",
+      "pass": true
+    },
+    {
+      "name": "Report loading state preserves filters",
+      "pass": true
+    },
+    {
+      "name": "Report empty state preserves filters",
+      "pass": true
+    },
+    {
+      "name": "Report failed state preserves filters",
+      "pass": true
+    },
+    {
+      "name": "No results clear retains valid location context",
+      "pass": true
+    },
+    {
+      "name": "Stale refresh retains correction and selected period",
+      "pass": true
+    },
+    {
+      "name": "Invalid custom range does not replace selected valid period",
+      "pass": true
+    },
+    {
+      "name": "Cash mock export preview and failure retry have no file or money effect",
+      "pass": true
+    },
+    {
+      "name": "Incomplete vehicle report export blocked, parameters preserved",
+      "pass": true
+    },
+    {
+      "name": "Revenue chart matches proposed table and filters",
+      "pass": true
+    },
+    {
+      "name": "Vehicle costs retain known repair while unallocated costs remain unknown",
+      "pass": true
+    },
+    {
+      "name": "Back navigation retains reporting parameters and accepted mapping",
+      "pass": true
+    },
+    {
+      "name": "1024 tables have contained horizontal overflow and reachable vertical scroll",
+      "pass": true
+    },
+    {
+      "name": "All saved callback variables and destinations resolve",
+      "pass": true
+    }
+  ]
+}

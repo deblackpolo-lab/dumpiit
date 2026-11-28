@@ -1,0 +1,40 @@
+{
+  "route": "SPF-01|2027-02-15|DRV-007|GA-2418-24",
+  "before": [
+    "COL-M5-01",
+    "COL-M5-04",
+    "COL-B01-03",
+    "COL-B01-05"
+  ],
+  "after": [
+    "COL-M5-01",
+    "COL-M5-04",
+    "COL-B01-05",
+    "COL-B01-03"
+  ],
+  "event": {
+    "id": "bd6add0c-4693-49b8-b071-ca2eaaa45b32",
+    "routeKey": "SPF-01|2027-02-15|DRV-007|GA-2418-24",
+    "bookingIds": [
+      "COL-M5-01",
+      "COL-M5-04",
+      "COL-B01-05",
+      "COL-B01-03"
+    ],
+    "assignmentIds": [
+      "ASG-M5-COMPLETED",
+      "ASG-M5-COMPLETED",
+      "d78a35bd-95de-4af9-9ac0-76fee4f6a66f",
+      "d78a35bd-95de-4af9-9ac0-76fee4f6a66f"
+    ],
+    "previousOrderId": null,
+    "actor": "staff@example.test",
+    "time": "2027-02-15T10:40:01.000Z",
+    "reason": "Reviewed manual order within the accepted booked window.",
+    "outcome": "Accepted",
+    "auditId": "bd6add0c-4693-49b8-b071-ca2eaaa45b32",
+    "seal": "ADM-87a8fc09"
+  },
+  "keyboardFocusRetained": true,
+  "refresh": true
+}

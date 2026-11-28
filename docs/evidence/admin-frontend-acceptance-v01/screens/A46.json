@@ -1,0 +1,44 @@
+{
+  "id": "A46",
+  "route": "/salary-periods",
+  "heading": "Salary periods",
+  "text": "Salary periods17 Feb · Spintex / Baatsona · Updated 10:40Salary periodsAdvances & floatsMoney accountsFind salary period or employeeSalary period stateAll statesDraftSource reviewApprovedCreate period draftScroll horizontally for more columns.PeriodEmployees / reviewObligationsConfirmed paidUnpaidFebruary 20272027-02-01 → 2027-02-282 employee(s)Source reviewGH₵2,850.00GH₵1,200.00GH₵1,650.00January 20272027-01-01 → 2027-01-311 employee(s)ApprovedGH₵1,500.00GH₵1,500.00GH₵0.00March 2027 · terms unverified2027-03-01 → 2027-03-311 employee(s)DraftTerms unverifiedNo paymentNot calculated",
+  "buttons": [
+    {
+      "text": "Create period draft",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Salary periods",
+      "href": "/salary-periods"
+    },
+    {
+      "text": "Advances & floats",
+      "href": "/staff-funds"
+    },
+    {
+      "text": "Money accounts",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "February 2027",
+      "href": "/salary-periods/SAL-FEB-DEMO-01"
+    },
+    {
+      "text": "January 2027",
+      "href": "/salary-periods/SAL-JAN-DEMO-01"
+    },
+    {
+      "text": "March 2027 · terms unverified",
+      "href": "/salary-periods/SAL-MAR-DEMO-01"
+    }
+  ],
+  "inputs": 2,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

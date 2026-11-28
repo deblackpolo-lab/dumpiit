@@ -1,0 +1,6 @@
+import fs from 'node:fs';
+const dir='design/automation/mobile-m2-19-24/',req=JSON.parse(fs.readFileSync(dir+'build-request.json')).arguments.commands,z=JSON.parse(JSON.parse(fs.readFileSync(dir+'build-results.json'))[0].content[0].text),map={};
+for(let i=0;i<req.length;i++)if(req[i].as){if(!z[i]?.id)throw new Error('No id for '+req[i].as);map[req[i].as]=z[i].id;}
+function resolve(x,key){if(Array.isArray(x))return x.map(v=>resolve(v));if(x&&typeof x==='object')return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v,k)]));return typeof x==='string'&&(x.startsWith('m3_')||key==='page')&&map[x]!==undefined?map[x]:x;}
+const r=resolve(JSON.parse(fs.readFileSync(dir+'screen-ids-pending.json')));r.pages=Object.fromEntries(Object.entries(r.pages).map(([k,v])=>[k,map[v]]));r.aliasToId=map;fs.writeFileSync(dir+'screen-ids.json',JSON.stringify(r,null,2));
+fs.writeFileSync(dir+'save-work-request.json',JSON.stringify({name:'save_file',arguments:{document:'C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.1.figcraft',path:'C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.1.figcraft'}}));console.log({main:r.screens.filter(s=>s.group==='main').map(s=>[s.number,s.root]),states:r.screens.filter(s=>s.group==='state').length,vars:Object.keys(r.vars).length});

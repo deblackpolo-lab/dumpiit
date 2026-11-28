@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-27",
+  "milestone": "Admin A34-A39",
+  "status": "Implemented; pending owner functional review",
+  "checks": {
+    "typescript": "PASS",
+    "eslint": "PASS",
+    "productionBuild": "PASS",
+    "unit": {
+      "passed": 147,
+      "total": 147,
+      "failed": 0,
+      "source": "unit-results.json"
+    },
+    "chromeFullRegression": {
+      "stats": {
+        "startTime": "2026-11-27T08:03:32.55Z",
+        "duration": 271886.566,
+        "expected": 89,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "source": "browser-full-regression-results.json",
+      "scope": "A01-A39 full suite, including 14 financial journeys"
+    },
+    "chromeFinalFinancialRecheck": {
+      "stats": {
+        "startTime": "2026-11-27T08:10:03.809Z",
+        "duration": 36438.183999999994,
+        "expected": 14,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "source": "browser-results.json",
+      "scope": "All 14 financial journeys rerun after scoped A39 allocation-table CSS and 100-study Card label correction"
+    },
+    "inspectedFinancialCaptures": 21
+  },
+  "testOrdering": "89 unique full-suite cases passed. The same 14 financial cases were rerun after the last scoped changes; these are not 103 distinct cases. Full A01-A33 regressions were not rerun after the isolated A39 table and finance fixture label changes.",
+  "buildAdvisory": {
+    "mainJavaScriptKB": 645.45,
+    "gzipKB": 171.43,
+    "advisory": "Vite main chunk exceeds 500kB; successful build, no performance certification"
+  },
+  "preservation": {
+    "checked": 2721,
+    "changed": 0,
+    "source": "preservation.json",
+    "artworkCopies": 5,
+    "artworkCopiesChanged": 0,
+    "artworkSource": "artwork-copy-hashes.json"
+  },
+  "persistence": "Versioned browser-local schema1-5 upgrade to schema6; no hydration writes; no database migration. Accepted changes persist; confirmed reset restores deterministic seed.",
+  "policies": "O1-O8 unresolved, especially O3 refund eligibility, O6 methods/approval limits and O7 accounting basis. Fixtures establish no operating rates, provider fees or permanent policy.",
+  "notRun": [
+    "FigCraft playback",
+    "Native runtime",
+    "OS keyboard",
+    "Screen reader",
+    "Real Paystack webhook validation",
+    "Real payment or refund processing",
+    "Real bank/MoMo settlement verification",
+    "Financial posting or accounting compliance",
+    "Backend security or live provider integration"
+  ],
+  "stop": "Stopped at A39. A40 onward, mobile/public, broad visual polish, backend/database/providers, real financial operations and production remain held. Historical full FigCraft acceptance remains BLOCKED."
+}

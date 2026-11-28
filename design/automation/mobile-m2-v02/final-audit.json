@@ -1,0 +1,154 @@
+{
+  "checkedAt": "2026-11-17T00:04:00.591Z",
+  "native": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+  "connection": {
+    "platform": "native Windows",
+    "application": "FigCraft",
+    "version": "0.18.1",
+    "mode": "attached",
+    "port": 7979
+  },
+  "reopen": {
+    "id": 6,
+    "dirty": false,
+    "images": 3,
+    "errors": 0
+  },
+  "counts": {
+    "pages": 10,
+    "nodes": 4816,
+    "screens": 79,
+    "groups": {
+      "main": 6,
+      "state": 57,
+      "compact": 6,
+      "large": 7,
+      "keyboard": 3
+    },
+    "sheets": 14,
+    "reviewBoundaries": 4
+  },
+  "preservation": {
+    "checkedFiles": 132,
+    "changedFiles": [],
+    "m1AndHeldNodesChanged": []
+  },
+  "copy": {
+    "unsupportedSectorOrRemovedPriceNodes": [],
+    "enteredEmailsChanged": [],
+    "originalEnteredEmailNodes": 33
+  },
+  "exports": {
+    "missing": [],
+    "duplicates": []
+  },
+  "storedFlowInspection": {
+    "missingDestinations": [],
+    "noninteractiveServiceSummaries": [
+      {
+        "id": 1751,
+        "interactive": false
+      },
+      {
+        "id": 3179,
+        "interactive": false
+      },
+      {
+        "id": 3183,
+        "interactive": false
+      },
+      {
+        "id": 3214,
+        "interactive": false
+      },
+      {
+        "id": 3218,
+        "interactive": false
+      },
+      {
+        "id": 3249,
+        "interactive": false
+      },
+      {
+        "id": 3280,
+        "interactive": false
+      },
+      {
+        "id": 3310,
+        "interactive": false
+      },
+      {
+        "id": 3565,
+        "interactive": false
+      },
+      {
+        "id": 4855,
+        "interactive": false
+      }
+    ],
+    "preservedTwoChoiceFrames": [
+      {
+        "id": 3086,
+        "choices": 2
+      },
+      {
+        "id": 3121,
+        "choices": 2
+      },
+      {
+        "id": 3666,
+        "choices": 2
+      }
+    ],
+    "frame12Next": [
+      {
+        "root": 1728,
+        "destination": 3951
+      },
+      {
+        "root": 3086,
+        "destination": 3951
+      },
+      {
+        "root": 3121,
+        "destination": 3951
+      },
+      {
+        "root": 3156,
+        "destination": 3951
+      },
+      {
+        "root": 3191
+      },
+      {
+        "root": 3226,
+        "destination": 3951
+      },
+      {
+        "root": 3257,
+        "destination": 3951
+      },
+      {
+        "root": 3287
+      },
+      {
+        "root": 3542,
+        "destination": 3951
+      },
+      {
+        "root": 3666,
+        "destination": 3951
+      },
+      {
+        "root": 4833,
+        "destination": 3951
+      }
+    ]
+  },
+  "limits": [
+    "Native graph and PNG checks are static prototype evidence.",
+    "Only paths enumerated in playback-observations.json were click-replayed in FigCraft.",
+    "No React Native/runtime, real OS keyboard, real permissions, screen-reader or provider/backend tests.",
+    "M2 remains pending owner visual approval; O1–O8 remain unresolved."
+  ]
+}

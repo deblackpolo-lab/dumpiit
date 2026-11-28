@@ -1,0 +1,381 @@
+{
+  "kind": "Planning documentation/count/reference/preservation validation only; not UI/runtime testing",
+  "reference": {
+    "path": "design/references/Dumpiit Waste Services Dashboard.png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "b37663fa39c367d174076caf527ea785a319cd59bcad1ef5f134b29206095397",
+    "openedAndInspected": true
+  },
+  "primaryCount": 75,
+  "uniqueIds": 75,
+  "featureGroups": 21,
+  "batchCount": 14,
+  "batches": [
+    {
+      "id": "B01",
+      "first": 1,
+      "last": 6,
+      "name": "Operations foundation and private access",
+      "count": 6
+    },
+    {
+      "id": "B02",
+      "first": 7,
+      "last": 11,
+      "name": "Exceptions, handover and service areas",
+      "count": 5
+    },
+    {
+      "id": "B03",
+      "first": 12,
+      "last": 17,
+      "name": "Catalogue, plans and automatic pricing",
+      "count": 6
+    },
+    {
+      "id": "B04",
+      "first": 18,
+      "last": 23,
+      "name": "Subscriptions, customers and drivers",
+      "count": 6
+    },
+    {
+      "id": "B05",
+      "first": 24,
+      "last": 27,
+      "name": "Employees and fleet",
+      "count": 4
+    },
+    {
+      "id": "B06",
+      "first": 28,
+      "last": 33,
+      "name": "Bin custody, washing and returns",
+      "count": 6
+    },
+    {
+      "id": "B07",
+      "first": 34,
+      "last": 39,
+      "name": "Payments, refunds and reconciliation",
+      "count": 6
+    },
+    {
+      "id": "B08",
+      "first": 40,
+      "last": 45,
+      "name": "Expenses, suppliers and purchasing",
+      "count": 6
+    },
+    {
+      "id": "B09",
+      "first": 46,
+      "last": 49,
+      "name": "Salary obligations, advances and money accounts",
+      "count": 4
+    },
+    {
+      "id": "B10",
+      "first": 50,
+      "last": 55,
+      "name": "Consumables, equipment and losses",
+      "count": 6
+    },
+    {
+      "id": "B11",
+      "first": 56,
+      "last": 59,
+      "name": "Office fuel",
+      "count": 4
+    },
+    {
+      "id": "B12",
+      "first": 60,
+      "last": 64,
+      "name": "Financial reporting and adjustments",
+      "count": 5
+    },
+    {
+      "id": "B13",
+      "first": 65,
+      "last": 69,
+      "name": "Support, notifications and deletion coordination",
+      "count": 5
+    },
+    {
+      "id": "B14",
+      "first": 70,
+      "last": 75,
+      "name": "Access, audit, configuration and system recovery",
+      "count": 6
+    }
+  ],
+  "batchesContiguous": true,
+  "batchSizesValid": true,
+  "entriesWithMissingFields": [],
+  "invalidRelated": [],
+  "missingLinks": [],
+  "preserved": [
+    {
+      "path": "design/DumpIt-mobile-M1-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.4.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.3.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-52-57-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-58-60-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-58-60-v0.2.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-representative-v0.1.figcraft",
+      "pass": true
+    },
+    {
+      "path": "design/assets/collection-worker.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpiit-official-logo-source.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-unbranded-v1.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-unbranded-v1.prompt.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-v2.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-v2.prompt.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-color-v1/box-truck.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-color-v1/large.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-color-v1/medium.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-color-v1/open-bed-truck.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-color-v1/PROMPTS.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-color-v1/small.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-v1/large.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-v1/medium.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-v1/pickup.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-v1/PROMPTS.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-v1/small.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/booking-catalogue-v1/van.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/media-fixtures-v1/PROMPTS.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/media-fixtures-v1/waste-sample.png",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/arrow-left.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/arrow-right.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/bell.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/calendar.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/check.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/exclamation-circle.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/home.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/LICENSE",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/mail.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/shield-lock.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/SOURCE.md",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/stack-2.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/user.svg",
+      "pass": true
+    },
+    {
+      "path": "design/assets/tabler-outline/x.svg",
+      "pass": true
+    },
+    {
+      "path": "design/references/approved-dumpit-concept.png",
+      "pass": true
+    },
+    {
+      "path": "design/references/Dumpiit Waste Services Dashboard.png",
+      "pass": true
+    },
+    {
+      "path": "design/references/workouts-style-reference.jpg",
+      "pass": true
+    }
+  ],
+  "sidecarUnchanged": true,
+  "adminDrawingsCreated": 0,
+  "exportsCreated": 0,
+  "pass": true
+}

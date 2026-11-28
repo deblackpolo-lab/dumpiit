@@ -1,0 +1,476 @@
+{
+  "date": "2026-11-21",
+  "native": "design/DumpIt-Admin-B01-A01-06-v0.1.figcraft",
+  "nativeSha256": "9854746378a191a6b74a5ea21807deac86749802fd29cdb91cfedb47e0af243f",
+  "preserved": [
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.2.figcraft",
+      "expected": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172",
+      "actual": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.3.figcraft",
+      "expected": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435",
+      "actual": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M1-v0.4.figcraft",
+      "expected": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea",
+      "actual": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "expected": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d",
+      "actual": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "expected": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e",
+      "actual": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "expected": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63",
+      "actual": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "expected": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10",
+      "actual": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "expected": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69",
+      "actual": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "expected": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d",
+      "actual": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "expected": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1",
+      "actual": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "expected": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621",
+      "actual": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "expected": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637",
+      "actual": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "expected": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd",
+      "actual": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M3-25-30-v0.2.figcraft",
+      "expected": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5",
+      "actual": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M3-31-36-v0.1.figcraft",
+      "expected": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190",
+      "actual": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M3-31-36-v0.2.figcraft",
+      "expected": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754",
+      "actual": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M4-37-42-v0.1.figcraft",
+      "expected": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9",
+      "actual": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M4-37-42-v0.2.figcraft",
+      "expected": "32993398d8e9f9f3b47c18d8ed785b95c36804d27337ea506af687d84f35271f",
+      "actual": "32993398d8e9f9f3b47c18d8ed785b95c36804d27337ea506af687d84f35271f",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M4-43-45-v0.1.figcraft",
+      "expected": "91368042d11c29d2304008f7801629b3cde33ae647ce14c368f4d99003327fe5",
+      "actual": "91368042d11c29d2304008f7801629b3cde33ae647ce14c368f4d99003327fe5",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M4-43-45-v0.2.figcraft",
+      "expected": "c1d25aacd86ee8c23533121db213661567a24ec1404a341a386da61f9d230743",
+      "actual": "c1d25aacd86ee8c23533121db213661567a24ec1404a341a386da61f9d230743",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M4-43-45-v0.3.figcraft",
+      "expected": "11dfa67b069888fe2dfe6686ec902c698fd28a6bd5df15ec2210b96abe025366",
+      "actual": "11dfa67b069888fe2dfe6686ec902c698fd28a6bd5df15ec2210b96abe025366",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M5-46-51-v0.1.figcraft",
+      "expected": "244276ca2ca1705c04c12ee7ce18f0f6978e9cb12eaef2ca7f5918f5757a5c07",
+      "actual": "244276ca2ca1705c04c12ee7ce18f0f6978e9cb12eaef2ca7f5918f5757a5c07",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M5-46-51-v0.2.figcraft",
+      "expected": "9d710b6d5633bcbd554880fda8a20a3d70f34695858981a47ff50ac52decdf3d",
+      "actual": "9d710b6d5633bcbd554880fda8a20a3d70f34695858981a47ff50ac52decdf3d",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M5-52-57-v0.1.figcraft",
+      "expected": "495c678d2c8bc4dbe59189f7b6a58ae70ef47d0ad022537ae519dbbe769bb5d7",
+      "actual": "495c678d2c8bc4dbe59189f7b6a58ae70ef47d0ad022537ae519dbbe769bb5d7",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M5-58-60-v0.1.figcraft",
+      "expected": "7696f9eff6dc1594dff1464811d8567060f45fdaba05700ebad5d6e5f24d5d15",
+      "actual": "7696f9eff6dc1594dff1464811d8567060f45fdaba05700ebad5d6e5f24d5d15",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-mobile-M5-58-60-v0.2.figcraft",
+      "expected": "578922a5231d7e5a1c5812cbb183c7fad239ecd63860c4d72c54129a0063d96a",
+      "actual": "578922a5231d7e5a1c5812cbb183c7fad239ecd63860c4d72c54129a0063d96a",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\DumpIt-representative-v0.1.figcraft",
+      "expected": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425",
+      "actual": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\collection-worker.svg",
+      "expected": "8919e4beb87e562cd1058c37794f80452335e2661272c9f39b62520323b85a4c",
+      "actual": "8919e4beb87e562cd1058c37794f80452335e2661272c9f39b62520323b85a4c",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpiit-official-logo-source.png",
+      "expected": "f1cd4ccbcfd1552309b0f44ef08042f56acc99d070c24b8b3de4939904dc03c9",
+      "actual": "f1cd4ccbcfd1552309b0f44ef08042f56acc99d070c24b8b3de4939904dc03c9",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.png",
+      "expected": "5247c883f9816dc2b87e7b3d1aea894b7dc50239be0230d82eee91d3d60e03e1",
+      "actual": "5247c883f9816dc2b87e7b3d1aea894b7dc50239be0230d82eee91d3d60e03e1",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-unbranded-v1.prompt.md",
+      "expected": "60ebe2a152518aad65c3086eb1b16f7b93e21a8a6c3cd957bc6cc406f76063f9",
+      "actual": "60ebe2a152518aad65c3086eb1b16f7b93e21a8a6c3cd957bc6cc406f76063f9",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.png",
+      "expected": "6e5a9f0928f86b75f4f93e7b8fa22a259b21895853ac43a80e982df4785880b0",
+      "actual": "6e5a9f0928f86b75f4f93e7b8fa22a259b21895853ac43a80e982df4785880b0",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\dumpit-verification-character-v2.prompt.md",
+      "expected": "2c1af03980b12360fa057b4df5a304b4146f0a7fb776c785544b032550ffcca2",
+      "actual": "2c1af03980b12360fa057b4df5a304b4146f0a7fb776c785544b032550ffcca2",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\box-truck.png",
+      "expected": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9",
+      "actual": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\large.png",
+      "expected": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc",
+      "actual": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\medium.png",
+      "expected": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2",
+      "actual": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\open-bed-truck.png",
+      "expected": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a",
+      "actual": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\PROMPTS.md",
+      "expected": "99b19e625722605d475ded5759a73352b134a0d8f15823df2db624138d30abf2",
+      "actual": "99b19e625722605d475ded5759a73352b134a0d8f15823df2db624138d30abf2",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-color-v1\\small.png",
+      "expected": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea",
+      "actual": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\large.png",
+      "expected": "01e45b48dd156d71862b4cc57fee304055ea841d2938f75fe873c04fbb0c2473",
+      "actual": "01e45b48dd156d71862b4cc57fee304055ea841d2938f75fe873c04fbb0c2473",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\medium.png",
+      "expected": "b365b9129146eeccb8a357930ebe3db1e8b9c1800bf495216bca5875157dd276",
+      "actual": "b365b9129146eeccb8a357930ebe3db1e8b9c1800bf495216bca5875157dd276",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\pickup.png",
+      "expected": "f65a5dd8449f19433348cc044b11655bf70983ff6240aeb6bd321f686213b383",
+      "actual": "f65a5dd8449f19433348cc044b11655bf70983ff6240aeb6bd321f686213b383",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\PROMPTS.md",
+      "expected": "6dd439ae959ca759ab376504b0a34dcde09fd1f9eb65c7379b06df34fba7831f",
+      "actual": "6dd439ae959ca759ab376504b0a34dcde09fd1f9eb65c7379b06df34fba7831f",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\small.png",
+      "expected": "bffba63865aad4e167581f5cfb97320c8bfb660273e87731426efe139e59acad",
+      "actual": "bffba63865aad4e167581f5cfb97320c8bfb660273e87731426efe139e59acad",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\booking-catalogue-v1\\van.png",
+      "expected": "a4b7669ab2572128bb037a6ad6eacf4fe2d348ca0790dd764518d446ffec7df5",
+      "actual": "a4b7669ab2572128bb037a6ad6eacf4fe2d348ca0790dd764518d446ffec7df5",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\media-fixtures-v1\\PROMPTS.md",
+      "expected": "5130252527bb9293ae1ea2762a8d585ac1bce3215bebcb15f4466ac62bd3b0dc",
+      "actual": "5130252527bb9293ae1ea2762a8d585ac1bce3215bebcb15f4466ac62bd3b0dc",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\media-fixtures-v1\\waste-sample.png",
+      "expected": "2101e9b97da0b9c6d35c2df5c4419c6e927395f9a0e50a5ce58ceb8ad9dca762",
+      "actual": "2101e9b97da0b9c6d35c2df5c4419c6e927395f9a0e50a5ce58ceb8ad9dca762",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-left.svg",
+      "expected": "12af90f1bb49b7ae62792ecf38d2fa8b39daa4753e39ebc3520d07482a90704f",
+      "actual": "12af90f1bb49b7ae62792ecf38d2fa8b39daa4753e39ebc3520d07482a90704f",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\arrow-right.svg",
+      "expected": "7e602a26d53e78ceb788f38cb89ec1d1091130c56d7829ca294b7ed0642277c6",
+      "actual": "7e602a26d53e78ceb788f38cb89ec1d1091130c56d7829ca294b7ed0642277c6",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\bell.svg",
+      "expected": "7ef4f0c56a58fc7ea27ded1c2ee5bc753d63f8851ce85b33da48ddeefe53faf8",
+      "actual": "7ef4f0c56a58fc7ea27ded1c2ee5bc753d63f8851ce85b33da48ddeefe53faf8",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\calendar.svg",
+      "expected": "8cf9ec1649b01832c5130ab6938012d101beed21ddca33a78f55a6bf2ef943b6",
+      "actual": "8cf9ec1649b01832c5130ab6938012d101beed21ddca33a78f55a6bf2ef943b6",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\check.svg",
+      "expected": "e206067a7d570997b5b3a7d30ab287c0b15a492787649a8b96dff8fad2862fbe",
+      "actual": "e206067a7d570997b5b3a7d30ab287c0b15a492787649a8b96dff8fad2862fbe",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\exclamation-circle.svg",
+      "expected": "97915ff254653c139fbe1d5d74a298df4ebb1fb541acf19a11fa03748b120ec4",
+      "actual": "97915ff254653c139fbe1d5d74a298df4ebb1fb541acf19a11fa03748b120ec4",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\home.svg",
+      "expected": "069600f461f3e967685765723a851af7b35f24b715e03d41a2928152cf75644c",
+      "actual": "069600f461f3e967685765723a851af7b35f24b715e03d41a2928152cf75644c",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\LICENSE",
+      "expected": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "actual": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\mail.svg",
+      "expected": "94ca7eed1a9b89c7d3345e7c62a622060a502645b4ae10b7ed160294583d3c33",
+      "actual": "94ca7eed1a9b89c7d3345e7c62a622060a502645b4ae10b7ed160294583d3c33",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\shield-lock.svg",
+      "expected": "9fc37c3b11a297a81371652d89407b2bd19c17dfdffe0ff500d3426d96236d13",
+      "actual": "9fc37c3b11a297a81371652d89407b2bd19c17dfdffe0ff500d3426d96236d13",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\SOURCE.md",
+      "expected": "f51c05967a4bc21e3d10b26ded3628b438d632d5ee19e87d6de379539be92af3",
+      "actual": "f51c05967a4bc21e3d10b26ded3628b438d632d5ee19e87d6de379539be92af3",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\stack-2.svg",
+      "expected": "fbe45033ef093505d88dd56cc421290aebc51a5e9dd6c49b68bda588f4d952d9",
+      "actual": "fbe45033ef093505d88dd56cc421290aebc51a5e9dd6c49b68bda588f4d952d9",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\user.svg",
+      "expected": "63554429f551522ea578a9bf72d1d350bd0ffdb8ede3af92a05e92d71cab6b9c",
+      "actual": "63554429f551522ea578a9bf72d1d350bd0ffdb8ede3af92a05e92d71cab6b9c",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\assets\\tabler-outline\\x.svg",
+      "expected": "9350785360414c39450c3505f17d1745e55a7534edace8548e30cf49e3727d43",
+      "actual": "9350785360414c39450c3505f17d1745e55a7534edace8548e30cf49e3727d43",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\approved-dumpit-concept.png",
+      "expected": "167e361af25a99f0952570389019a47c349b5c17b2a7806ea4c1190d24436fb8",
+      "actual": "167e361af25a99f0952570389019a47c349b5c17b2a7806ea4c1190d24436fb8",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\Dumpiit Waste Services Dashboard.png",
+      "expected": "b37663fa39c367d174076caf527ea785a319cd59bcad1ef5f134b29206095397",
+      "actual": "b37663fa39c367d174076caf527ea785a319cd59bcad1ef5f134b29206095397",
+      "pass": true
+    },
+    {
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\design\\references\\workouts-style-reference.jpg",
+      "expected": "a8456cfd112a11f5ac92409b8a72c1ee5a516b9cb9dc6b6b0a821493be17dfad",
+      "actual": "a8456cfd112a11f5ac92409b8a72c1ee5a516b9cb9dc6b6b0a821493be17dfad",
+      "pass": true
+    }
+  ],
+  "designSha256": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f",
+  "sidecarSha256": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4",
+  "shippingPngs": [
+    {
+      "path": "design/exports/admin-B01-v0.1/A01-1366.png",
+      "sha256": "34e7edcb4147b4bfed50eeebc0df1d8b5807007ea835109fe77623d2f4a43065"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A01-dashboard.png",
+      "sha256": "c6c5b8ac77d7b904f51af28546f1fee28e5bb77dd632709dede6362cda25b495"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A02-1024-focus.png",
+      "sha256": "e97024024567a46599a1143aa7a4f67ac1faa51d367570eb6ad54babc5a4267f"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A02-bookings.png",
+      "sha256": "4d3aa3ba4b85395d4c0e44c513aa3a6f299f8ea7d133713f62be78b1f04e77ee"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A02-cancelled.png",
+      "sha256": "963c7cbf394bc19e2eac8b40ff4f36b99c299e1aee8240d8ba645eadc6b41071"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A02-partial.png",
+      "sha256": "099aee2e6851dadbb51654e0d4d5aa0e24e508cdae31a3e4ad7985e52663de68"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A03-booking-details.png",
+      "sha256": "d27cf42d4b6f238cea4d4853c53137a831e136922e98a4a5710d6619d2cd6df3"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A03-completed-bin-work.png",
+      "sha256": "883adb30e1d5eca57e5a24e711bd3cb07d011e65514fdc5af31d2a7c28c9101d"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A03-paid-service-resolution.png",
+      "sha256": "da2a94557a98e80136560c3c15f4268f74fa07c30f5d5dd73fb5b1a37a196324"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A04-assignment-failure-review.png",
+      "sha256": "5f4d277b0a4a12d4144534e97194e506517ac997698de4ee45ccd654dee2cd16"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A04-dispatch-assignment.png",
+      "sha256": "ef369ea5fd43a786af8df2de75ce0342556a6cd34569ae59ceb65ab96b12cdde"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A04-incomplete.png",
+      "sha256": "6aeba4eb8b0870600956c2d7f8af83f0f4e15eae97a3ae8ef9c9ee3d063728c9"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A04-vehicle-unavailable.png",
+      "sha256": "18eac06ef8aa17b2264adba3c8465ceb8f0383860bcfc228c8b909901ef2bb87"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A05-assigned-stop-list.png",
+      "sha256": "ec5ca0462bc6a503b7bf3fc4d5dc9c5e53e637addeb808ce02a7d4ac801f1818"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A05-map.png",
+      "sha256": "e63e415a929960bc587a4392199186157dc71e73a956f6bc66bf4e20751ec5f0"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A05-routes-monitoring.png",
+      "sha256": "2d593aac99b338853c4e43bbef1888e5cb817dc5070ea065248e46e6dcb67f64"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A06-admin-access.png",
+      "sha256": "2822e640db0eaec0ff1f52fec05724a09ba5a5a141b7210ee26fe4a2445c0363"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/A06-invalid-code.png",
+      "sha256": "76687446f403b6c99860d83cd32b9863478900b0345c91836fedeb331bf5d4d9"
+    },
+    {
+      "path": "design/exports/admin-B01-v0.1/B01-A01-06-overview.png",
+      "sha256": "2d5d4b6a654341da66028b5f74204d61573379b34ec36c554959b19e764c2836"
+    }
+  ],
+  "provenanceScan": {
+    "rasters": 38,
+    "missing": 0
+  },
+  "limits": "Static FigCraft document/action-graph and scoped Windows FigCraft playback only; no implemented browser/mobile application or integrations."
+}

@@ -1,0 +1,1709 @@
+{
+  "pages": {
+    "main": "bqpagemain",
+    "layouts": "bqpagelayouts",
+    "dialogs": "bqpagedialogs",
+    "review": "bqpagereview"
+  },
+  "main": {
+    "18": {
+      "num": 18,
+      "w": 1440,
+      "root": "bqn0",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn78",
+      "header": "bqn79",
+      "view": "bqn80",
+      "body": "bqn81",
+      "content": "bqn121",
+      "table": {
+        "root": "bqn127",
+        "inside": "bqn128",
+        "rows": [
+          "bqn136",
+          "bqn143",
+          "bqn150"
+        ],
+        "widths": [
+          261,
+          215,
+          181,
+          193,
+          159,
+          127
+        ],
+        "nums": []
+      }
+    },
+    "19": {
+      "num": 19,
+      "w": 1440,
+      "root": "bqn1",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn161",
+      "header": "bqn162",
+      "view": "bqn163",
+      "body": "bqn164",
+      "content": "bqn204",
+      "table": {
+        "root": "bqn235",
+        "inside": "bqn236",
+        "rows": [
+          "bqn242",
+          "bqn247",
+          "bqn252",
+          "bqn257"
+        ],
+        "widths": [
+          261,
+          193,
+          363,
+          319
+        ],
+        "nums": []
+      }
+    },
+    "20": {
+      "num": 20,
+      "w": 1440,
+      "root": "bqn2",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn330",
+      "header": "bqn331",
+      "view": "bqn332",
+      "body": "bqn333",
+      "content": "bqn373",
+      "table": {
+        "root": "bqn380",
+        "inside": "bqn381",
+        "rows": [
+          "bqn388",
+          "bqn394",
+          "bqn400",
+          "bqn406"
+        ],
+        "widths": [
+          284,
+          272,
+          147,
+          272,
+          161
+        ],
+        "nums": []
+      }
+    },
+    "21": {
+      "num": 21,
+      "w": 1440,
+      "root": "bqn3",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn413",
+      "header": "bqn414",
+      "view": "bqn415",
+      "body": "bqn416",
+      "content": "bqn456"
+    },
+    "22": {
+      "num": 22,
+      "w": 1440,
+      "root": "bqn4",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn673",
+      "header": "bqn674",
+      "view": "bqn675",
+      "body": "bqn676",
+      "content": "bqn716",
+      "table": {
+        "root": "bqn723",
+        "inside": "bqn724",
+        "rows": [
+          "bqn731",
+          "bqn737",
+          "bqn743",
+          "bqn749"
+        ],
+        "widths": [
+          249,
+          238,
+          249,
+          272,
+          128
+        ],
+        "nums": []
+      }
+    },
+    "23": {
+      "num": 23,
+      "w": 1440,
+      "root": "bqn5",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn756",
+      "header": "bqn757",
+      "view": "bqn758",
+      "body": "bqn759",
+      "content": "bqn799",
+      "table": {
+        "root": "bqn842",
+        "inside": "bqn843",
+        "rows": [
+          "bqn849",
+          "bqn854"
+        ],
+        "widths": [
+          249,
+          284,
+          397,
+          206
+        ],
+        "nums": []
+      }
+    }
+  },
+  "layouts": {
+    "18-1366": {
+      "num": 18,
+      "w": 1366,
+      "root": "bqn6",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn870",
+      "header": "bqn871",
+      "view": "bqn872",
+      "body": "bqn873",
+      "content": "bqn913",
+      "table": {
+        "root": "bqn919",
+        "inside": "bqn920",
+        "rows": [
+          "bqn928",
+          "bqn935",
+          "bqn942"
+        ],
+        "widths": [
+          244,
+          201,
+          169,
+          180,
+          148,
+          120
+        ],
+        "nums": []
+      }
+    },
+    "19-1366": {
+      "num": 19,
+      "w": 1366,
+      "root": "bqn7",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn953",
+      "header": "bqn954",
+      "view": "bqn955",
+      "body": "bqn956",
+      "content": "bqn996",
+      "table": {
+        "root": "bqn1027",
+        "inside": "bqn1028",
+        "rows": [
+          "bqn1034",
+          "bqn1039",
+          "bqn1044",
+          "bqn1049"
+        ],
+        "widths": [
+          244,
+          180,
+          339,
+          299
+        ],
+        "nums": []
+      }
+    },
+    "20-1366": {
+      "num": 20,
+      "w": 1366,
+      "root": "bqn8",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1122",
+      "header": "bqn1123",
+      "view": "bqn1124",
+      "body": "bqn1125",
+      "content": "bqn1165",
+      "table": {
+        "root": "bqn1172",
+        "inside": "bqn1173",
+        "rows": [
+          "bqn1180",
+          "bqn1186",
+          "bqn1192",
+          "bqn1198"
+        ],
+        "widths": [
+          265,
+          254,
+          138,
+          254,
+          151
+        ],
+        "nums": []
+      }
+    },
+    "21-1366": {
+      "num": 21,
+      "w": 1366,
+      "root": "bqn9",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1205",
+      "header": "bqn1206",
+      "view": "bqn1207",
+      "body": "bqn1208",
+      "content": "bqn1248"
+    },
+    "22-1366": {
+      "num": 22,
+      "w": 1366,
+      "root": "bqn10",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1465",
+      "header": "bqn1466",
+      "view": "bqn1467",
+      "body": "bqn1468",
+      "content": "bqn1508",
+      "table": {
+        "root": "bqn1515",
+        "inside": "bqn1516",
+        "rows": [
+          "bqn1523",
+          "bqn1529",
+          "bqn1535",
+          "bqn1541"
+        ],
+        "widths": [
+          233,
+          223,
+          233,
+          254,
+          119
+        ],
+        "nums": []
+      }
+    },
+    "23-1366": {
+      "num": 23,
+      "w": 1366,
+      "root": "bqn11",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1548",
+      "header": "bqn1549",
+      "view": "bqn1550",
+      "body": "bqn1551",
+      "content": "bqn1591",
+      "table": {
+        "root": "bqn1634",
+        "inside": "bqn1635",
+        "rows": [
+          "bqn1641",
+          "bqn1646"
+        ],
+        "widths": [
+          233,
+          265,
+          371,
+          193
+        ],
+        "nums": []
+      }
+    },
+    "18-1024": {
+      "num": 18,
+      "w": 1024,
+      "root": "bqn12",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn1662",
+      "header": "bqn1663",
+      "view": "bqn1664",
+      "body": "bqn1665",
+      "content": "bqn1705",
+      "table": {
+        "root": "bqn1711",
+        "inside": "bqn1712",
+        "rows": [
+          "bqn1720",
+          "bqn1727",
+          "bqn1734"
+        ],
+        "widths": [
+          244,
+          201,
+          169,
+          180,
+          148,
+          120
+        ],
+        "nums": []
+      }
+    },
+    "19-1024": {
+      "num": 19,
+      "w": 1024,
+      "root": "bqn13",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn1750",
+      "header": "bqn1751",
+      "view": "bqn1752",
+      "body": "bqn1753",
+      "content": "bqn1793",
+      "table": {
+        "root": "bqn1824",
+        "inside": "bqn1825",
+        "rows": [
+          "bqn1831",
+          "bqn1836",
+          "bqn1841",
+          "bqn1846"
+        ],
+        "widths": [
+          244,
+          180,
+          339,
+          299
+        ],
+        "nums": []
+      }
+    },
+    "20-1024": {
+      "num": 20,
+      "w": 1024,
+      "root": "bqn14",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn1929",
+      "header": "bqn1930",
+      "view": "bqn1931",
+      "body": "bqn1932",
+      "content": "bqn1972",
+      "table": {
+        "root": "bqn1979",
+        "inside": "bqn1980",
+        "rows": [
+          "bqn1987",
+          "bqn1993",
+          "bqn1999",
+          "bqn2005"
+        ],
+        "widths": [
+          265,
+          254,
+          138,
+          254,
+          151
+        ],
+        "nums": []
+      }
+    },
+    "21-1024": {
+      "num": 21,
+      "w": 1024,
+      "root": "bqn15",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn2017",
+      "header": "bqn2018",
+      "view": "bqn2019",
+      "body": "bqn2020",
+      "content": "bqn2060"
+    },
+    "22-1024": {
+      "num": 22,
+      "w": 1024,
+      "root": "bqn16",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn2302",
+      "header": "bqn2303",
+      "view": "bqn2304",
+      "body": "bqn2305",
+      "content": "bqn2345",
+      "table": {
+        "root": "bqn2352",
+        "inside": "bqn2353",
+        "rows": [
+          "bqn2360",
+          "bqn2366",
+          "bqn2372",
+          "bqn2378"
+        ],
+        "widths": [
+          233,
+          223,
+          233,
+          254,
+          119
+        ],
+        "nums": []
+      }
+    },
+    "23-1024": {
+      "num": 23,
+      "w": 1024,
+      "root": "bqn17",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn2390",
+      "header": "bqn2391",
+      "view": "bqn2392",
+      "body": "bqn2393",
+      "content": "bqn2433",
+      "table": {
+        "root": "bqn2476",
+        "inside": "bqn2477",
+        "rows": [
+          "bqn2483",
+          "bqn2488"
+        ],
+        "widths": [
+          233,
+          265,
+          371,
+          193
+        ],
+        "nums": []
+      }
+    }
+  },
+  "dialogs": {
+    "Filter records": {
+      "root": "bqn18",
+      "w": 552,
+      "close": "bqn21"
+    },
+    "Scheduled visit": {
+      "root": "bqn22",
+      "w": 672,
+      "close": "bqn25"
+    },
+    "Original-bin handover": {
+      "root": "bqn26",
+      "w": 712,
+      "close": "bqn29"
+    },
+    "Payment record": {
+      "root": "bqn30",
+      "w": 592,
+      "close": "bqn33"
+    },
+    "Subscription change review": {
+      "root": "bqn34",
+      "w": 632,
+      "close": "bqn37"
+    },
+    "Edit contact": {
+      "root": "bqn38",
+      "w": 552,
+      "close": "bqn41"
+    },
+    "Edit service location": {
+      "root": "bqn42",
+      "w": 632,
+      "close": "bqn45"
+    },
+    "Discard changes?": {
+      "root": "bqn46",
+      "w": 472,
+      "close": "bqn49"
+    },
+    "Create account draft": {
+      "root": "bqn50",
+      "w": 592,
+      "close": "bqn53"
+    },
+    "Invite company driver": {
+      "root": "bqn54",
+      "w": 592,
+      "close": "bqn57"
+    },
+    "Driver access review": {
+      "root": "bqn58",
+      "w": 672,
+      "close": "bqn61"
+    },
+    "Coverage and availability": {
+      "root": "bqn62",
+      "w": 632,
+      "close": "bqn65"
+    },
+    "Employee reference": {
+      "root": "bqn66",
+      "w": 552,
+      "close": "bqn69"
+    },
+    "Action unavailable": {
+      "root": "bqn70",
+      "w": 512,
+      "close": "bqn73"
+    },
+    "B04 scenarios": {
+      "root": "bqn74",
+      "w": 732,
+      "close": "bqn77"
+    }
+  },
+  "V": {
+    "b4Load": "bqvb4Load",
+    "b4Ready": "bqvb4Ready",
+    "b4Loading": "bqvb4Loading",
+    "b4Empty": "bqvb4Empty",
+    "b4NoResults": "bqvb4NoResults",
+    "b4Failure": "bqvb4Failure",
+    "b4Denied": "bqvb4Denied",
+    "b4Stale": "bqvb4Stale",
+    "b4Read": "bqvb4Read",
+    "b4Write": "bqvb4Write",
+    "b4Finance": "bqvb4Finance",
+    "b4Access": "bqvb4Access",
+    "b4Commercial": "bqvb4Commercial",
+    "b4Info": "bqvb4Info",
+    "b4InfoShow": "bqvb4InfoShow",
+    "b4Query": "bqvb4Query",
+    "b4Filter": "bqvb4Filter",
+    "b4FilterKind": "bqvb4FilterKind",
+    "b4Customer": "bqvb4Customer",
+    "b4Ama": "bqvb4Ama",
+    "b4Kofi": "bqvb4Kofi",
+    "b4Business": "bqvb4Business",
+    "b4Person": "bqvb4Person",
+    "b4Account": "bqvb4Account",
+    "b4Contact": "bqvb4Contact",
+    "b4Address": "bqvb4Address",
+    "b4SiteCount": "bqvb4SiteCount",
+    "b4Service": "bqvb4Service",
+    "b4CustomerTab": "bqvb4CustomerTab",
+    "b4Overview": "bqvb4Overview",
+    "b4Locations": "bqvb4Locations",
+    "b4Bookings": "bqvb4Bookings",
+    "b4Plans": "bqvb4Plans",
+    "b4Bins": "bqvb4Bins",
+    "b4Payments": "bqvb4Payments",
+    "b4Issues": "bqvb4Issues",
+    "b4SubTab": "bqvb4SubTab",
+    "b4Entitlements": "bqvb4Entitlements",
+    "b4Period": "bqvb4Period",
+    "b4SubHistory": "bqvb4SubHistory",
+    "b4Driver": "bqvb4Driver",
+    "b4Yaw": "bqvb4Yaw",
+    "b4Kwame": "bqvb4Kwame",
+    "b4Inactive": "bqvb4Inactive",
+    "b4DriverName": "bqvb4DriverName",
+    "b4DriverID": "bqvb4DriverID",
+    "b4DriverContact": "bqvb4DriverContact",
+    "b4AccessLabel": "bqvb4AccessLabel",
+    "b4Assignable": "bqvb4Assignable",
+    "b4NotAssignable": "bqvb4NotAssignable",
+    "b4Availability": "bqvb4Availability",
+    "b4Route": "bqvb4Route",
+    "b4Vehicle": "bqvb4Vehicle",
+    "b4Unfinished": "bqvb4Unfinished",
+    "b4MultiArea": "bqvb4MultiArea",
+    "b4Coverage": "bqvb4Coverage",
+    "b4Dirty": "bqvb4Dirty",
+    "b4Error": "bqvb4Error",
+    "b4ErrorText": "bqvb4ErrorText",
+    "b4DraftContact": "bqvb4DraftContact",
+    "b4DraftAddress": "bqvb4DraftAddress",
+    "b4Reason": "bqvb4Reason",
+    "b4ReasonError": "bqvb4ReasonError",
+    "b4Stage": "bqvb4Stage",
+    "b4Review": "bqvb4Review",
+    "b4Pending": "bqvb4Pending",
+    "b4Failed": "bqvb4Failed",
+    "b4Saved": "bqvb4Saved",
+    "b4FailSave": "bqvb4FailSave",
+    "b4Action": "bqvb4Action",
+    "b4ActionResult": "bqvb4ActionResult",
+    "b4AccountType": "bqvb4AccountType",
+    "b4DraftName": "bqvb4DraftName",
+    "b4DraftEmail": "bqvb4DraftEmail",
+    "b4InviteName": "bqvb4InviteName",
+    "b4InviteEmail": "bqvb4InviteEmail",
+    "b4InviteState": "bqvb4InviteState",
+    "b4AutoDialog": "bqvb4AutoDialog",
+    "b4TableEnd": "bqvb4TableEnd",
+    "b4TableStart": "bqvb4TableStart",
+    "b4Renewal": "bqvb4Renewal",
+    "b4Missed": "bqvb4Missed",
+    "b4NormalLedger": "bqvb4NormalLedger",
+    "b4Extra": "bqvb4Extra",
+    "b4NoPlan": "bqvb4NoPlan",
+    "b4LongName": "bqvb4LongName"
+  },
+  "defaults": {
+    "b4Load": 0,
+    "b4Ready": true,
+    "b4Loading": false,
+    "b4Empty": false,
+    "b4NoResults": false,
+    "b4Failure": false,
+    "b4Denied": false,
+    "b4Stale": false,
+    "b4Read": true,
+    "b4Write": true,
+    "b4Finance": true,
+    "b4Access": true,
+    "b4Commercial": true,
+    "b4Info": "",
+    "b4InfoShow": false,
+    "b4Query": "Search name or reference",
+    "b4Filter": "All records",
+    "b4FilterKind": 0,
+    "b4Customer": 0,
+    "b4Ama": true,
+    "b4Kofi": false,
+    "b4Business": false,
+    "b4Person": "Ama Mensah",
+    "b4Account": "CUS-AMA · Household",
+    "b4Contact": "ama.mensah@example.com",
+    "b4Address": "22 Baatsona Road",
+    "b4SiteCount": "1 service location",
+    "b4Service": "Monthly · 4 included collections",
+    "b4CustomerTab": 0,
+    "b4Overview": true,
+    "b4Locations": false,
+    "b4Bookings": false,
+    "b4Plans": false,
+    "b4Bins": false,
+    "b4Payments": false,
+    "b4Issues": false,
+    "b4SubTab": 0,
+    "b4Entitlements": true,
+    "b4Period": false,
+    "b4SubHistory": false,
+    "b4Driver": 0,
+    "b4Yaw": true,
+    "b4Kwame": false,
+    "b4Inactive": false,
+    "b4DriverName": "Yaw Owusu",
+    "b4DriverID": "DRV-007 · EMP-007",
+    "b4DriverContact": "yaw.owusu@example.com",
+    "b4AccessLabel": "Authorised · Active",
+    "b4Assignable": true,
+    "b4NotAssignable": false,
+    "b4Availability": "Available for assigned route",
+    "b4Route": "SPF-01 · 5 stops / 3 recorded",
+    "b4Vehicle": "GA-2418-24 · Open-bed truck",
+    "b4Unfinished": "2 unfinished handovers",
+    "b4MultiArea": false,
+    "b4Coverage": "Spintex / Baatsona",
+    "b4Dirty": false,
+    "b4Error": false,
+    "b4ErrorText": "Enter a valid contact before saving.",
+    "b4DraftContact": "ama.mensah@example.com",
+    "b4DraftAddress": "24 Baatsona Road",
+    "b4Reason": "",
+    "b4ReasonError": false,
+    "b4Stage": 0,
+    "b4Review": true,
+    "b4Pending": false,
+    "b4Failed": false,
+    "b4Saved": false,
+    "b4FailSave": true,
+    "b4Action": "Pause subscription",
+    "b4ActionResult": "Proposal recorded · No commercial change applied",
+    "b4AccountType": "Household",
+    "b4DraftName": "",
+    "b4DraftEmail": "",
+    "b4InviteName": "",
+    "b4InviteEmail": "",
+    "b4InviteState": "Not sent",
+    "b4AutoDialog": 0,
+    "b4TableEnd": false,
+    "b4TableStart": true,
+    "b4Renewal": false,
+    "b4Missed": false,
+    "b4NormalLedger": true,
+    "b4Extra": false,
+    "b4NoPlan": false,
+    "b4LongName": false
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436
+  },
+  "screens": [
+    {
+      "num": 18,
+      "w": 1440,
+      "root": "bqn0",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn78",
+      "header": "bqn79",
+      "view": "bqn80",
+      "body": "bqn81",
+      "content": "bqn121",
+      "table": {
+        "root": "bqn127",
+        "inside": "bqn128",
+        "rows": [
+          "bqn136",
+          "bqn143",
+          "bqn150"
+        ],
+        "widths": [
+          261,
+          215,
+          181,
+          193,
+          159,
+          127
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 19,
+      "w": 1440,
+      "root": "bqn1",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn161",
+      "header": "bqn162",
+      "view": "bqn163",
+      "body": "bqn164",
+      "content": "bqn204",
+      "table": {
+        "root": "bqn235",
+        "inside": "bqn236",
+        "rows": [
+          "bqn242",
+          "bqn247",
+          "bqn252",
+          "bqn257"
+        ],
+        "widths": [
+          261,
+          193,
+          363,
+          319
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 20,
+      "w": 1440,
+      "root": "bqn2",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn330",
+      "header": "bqn331",
+      "view": "bqn332",
+      "body": "bqn333",
+      "content": "bqn373",
+      "table": {
+        "root": "bqn380",
+        "inside": "bqn381",
+        "rows": [
+          "bqn388",
+          "bqn394",
+          "bqn400",
+          "bqn406"
+        ],
+        "widths": [
+          284,
+          272,
+          147,
+          272,
+          161
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 21,
+      "w": 1440,
+      "root": "bqn3",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn413",
+      "header": "bqn414",
+      "view": "bqn415",
+      "body": "bqn416",
+      "content": "bqn456"
+    },
+    {
+      "num": 22,
+      "w": 1440,
+      "root": "bqn4",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn673",
+      "header": "bqn674",
+      "view": "bqn675",
+      "body": "bqn676",
+      "content": "bqn716",
+      "table": {
+        "root": "bqn723",
+        "inside": "bqn724",
+        "rows": [
+          "bqn731",
+          "bqn737",
+          "bqn743",
+          "bqn749"
+        ],
+        "widths": [
+          249,
+          238,
+          249,
+          272,
+          128
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 23,
+      "w": 1440,
+      "root": "bqn5",
+      "side": 240,
+      "c": 1136,
+      "sidebar": "bqn756",
+      "header": "bqn757",
+      "view": "bqn758",
+      "body": "bqn759",
+      "content": "bqn799",
+      "table": {
+        "root": "bqn842",
+        "inside": "bqn843",
+        "rows": [
+          "bqn849",
+          "bqn854"
+        ],
+        "widths": [
+          249,
+          284,
+          397,
+          206
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 18,
+      "w": 1366,
+      "root": "bqn6",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn870",
+      "header": "bqn871",
+      "view": "bqn872",
+      "body": "bqn873",
+      "content": "bqn913",
+      "table": {
+        "root": "bqn919",
+        "inside": "bqn920",
+        "rows": [
+          "bqn928",
+          "bqn935",
+          "bqn942"
+        ],
+        "widths": [
+          244,
+          201,
+          169,
+          180,
+          148,
+          120
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 19,
+      "w": 1366,
+      "root": "bqn7",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn953",
+      "header": "bqn954",
+      "view": "bqn955",
+      "body": "bqn956",
+      "content": "bqn996",
+      "table": {
+        "root": "bqn1027",
+        "inside": "bqn1028",
+        "rows": [
+          "bqn1034",
+          "bqn1039",
+          "bqn1044",
+          "bqn1049"
+        ],
+        "widths": [
+          244,
+          180,
+          339,
+          299
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 20,
+      "w": 1366,
+      "root": "bqn8",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1122",
+      "header": "bqn1123",
+      "view": "bqn1124",
+      "body": "bqn1125",
+      "content": "bqn1165",
+      "table": {
+        "root": "bqn1172",
+        "inside": "bqn1173",
+        "rows": [
+          "bqn1180",
+          "bqn1186",
+          "bqn1192",
+          "bqn1198"
+        ],
+        "widths": [
+          265,
+          254,
+          138,
+          254,
+          151
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 21,
+      "w": 1366,
+      "root": "bqn9",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1205",
+      "header": "bqn1206",
+      "view": "bqn1207",
+      "body": "bqn1208",
+      "content": "bqn1248"
+    },
+    {
+      "num": 22,
+      "w": 1366,
+      "root": "bqn10",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1465",
+      "header": "bqn1466",
+      "view": "bqn1467",
+      "body": "bqn1468",
+      "content": "bqn1508",
+      "table": {
+        "root": "bqn1515",
+        "inside": "bqn1516",
+        "rows": [
+          "bqn1523",
+          "bqn1529",
+          "bqn1535",
+          "bqn1541"
+        ],
+        "widths": [
+          233,
+          223,
+          233,
+          254,
+          119
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 23,
+      "w": 1366,
+      "root": "bqn11",
+      "side": 240,
+      "c": 1062,
+      "sidebar": "bqn1548",
+      "header": "bqn1549",
+      "view": "bqn1550",
+      "body": "bqn1551",
+      "content": "bqn1591",
+      "table": {
+        "root": "bqn1634",
+        "inside": "bqn1635",
+        "rows": [
+          "bqn1641",
+          "bqn1646"
+        ],
+        "widths": [
+          233,
+          265,
+          371,
+          193
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 18,
+      "w": 1024,
+      "root": "bqn12",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn1662",
+      "header": "bqn1663",
+      "view": "bqn1664",
+      "body": "bqn1665",
+      "content": "bqn1705",
+      "table": {
+        "root": "bqn1711",
+        "inside": "bqn1712",
+        "rows": [
+          "bqn1720",
+          "bqn1727",
+          "bqn1734"
+        ],
+        "widths": [
+          244,
+          201,
+          169,
+          180,
+          148,
+          120
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 19,
+      "w": 1024,
+      "root": "bqn13",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn1750",
+      "header": "bqn1751",
+      "view": "bqn1752",
+      "body": "bqn1753",
+      "content": "bqn1793",
+      "table": {
+        "root": "bqn1824",
+        "inside": "bqn1825",
+        "rows": [
+          "bqn1831",
+          "bqn1836",
+          "bqn1841",
+          "bqn1846"
+        ],
+        "widths": [
+          244,
+          180,
+          339,
+          299
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 20,
+      "w": 1024,
+      "root": "bqn14",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn1929",
+      "header": "bqn1930",
+      "view": "bqn1931",
+      "body": "bqn1932",
+      "content": "bqn1972",
+      "table": {
+        "root": "bqn1979",
+        "inside": "bqn1980",
+        "rows": [
+          "bqn1987",
+          "bqn1993",
+          "bqn1999",
+          "bqn2005"
+        ],
+        "widths": [
+          265,
+          254,
+          138,
+          254,
+          151
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 21,
+      "w": 1024,
+      "root": "bqn15",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn2017",
+      "header": "bqn2018",
+      "view": "bqn2019",
+      "body": "bqn2020",
+      "content": "bqn2060"
+    },
+    {
+      "num": 22,
+      "w": 1024,
+      "root": "bqn16",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn2302",
+      "header": "bqn2303",
+      "view": "bqn2304",
+      "body": "bqn2305",
+      "content": "bqn2345",
+      "table": {
+        "root": "bqn2352",
+        "inside": "bqn2353",
+        "rows": [
+          "bqn2360",
+          "bqn2366",
+          "bqn2372",
+          "bqn2378"
+        ],
+        "widths": [
+          233,
+          223,
+          233,
+          254,
+          119
+        ],
+        "nums": []
+      }
+    },
+    {
+      "num": 23,
+      "w": 1024,
+      "root": "bqn17",
+      "side": 72,
+      "c": 888,
+      "sidebar": "bqn2390",
+      "header": "bqn2391",
+      "view": "bqn2392",
+      "body": "bqn2393",
+      "content": "bqn2433",
+      "table": {
+        "root": "bqn2476",
+        "inside": "bqn2477",
+        "rows": [
+          "bqn2483",
+          "bqn2488"
+        ],
+        "widths": [
+          233,
+          265,
+          371,
+          193
+        ],
+        "nums": []
+      }
+    }
+  ],
+  "modes": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Ready"
+      },
+      "expression": "b4Load == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Loading"
+      },
+      "expression": "b4Load == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Empty"
+      },
+      "expression": "b4Load == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4NoResults"
+      },
+      "expression": "b4Load == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Failure"
+      },
+      "expression": "b4Load == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Denied"
+      },
+      "expression": "b4Load == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Stale"
+      },
+      "expression": "b4Load == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Ready"
+      },
+      "expression": "b4Read && (b4Load == 0 || b4Load == 6)"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Denied"
+      },
+      "expression": "!b4Read || b4Load == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Ama"
+      },
+      "expression": "b4Customer == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Kofi"
+      },
+      "expression": "b4Customer == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Business"
+      },
+      "expression": "b4Customer == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Overview"
+      },
+      "expression": "b4CustomerTab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Locations"
+      },
+      "expression": "b4CustomerTab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Bookings"
+      },
+      "expression": "b4CustomerTab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Plans"
+      },
+      "expression": "b4CustomerTab == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Bins"
+      },
+      "expression": "b4CustomerTab == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Payments"
+      },
+      "expression": "b4CustomerTab == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Issues"
+      },
+      "expression": "b4CustomerTab == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Entitlements"
+      },
+      "expression": "b4SubTab == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Period"
+      },
+      "expression": "b4SubTab == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4SubHistory"
+      },
+      "expression": "b4SubTab == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Yaw"
+      },
+      "expression": "b4Driver == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Kwame"
+      },
+      "expression": "b4Driver == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Inactive"
+      },
+      "expression": "b4Driver == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4NotAssignable"
+      },
+      "expression": "!b4Assignable"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Review"
+      },
+      "expression": "b4Stage == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Pending"
+      },
+      "expression": "b4Stage == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Failed"
+      },
+      "expression": "b4Stage == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4Saved"
+      },
+      "expression": "b4Stage == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4TableStart"
+      },
+      "expression": "!b4TableEnd"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4NormalLedger"
+      },
+      "expression": "!b4Missed"
+    }
+  ],
+  "customerSeeds": [
+    {
+      "b4Customer": 0,
+      "b4Person": "Ama Mensah",
+      "b4Account": "CUS-AMA · Household",
+      "b4Contact": "ama.mensah@example.com",
+      "b4Address": "22 Baatsona Road",
+      "b4SiteCount": "1 service location",
+      "b4Service": "Monthly · 4 included collections",
+      "b4NoPlan": false
+    },
+    {
+      "b4Customer": 1,
+      "b4Person": "Kofi Owusu",
+      "b4Account": "CUS-KOFI · Household",
+      "b4Contact": "kofi.owusu@example.com",
+      "b4Address": "18 Baatsona Road",
+      "b4SiteCount": "1 service location",
+      "b4Service": "Pay as you go · No subscription",
+      "b4NoPlan": true
+    },
+    {
+      "b4Customer": 2,
+      "b4Person": "Mensah Stores",
+      "b4Account": "BUS-MENSAH · Business",
+      "b4Contact": "office@mensahstores.example",
+      "b4Address": "8 Market Lane · Primary site",
+      "b4SiteCount": "2 service locations",
+      "b4Service": "Pay as you go · Per service location",
+      "b4NoPlan": true
+    }
+  ],
+  "driverSeeds": [
+    {
+      "b4Driver": 0,
+      "b4DriverName": "Yaw Owusu",
+      "b4DriverID": "DRV-007 · EMP-007",
+      "b4DriverContact": "yaw.owusu@example.com",
+      "b4AccessLabel": "Authorised · Active",
+      "b4Assignable": true,
+      "b4Availability": "Available for assigned route",
+      "b4Route": "SPF-01 · 5 stops / 3 recorded",
+      "b4Vehicle": "GA-2418-24 · Open-bed truck",
+      "b4Unfinished": "2 unfinished handovers"
+    },
+    {
+      "b4Driver": 1,
+      "b4DriverName": "Kwame Adu",
+      "b4DriverID": "DRV-008 · EMP-008",
+      "b4DriverContact": "kwame.adu@example.com",
+      "b4AccessLabel": "Authorised · Active",
+      "b4Assignable": false,
+      "b4Availability": "Busy · Current collection in progress",
+      "b4Route": "COL-B01-04 · Kwesi Tetteh",
+      "b4Vehicle": "GA-3260-24 · Assigned vehicle",
+      "b4Unfinished": "1 collection in progress"
+    },
+    {
+      "b4Driver": 2,
+      "b4DriverName": "Akua Boateng",
+      "b4DriverID": "DRV-DEMO-09 · Synthetic employee",
+      "b4DriverContact": "akua.boateng@example.com",
+      "b4AccessLabel": "Inactive · Access revoked",
+      "b4Assignable": false,
+      "b4Availability": "Unavailable for assignment",
+      "b4Route": "No current route",
+      "b4Vehicle": "No active vehicle",
+      "b4Unfinished": "No unfinished tasks"
+    }
+  ],
+  "scenarioDefs": [
+    [
+      "Ama · 2 of 4 remaining",
+      19,
+      {}
+    ],
+    [
+      "Paid period / pending renewal",
+      19,
+      {
+        "b4SubTab": 1,
+        "b4Renewal": true
+      }
+    ],
+    [
+      "Missed visit / released reservation",
+      19,
+      {
+        "b4Missed": true
+      }
+    ],
+    [
+      "Pay-as-you-go customer",
+      21,
+      {
+        "b4Customer": 1,
+        "b4Person": "Kofi Owusu",
+        "b4Account": "CUS-KOFI · Household",
+        "b4Contact": "kofi.owusu@example.com",
+        "b4Address": "18 Baatsona Road",
+        "b4SiteCount": "1 service location",
+        "b4Service": "Pay as you go · No subscription",
+        "b4NoPlan": true
+      }
+    ],
+    [
+      "Multi-location business",
+      21,
+      {
+        "b4Customer": 2,
+        "b4Person": "Mensah Stores",
+        "b4Account": "BUS-MENSAH · Business",
+        "b4Contact": "office@mensahstores.example",
+        "b4Address": "8 Market Lane · Primary site",
+        "b4SiteCount": "2 service locations",
+        "b4Service": "Pay as you go · Per service location",
+        "b4NoPlan": true,
+        "b4CustomerTab": 1
+      }
+    ],
+    [
+      "Original and temporary bins",
+      21,
+      {
+        "b4CustomerTab": 4
+      }
+    ],
+    [
+      "Inactive driver",
+      23,
+      {
+        "b4Driver": 2,
+        "b4DriverName": "Akua Boateng",
+        "b4DriverID": "DRV-DEMO-09 · Synthetic employee",
+        "b4DriverContact": "akua.boateng@example.com",
+        "b4AccessLabel": "Inactive · Access revoked",
+        "b4Assignable": false,
+        "b4Availability": "Unavailable for assignment",
+        "b4Route": "No current route",
+        "b4Vehicle": "No active vehicle",
+        "b4Unfinished": "No unfinished tasks"
+      }
+    ],
+    [
+      "Multi-area driver draft",
+      23,
+      {
+        "b4MultiArea": true,
+        "b4Coverage": "Baatsona + 1 unpublished area draft"
+      }
+    ],
+    [
+      "Read denied",
+      20,
+      {
+        "b4Read": false
+      }
+    ],
+    [
+      "FIN read restricted",
+      21,
+      {
+        "b4CustomerTab": 5,
+        "b4Finance": false
+      }
+    ],
+    [
+      "SEC access restricted",
+      23,
+      {
+        "b4Access": false
+      }
+    ],
+    [
+      "Loading",
+      18,
+      {
+        "b4Load": 1
+      }
+    ],
+    [
+      "Empty",
+      18,
+      {
+        "b4Load": 2
+      }
+    ],
+    [
+      "No results",
+      20,
+      {
+        "b4Load": 3,
+        "b4Query": "No matching record"
+      }
+    ],
+    [
+      "Load failed",
+      22,
+      {
+        "b4Load": 4
+      }
+    ],
+    [
+      "Stale record",
+      23,
+      {
+        "b4Load": 6
+      }
+    ],
+    [
+      "Long business name",
+      21,
+      {
+        "b4Customer": 2,
+        "b4Person": "Mensah Stores and Community Household Supplies Limited",
+        "b4Account": "BUS-MENSAH · Business",
+        "b4Contact": "office@mensahstores.example",
+        "b4Address": "8 Market Lane · Primary site",
+        "b4SiteCount": "2 service locations",
+        "b4Service": "Pay as you go · Per service location",
+        "b4NoPlan": true,
+        "b4LongName": true
+      }
+    ]
+  ],
+  "launcher": "bqn2743",
+  "names": {
+    "18": "Subscriptions",
+    "19": "Subscription detail and entitlement ledger",
+    "20": "Customer and business accounts",
+    "21": "Customer account details",
+    "22": "Drivers",
+    "23": "Driver profile, access and availability"
+  },
+  "regs": {
+    "18": "AW-10.01",
+    "19": "AW-10.02",
+    "20": "AW-06.01",
+    "21": "AW-06.02",
+    "22": "AW-07.01",
+    "23": "AW-07.02"
+  }
+}

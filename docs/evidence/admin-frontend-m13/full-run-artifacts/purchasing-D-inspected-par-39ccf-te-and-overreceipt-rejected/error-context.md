@@ -1,0 +1,246 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: purchasing.spec.ts >> D: inspected partial receipt is 60 delivered,5 rejected,55 accepted,40 undelivered; duplicate and overreceipt rejected
+- Location: e2e\purchasing.spec.ts:322:1
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e3]:
+  - link "Skip to content" [ref=f1e4] [cursor=pointer]:
+    - /url: "#main"
+  - complementary "Admin navigation" [ref=f1e5]:
+    - generic [ref=f1e6]: Dumpiit
+    - navigation [ref=f1e7]:
+      - link "Dashboard" [ref=f1e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e12]:
+        - paragraph [ref=f1e13]: Operations
+        - link "Bookings" [ref=f1e14] [cursor=pointer]:
+          - /url: /bookings
+        - link "Dispatch" [ref=f1e18] [cursor=pointer]:
+          - /url: /dispatch
+        - link "Routes & monitoring" [ref=f1e22] [cursor=pointer]:
+          - /url: /routes
+        - link "Attention" [ref=f1e26] [cursor=pointer]:
+          - /url: /attention
+        - link "Daily handover" [ref=f1e30] [cursor=pointer]:
+          - /url: /handover
+      - generic [ref=f1e34]:
+        - paragraph [ref=f1e35]: Services
+        - link "Areas & calendar" [ref=f1e36] [cursor=pointer]:
+          - /url: /areas
+        - link "Catalogue & pricing" [ref=f1e40] [cursor=pointer]:
+          - /url: /catalogue
+        - link "Subscriptions" [ref=f1e44] [cursor=pointer]:
+          - /url: /subscriptions
+      - generic [ref=f1e48]:
+        - paragraph [ref=f1e49]: People & resources
+        - link "Customers" [ref=f1e50] [cursor=pointer]:
+          - /url: /customers
+        - link "Employees" [ref=f1e54] [cursor=pointer]:
+          - /url: /employees
+        - link "Drivers & vehicles" [ref=f1e58] [cursor=pointer]:
+          - /url: /drivers
+        - link "Vehicles" [ref=f1e62] [cursor=pointer]:
+          - /url: /vehicles
+        - link "Bins & washing" [ref=f1e66] [cursor=pointer]:
+          - /url: /bins
+      - generic [ref=f1e70]:
+        - paragraph [ref=f1e71]: Finance
+        - link "Payments & reports" [ref=f1e72] [cursor=pointer]:
+          - /url: /payments
+        - link "Financial overview" [ref=f1e76] [cursor=pointer]:
+          - /url: /financial-overview
+        - link "Expenses & purchasing" [ref=f1e80] [cursor=pointer]:
+          - /url: /expenses
+        - link "Payroll & accounts" [ref=f1e84] [cursor=pointer]:
+          - /url: /salary-periods
+      - generic [ref=f1e88]:
+        - paragraph [ref=f1e89]: Inventory & fuel
+        - link "Stock & assets" [ref=f1e90] [cursor=pointer]:
+          - /url: /stock
+        - link "Office fuel" [ref=f1e94] [cursor=pointer]:
+          - /url: /fuel
+      - generic [ref=f1e98]:
+        - paragraph [ref=f1e99]: Administration
+        - generic "Support & settings — not implemented in this milestone" [ref=f1e100]:
+          - button "Support & settings" [disabled] [ref=f1e101]:
+            - generic [aria-hidden] [ref=f1e103]: —
+    - generic [ref=f1e104]:
+      - paragraph [ref=f1e105]: Other modules unavailable
+      - button "Super Admin" [ref=f1e106] [cursor=pointer]
+  - banner [ref=f1e108]:
+    - search [ref=f1e109]:
+      - generic [ref=f1e110]: Search bookings
+      - textbox "Search bookings" [ref=f1e111]:
+        - /placeholder: Search bookings…
+      - generic [ref=f1e112]: Ctrl K
+    - generic [ref=f1e113]: Mock workspace
+    - button "Notifications" [ref=f1e114] [cursor=pointer]
+    - button "Super Admin" [ref=f1e117] [cursor=pointer]
+  - main [ref=f1e118]:
+    - generic [ref=f1e120]:
+      - heading "Purchase details and goods receipt" [level=1] [ref=f1e121]
+      - paragraph [ref=f1e122]: 17 Feb · Spintex / Baatsona · Updated 10:40
+    - generic "Purchasing records" [ref=f1e123]:
+      - link "Expenses" [ref=f1e124] [cursor=pointer]:
+        - /url: /expenses
+      - link "Suppliers" [ref=f1e125] [cursor=pointer]:
+        - /url: /suppliers
+      - link "Purchases" [ref=f1e126] [cursor=pointer]:
+        - /url: /purchases
+    - link "Back to purchases" [ref=f1e127] [cursor=pointer]:
+      - /url: /purchases
+    - generic [ref=f1e128]:
+      - heading "Related inventory sources" [level=2] [ref=f1e129]
+      - link "View accepted receipt quantities in stock" [ref=f1e130] [cursor=pointer]:
+        - /url: /stock-movements?order=PO-BIN-DEMO-02
+      - paragraph [ref=f1e131]: No additional cost, employee liability or substitute physical custody.
+    - generic [ref=f1e132]:
+      - heading "PO-BIN-DEMO-02" [level=2] [ref=f1e133]
+      - generic [ref=f1e134]:
+        - generic [ref=f1e135]:
+          - term [ref=f1e136]: Supplier
+          - definition [ref=f1e137]:
+            - link "Tema Container Works" [ref=f1e138] [cursor=pointer]:
+              - /url: /suppliers/SUP-DEMO-01
+        - generic [ref=f1e139]:
+          - term [ref=f1e140]: Order value
+          - definition [ref=f1e141]: GH₵12,000.00
+        - generic [ref=f1e142]:
+          - term [ref=f1e143]: Order status
+          - definition [ref=f1e144]: Fully received
+        - generic [ref=f1e145]:
+          - term [ref=f1e146]: Date
+          - definition [ref=f1e147]: 2027-02-17
+        - generic [ref=f1e148]:
+          - term [ref=f1e149]: Source note
+          - definition [ref=f1e150]: B08 synthetic source; O6/O7 authority and accounting treatment unresolved
+      - generic [ref=f1e151]:
+        - button "Edit draft order" [ref=f1e152] [cursor=pointer]
+        - button "Record goods receipt" [ref=f1e153] [cursor=pointer]
+      - generic [ref=f1e154]:
+        - text: Order action reason
+        - textbox "Order action reason" [ref=f1e155]
+      - button "Review submission" [ref=f1e156] [cursor=pointer]
+      - button "Review test-only approval" [ref=f1e157] [cursor=pointer]
+      - button "Review cancellation" [ref=f1e158] [cursor=pointer]
+    - region "Purchase quantities" [ref=f1e159]:
+      - table [ref=f1e160]:
+        - rowgroup [ref=f1e161]:
+          - row [ref=f1e162]:
+            - columnheader "Item / unit / treatment" [ref=f1e163]
+            - columnheader "Ordered" [ref=f1e164]
+            - columnheader "Delivered" [ref=f1e165]
+            - columnheader "Rejected" [ref=f1e166]
+            - columnheader "Accepted" [ref=f1e167]
+            - columnheader "Undelivered" [ref=f1e168]
+            - columnheader "Order value" [ref=f1e169]
+        - rowgroup [ref=f1e170]:
+          - row [ref=f1e171]:
+            - cell "Medium reusable bins · receiving study BIN-02 · bins · Company bin · costing pending O7" [ref=f1e172]:
+              - text: Medium reusable bins · receiving study
+              - generic [ref=f1e173]: BIN-02 · bins · Company bin · costing pending O7
+            - cell "100" [ref=f1e174]
+            - cell "100" [ref=f1e175]
+            - cell "5" [ref=f1e176]
+            - cell "95" [ref=f1e177]
+            - cell "0" [ref=f1e178]
+            - cell "GH₵12,000.00" [ref=f1e179]
+    - generic [ref=f1e180]:
+      - heading "Record delivery and inspection" [level=2] [ref=f1e181]
+      - group "Medium reusable bins · receiving study · bins" [ref=f1e182]:
+        - generic [ref=f1e184]:
+          - text: Delivered BIN-02
+          - textbox "Delivered BIN-02" [ref=f1e185]: "40"
+        - generic [ref=f1e186]:
+          - text: Rejected BIN-02
+          - textbox "Rejected BIN-02" [ref=f1e187]: "0"
+      - generic [ref=f1e188]:
+        - text: Goods receipt evidence
+        - textbox "Goods receipt evidence" [ref=f1e189]: DELIVERY-REMAINING-40
+      - generic [ref=f1e190]:
+        - text: Inspection findings
+        - textbox "Inspection findings" [ref=f1e191]: Inspected count; rejected damage retained independently
+      - generic [ref=f1e192]:
+        - text: Receipt review note
+        - textbox "Receipt review note" [ref=f1e193]: Physical receipt study; no cost/payment/inventory posting
+      - button "Review goods receipt" [active] [ref=f1e194] [cursor=pointer]
+      - paragraph [ref=f1e195]: Accepted quantities reference a future inventory handoff. No usable-stock, bin identity, fuel stock, expense or payment is created.
+    - generic [ref=f1e196]:
+      - heading "Accepted receipt sources" [level=2] [ref=f1e197]
+      - generic [ref=f1e198]:
+        - strong [ref=f1e199]: GR-61c70129-865d-4070-be67-6106e7cd9aa6 · DELIVERY-60-5
+        - generic [ref=f1e200]: Inspected count; rejected damage retained independently
+        - generic [ref=f1e201]: "BIN-02: 60 bins delivered, 5 rejected, 55 accepted. Rejected-item follow-up remains open."
+        - generic [ref=f1e202]: Future inventory source GR-61c70129-865d-4070-be67-6106e7cd9aa6; availability not assessed.
+        - button "Recheck same receipt DELIVERY-60-5" [ref=f1e203] [cursor=pointer]
+      - generic [ref=f1e204]:
+        - strong [ref=f1e205]: GR-67c34fa5-ebb5-493c-8448-e612250ed250 · DELIVERY-REMAINING-40
+        - generic [ref=f1e206]: Inspected count; rejected damage retained independently
+        - generic [ref=f1e207]: "BIN-02: 40 bins delivered, 0 rejected, 40 accepted. No rejected units in this receipt."
+        - generic [ref=f1e208]: Future inventory source GR-67c34fa5-ebb5-493c-8448-e612250ed250; availability not assessed.
+        - button "Recheck same receipt DELIVERY-REMAINING-40" [ref=f1e209] [cursor=pointer]
+    - generic [ref=f1e210]:
+      - heading "Record supplier invoice" [level=2] [ref=f1e211]
+      - generic [ref=f1e212]:
+        - text: Invoice reference
+        - textbox "Invoice reference" [ref=f1e213]
+      - generic [ref=f1e214]:
+        - text: Invoice amount GH₵
+        - textbox "Invoice amount GH₵" [ref=f1e215]
+      - generic [ref=f1e216]:
+        - text: Invoice evidence
+        - textbox "Invoice evidence" [ref=f1e217]
+      - generic [ref=f1e218]:
+        - text: Invoice reason
+        - textbox "Invoice reason" [ref=f1e219]
+      - button "Review unverified invoice" [ref=f1e220] [cursor=pointer]
+      - paragraph [ref=f1e221]: New evidence remains unverified; no new payable approval policy is configured.
+    - generic [ref=f1e222]:
+      - heading "Purchasing activity history" [level=2] [ref=f1e223]
+      - generic [ref=f1e224]:
+        - strong [ref=f1e225]: Retained original B08 synthetic source
+        - generic [ref=f1e226]: PO-BIN-DEMO-02 · PO-BIN-DEMO-02
+      - generic [ref=f1e227]:
+        - strong [ref=f1e228]: order submit
+        - generic [ref=f1e229]: 2027-02-17T10:40:00.000Z · staff@example.test
+        - generic [ref=f1e230]: B08 specific test-only approval; no operating policy
+      - generic [ref=f1e231]:
+        - strong [ref=f1e232]: order approve
+        - generic [ref=f1e233]: 2027-02-17T10:40:01.000Z · staff@example.test
+        - generic [ref=f1e234]: B08 specific test-only approval; no operating policy
+    - generic [ref=f1e235]:
+      - heading "Purchasing activity history" [level=2] [ref=f1e236]
+      - generic [ref=f1e237]:
+        - strong [ref=f1e238]: goods receive
+        - generic [ref=f1e239]: 2027-02-17T10:40:02.000Z · staff@example.test
+        - generic [ref=f1e240]: Physical receipt study; no cost/payment/inventory posting
+        - generic [ref=f1e241]: DELIVERY-60-5
+    - generic [ref=f1e242]:
+      - heading "Purchasing activity history" [level=2] [ref=f1e243]
+      - generic [ref=f1e244]:
+        - strong [ref=f1e245]: goods receive
+        - generic [ref=f1e246]: 2027-02-17T10:40:03.000Z · staff@example.test
+        - generic [ref=f1e247]: Physical receipt study; no cost/payment/inventory posting
+        - generic [ref=f1e248]: DELIVERY-REMAINING-40
+    - generic [ref=f1e249]:
+      - heading "Investigation / proposed correction" [level=2] [ref=f1e250]
+      - generic [ref=f1e251]:
+        - text: Purchasing investigation note
+        - textbox "Purchasing investigation note" [ref=f1e252]
+      - button "Review investigation" [ref=f1e253] [cursor=pointer]
+```

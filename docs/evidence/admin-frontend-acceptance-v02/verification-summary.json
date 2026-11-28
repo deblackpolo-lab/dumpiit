@@ -1,0 +1,151 @@
+{
+  "time": "2026-11-28T04:31:58.226Z",
+  "verdict": "READY FOR OWNER FUNCTIONAL ACCEPTANCE",
+  "ownerAcceptance": false,
+  "historicalFigCraftAcceptance": "BLOCKED; unchanged, no playback attempted",
+  "fullChrome": {
+    "startTime": "2026-11-28T04:22:42.402Z",
+    "duration": 503178.227,
+    "expected": 317,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "totalDistinct": 317,
+  "byFile": {
+    "acceptance.spec.ts": 95,
+    "admin.spec.ts": 12,
+    "administration.spec.ts": 24,
+    "areas.spec.ts": 8,
+    "bins.spec.ts": 13,
+    "finance.spec.ts": 14,
+    "fuel.spec.ts": 16,
+    "inventory.spec.ts": 16,
+    "operations.spec.ts": 11,
+    "people.spec.ts": 10,
+    "pricing.spec.ts": 10,
+    "purchasing.spec.ts": 13,
+    "reporting.spec.ts": 15,
+    "routing-workflows.spec.ts": 16,
+    "support.spec.ts": 19,
+    "treasury.spec.ts": 14,
+    "workforce.spec.ts": 11
+  },
+  "earlierModuleCases": 206,
+  "consolidatedCases": 95,
+  "newRemediationCases": 16,
+  "unit": {
+    "total": 352,
+    "passed": 352,
+    "failed": 0,
+    "files": 17,
+    "success": true
+  },
+  "codeChecks": {
+    "productionTypeScriptBuild": 0,
+    "eslint": 0,
+    "strictAuditTypeScript": 0
+  },
+  "initialComplete": {
+    "startTime": "2026-11-28T04:12:10.246Z",
+    "duration": 429520.05299999996,
+    "expected": 316,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "focusedFinal27": {
+    "startTime": "2026-11-28T04:21:03.995Z",
+    "duration": 61653.524000000005,
+    "expected": 27,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "focusedInitial": {
+    "startTime": "2026-11-28T03:42:14.374Z",
+    "duration": 15946.757000000001,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "workflowInitial": {
+    "startTime": "2026-11-28T04:00:14.511Z",
+    "duration": 49553.255000000005,
+    "expected": 6,
+    "skipped": 5,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "focused15": {
+    "startTime": "2026-11-28T04:02:15.601Z",
+    "duration": 49009.561,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "focused16": {
+    "startTime": "2026-11-28T04:06:08.889Z",
+    "duration": 52710.098,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preFull16": {
+    "startTime": "2026-11-28T04:09:43.252Z",
+    "duration": 55288.767,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "finalAffected": {
+    "startTime": "2026-11-28T04:11:24.545Z",
+    "duration": 6897.335,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "sourceFiles": {
+    "checked": 113,
+    "changed": []
+  },
+  "preservation": {
+    "designs": 2731,
+    "designChanges": [],
+    "priorEvidence": 2857,
+    "priorChanges": []
+  },
+  "previews": {
+    "inspected": 3,
+    "changedAfterInspection": []
+  },
+  "openCritical": [],
+  "openMajor": [],
+  "openMinor": [
+    "MIN-A02"
+  ],
+  "unresolved": [
+    "O1–O8",
+    "Final staff/approval/publication authority",
+    "Identity/privacy/retention",
+    "Real GA fuel eligibility",
+    "Opening/recognition/costing/allocation basis",
+    "Final Admin logo"
+  ],
+  "notRun": [
+    "Native mobile/runtime",
+    "OS-level keyboard",
+    "Screen reader",
+    "Physical devices",
+    "Production security/authentication",
+    "Real financial/provider/message operations",
+    "Actual media deletion/restore",
+    "Backend/database migration/deployment"
+  ],
+  "countLimit": "One final complete run; focused reruns are not added. The old missing-control diagnostic is replaced by positive workflow tests, and schema13 migration is included."
+}

@@ -1,0 +1,46 @@
+{
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "Existing-grant review stops at unresolved authority and cannot change access",
+      "pass": true
+    },
+    {
+      "name": "Existing-grant review requires a reason",
+      "pass": true
+    },
+    {
+      "name": "Revoked existing Driver grant is not silently restored by a held proposal",
+      "pass": true
+    },
+    {
+      "name": "Read-only capability cannot open the grant proposal",
+      "pass": true
+    },
+    {
+      "name": "Grant draft supports protected discard without applying access",
+      "pass": true
+    },
+    {
+      "name": "Concrete mapping for Company bins CSV",
+      "pass": true
+    },
+    {
+      "name": "Concrete mapping for Employees CSV",
+      "pass": true
+    },
+    {
+      "name": "Concrete mapping for Opening bank / MoMo / cash",
+      "pass": true
+    },
+    {
+      "name": "Concrete mapping for Fuel unit-error CSV",
+      "pass": true
+    },
+    {
+      "name": "Invalid mapping recovery retains selected source and no import effect",
+      "pass": true
+    }
+  ]
+}

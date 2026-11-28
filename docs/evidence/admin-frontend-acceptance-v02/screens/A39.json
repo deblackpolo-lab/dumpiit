@@ -1,0 +1,53 @@
+{
+  "id": "A39",
+  "route": "/settlements/SET-DEMO-01",
+  "heading": "Settlement details",
+  "text": "Settlement details16 Feb · Spintex / Baatsona · Updated 10:40PaymentsRefundsReconciliationOpen business cashbookBack to reconciliationSET-DEMO-01 · Matched · synthetic transfer evidencePayout componentsGross customer paymentsGH₵142.00Provider feesGH₵3.00Historical refunds deductedGH₵0.00Net expected transferGH₵139.00Provider referencePS-PAYOUT-DEMO-01Destination referenceBANK-DEMO-ADate2027-02-16Statement comparisonBANK-DEMO-01 · GH₵139.00Difference from expected: GH₵0.00B07 matched statement fixture; not a live bank recordAccepted match FIN-MATCH-01 · GH₵139.00. No additional customer sale.B07 statement study; company account verification not implied. Real bank/MoMo verification and A49 cashbook remain outside this milestone.Included customer paymentsPAY-B01-03Gross GH₵42.00 · Fee GH₵1.00Later confirmed refunds GH₵0.00 · historical payout unchangedPAY-DEMO-FULL-07Gross GH₵100.00 · Fee GH₵2.00Later confirmed refunds GH₵0.00 · historical payout unchangedReview statement matchUse evidenceProvider / destinationAvailable statement amountAllocation GH₵BANK-DEMO-01PS-PAYOUT-DEMO-01BANK-DEMO-A · GHSGH₵139.00BANK-DEMO-01MOMO-DEMO-02APS-PAYOUT-DEMO-02MOMO-DEMO-B · GHSGH₵18.50MOMO-DEMO-02AMOMO-DEMO-02BPS-PAYOUT-DEMO-02MOMO-DEMO-B · GHSGH₵19.50MOMO-DEMO-02BMOMO-SPLIT-02APS-PAYOUT-DEMO-02MOMO-DEMO-B · GHSGH₵10.00MOMO-SPLIT-02AMOMO-SPLIT-02BPS-PAYOUT-DEMO-02MOMO-DEMO-B · GHSGH₵9.50MOMO-SPLIT-02BSettlement match reasonReview statement matchInvestigation / proposed correctionFinancial investigation noteReview financial investigationFinancial event historySettlement matched2027-02-16T10:10:00Z · B07 synthetic sourcePreserved historical grouped settlement; transfer only, not additional customer sales.GH₵139.00Allocation BANK-DEMO-01 · GH₵139.00",
+  "buttons": [
+    {
+      "text": "Review statement match",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review financial investigation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "Open business cashbook",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Back to reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "PAY-DEMO-FULL-07",
+      "href": "/payments/PAY-DEMO-FULL-07"
+    }
+  ],
+  "inputs": 12,
+  "rows": 5,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

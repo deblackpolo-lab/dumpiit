@@ -1,0 +1,600 @@
+[
+  {
+    "id": 10,
+    "root": 2,
+    "name": "Customer/Location",
+    "text": "Baatsona, Spintex"
+  },
+  {
+    "id": 74,
+    "root": 66,
+    "name": "Driver/Route name",
+    "text": "Baatsona route"
+  },
+  {
+    "id": 81,
+    "root": 66,
+    "name": "Driver/Address",
+    "text": "Plot 12, Baatsona\nSample address · Spintex"
+  },
+  {
+    "id": 131,
+    "root": 97,
+    "name": "Admin/Area label",
+    "text": "Baatsona, Spintex    ▾"
+  },
+  {
+    "id": 186,
+    "root": 175,
+    "name": "Booking/Location",
+    "text": "Baatsona, Spintex"
+  },
+  {
+    "id": 197,
+    "root": 194,
+    "name": "Assignment/Customer",
+    "text": "Esi Owusu · Baatsona · 20 Nov 2026"
+  },
+  {
+    "id": 277,
+    "root": 243,
+    "name": "Admin/Area label",
+    "text": "Baatsona, Spintex    ▾"
+  },
+  {
+    "id": 1520,
+    "root": 1517,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road"
+  },
+  {
+    "id": 1529,
+    "root": 1525,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road"
+  },
+  {
+    "id": 1544,
+    "root": 1534,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd"
+  },
+  {
+    "id": 1545,
+    "root": 1534,
+    "name": "M2/Street label",
+    "text": "Sector B"
+  },
+  {
+    "id": 1595,
+    "root": 1577,
+    "name": "08 / SH-06 · expired/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 1659,
+    "root": 1635,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road",
+    "source": 1529
+  },
+  {
+    "id": 1710,
+    "root": 1678,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 1711,
+    "root": 1678,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 1719,
+    "root": 1678,
+    "name": "11 / CU-04 · map/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 1747,
+    "root": 1728,
+    "name": "12 / BK-01 · paygo/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 1755,
+    "root": 1728,
+    "name": "12 / BK-01 · paygo/Payment context",
+    "text": "Price not calculated yet"
+  },
+  {
+    "id": 1957,
+    "root": 1939,
+    "name": "08 / SH-06 · empty/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 1982,
+    "root": 1964,
+    "name": "08 / SH-06 · invalid/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 2012,
+    "root": 1994,
+    "name": "08 / SH-06 · sending/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 2037,
+    "root": 2019,
+    "name": "08 / SH-06 · failure/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 2067,
+    "root": 2049,
+    "name": "08 / SH-06 · interrupted/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 2334,
+    "root": 2310,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road",
+    "source": 1529
+  },
+  {
+    "id": 2425,
+    "root": 2396,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road",
+    "source": 1529
+  },
+  {
+    "id": 2457,
+    "root": 2434,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road",
+    "source": 1520
+  },
+  {
+    "id": 2500,
+    "root": 2477,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road",
+    "source": 1520
+  },
+  {
+    "id": 2547,
+    "root": 2519,
+    "name": "11 / CU-04 · manual/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2580,
+    "root": 2555,
+    "name": "M1/Field/Focused/Value",
+    "text": "22 Baatsona Road",
+    "source": 418
+  },
+  {
+    "id": 2583,
+    "root": 2555,
+    "name": "11 / CU-04 · manual-filled/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2625,
+    "root": 2592,
+    "name": "11 / CU-04 · manual-invalid/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2665,
+    "root": 2633,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2666,
+    "root": 2633,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2674,
+    "root": 2633,
+    "name": "11 / CU-04 · ready/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2715,
+    "root": 2683,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2716,
+    "root": 2683,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2724,
+    "root": 2683,
+    "name": "11 / CU-04 · edit/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2765,
+    "root": 2733,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2766,
+    "root": 2733,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2774,
+    "root": 2733,
+    "name": "11 / CU-04 · outside/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2819,
+    "root": 2787,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2820,
+    "root": 2787,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2873,
+    "root": 2841,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2874,
+    "root": 2841,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2882,
+    "root": 2841,
+    "name": "11 / CU-04 · denied/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2927,
+    "root": 2895,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2928,
+    "root": 2895,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2936,
+    "root": 2895,
+    "name": "11 / CU-04 · unavailable/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 2981,
+    "root": 2949,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 2982,
+    "root": 2949,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 2990,
+    "root": 2949,
+    "name": "11 / CU-04 · checking/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 3031,
+    "root": 2999,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 3032,
+    "root": 2999,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 3040,
+    "root": 2999,
+    "name": "11 / CU-04 · saving/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 3074,
+    "root": 3049,
+    "name": "M1/Field/Focused/Value",
+    "text": "22 Baatsona Road",
+    "source": 418
+  },
+  {
+    "id": 3077,
+    "root": 3049,
+    "name": "11 / CU-04 · map-unavailable/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 3105,
+    "root": 3086,
+    "name": "12 / BK-01 · included/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3140,
+    "root": 3121,
+    "name": "12 / BK-01 · additional/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3153,
+    "root": 3121,
+    "name": "12 / BK-01 · additional/Payment context",
+    "text": "Price not calculated yet"
+  },
+  {
+    "id": 3175,
+    "root": 3156,
+    "name": "12 / BK-01 · no-entitlement/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3210,
+    "root": 3191,
+    "name": "12 / BK-01 · weekly/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3245,
+    "root": 3226,
+    "name": "12 / BK-01 · restored/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3253,
+    "root": 3226,
+    "name": "12 / BK-01 · restored/Payment context",
+    "text": "Price not calculated yet"
+  },
+  {
+    "id": 3284,
+    "root": 3257,
+    "name": "12 / BK-01 · shop/Payment context",
+    "text": "Price not calculated yet"
+  },
+  {
+    "id": 3306,
+    "root": 3287,
+    "name": "12 / BK-01 · loading/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3314,
+    "root": 3287,
+    "name": "12 / BK-01 · loading/Payment context",
+    "text": "Price not calculated yet"
+  },
+  {
+    "id": 3405,
+    "root": 3387,
+    "name": "08 / SH-06 · expired/Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 3473,
+    "root": 3449,
+    "name": "M2/Address",
+    "text": "22 Baatsona Road",
+    "source": 1529
+  },
+  {
+    "id": 3524,
+    "root": 3492,
+    "name": "M2/Street label",
+    "text": "Baatsona Rd",
+    "source": 1544
+  },
+  {
+    "id": 3525,
+    "root": 3492,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 3533,
+    "root": 3492,
+    "name": "11 / CU-04 · map/Area",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 3561,
+    "root": 3542,
+    "name": "12 / BK-01 · paygo/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3569,
+    "root": 3542,
+    "name": "12 / BK-01 · paygo/Payment context",
+    "text": "Price not calculated yet"
+  },
+  {
+    "id": 3685,
+    "root": 3666,
+    "name": "12 / BK-01 · included/Address",
+    "text": "22 Baatsona Road\nBaatsona / Sector B"
+  },
+  {
+    "id": 3710,
+    "root": 3701,
+    "name": "M1/Button/Secondary/Label",
+    "text": "Community: Baatsona",
+    "source": 403
+  },
+  {
+    "id": 3712,
+    "root": 3701,
+    "name": "M1/Button/Secondary/Label",
+    "text": "Sector B",
+    "source": 403
+  },
+  {
+    "id": 3714,
+    "root": 3701,
+    "name": "M1/Button/Secondary/Label",
+    "text": "Sector C",
+    "source": 403
+  },
+  {
+    "id": 3724,
+    "root": 3715,
+    "name": "M1/Button/Secondary/Label",
+    "text": "Baatsona",
+    "source": 403
+  },
+  {
+    "id": 3991,
+    "root": 3979,
+    "name": "Context",
+    "text": "Home · Baatsona\nPay as you go"
+  },
+  {
+    "id": 4108,
+    "root": 4095,
+    "name": "M1/Field/Focused/Value",
+    "text": "22 Baatsona Road",
+    "source": 418
+  },
+  {
+    "id": 4234,
+    "root": 4234,
+    "name": "Review annotation 4",
+    "text": "11 / CU-04 and CU-05: Editable schematic map, mock GPS/coverage; Baatsona/Sector B is a fixture, not a real published boundary. Customer subarea selection cannot overrule contradictory coverage. OS permission/settings are external review boundaries. Contact, landmark, access and unattended fields are in the focused sheet."
+  },
+  {
+    "id": 4255,
+    "root": 4251,
+    "name": "Address",
+    "text": "22 Baatsona Road"
+  },
+  {
+    "id": 4276,
+    "root": 3633,
+    "name": "Address",
+    "text": "22 Baatsona Road",
+    "source": 4255
+  },
+  {
+    "id": 4289,
+    "root": 3998,
+    "name": "Value",
+    "text": "22 Baatsona Road",
+    "source": 4240
+  },
+  {
+    "id": 4290,
+    "root": 3998,
+    "name": "Label",
+    "text": "Baatsona / Sector B",
+    "source": 4244
+  },
+  {
+    "id": 4381,
+    "root": 4349,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 4389,
+    "root": 4349,
+    "name": "11 / CU-04 · edit/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 4509,
+    "root": 4482,
+    "name": "11 / CU-04 · manual-filled/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 4550,
+    "root": 4518,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 4558,
+    "root": 4518,
+    "name": "11 / CU-04 · edit/Area value",
+    "text": "Baatsona / Sector B"
+  },
+  {
+    "id": 4603,
+    "root": 4571,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  },
+  {
+    "id": 4611,
+    "root": 4571,
+    "name": "11 / CU-04 · edit/Area value",
+    "text": "Baatsona / Sector C"
+  },
+  {
+    "id": 4657,
+    "root": 4625,
+    "name": "M2/Street label",
+    "text": "Sector B",
+    "source": 1545
+  }
+]

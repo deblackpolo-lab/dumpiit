@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+const d='design/automation/admin-b07/',before=JSON.parse(fs.readFileSync(d+'model.json')),cs=JSON.parse(fs.readFileSync(d+'build-job.json')).arguments.commands,raw=JSON.parse(fs.readFileSync(d+'build-result.json'));if(raw.isError)throw Error(raw.content[0].text);const rs=JSON.parse(raw.content[0].text),map={};
+cs.forEach((c,i)=>{if(c.as)map[c.as]=rs[i]?.id??rs[i];});
+function resolve(x){if(typeof x==='string'&&x in map)return map[x];if(Array.isArray(x))return x.map(resolve);if(x&&typeof x==='object'){if('$ref'in x)return map[x.$ref];return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)]));}return x;}
+const m=resolve(JSON.parse(fs.readFileSync(d+'aliases.json')));m.document=before.document;fs.writeFileSync(d+'model.json',JSON.stringify(m,null,2));fs.writeFileSync(d+'id-map.json',JSON.stringify(map));
+fs.writeFileSync(d+'initial-export-job.json',JSON.stringify([...Object.values(m.main).map(s=>({name:'export',arguments:{document:m.document,ids:[s.root],format:'png',path:'C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/admin-B07-v0.1/A'+s.num+'.png',scale:1,colorProfile:'srgb'}})),{name:'save_file',arguments:{document:m.document,path:'C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-Admin-B07-A34-39-v0.1.figcraft'},out:d+'save-result.json'}]));
+console.log(JSON.stringify({document:m.document,main:Object.fromEntries(Object.entries(m.main).map(([k,v])=>[k,v.root])),pages:m.pages,dialogs:Object.keys(m.dialogs).length}));

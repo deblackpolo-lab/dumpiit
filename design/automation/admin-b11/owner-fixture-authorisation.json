@@ -1,0 +1,13 @@
+{
+  "date":"2026-11-23",
+  "source":"Owner asynchronous answer to B11 missing fuel-type question",
+  "authorised":"Clearly labelled test-only Diesel compatibility fixtures for GA-2418-24 and GA-3260-24 during FigCraft B11 simulations",
+  "conditions":[
+    "Do not modify approved B05 vehicle records or establish real fuel types.",
+    "Actual fuel eligibility remains UNRESOLVED until the company configures and verifies each vehicle.",
+    "The eventual application must block a confirmed fuel issue when a vehicle lacks verified fuel type.",
+    "Preserve incompatible-type, insufficient-stock, duplicate and unauthorised-action validation.",
+    "Do not default Diesel for all vehicles.",
+    "A56–A59 only; A60 onward and frontend/backend remain held."
+  ]
+}

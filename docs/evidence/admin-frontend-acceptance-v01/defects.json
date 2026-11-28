@@ -1,0 +1,37 @@
+[
+  {
+    "id": "MAJ-A01", "severity": "Major", "status": "OPEN", "screens": ["A04", "A05"],
+    "title": "Unfinished assigned collection cannot be reassigned",
+    "requirement": "A04 assign/reassign with reason; A05 reassign unfinished work (authoritative register lines139,150).",
+    "reproduction": ["Fresh isolated demo, open /dispatch?booking=COL-B01-03", "Assign DRV-007 with GA-2418-24 through review and confirmation", "Open /bookings/COL-B01-03 then Inspect dispatch", "Adjoa is absent from selectable collections because an assignment already exists", "Open /routes?booking=COL-B01-03: progress/issue/inspection controls exist, but no reassignment review/action"],
+    "actual": "The accepted assignment is retained and the collection stays unfinished, but there is no supported way to move it to another eligible authorised resource.",
+    "expected": "Reviewed reasoned reassignment preserves prior ownership/history, completed stops and all commercial/physical facts, revalidates resources and updates all projections once.",
+    "evidence": ["workflow-gaps-baseline.json", "MAJ-01-route-controls.png", "screens/A04.json", "screens/A05.json"],
+    "resolutionBoundary": "Not a broken button or isolated projection: Assignment currently has one accepted ownership record; readers across operational/personnel/fleet/calendar/physical sources use that identity. Safe completion needs a bounded retained-history reassignment workflow, persistence validation and cross-module regressions. No destructive replacement or ad hoc duplicate assignment was added during this audit."
+  },
+  {
+    "id": "MAJ-A02", "severity": "Major", "status": "OPEN", "screens": ["A05"],
+    "title": "Manual stop ordering and its keyboard alternative are absent",
+    "requirement": "A05 ordered stops and reorder with alternative controls; manual routing, no assumed optimisation (register lines149–154).",
+    "reproduction": ["Use the accepted Adjoa assignment from MAJ-A01", "Open /routes with mixed completed and unfinished stops", "Inspect Stops and Map: saved-address list follows current booking order", "No move-up/down, order editor, review, saved order or keyboard alternative is available; reload retains the original list order"],
+    "actual": "Monitoring and saved-address fallback work, but required manual ordering cannot be performed or persisted.",
+    "expected": "Explicit route/stop order can be reviewed, changed using accessible controls and retained after refresh without completing unserved work or altering booked windows.",
+    "evidence": ["workflow-gaps-baseline.json", "MAJ-01-route-controls.png", "screens/A05.json"],
+    "resolutionBoundary": "Needs explicit persisted order identities and guarded review/history alongside the assignment model, not a cosmetic DOM reorder or route optimisation. Left open rather than introduce an unverified structural workflow in the acceptance audit."
+  },
+  {
+    "id": "MIN-A01", "severity": "Minor", "status": "FIXED", "screens": ["A06"],
+    "title": "Mock staff sign-in omitted main landmark",
+    "reproduction": ["Open /access", "The sign-in heading/form are visible but no main landmark exists"],
+    "correction": "Access.tsx outer auth-shell changed from div to main; same form, controls, styles and access logic.",
+    "evidence": ["initial-test-artifacts/acceptance-A06-real-primar-bb7c5-ad-refresh-and-source-links/error-context.md", "screens/A06.json", "browser-focused-21.json"]
+  },
+  {
+    "id": "MIN-A02", "severity": "Minor", "status": "OPEN", "screens": ["Shared Admin layout"],
+    "title": "Legacy navigation footer still says Other modules unavailable",
+    "reproduction": ["Open /bookings at1440px", "Sidebar footer contains Other modules unavailable although all registered module destinations are implemented and navigable by sidebar scrolling"],
+    "effect": "Misleading nonblocking milestone copy; no destination is disabled by this text.",
+    "evidence": ["A02-1440.png", "A33-1366.png"],
+    "resolutionBoundary": "Recorded for a small later copy correction; no general polish performed."
+  }
+]

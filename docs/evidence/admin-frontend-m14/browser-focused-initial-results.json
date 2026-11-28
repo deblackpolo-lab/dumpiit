@@ -1,0 +1,905 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "e2e/support.spec.ts"
+    ],
+    "configFile": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\playwright.config.ts",
+    "rootDir": "C:/Users/Nana Kwadwo/Documents/DumpiiT/apps/admin/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Nana Kwadwo/Documents/DumpiiT/docs/evidence/admin-frontend-m14/test-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/Nana Kwadwo/Documents/DumpiiT/apps/admin/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e",
+        "snapshotDir": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "headless": true,
+          "launchOptions": {
+            "executablePath": "C:/Program Files/Google/Chrome/Application/chrome.exe"
+          },
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../../docs/evidence/admin-frontend-m14/browser-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "support.spec.ts",
+      "file": "support.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "A: validate, save, reopen and refresh a canonical customer/booking case",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2222,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:30.981Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-5db81e5f23456decb529",
+          "file": "support.spec.ts",
+          "line": 177,
+          "column": 1
+        },
+        {
+          "title": "A: filters and a no-service customer do not inherit another customer's sources",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2284,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:33.747Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-bfbf2070ea083365d651",
+          "file": "support.spec.ts",
+          "line": 216,
+          "column": 1
+        },
+        {
+          "title": "C: private investigation and customer-visible update stay separate and cannot complete bin work",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7151,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) })\nExpected substring: \u001b[32m\"Owed\"\u001b[39m\nReceived string:    \u001b[31m\"Current source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYes\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) })\u001b[22m\n\u001b[2m    14 × locator resolved to <section class=\"card \">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"Current source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYes\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) })\nExpected substring: \u001b[32m\"Owed\"\u001b[39m\nReceived string:    \u001b[31m\"Current source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYes\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) })\u001b[22m\n\u001b[2m    14 × locator resolved to <section class=\"card \">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"Current source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYes\"\u001b[22m\n\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:285:58",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                      "column": 58,
+                      "line": 285
+                    },
+                    "snippet": " \u001b[90m 283 |\u001b[39m   expect(protectedSources(\u001b[36mawait\u001b[39m state(page)))\u001b[33m.\u001b[39mtoEqual(protectedSources(before))\u001b[33m;\u001b[39m\n \u001b[90m 284 |\u001b[39m   \u001b[36mawait\u001b[39m expect(card(page\u001b[33m,\u001b[39m \u001b[32m\"Customer-visible updates\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Queued\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 285 |\u001b[39m   \u001b[36mawait\u001b[39m expect(card(page\u001b[33m,\u001b[39m \u001b[32m\"Current source obligations\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Owed\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 286 |\u001b[39m   \u001b[36mawait\u001b[39m page\n \u001b[90m 287 |\u001b[39m     \u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Owner, follow-up and status\"\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\n \u001b[90m 288 |\u001b[39m     \u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                        "column": 58,
+                        "line": 285
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) })\nExpected substring: \u001b[32m\"Owed\"\u001b[39m\nReceived string:    \u001b[31m\"Current source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYes\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.card').filter({ has: getByRole('heading', { name: 'Current source obligations', exact: true }) })\u001b[22m\n\u001b[2m    14 × locator resolved to <section class=\"card \">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"Current source obligationsScroll horizontally for more columns.SourceOperationCurrent stateOutstandingDMP-M01Inspect DMP-M01 custodyOriginal returnReady at depot · return owedYesTMP-M01Inspect TMP-M01 custodyTemporary retrievalWith Ama MensahYesTMP-M01-rubbishIncluded temporary-bin rubbishOutstanding; no extra chargeYes\"\u001b[22m\n\n\n  283 |   expect(protectedSources(await state(page))).toEqual(protectedSources(before));\n  284 |   await expect(card(page, \"Customer-visible updates\")).toContainText(\"Queued\");\n> 285 |   await expect(card(page, \"Current source obligations\")).toContainText(\"Owed\");\n      |                                                          ^\n  286 |   await page\n  287 |     .getByRole(\"button\", { name: \"Owner, follow-up and status\", exact: true })\n  288 |     .click();\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:285:58"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:36.055Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-C-private-investig-4df1c-nd-cannot-complete-bin-work\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-C-private-investig-4df1c-nd-cannot-complete-bin-work\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                    "column": 58,
+                    "line": 285
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-e6b6b7ed8703bea23da8",
+          "file": "support.spec.ts",
+          "line": 250,
+          "column": 1
+        },
+        {
+          "title": "B: actual A33 original/temporary handovers agree across support, customer, custody, recovery and deletion coordination",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6124,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main')\nExpected substring: \u001b[32m\"Re\u001b[7mady for return\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Re\u001b[7mturn to supportBin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('main') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main')\u001b[22m\n\u001b[2m    14 × locator resolved to <main id=\"main\" tabindex=\"-1\">…</main>\u001b[22m\n\u001b[2m       - unexpected value \"Return to supportBin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main')\nExpected substring: \u001b[32m\"Re\u001b[7mady for return\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Re\u001b[7mturn to supportBin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('main') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main')\u001b[22m\n\u001b[2m    14 × locator resolved to <main id=\"main\" tabindex=\"-1\">…</main>\u001b[22m\n\u001b[2m       - unexpected value \"Return to supportBin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01\"\u001b[22m\n\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:315:38",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                      "column": 38,
+                      "line": 315
+                    },
+                    "snippet": " \u001b[90m 313 |\u001b[39m     \u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 314 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/bins\\/DMP-M01/\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 315 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m\"main\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Ready for return\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 316 |\u001b[39m   \u001b[36mawait\u001b[39m page\n \u001b[90m 317 |\u001b[39m     \u001b[33m.\u001b[39mgetByRole(\u001b[32m\"link\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Return to support\"\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\n \u001b[90m 318 |\u001b[39m     \u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                        "column": 38,
+                        "line": 315
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('main')\nExpected substring: \u001b[32m\"Re\u001b[7mady for return\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"Re\u001b[7mturn to supportBin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('main') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('main')\u001b[22m\n\u001b[2m    14 × locator resolved to <main id=\"main\" tabindex=\"-1\">…</main>\u001b[22m\n\u001b[2m       - unexpected value \"Return to supportBin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01\"\u001b[22m\n\n\n  313 |     .click();\n  314 |   await expect(page).toHaveURL(/bins\\/DMP-M01/);\n> 315 |   await expect(page.locator(\"main\")).toContainText(\"Ready for return\");\n      |                                      ^\n  316 |   await page\n  317 |     .getByRole(\"link\", { name: \"Return to support\", exact: true })\n  318 |     .click();\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:315:38"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:44.162Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-B-actual-A33-origi-11254-y-and-deletion-coordination\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-B-actual-A33-origi-11254-y-and-deletion-coordination\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                    "column": 38,
+                    "line": 315
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-1190c9ad1bc63e5aef82",
+          "file": "support.spec.ts",
+          "line": 305,
+          "column": 1
+        },
+        {
+          "title": "B: support resolution requires the actual completed linked handovers and creates no operation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1335,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:51.381Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-8292c7989ded36ae0db5",
+          "file": "support.spec.ts",
+          "line": 385,
+          "column": 1
+        },
+        {
+          "title": "D: recovery rejects unavailable dates/resources and records only a guarded unbooked proposal",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1789,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:52.985Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-1e31e93dcd3cb42ef3cd",
+          "file": "support.spec.ts",
+          "line": 421,
+          "column": 1
+        },
+        {
+          "title": "E: failed reminder retains its original snapshot through correlated retry, failure, sent/unknown and explicit synthetic delivery",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1115,
+                  "error": {
+                    "message": "Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Booking · COL-SUB-AMA03', exact: true }) resolved to 2 elements:\n    1) <a data-discover=\"true\" href=\"/bookings/COL-SUB-AMA03\">Booking · COL-SUB-AMA03</a> aka getByRole('region', { name: 'Notification history table' }).getByRole('link', { name: 'Booking · COL-SUB-AMA03' })\n    2) <a data-discover=\"true\" href=\"/bookings/COL-SUB-AMA03\">Booking · COL-SUB-AMA03</a> aka getByRole('dialog').getByRole('link', { name: 'Booking · COL-SUB-AMA03' })\n\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Booking · COL-SUB-AMA03', exact: true })\u001b[22m\n",
+                    "stack": "Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Booking · COL-SUB-AMA03', exact: true }) resolved to 2 elements:\n    1) <a data-discover=\"true\" href=\"/bookings/COL-SUB-AMA03\">Booking · COL-SUB-AMA03</a> aka getByRole('region', { name: 'Notification history table' }).getByRole('link', { name: 'Booking · COL-SUB-AMA03' })\n    2) <a data-discover=\"true\" href=\"/bookings/COL-SUB-AMA03\">Booking · COL-SUB-AMA03</a> aka getByRole('dialog').getByRole('link', { name: 'Booking · COL-SUB-AMA03' })\n\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Booking · COL-SUB-AMA03', exact: true })\u001b[22m\n\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:490:6",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                      "column": 6,
+                      "line": 490
+                    },
+                    "snippet": " \u001b[90m 488 |\u001b[39m   \u001b[36mawait\u001b[39m page\n \u001b[90m 489 |\u001b[39m     \u001b[33m.\u001b[39mgetByRole(\u001b[32m\"link\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Booking · COL-SUB-AMA03\"\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 490 |\u001b[39m     \u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 491 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/bookings\\/COL-SUB-AMA03/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 492 |\u001b[39m   \u001b[36mawait\u001b[39m page\n \u001b[90m 493 |\u001b[39m     \u001b[33m.\u001b[39mgetByRole(\u001b[32m\"link\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Return to support\"\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                        "column": 6,
+                        "line": 490
+                      },
+                      "message": "Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Booking · COL-SUB-AMA03', exact: true }) resolved to 2 elements:\n    1) <a data-discover=\"true\" href=\"/bookings/COL-SUB-AMA03\">Booking · COL-SUB-AMA03</a> aka getByRole('region', { name: 'Notification history table' }).getByRole('link', { name: 'Booking · COL-SUB-AMA03' })\n    2) <a data-discover=\"true\" href=\"/bookings/COL-SUB-AMA03\">Booking · COL-SUB-AMA03</a> aka getByRole('dialog').getByRole('link', { name: 'Booking · COL-SUB-AMA03' })\n\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Booking · COL-SUB-AMA03', exact: true })\u001b[22m\n\n\n  488 |   await page\n  489 |     .getByRole(\"link\", { name: \"Booking · COL-SUB-AMA03\", exact: true })\n> 490 |     .click();\n      |      ^\n  491 |   await expect(page).toHaveURL(/bookings\\/COL-SUB-AMA03/);\n  492 |   await page\n  493 |     .getByRole(\"link\", { name: \"Return to support\", exact: true })\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:490:6"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:54.796Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-E-failed-reminder--082fa-explicit-synthetic-delivery\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-E-failed-reminder--082fa-explicit-synthetic-delivery\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                    "column": 6,
+                    "line": 490
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-4552ba253fdc369aa1e5",
+          "file": "support.spec.ts",
+          "line": 479,
+          "column": 1
+        },
+        {
+          "title": "F: template drafts reject private variables, preserve prior versions/messages and propose publication without activation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2717,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:56.756Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-e98ca0f47a15d85ddbec",
+          "file": "support.spec.ts",
+          "line": 546,
+          "column": 1
+        },
+        {
+          "title": "notification draft, queue and cancellation are distinct and do not alter the booking",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2343,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:55:59.737Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-85139ebdff2b4cf22dfa",
+          "file": "support.spec.ts",
+          "line": 645,
+          "column": 1
+        },
+        {
+          "title": "G/H: deletion request is accepted with paid services; coordination and evidence never delete records",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3076,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:02.100Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-914fb5ed88524e8aa167",
+          "file": "support.spec.ts",
+          "line": 684,
+          "column": 1
+        },
+        {
+          "title": "I: ordinary support has no refund, financial-adjustment, physical-handover or deletion authority",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6292,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Prepare depot release', exact: true })\nExpected: disabled\nReceived: enabled\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeDisabled\" getByRole('button', { name: 'Prepare depot release', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Prepare depot release', exact: true })\u001b[22m\n\u001b[2m    13 × locator resolved to <button class=\"button secondary \">Prepare depot release</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Prepare depot release', exact: true })\nExpected: disabled\nReceived: enabled\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeDisabled\" getByRole('button', { name: 'Prepare depot release', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Prepare depot release', exact: true })\u001b[22m\n\u001b[2m    13 × locator resolved to <button class=\"button secondary \">Prepare depot release</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:755:5",
+                    "location": {
+                      "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                      "column": 5,
+                      "line": 755
+                    },
+                    "snippet": " \u001b[90m 753 |\u001b[39m   \u001b[36mawait\u001b[39m expect(\n \u001b[90m 754 |\u001b[39m     page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Prepare depot release\"\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m,\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 755 |\u001b[39m   )\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 756 |\u001b[39m   \u001b[36mawait\u001b[39m shot(page\u001b[33m,\u001b[39m \u001b[32m\"A66-support-role-cannot-handover.png\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 757 |\u001b[39m   \u001b[36mawait\u001b[39m page\n \u001b[90m 758 |\u001b[39m     \u001b[33m.\u001b[39mgetByRole(\u001b[32m\"link\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Return to support\"\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                        "column": 5,
+                        "line": 755
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Prepare depot release', exact: true })\nExpected: disabled\nReceived: enabled\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeDisabled\" getByRole('button', { name: 'Prepare depot release', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Prepare depot release', exact: true })\u001b[22m\n\u001b[2m    13 × locator resolved to <button class=\"button secondary \">Prepare depot release</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n\n\n  753 |   await expect(\n  754 |     page.getByRole(\"button\", { name: \"Prepare depot release\", exact: true }),\n> 755 |   ).toBeDisabled();\n      |     ^\n  756 |   await shot(page, \"A66-support-role-cannot-handover.png\");\n  757 |   await page\n  758 |     .getByRole(\"link\", { name: \"Return to support\", exact: true })\n    at C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts:755:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:05.194Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-I-ordinary-support-1648a-dover-or-deletion-authority\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\docs\\evidence\\admin-frontend-m14\\test-artifacts\\support-I-ordinary-support-1648a-dover-or-deletion-authority\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts",
+                    "column": 5,
+                    "line": 755
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-8d13de476c65c2face6c",
+          "file": "support.spec.ts",
+          "line": 743,
+          "column": 1
+        },
+        {
+          "title": "read-only support masks internal notes and disables record/template/coordination writes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1463,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:12.384Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-ba4fdfd8c3b99d52ad96",
+          "file": "support.spec.ts",
+          "line": 795,
+          "column": 1
+        },
+        {
+          "title": "failed mock save retains the reviewed draft and retries the same action once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1749,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:14.110Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-820c867ef17a9e8c6dbf",
+          "file": "support.spec.ts",
+          "line": 832,
+          "column": 1
+        },
+        {
+          "title": "schema11 migration writes nothing on hydration and saves12 without changing earlier financial/physical journals",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2310,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:15.885Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-6cf3f3d609b3efd07f14",
+          "file": "support.spec.ts",
+          "line": 860,
+          "column": 1
+        },
+        {
+          "title": "K: support, template and deletion changes persist together and only confirmed reset restores all seed relationships",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2067,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:18.221Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-6afeef138bd13621fcf9",
+          "file": "support.spec.ts",
+          "line": 890,
+          "column": 1
+        },
+        {
+          "title": "J: completed-pickup support keeps failed cleanup incomplete and exposes no gallery or media restore",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1917,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:20.314Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-e289f4d2e10b77c666eb",
+          "file": "support.spec.ts",
+          "line": 953,
+          "column": 1
+        },
+        {
+          "title": "concurrent support ownership cannot overwrite another tab's accepted responsibility",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2932,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:22.255Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-a56c350d709ae4cef5f4",
+          "file": "support.spec.ts",
+          "line": 977,
+          "column": 1
+        },
+        {
+          "title": "missing case references show an honest unavailable state without another customer's data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 871,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:25.201Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-0cf3b807484042a0442c",
+          "file": "support.spec.ts",
+          "line": 1024,
+          "column": 1
+        },
+        {
+          "title": "five primaries at1024 and390 keep labels/actions readable and all source columns reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7429,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-27T18:56:26.090Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0cb85c0751e0811f3623-97dee1e24947e26164da",
+          "file": "support.spec.ts",
+          "line": 1034,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-27T18:55:29.590Z",
+    "duration": 64220.746,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

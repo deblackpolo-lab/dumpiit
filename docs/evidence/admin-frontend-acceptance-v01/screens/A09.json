@@ -1,0 +1,56 @@
+{
+  "id": "A09",
+  "route": "/areas",
+  "heading": "Communities and subareas",
+  "text": "Communities and subareasMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CommunitiesCoverageCalendarSearch community or subareaCommunityAll communitiesSpintexCoverage filterAll coverageActivePausedUnresolvedClearAdd communityCommunitiesCommunity / IDStatusSubareasAccepted workActionSpintexCOM-SP01Configured sample18 confirmed collectionsEdit community SpintexAdd subarea to SpintexSubareasSubarea / IDCommunityCoverageRegular daysActionBaatsonaSUB-BA01SpintexActiveFridayOpen BaatsonaEdit subarea Baatsona",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Add community",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Edit community Spintex",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Add subarea to Spintex",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Edit subarea Baatsona",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Communities",
+      "href": "/areas"
+    },
+    {
+      "text": "Coverage",
+      "href": "/areas/SUB-BA01"
+    },
+    {
+      "text": "Calendar",
+      "href": "/calendar?area=SUB-BA01"
+    },
+    {
+      "text": "Open Baatsona",
+      "href": "/areas/SUB-BA01"
+    }
+  ],
+  "inputs": 3,
+  "rows": 2,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "checks": [
+    {
+      "mask": 0,
+      "summary": "5 assigned · 2 completed · 3 remaining"
+    },
+    {
+      "mask": 1,
+      "summary": "5 assigned · 3 completed · 2 remaining"
+    },
+    {
+      "mask": 2,
+      "summary": "5 assigned · 3 completed · 2 remaining"
+    },
+    {
+      "mask": 3,
+      "summary": "5 assigned · 4 completed · 1 remaining"
+    },
+    {
+      "mask": 4,
+      "summary": "5 assigned · 3 completed · 2 remaining"
+    },
+    {
+      "mask": 5,
+      "summary": "5 assigned · 4 completed · 1 remaining"
+    },
+    {
+      "mask": 6,
+      "summary": "5 assigned · 4 completed · 1 remaining"
+    },
+    {
+      "mask": 7,
+      "summary": "5 assigned · 5 completed · 0 remaining"
+    }
+  ],
+  "completedPrimaryDestination": 55101
+}

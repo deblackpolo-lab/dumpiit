@@ -1,0 +1,334 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 5,
+    "label": "Retain fixture context when starting an affected state directly",
+    "commands": [
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2787,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:12",
+              "value": 2
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2733,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:12",
+              "value": 3
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4571,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:9",
+              "value": 2
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4625,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:9",
+              "value": 3
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4685,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:12",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:10",
+              "value": true
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4722,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:12",
+              "value": 3
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:10",
+              "value": true
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4759,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:9",
+              "value": 2
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4796,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:9",
+              "value": 3
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 2555,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:12",
+              "value": 0
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:10",
+              "value": true
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4482,
+          "trigger": {
+            "type": "afterDelay",
+            "ms": 1
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:4",
+              "value": 2
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:11",
+              "value": 1
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:9",
+              "value": 0
+            }
+          ],
+          "transition": {
+            "type": "instant"
+          },
+          "durationMs": 0
+        }
+      }
+    ]
+  }
+}

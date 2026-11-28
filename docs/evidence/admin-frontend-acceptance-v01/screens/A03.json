@@ -1,0 +1,82 @@
+{
+  "id": "A03",
+  "route": "/bookings/COL-B01-03",
+  "heading": "Booking details",
+  "text": "Back to bookingsBooking detailsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / BaatsonaCustomer accountCOL-B01-03 · Adjoa AsareConfirmedAssign workArea detailsService calendarServicePaymentHistoryService and fulfilmentCollectionNot startedDate / window15 Feb 2027 · 09:00–12:00Internal assignmentUnassignedWaste configuration1 medium · General wasteService arrangementPay as you goPhysical bin custodyWith Adjoa AsareOpen linked washing job Open return obligationDMP-M04Washing requested · Not takenTemporary replacementNot selectedOriginal return19 Feb · 09:00–12:00Pickup mediaNo pickup mediaChangesReview change · UnavailableReview cancellation · UnavailableCustomer and locationAdjoa Asare16 Community RoadSpintex / BaatsonaUse the side gate. Call on arrival.View saved locationAccepted priceCollectionGH₵20.00Special dateGH₵15.00WashingGH₵7.00Total paidGH₵42.00SAMPLE-PRICE-01 · PAY-B01-03Historical configurationPricing reference: SAMPLE-PRICE-01Inspect preserved pricing referenceInspect original service definitionThe recorded amount, service and dates are accepted snapshots. New drafts do not recalculate them.",
+  "buttons": [
+    {
+      "text": "Back to bookings",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Service",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Payment",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "History",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review change · Unavailable",
+      "label": null,
+      "disabled": true
+    },
+    {
+      "text": "Review cancellation · Unavailable",
+      "label": null,
+      "disabled": true
+    },
+    {
+      "text": "View saved location",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Customer account",
+      "href": "/customers/CUS-B01-3"
+    },
+    {
+      "text": "Assign work",
+      "href": "/dispatch?booking=COL-B01-03"
+    },
+    {
+      "text": "Area details",
+      "href": "/areas/SUB-BA01"
+    },
+    {
+      "text": "Service calendar",
+      "href": "/calendar?area=SUB-BA01&date=2027-02-15"
+    },
+    {
+      "text": "Open linked washing job",
+      "href": "/washing/DMP-M04"
+    },
+    {
+      "text": "Open return obligation",
+      "href": "/returns/WASH-ADJOA"
+    },
+    {
+      "text": "Inspect preserved pricing reference",
+      "href": "/pricing/SAMPLE-PRICE-01"
+    },
+    {
+      "text": "Inspect original service definition",
+      "href": "/plans/PLAN-PAYG-01"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

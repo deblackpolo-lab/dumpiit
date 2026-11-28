@@ -1,0 +1,35 @@
+# Repository baseline —28 November 2026
+
+Owner request: `c757b193-bbff-4371-a9aa-c9be08db00e9`. Scope: saved-project repository baseline and engineering documentation only. No application logic, styles, normal browser data, unsaved editors or FigCraft installations changed.
+
+## Inspection and reconciliation
+
+- Native Windows/PowerShell; project at `C:\Users\Nana Kwadwo\Documents\DumpiiT`. Git2.54.0.windows.1, existing LFS3.7.1, Node24.16.0/npm11.13.0. Global Git identity/credential manager were preserved.
+- Root was not a Git repository; remote `https://github.com/deblackpolo-lab/dumpiit.git` returned no HEAD/branch refs before initialisation and fetch. Created `main`; no independent history was overwritten. Empty `DumpIt/` directory contained no nested project. Historical checkpoint AGENTS are preserved, not applied to unrelated source.
+- Git Credential Manager could access the supplied remote. GitHub connector returned404 and `gh` was not logged in; those were not treated as proof that native Git was unusable. No token was printed or extracted.
+- Source/evidence establishes schema 14, 75 coded Admin primaries, latest317 Chrome/352 unit passes and READY recommendation, not final owner acceptance. Old PRD/roadmap/mobile register notices still described earlier gates; dated signposts now point to current canonical status while retaining history.
+
+## Included content and storage policy
+
+- Source, domain types/reducers, components, tests, package manifests/lockfile, build/test configuration and Admin assets.
+- All 80 saved `.figcraft` documents, including originals, revisions, diagnostic and historical checkpoint natives. These total roughly 2.355 GiB; one is112.55 MiB. Existing Git LFS tracks them; none is silently omitted. Approved artwork/references and native design exports remain regular Git files.
+- Design-system source, authoring scripts, smaller registers/manifests, full original product/business/planning documents, reviews/audits and important JSON/log/image acceptance evidence. Historical failure summaries/images are retained alongside final runs.
+- Root engineering/README, eight canonical guides, AGENTS protocol and repository verification tooling/evidence. Final exact count/categories live in [staged inventory](../evidence/repository-baseline-2026-11-28/staged-inventory.json).
+
+Excluded without deleting local files: dependencies/build outputs/cache, machine-specific `.codex`, environment/private-key files, temporary profiles, Impeccable generated reviews/mocks (the root design metadata sidecar is included), browser trace ZIP/network/raw trace caches and machine logs. Important verification logs under `docs/evidence` are explicitly retained.103generated design JSON dumps/payloads larger than5 MiB are listed by exact path/size/hash in the [local archive manifest](../evidence/repository-baseline-2026-11-28/local-generated-archive.json), about 3.04 GiB. Smaller screen/scene registers, preservation manifests and authoring scripts remain included. These exclusions are local archives, not authoritative design deletion. Historical reports/scripts can refer to those local-only intermediate dumps or absolute owner-machine paths; they are not all portable/replayable after a clone. Current canonical documentation uses repository-relative links. No claim of a complete legacy link repair or replay is made.
+
+[GitHub regular file limit](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github) is100 MiB; [push size limit](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits) is2GB. [LFS billing](https://docs.github.com/en/billing/concepts/product-billing/git-lfs) is account/quota dependent. The owner explicitly confirmed a **$0 budget** and enough free LFS storage for this baseline. No plan/budget/billing setting changed and no paid storage is authorised. Changed native versions add complete LFS objects and downloads consume bandwidth; review later quota/headroom rather than assuming this confirmation covers unlimited future revisions. Use selective LFS download when possible.
+
+## Documentation and verification
+
+Applied installed ECC `git-workflow`, `docs-governance` and `living-docs-governance` from `C:/Users/Nana Kwadwo/.codex/plugins/cache/ecc/ecc/2.2.3/skills/<name>/SKILL.md` (package2.2.3; no separate skill version declared). Concrete use: inspect/reconcile Git first, preserve history and credentials, assign canonical document ownership, link complete existing specs rather than replacing them, wire AGENTS to a concise live status with dated archive, and verify claims against code/evidence. Owner no-force/no-deploy/no-paid scope overrides generic workflow examples.
+
+New validation outputs are in [baseline evidence](../evidence/repository-baseline-2026-11-28/). Source/design hashes were captured before changes; [after comparison](../evidence/repository-baseline-2026-11-28/preservation-after.json) checks no app logic or native/assets/exports changed. Staged secret patterns scan text and decoded native ZIP text without printing matches; fixture provenance review distinguishes synthetic business values from real records. This is a scoped inspection, not a proof of universal secret absence or production privacy audit. Excluded local credentials/settings are not uploaded.
+
+This milestone reran352/352 unit/component cases, production TypeScript, strict audit TypeScript, lint and build:all pass.125 source and 2761 native/asset/reference/export hashes are unchanged;12 active documents/149 local path links pass. Full proposed-text/decoded-native credential-pattern scan and final text rescan report no findings; named credential-literal review found no candidates.80 staged native LFS pointers match saved hashes/sizes, with68 unique objects. No regular Git file exceeds100 MiB; regular saved content is about1.13GiB before Git compression. Existing complete317 Chrome evidence is reused because product code is unchanged; no new browser/native/screen-reader/provider claim. [Verification summary](../evidence/repository-baseline-2026-11-28/verification-summary.json) links the exact outputs.
+
+Bootstrap/check limits: `git lfs fsck` initially reported it could not resolve unborn HEAD; the precommit pointer/hash/object-presence checks passed instead. Full fsck is rerun after initial commit and before upload. A whitespace check surfaced retained historical CRLF/blank-EOF details in AGENTS; those are preserved, not cleaned across old owner decisions. The newly authored documentation/tooling check is separate. Build retains its existing large-bundle advisory. Legacy absolute/local-archive links were not globally rewritten.
+
+## Delivery checkpoint
+
+Pending final staged review, local commit and remote-SHA verification. [engineering.md](../../engineering.md) records the verified baseline/parent SHA after it exists; Git resolves the current documentation HEAD. Stop after this repository milestone. Final Admin owner functional review remains pending; no next implementation stage authorised.

@@ -1,0 +1,76 @@
+{
+  "id": "A26",
+  "route": "/vehicles",
+  "heading": "Vehicles",
+  "text": "VehiclesMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40EmployeesVehiclesDriversSearch registration, vehicle or driverOperational statusAll vehiclesAvailableAssignedUnavailableUnder maintenanceOut of serviceRequires reviewDated restrictionDraftClearCreate vehicle draftVehicle / categoryDriver / current workReadinessConfigurationActionGA-2418-24GA-2418-24 · Open-bed truckYaw Owusu 0 active collection assignments · 2 physical tasksAssignedRecorded work retainedPhysical capacity not configured / O4Compatibility is fixture-specificOpen GA-2418-24GA-3260-24GA-3260-24 · Category not loadedKwame Adu 1 active collection assignments · 0 physical tasksRequires reviewRecorded work retainedPhysical capacity not configured / O4Compatibility is fixture-specificOpen GA-3260-24GA-DEMO-10GA-DEMO-10 · Open-bed truckUnassigned0 active collection assignments · 0 physical tasksDraftRecorded work retainedPhysical capacity not configured / O4Compatibility is fixture-specificOpen GA-DEMO-10GA-DEMO-11GA-DEMO-11 · Box truckUnassigned0 active collection assignments · 0 physical tasksUnder maintenanceRecorded work retainedPhysical capacity not configured / O4Compatibility is fixture-specificOpen GA-DEMO-11",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Employees",
+      "href": "/employees"
+    },
+    {
+      "text": "Vehicles",
+      "href": "/vehicles"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Create vehicle draft",
+      "href": "/vehicles/new"
+    },
+    {
+      "text": "GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "Yaw Owusu",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "Open GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "GA-3260-24",
+      "href": "/vehicles/GA-3260-24"
+    },
+    {
+      "text": "Kwame Adu",
+      "href": "/drivers/DRV-008"
+    },
+    {
+      "text": "Open GA-3260-24",
+      "href": "/vehicles/GA-3260-24"
+    },
+    {
+      "text": "GA-DEMO-10",
+      "href": "/vehicles/GA-DEMO-10"
+    },
+    {
+      "text": "Open GA-DEMO-10",
+      "href": "/vehicles/GA-DEMO-10"
+    },
+    {
+      "text": "GA-DEMO-11",
+      "href": "/vehicles/GA-DEMO-11"
+    },
+    {
+      "text": "Open GA-DEMO-11",
+      "href": "/vehicles/GA-DEMO-11"
+    }
+  ],
+  "inputs": 2,
+  "rows": 4,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

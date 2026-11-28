@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const b='design/automation/mobile-m3-25-30/',r=JSON.parse(fs.readFileSync(b+'screen-ids.json')),d=JSON.parse(fs.readFileSync(b+'native-corrected.json')),commands=[];
+const set=(id,props)=>commands.push({command:'node.set',params:{ids:[id],props}}),desc=id=>[d.nodes[id],...(d.nodes[id]?.children??[]).flatMap(desc)].filter(Boolean);
+for(const s of r.lowerStudies){const src=r.screens.find(q=>q.root===s.source),body=s.map[src.body],vp=s.map[src.viewport];set(body,{y:-Math.max(0,d.nodes[body].height-d.nodes[vp].height)});}
+for(const s of r.focused){const src=r.screens.find(q=>q.root===s.source),nodes=desc(s.root),vp=nodes.find(n=>n.name==='Scrollable content'),body=nodes.find(n=>n.name==='Content'),top=vp.transform?.[5]??152,sourcePrimary=d.nodes[src.actions.next],tail=src.summary?(src.h-(d.nodes[src.summary].transform?.[5]??0)+14):(src.h-(sourcePrimary.transform?.[5]??0)+16),height=Math.ceil((top+body.height+tail)/4)*4;
+ set(s.root,{height});set(vp.id,{height:body.height});set(body.id,{y:0});for(const n of nodes.filter(n=>n.name==='Gesture indicator'))set(n.id,{y:height-14});
+ if(src.summary)set(s.map[src.summary],{y:height-(src.h-(d.nodes[src.summary].transform?.[5]??0))});for(const key of ['next','secondary'])if(src.actions[key])set(s.map[src.actions[key]],{y:height-(src.h-(d.nodes[src.actions[key]].transform?.[5]??0))});s.height=height;
+}
+fs.writeFileSync(b+'screen-ids.json',JSON.stringify(r,null,2));fs.writeFileSync(b+'finish-layout-request.json',JSON.stringify({document:r.documentPath,label:'Recompute inspection scroll positions and action clearance after correction',commands}));
+const calls=JSON.parse(fs.readFileSync(b+'export-request.json'));calls.push({name:'export',arguments:{document:r.documentPath,ids:[r.focused.at(-1).root],scale:2,path:'C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M3-25-30-v0.1/focused/29-plan-configuration-full.png'}});fs.writeFileSync(b+'confirmation-export-request.json',JSON.stringify(calls));console.log({commands:commands.length,exports:calls.length,full:r.focused.map(x=>({name:x.name,height:x.height}))});

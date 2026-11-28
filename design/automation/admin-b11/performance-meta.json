@@ -1,0 +1,1813 @@
+{
+  "handlers": 361,
+  "equivalenceCases": 5776,
+  "beforeBytes": 29952864,
+  "afterBytes": 1189987,
+  "changed": [
+    {
+      "id": 53274,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 53366,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 53371,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 53375,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 53379,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 53382,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 53392,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 53398,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 53404,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 53410,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 53416,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 53422,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 53427,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 53430,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 53433,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 53437,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 53440,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 53444,
+      "index": 0,
+      "name": "Record fuel receipt"
+    },
+    {
+      "id": 53449,
+      "index": 0,
+      "name": "Issue to vehicle"
+    },
+    {
+      "id": 53454,
+      "index": 0,
+      "name": "Start physical count"
+    },
+    {
+      "id": 53475,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 53488,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 53536,
+      "index": 0,
+      "name": "Row FR-B11-DEMO-01"
+    },
+    {
+      "id": 53549,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-01"
+    },
+    {
+      "id": 53562,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-02"
+    },
+    {
+      "id": 53575,
+      "index": 0,
+      "name": "Row FRET-B11-DEMO-01"
+    },
+    {
+      "id": 53588,
+      "index": 0,
+      "name": "Row FTR-B11-DEMO-01"
+    },
+    {
+      "id": 53601,
+      "index": 0,
+      "name": "Row FADJ-B11-DEMO-01"
+    },
+    {
+      "id": 53614,
+      "index": 0,
+      "name": "Row FREV-B11-DEMO-01"
+    },
+    {
+      "id": 53627,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 53719,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 53723,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 53728,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 53732,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 53735,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 53745,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 53751,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 53757,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 53763,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 53769,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 53775,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 53780,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 53783,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 53786,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 53790,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 53793,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 53797,
+      "index": 0,
+      "name": "Record measured receipt"
+    },
+    {
+      "id": 53802,
+      "index": 0,
+      "name": "Purchase / payment source"
+    },
+    {
+      "id": 53815,
+      "index": 0,
+      "name": "Row PO-FUEL-B11-DEMO-01"
+    },
+    {
+      "id": 53849,
+      "index": 0,
+      "name": "Inspect receipt movement"
+    },
+    {
+      "id": 53851,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 53943,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 53947,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 53951,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 53956,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 53959,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 53969,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 53975,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 53981,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 53987,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 53993,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 53999,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 54004,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 54007,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 54010,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 54014,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 54017,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 54021,
+      "index": 0,
+      "name": "Record fuel issue"
+    },
+    {
+      "id": 54026,
+      "index": 0,
+      "name": "Return / transfer fuel"
+    },
+    {
+      "id": 54041,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-01 · GA-2418-24"
+    },
+    {
+      "id": 54054,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-02 · GA-3260-24"
+    },
+    {
+      "id": 54081,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 54173,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 54177,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 54181,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 54185,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 54189,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 54199,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 54205,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 54211,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 54217,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 54223,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 54229,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 54234,
+      "index": 0,
+      "name": "Back to balances"
+    },
+    {
+      "id": 54237,
+      "index": 0,
+      "name": "Save count draft"
+    },
+    {
+      "id": 54242,
+      "index": 0,
+      "name": "Submit for review"
+    },
+    {
+      "id": 54247,
+      "index": 0,
+      "name": "Count history"
+    },
+    {
+      "id": 54277,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 54295,
+      "index": 0,
+      "name": "Field/Physically measured litres (required)"
+    },
+    {
+      "id": 54299,
+      "index": 0,
+      "name": "Field/Reason for variance (required)"
+    },
+    {
+      "id": 54301,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 54393,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 54398,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 54402,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 54406,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 54409,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 54419,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 54425,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 54431,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 54437,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 54443,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 54449,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 54454,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 54457,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 54460,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 54464,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 54467,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 54471,
+      "index": 0,
+      "name": "Record fuel receipt"
+    },
+    {
+      "id": 54476,
+      "index": 0,
+      "name": "Issue to vehicle"
+    },
+    {
+      "id": 54481,
+      "index": 0,
+      "name": "Start physical count"
+    },
+    {
+      "id": 54502,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 54515,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 54563,
+      "index": 0,
+      "name": "Row FR-B11-DEMO-01"
+    },
+    {
+      "id": 54576,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-01"
+    },
+    {
+      "id": 54589,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-02"
+    },
+    {
+      "id": 54602,
+      "index": 0,
+      "name": "Row FRET-B11-DEMO-01"
+    },
+    {
+      "id": 54615,
+      "index": 0,
+      "name": "Row FTR-B11-DEMO-01"
+    },
+    {
+      "id": 54628,
+      "index": 0,
+      "name": "Row FADJ-B11-DEMO-01"
+    },
+    {
+      "id": 54641,
+      "index": 0,
+      "name": "Row FREV-B11-DEMO-01"
+    },
+    {
+      "id": 54654,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 54746,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 54750,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 54755,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 54759,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 54762,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 54772,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 54778,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 54784,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 54790,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 54796,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 54802,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 54807,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 54810,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 54813,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 54817,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 54820,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 54824,
+      "index": 0,
+      "name": "Record measured receipt"
+    },
+    {
+      "id": 54829,
+      "index": 0,
+      "name": "Purchase / payment source"
+    },
+    {
+      "id": 54842,
+      "index": 0,
+      "name": "Row PO-FUEL-B11-DEMO-01"
+    },
+    {
+      "id": 54876,
+      "index": 0,
+      "name": "Inspect receipt movement"
+    },
+    {
+      "id": 54878,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 54970,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 54974,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 54978,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 54983,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 54986,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 54996,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 55002,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 55008,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 55014,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 55020,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 55026,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 55031,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 55034,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 55037,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 55041,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 55044,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 55048,
+      "index": 0,
+      "name": "Record fuel issue"
+    },
+    {
+      "id": 55053,
+      "index": 0,
+      "name": "Return / transfer fuel"
+    },
+    {
+      "id": 55068,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-01 · GA-2418-24"
+    },
+    {
+      "id": 55081,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-02 · GA-3260-24"
+    },
+    {
+      "id": 55108,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 55200,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 55204,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 55208,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 55212,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 55216,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 55226,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 55232,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 55238,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 55244,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 55250,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 55256,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 55261,
+      "index": 0,
+      "name": "Back to balances"
+    },
+    {
+      "id": 55264,
+      "index": 0,
+      "name": "Save count draft"
+    },
+    {
+      "id": 55269,
+      "index": 0,
+      "name": "Submit for review"
+    },
+    {
+      "id": 55274,
+      "index": 0,
+      "name": "Count history"
+    },
+    {
+      "id": 55304,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 55322,
+      "index": 0,
+      "name": "Field/Physically measured litres (required)"
+    },
+    {
+      "id": 55326,
+      "index": 0,
+      "name": "Field/Reason for variance (required)"
+    },
+    {
+      "id": 55328,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 55379,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 55384,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 55388,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 55392,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 55395,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 55405,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 55411,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 55417,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 55423,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 55429,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 55435,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 55440,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 55443,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 55446,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 55450,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 55453,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 55457,
+      "index": 0,
+      "name": "Record fuel receipt"
+    },
+    {
+      "id": 55462,
+      "index": 0,
+      "name": "Issue to vehicle"
+    },
+    {
+      "id": 55467,
+      "index": 0,
+      "name": "Start physical count"
+    },
+    {
+      "id": 55479,
+      "index": 0,
+      "name": "First columns"
+    },
+    {
+      "id": 55482,
+      "index": 0,
+      "name": "Remaining columns"
+    },
+    {
+      "id": 55496,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 55509,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 55549,
+      "index": 0,
+      "name": "First columns"
+    },
+    {
+      "id": 55552,
+      "index": 0,
+      "name": "Remaining columns"
+    },
+    {
+      "id": 55566,
+      "index": 0,
+      "name": "Row FR-B11-DEMO-01"
+    },
+    {
+      "id": 55579,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-01"
+    },
+    {
+      "id": 55592,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-02"
+    },
+    {
+      "id": 55605,
+      "index": 0,
+      "name": "Row FRET-B11-DEMO-01"
+    },
+    {
+      "id": 55618,
+      "index": 0,
+      "name": "Row FTR-B11-DEMO-01"
+    },
+    {
+      "id": 55631,
+      "index": 0,
+      "name": "Row FADJ-B11-DEMO-01"
+    },
+    {
+      "id": 55644,
+      "index": 0,
+      "name": "Row FREV-B11-DEMO-01"
+    },
+    {
+      "id": 55658,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 55709,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 55713,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 55718,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 55722,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 55725,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 55735,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 55741,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 55747,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 55753,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 55759,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 55765,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 55770,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 55773,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 55776,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 55780,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 55783,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 55787,
+      "index": 0,
+      "name": "Record measured receipt"
+    },
+    {
+      "id": 55792,
+      "index": 0,
+      "name": "Purchase / payment source"
+    },
+    {
+      "id": 55796,
+      "index": 0,
+      "name": "First columns"
+    },
+    {
+      "id": 55799,
+      "index": 0,
+      "name": "Remaining columns"
+    },
+    {
+      "id": 55813,
+      "index": 0,
+      "name": "Row PO-FUEL-B11-DEMO-01"
+    },
+    {
+      "id": 55848,
+      "index": 0,
+      "name": "Inspect receipt movement"
+    },
+    {
+      "id": 55850,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 55901,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 55905,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 55909,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 55914,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 55917,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 55927,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 55933,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 55939,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 55945,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 55951,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 55957,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 55962,
+      "index": 0,
+      "name": "19 Feb 2027"
+    },
+    {
+      "id": 55965,
+      "index": 0,
+      "name": "Diesel · Demo lot"
+    },
+    {
+      "id": 55968,
+      "index": 0,
+      "name": "Office stores"
+    },
+    {
+      "id": 55972,
+      "index": 0,
+      "name": "Field/Find source reference"
+    },
+    {
+      "id": 55975,
+      "index": 0,
+      "name": "Clear"
+    },
+    {
+      "id": 55979,
+      "index": 0,
+      "name": "Record fuel issue"
+    },
+    {
+      "id": 55984,
+      "index": 0,
+      "name": "Return / transfer fuel"
+    },
+    {
+      "id": 55990,
+      "index": 0,
+      "name": "First columns"
+    },
+    {
+      "id": 55993,
+      "index": 0,
+      "name": "Remaining columns"
+    },
+    {
+      "id": 56007,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-01 · GA-2418-24"
+    },
+    {
+      "id": 56020,
+      "index": 0,
+      "name": "Row FI-B11-DEMO-02 · GA-3260-24"
+    },
+    {
+      "id": 56048,
+      "index": 0,
+      "name": "Approved Admin sidebar"
+    },
+    {
+      "id": 56099,
+      "index": 0,
+      "name": "Balances"
+    },
+    {
+      "id": 56103,
+      "index": 0,
+      "name": "Purchases & receipts"
+    },
+    {
+      "id": 56107,
+      "index": 0,
+      "name": "Vehicle issues"
+    },
+    {
+      "id": 56111,
+      "index": 0,
+      "name": "Count & variances"
+    },
+    {
+      "id": 56115,
+      "index": 0,
+      "name": "Review scenarios"
+    },
+    {
+      "id": 56125,
+      "index": 0,
+      "name": "Check load result"
+    },
+    {
+      "id": 56131,
+      "index": 0,
+      "name": "View purchases"
+    },
+    {
+      "id": 56137,
+      "index": 0,
+      "name": "Retry load"
+    },
+    {
+      "id": 56143,
+      "index": 0,
+      "name": "Review access"
+    },
+    {
+      "id": 56149,
+      "index": 0,
+      "name": "Clear filters"
+    },
+    {
+      "id": 56155,
+      "index": 0,
+      "name": "Refresh source"
+    },
+    {
+      "id": 56160,
+      "index": 0,
+      "name": "Back to balances"
+    },
+    {
+      "id": 56163,
+      "index": 0,
+      "name": "Save count draft"
+    },
+    {
+      "id": 56168,
+      "index": 0,
+      "name": "Submit for review"
+    },
+    {
+      "id": 56173,
+      "index": 0,
+      "name": "Count history"
+    },
+    {
+      "id": 56194,
+      "index": 0,
+      "name": "First columns"
+    },
+    {
+      "id": 56197,
+      "index": 0,
+      "name": "Remaining columns"
+    },
+    {
+      "id": 56211,
+      "index": 0,
+      "name": "Row Diesel · Office stores"
+    },
+    {
+      "id": 56230,
+      "index": 0,
+      "name": "Field/Physically measured litres (required)"
+    },
+    {
+      "id": 56234,
+      "index": 0,
+      "name": "Field/Reason for variance (required)"
+    },
+    {
+      "id": 53152,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56258,
+      "index": 0,
+      "name": "Return / transfer"
+    },
+    {
+      "id": 56263,
+      "index": 0,
+      "name": "Start physical count"
+    },
+    {
+      "id": 56897,
+      "index": 0,
+      "name": "Report measured spill / loss"
+    },
+    {
+      "id": 53160,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56305,
+      "index": 0,
+      "name": "Record actual litres received"
+    },
+    {
+      "id": 56310,
+      "index": 0,
+      "name": "View balances"
+    },
+    {
+      "id": 53168,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56321,
+      "index": 0,
+      "name": "Field/Actual received litres (required)"
+    },
+    {
+      "id": 56325,
+      "index": 0,
+      "name": "Field/Receipt reference (required)"
+    },
+    {
+      "id": 56334,
+      "index": 0,
+      "name": "Attach measured receipt"
+    },
+    {
+      "id": 56339,
+      "index": 0,
+      "name": "Confirm measured quantity"
+    },
+    {
+      "id": 56347,
+      "index": 0,
+      "name": "Review fuel receipt"
+    },
+    {
+      "id": 56355,
+      "index": 0,
+      "name": "Confirm simulated receipt"
+    },
+    {
+      "id": 56363,
+      "index": 0,
+      "name": "Check receipt result"
+    },
+    {
+      "id": 56371,
+      "index": 0,
+      "name": "Retry retained receipt"
+    },
+    {
+      "id": 56379,
+      "index": 0,
+      "name": "Open receipt movement"
+    },
+    {
+      "id": 56382,
+      "index": 0,
+      "name": "Open original receipt"
+    },
+    {
+      "id": 53176,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56401,
+      "index": 0,
+      "name": "Select vehicle"
+    },
+    {
+      "id": 56405,
+      "index": 0,
+      "name": "Field/Actual litres issued (required)"
+    },
+    {
+      "id": 56409,
+      "index": 0,
+      "name": "Field/Issue purpose / workday (required)"
+    },
+    {
+      "id": 56421,
+      "index": 0,
+      "name": "Attach handover acknowledgement"
+    },
+    {
+      "id": 56426,
+      "index": 0,
+      "name": "Confirm quantity and recipient"
+    },
+    {
+      "id": 56434,
+      "index": 0,
+      "name": "Review fuel issue"
+    },
+    {
+      "id": 56442,
+      "index": 0,
+      "name": "Confirm simulated issue"
+    },
+    {
+      "id": 56450,
+      "index": 0,
+      "name": "Check issue result"
+    },
+    {
+      "id": 56458,
+      "index": 0,
+      "name": "Retry retained issue"
+    },
+    {
+      "id": 56466,
+      "index": 0,
+      "name": "Open vehicle fuel history"
+    },
+    {
+      "id": 56469,
+      "index": 0,
+      "name": "Open original vehicle issue"
+    },
+    {
+      "id": 53184,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56472,
+      "index": 0,
+      "name": "GA-2418-24 · Yaw Owusu / DRV-007"
+    },
+    {
+      "id": 56475,
+      "index": 0,
+      "name": "GA-3260-24 · Kwame Adu / DRV-008"
+    },
+    {
+      "id": 56478,
+      "index": 0,
+      "name": "GA-DEMO-11 · Under maintenance"
+    },
+    {
+      "id": 56481,
+      "index": 0,
+      "name": "GA-DEMO-10 · No assigned driver"
+    },
+    {
+      "id": 53192,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56517,
+      "index": 0,
+      "name": "Open current issue movement"
+    },
+    {
+      "id": 56520,
+      "index": 0,
+      "name": "Back to vehicle issues"
+    },
+    {
+      "id": 53200,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56554,
+      "index": 0,
+      "name": "Field/Correction reason (required)"
+    },
+    {
+      "id": 56557,
+      "index": 0,
+      "name": "Record specific correction authority"
+    },
+    {
+      "id": 56565,
+      "index": 0,
+      "name": "Reverse incorrect second issue"
+    },
+    {
+      "id": 56570,
+      "index": 0,
+      "name": "Open attributed history"
+    },
+    {
+      "id": 56573,
+      "index": 0,
+      "name": "Back to balances"
+    },
+    {
+      "id": 53208,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56586,
+      "index": 0,
+      "name": "Field/Returned litres"
+    },
+    {
+      "id": 56590,
+      "index": 0,
+      "name": "Field/Transfer litres to FC-DEMO-02"
+    },
+    {
+      "id": 56594,
+      "index": 0,
+      "name": "Field/Physical handover reason (required)"
+    },
+    {
+      "id": 56597,
+      "index": 0,
+      "name": "Confirm measured handover"
+    },
+    {
+      "id": 56605,
+      "index": 0,
+      "name": "Record eligible2 L vehicle return"
+    },
+    {
+      "id": 56610,
+      "index": 0,
+      "name": "Transfer5 L between containers"
+    },
+    {
+      "id": 53216,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56640,
+      "index": 0,
+      "name": "Record specific adjustment review"
+    },
+    {
+      "id": 56645,
+      "index": 0,
+      "name": "Apply reviewed litre adjustment"
+    },
+    {
+      "id": 56650,
+      "index": 0,
+      "name": "Reject adjustment"
+    },
+    {
+      "id": 56658,
+      "index": 0,
+      "name": "Check adjustment result"
+    },
+    {
+      "id": 56666,
+      "index": 0,
+      "name": "Open count history"
+    },
+    {
+      "id": 56672,
+      "index": 0,
+      "name": "Open rejected-count history"
+    },
+    {
+      "id": 56678,
+      "index": 0,
+      "name": "Start current count"
+    },
+    {
+      "id": 53224,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56710,
+      "index": 0,
+      "name": "Return to fuel balances"
+    },
+    {
+      "id": 53232,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56737,
+      "index": 0,
+      "name": "Return to balances"
+    },
+    {
+      "id": 53240,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56740,
+      "index": 0,
+      "name": "19 Feb2027 · All office stores"
+    },
+    {
+      "id": 56743,
+      "index": 0,
+      "name": "Diesel · Office / FC-DEMO-01"
+    },
+    {
+      "id": 56746,
+      "index": 0,
+      "name": "Petrol · No matching records"
+    },
+    {
+      "id": 56749,
+      "index": 0,
+      "name": "Earlier period · No matching records"
+    },
+    {
+      "id": 53248,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56754,
+      "index": 0,
+      "name": "Keep editing"
+    },
+    {
+      "id": 56757,
+      "index": 0,
+      "name": "Discard form draft"
+    },
+    {
+      "id": 53256,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56761,
+      "index": 0,
+      "name": "Return to current workspace"
+    },
+    {
+      "id": 53264,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56766,
+      "index": 0,
+      "name": "Return to fuel balances"
+    },
+    {
+      "id": 53272,
+      "index": 0,
+      "name": "Close"
+    },
+    {
+      "id": 56871,
+      "index": 0,
+      "name": "A56 / AW-18.01 · Office fuel balances"
+    },
+    {
+      "id": 56874,
+      "index": 0,
+      "name": "A57 / AW-18.02 · Fuel purchases and receipts"
+    },
+    {
+      "id": 56877,
+      "index": 0,
+      "name": "A58 / AW-18.03 · Fuel issues to vehicles"
+    },
+    {
+      "id": 56880,
+      "index": 0,
+      "name": "A59 / AW-18.04 · Fuel count and variances"
+    },
+    {
+      "id": 56883,
+      "index": 0,
+      "name": "Choose review scenario"
+    }
+  ]
+}

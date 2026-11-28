@@ -1,0 +1,19 @@
+{
+  "id": "A06",
+  "route": "/access",
+  "heading": "Sign in",
+  "text": "Mock Admin access · No real authenticationSign inStaff email addressContinueAuthorised fixtures: staff@example.test (full mock access), readonly@example.test (read-only), plus existing employee identities with a reviewed active capability assignment. Selecting a workspace grants no access.",
+  "buttons": [
+    {
+      "text": "Continue",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [],
+  "inputs": 1,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

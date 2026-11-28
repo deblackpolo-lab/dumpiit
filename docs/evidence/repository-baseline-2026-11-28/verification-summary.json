@@ -1,0 +1,57 @@
+{
+  "time": "2026-11-28T05:20:57.821Z",
+  "scope": "Repository/docs only; no application business logic or visual change",
+  "unit": {
+    "total": 352,
+    "passed": 352,
+    "failed": 0,
+    "success": true
+  },
+  "checks": {
+    "typecheckExit": 0,
+    "strictAuditTypeScriptExit": 0,
+    "lintExit": 0,
+    "buildExit": 0,
+    "buildAdvisory": "Existing >500kB bundle advisory retained"
+  },
+  "preservation": {
+    "time": "2026-11-28T05:13:58.067Z",
+    "sourceChecked": 125,
+    "sourceChanged": [],
+    "designChecked": 2761,
+    "designChanged": []
+  },
+  "links": {
+    "time": "2026-11-28T05:21:34.637Z",
+    "documents": 12,
+    "checked": 149,
+    "failures": []
+  },
+  "credentialPatterns": {
+    "fullFindings": [],
+    "fullDecodedBytes": 29856180818,
+    "finalTextFindings": [],
+    "namedLiteralCandidates": 0
+  },
+  "nativePointers": {
+    "time": "2026-11-28T05:19:47.129Z",
+    "stagedNativePointers": 80,
+    "uniqueObjectIds": 68,
+    "problems": [],
+    "hashEvidence": "Each working native hash matches staged LFS oid; object presence and exact size checked. Full object fsck follows initial commit because HEAD is unborn."
+  },
+  "priorChrome": {
+    "passed": 317,
+    "rerunThisMilestone": false,
+    "evidence": "../admin-frontend-acceptance-v02/verification-summary.json"
+  },
+  "limits": [
+    "No new full Chrome run for unchanged application source",
+    "Historical FigCraft BLOCKED; final owner functional acceptance pending",
+    "No production/private-data/assistive/native/provider verification claimed",
+    "Historical AGENTS CRLF/EOF retained; no broad formatting",
+    "Full LFS fsck requires initial HEAD and is performed before push"
+  ],
+  "git": "Baseline commit/push verification pending; actual results recorded in engineering.md and dated log",
+  "newAuthoredWhitespaceCheck": "Pass; retained historical AGENTS whitespace is separately documented."
+}

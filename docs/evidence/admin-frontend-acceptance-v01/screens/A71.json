@@ -1,0 +1,79 @@
+{
+  "id": "A71",
+  "route": "/audit",
+  "heading": "Audit history",
+  "text": "Audit history19 Feb · Spintex / Baatsona · Updated 10:40AccessAuditSettingsImportsRecoveryMedia cleanupSynthetic administration fixtures · 19 February 2027. Client mock controls; server enforcement remains later work.Find actor, action or sourceAudit dateAudit outcome filterAll outcomesAcceptedFailedRejectedAudit event type filterAll event typesadministrationpeopleassignprogressbinfinancereportingtreasurypurchasinginventoryfuelsupportClear audit filtersDownload scoped audit CSVAccepted source history is durable and read-only. Failed/rejected attempt observations are redacted, session-local diagnostics; they are not accepted business events or a production audit log.Scroll horizontally for more columns.Event / timeActor / actionSource / outcomeInspectSEED-COL-M5-01-015 Feb 2027 · 10:10Recorded sampleRetained source activityCOL-M5-01AcceptedInspect audit SEED-COL-M5-01-0SEED-COL-M5-04-015 Feb 2027 · 08:10Recorded sampleRetained source activityCOL-M5-04AcceptedInspect audit SEED-COL-M5-04-0SEED-COL-B01-03-014 Feb 2027 · 16:20Recorded sampleRetained source activityCOL-B01-03AcceptedInspect audit SEED-COL-B01-03-0SEED-COL-B01-04-014 Feb 2027 · 16:20Recorded sampleRetained source activityCOL-B01-04AcceptedInspect audit SEED-COL-B01-04-0SEED-COL-B01-05-014 Feb 2027 · 16:30Recorded sampleRetained source activityCOL-B01-05AcceptedInspect audit SEED-COL-B01-05-0SEED-PAY-B01-06-015 Feb 2027 · 10:35Recorded sampleRetained source activityPAY-B01-06AcceptedInspect audit SEED-PAY-B01-06-0",
+  "buttons": [
+    {
+      "text": "Clear audit filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Download scoped audit CSV",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect audit SEED-COL-M5-01-0",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect audit SEED-COL-M5-04-0",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect audit SEED-COL-B01-03-0",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect audit SEED-COL-B01-04-0",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect audit SEED-COL-B01-05-0",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect audit SEED-PAY-B01-06-0",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Access",
+      "href": "/roles"
+    },
+    {
+      "text": "Audit",
+      "href": "/audit"
+    },
+    {
+      "text": "Settings",
+      "href": "/settings"
+    },
+    {
+      "text": "Imports",
+      "href": "/imports"
+    },
+    {
+      "text": "Recovery",
+      "href": "/system-recovery"
+    },
+    {
+      "text": "Media cleanup",
+      "href": "/media-cleanup"
+    }
+  ],
+  "inputs": 4,
+  "rows": 6,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

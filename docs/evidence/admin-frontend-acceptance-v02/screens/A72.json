@@ -1,0 +1,64 @@
+{
+  "id": "A72",
+  "route": "/settings",
+  "heading": "Settings and policy configuration",
+  "text": "Settings and policy configuration19 Feb · Spintex / Baatsona · Updated 10:40AccessAuditSettingsImportsRecoveryMedia cleanupSynthetic administration fixtures · 19 February 2027. Client mock controls; server enforcement remains later work.Business configurationBusinessDumpiit · synthetic business recordSupport emailsupport@example.testRevision1CurrencyGhana cedi · GHS · unchangedTimezoneAfrica/Accra proposed; active app clock remains UTCService hierarchySpintex / Baatsona · existing canonical areaNotification preferencesOpen existing templates and communication controlsPropose configuration changeService areasWorking calendarsAutomatic pricing and packagesStaff accessConfirmed boundariesGHS; four monthly collections; internally assigned Drivers; company-owned bins; independent collection, washing, original return and temporary retrieval; included temporary-bin rubbish; completion-triggered pickup-media cleanup.Existing paid prices, dates, entitlements, salaries, financial history and physical custody cannot be changed here. Area/calendar/pricing settings stay in their owning modules.Unresolved policiesO1 Billing and entitlement attributionUnresolved; proposals are not active company rulesO2 Bin/deposit/damage termsUnresolved; proposals are not active company rulesO3 Recovery/cancellation/refund remediesUnresolved; proposals are not active company rulesO4 Materials, vehicles, capacity/windowsUnresolved; proposals are not active company rulesO5 Washing and separate returnsUnresolved; proposals are not active company rulesO6 Payments/renewal authorityUnresolved; proposals are not active company rulesO7 Openings, recognition, costing/allocationUnresolved; proposals are not active company rulesO8 Offline authority and cache finalisationUnresolved; proposals are not active company rulesConfiguration revision historyv1 · support@example.test · retained synthetic baseline",
+  "buttons": [
+    {
+      "text": "Propose configuration change",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Access",
+      "href": "/roles"
+    },
+    {
+      "text": "Audit",
+      "href": "/audit"
+    },
+    {
+      "text": "Settings",
+      "href": "/settings"
+    },
+    {
+      "text": "Imports",
+      "href": "/imports"
+    },
+    {
+      "text": "Recovery",
+      "href": "/system-recovery"
+    },
+    {
+      "text": "Media cleanup",
+      "href": "/media-cleanup"
+    },
+    {
+      "text": "Open existing templates and communication controls",
+      "href": "/notifications?tab=templates"
+    },
+    {
+      "text": "Service areas",
+      "href": "/areas"
+    },
+    {
+      "text": "Working calendars",
+      "href": "/calendar"
+    },
+    {
+      "text": "Automatic pricing and packages",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Staff access",
+      "href": "/roles"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

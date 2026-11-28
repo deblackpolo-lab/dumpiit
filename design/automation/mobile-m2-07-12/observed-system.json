@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-16",
+  "title": "Design System: DumpIt mobile",
+  "artifactKind": "FigCraft native static prototype",
+  "source": {
+    "artifact": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+    "inspection": "design/automation/mobile-m2-07-12/native-inspection.json",
+    "register": "design/automation/mobile-m2-07-12/screen-ids.json",
+    "tokens": "DESIGN.md YAML frontmatter",
+    "approval": "M1 v0.4 visible direction approved; M2 07–12 pending owner visual review"
+  },
+  "nativeAdapter": {
+    "reason": "The authorised deliverable is native FigCraft; HTML/CSS component samples and web implementation are outside scope.",
+    "primitiveOwnership": "DESIGN.md frontmatter owns the recurring primitives; this sidecar extends it with native IDs, evidence and limitations.",
+    "noSyntheticTonalRamps": "No tonal scale beyond the observed palette was established; generated ramps would invent system values.",
+    "runtime": "No app runtime exists in this batch."
+  },
+  "extensions": {
+    "elevation": {
+      "strategy": "Charcoal tonal surfaces and grey/light boundaries; no reusable shadow system observed.",
+      "sourceNodes": [394, 1509, 1517, 1525, 3701, 3804]
+    },
+    "layoutStudies": {
+      "standard": "390 × 844 logical design units",
+      "compact": "375 × 667 logical design units; preserve readable body text and reflow content",
+      "enlarged": "Six explicit enlarged studies with larger reusable fields/actions/selection components; not Dynamic Type test output",
+      "keyboard": "Three occlusion studies reserve the external OS keyboard region; no live keyboard was exercised",
+      "safeAreas": "Status/gesture regions are reserved visually; native insets remain implementation work"
+    },
+    "interaction": {
+      "labels": "Visible labels remain before and after preset entry; recovery copy is adjacent to the affected field.",
+      "focus": "Light two-point native design outline; no runtime focus claim.",
+      "targets": "Drawn M2 controls reserve 44+ logical units. Later implementation must meet 44pt iOS and 48dp Android targets.",
+      "motion": "Prototype transitions and timers express state progression. They are not canonical platform animation timings.",
+      "reducedMotion": "Preserved M1 static verification-result route; no OS preference test performed.",
+      "stateRetention": "Profile/location errors retain entered fixture values; Shop edit/fallback routes retain Shop context.",
+      "boundaries": "Native OS permission/settings and held frame-13/Driver destinations are wide reviewer-only annotations."
+    }
+  },
+  "components": [
+    {"name": "Primary action", "kind": "button", "refersTo": "button-primary", "nativeId": 394, "nativeName": "M1/Button/Primary", "states": {"pressed": 396, "loading": 398, "disabled": 400}},
+    {"name": "Labelled field", "kind": "input", "refersTo": "field", "nativeId": 411, "nativeName": "M1/Field/Email/Default", "states": {"focused": 415}, "intent": "Reused with profile/address labels and synthetic values; not a live text input"},
+    {"name": "Two-option selection", "kind": "custom", "refersTo": "segment-control", "nativeId": 1509, "nativeName": "M2/Segment/First", "states": {"secondSelected": 1513}},
+    {"name": "Service location row", "kind": "card", "refersTo": "location-row", "nativeId": 1517, "nativeName": "M2/Location/Default", "states": {"selected": 1525}, "intent": "Radio plus outline state; separate edit target; authorised synthetic personal/business records"},
+    {"name": "Editable schematic map", "kind": "custom", "nativeId": 1534, "nativeName": "M2/Map/Editable schematic", "intent": "Fixture geography, roads, pin and subarea labels; no map provider/GPS/coverage result"},
+    {"name": "Focused enlarged field", "kind": "input", "nativeId": 4237, "nativeName": "M2/Field/Large focused", "intent": "Reflowed visible label and larger input surface"},
+    {"name": "Enlarged primary action", "kind": "button", "refersTo": "button-primary-enlarged", "nativeId": 4241, "nativeName": "M2/Button/Large Primary", "siblings": {"secondary": 4243, "text": 4245}},
+    {"name": "Enlarged selection", "kind": "custom", "nativeId": 4247, "nativeName": "M2/Segment/Large business", "siblings": {"selectedLocation": 4251}},
+    {"name": "Focused task sheet", "kind": "custom", "refersTo": "sheet", "nativeId": 3701, "intent": "Community/subarea/selection/confirmation decisions use clear close and action targets"},
+    {"name": "Contact and access sheet", "kind": "custom", "refersTo": "sheet", "nativeId": 3804, "scrollViewportId": 3812, "scrollContentId": 3813, "states": {"filled": 3839, "lowerScroll": 3876, "errors": 3913, "shopFilled": 4398, "shopLowerScroll": 4434}}
+  ],
+  "narrative": {
+    "keyCharacteristics": [
+      "One Poppins family and an ordered hierarchy.",
+      "Tonal panels and restrained grey outlines.",
+      "Visible field labels, recoverable feedback and spacious actions.",
+      "A character-led verification moment with a static alternative."
+    ],
+    "rules": [
+      {"name": "The Meaningful Accent Rule", "body": "Green communicates success; it does not decorate every action. Errors combine readable copy and an alert icon, so recovery does not depend on hue.", "section": "colors"},
+      {"name": "The Visible Label Rule", "body": "Email, code, profile and address labels remain visible before and after entry; necessary recovery copy stays close to the affected field.", "section": "typography"},
+      {"name": "The Reflow Before Shrink Rule", "body": "Compact layouts preserve readable body text. Enlarged-text layouts reflow and increase relevant bounds rather than squeezing labels into the original rectangles.", "section": "layout"}
+    ]
+  },
+  "notCanonized": [
+    "Preserved legacy Inter styles and historical Driver/Admin samples are not the corrected mobile system.",
+    "The schematic map's one-off grey geometry is not a new global palette or geographic authority.",
+    "Prototype transition/timer values are not native platform motion tokens.",
+    "Review-only wide frames and fixture values are not product screens, prices, authorisation or approved O1–O8 policies."
+  ],
+  "limits": [
+    "Native static document/export inspection and the specifically recorded FigCraft presenter playback only.",
+    "No frontend, OS permission/location, keyboard, native accessibility, authentication, payment or backend test.",
+    "M2 visual approval and complete Customer acceptance remain pending."
+  ]
+}

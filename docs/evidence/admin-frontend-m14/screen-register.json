@@ -1,0 +1,82 @@
+[
+  {
+    "number": 65,
+    "id": "A65",
+    "canonical": "AW-20.01",
+    "title": "Support cases",
+    "requirements": {
+      "Purpose": "Find customer/staff service issues.",
+      "Required information": "Case/reference, permitted customer, related booking/bin/payment, category, owner, state and latest response.",
+      "Main actions": "Filter/open; assign owner; start permitted case. **Related screens:** A66,A67,A21,A03.",
+      "Dialogs/drawers": "Owner/category/source chooser.",
+      "Required states": "L+E; empty, overdue, lost source and concurrent ownership.",
+      "Permissions": "SA; SUPPORT.read/write; sensitive source scope separately.",
+      "Business-rule dependencies": "No media restoration or invented remedy; O3/O5.",
+      "Specific acceptance criterion": "Cases link to the actual owning record; a new account does not inherit unrelated seeded service data."
+    }
+  },
+  {
+    "number": 66,
+    "id": "A66",
+    "canonical": "AW-20.02",
+    "title": "Support case details",
+    "requirements": {
+      "Purpose": "Coordinate a source-linked response and resolution.",
+      "Required information": "Issue facts/history, customer/contact, source service, requested information, owner and actual next action.",
+      "Main actions": "Reply draft; request information; arrange recovery; review resolution. **Related screens:** A65,A67,A03,A33,A35,A37,A69.",
+      "Dialogs/drawers": "Reply/recipient preview; recovery/resolution review.",
+      "Required states": "R+E; pending delivery, customer information needed, failed send and reopened.",
+      "Permissions": "SA; SUPPORT; finance/custody actions retain their own capability.",
+      "Business-rule dependencies": "O3/O5/O6; retained legal/identity questions.",
+      "Specific acceptance criterion": "Closing the case does not claim an unperformed return, refund or restored media; messages retain functional service context."
+    }
+  },
+  {
+    "number": 67,
+    "id": "A67",
+    "canonical": "AW-20.03",
+    "title": "Service recovery queue",
+    "requirements": {
+      "Purpose": "Track agreed corrective work across failed service.",
+      "Required information": "Source exception, responsible team, customer arrangement, date/capacity, custody still owed and remedy decision state.",
+      "Main actions": "Assign owner; review recovery appointment; open service/refund/route source. **Related screens:** A07,A66,A33,A04,A37,A11.",
+      "Dialogs/drawers": "Recovery arrangement and affected-work review.",
+      "Required states": "L+E; policy undecided, failed access, partial recovery and conflicting appointment.",
+      "Permissions": "SA; SUPPORT.recovery; OPS/FIN actions separately scoped.",
+      "Business-rule dependencies": "O3/O4/O5/O6/O8.",
+      "Specific acceptance criterion": "Recovery keeps completed collection and outstanding returns distinct; no unapproved fee, compensation or extra-credit rule is fabricated."
+    }
+  },
+  {
+    "number": 68,
+    "id": "A68",
+    "canonical": "AW-20.04",
+    "title": "Notifications and templates",
+    "requirements": {
+      "Purpose": "Prepare permitted service communications and inspect delivery.",
+      "Required information": "Templates, recipients/scope, service reference, channel/configuration, delivery history and failures.",
+      "Main actions": "Edit draft; preview recipient/message; review mock send/resend; inspect failure. **Related screens:** A66,A03,A19,A33,A72,A74.",
+      "Dialogs/drawers": "Template editor; recipient and send/resend confirmation.",
+      "Required states": "L+E; channel unconfigured, suppressed/failed delivery and duplicate resend.",
+      "Permissions": "SA; SUPPORT.notifications; sensitive recipient scope enforced in later implementation.",
+      "Business-rule dependencies": "No customer assignment notice; O6 and contact/privacy policy.",
+      "Specific acceptance criterion": "Templates never expose internal driver allocation, salary or unrelated customer details; prototype send creates no real message."
+    }
+  },
+  {
+    "number": 69,
+    "id": "A69",
+    "canonical": "AW-20.05",
+    "title": "Account deletion requests and service coordination",
+    "requirements": {
+      "Purpose": "Track requests without false completed deletion or a blanket block.",
+      "Required information": "Request ID, identity/control status, requested account scope, outstanding services/company bins, permitted retention decision and status history.",
+      "Main actions": "Inspect request; review identity/service coordination; update mock processing/failure/status. **Related screens:** A21,A66,A33,A74,A71.",
+      "Dialogs/drawers": "Request detail; identity/retention decision review; service-owner coordination.",
+      "Required states": "L+E; received, verification needed, action required, processing, failed and completed fixture.",
+      "Permissions": "SA; SEC.privacy and SUPPORT coordination; final authority unresolved.",
+      "Business-rule dependencies": "NF-13; legal/retention/dual-role policy; O2/O5.",
+      "Specific acceptance criterion": "Received is not completed deletion; outstanding bins do not invent an indefinite refusal, cancel debt or erase the company's duty to return originals."
+    }
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "label": "Confirm chronological date ordering with individual moves",
+      "commands": [
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              5072
+            ],
+            "parent": 5051,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              5062
+            ],
+            "parent": 5051,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6014
+            ],
+            "parent": 5993,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6004
+            ],
+            "parent": 5993,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6059
+            ],
+            "parent": 6038,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6049
+            ],
+            "parent": 6038,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6104
+            ],
+            "parent": 6083,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6094
+            ],
+            "parent": 6083,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6149
+            ],
+            "parent": 6128,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6139
+            ],
+            "parent": 6128,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6194
+            ],
+            "parent": 6173,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6184
+            ],
+            "parent": 6173,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6239
+            ],
+            "parent": 6218,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6229
+            ],
+            "parent": 6218,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6284
+            ],
+            "parent": 6263,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6274
+            ],
+            "parent": 6263,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              7003
+            ],
+            "parent": 6982,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              6993
+            ],
+            "parent": 6982,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              7302
+            ],
+            "parent": 7281,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              7292
+            ],
+            "parent": 7281,
+            "index": 4
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              8001
+            ],
+            "parent": 7984,
+            "index": 2
+          }
+        },
+        {
+          "command": "node.reparent",
+          "params": {
+            "ids": [
+              7991
+            ],
+            "parent": 7984,
+            "index": 4
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "get_node",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "id": 5051,
+      "depth": 1
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "ids": [
+        7967
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M2-13-18-v0.2/16-bk-05.png"
+    }
+  }
+]

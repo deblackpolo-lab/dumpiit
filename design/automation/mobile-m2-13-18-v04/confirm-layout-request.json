@@ -1,0 +1,32 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+    "label": "Review composition · show all three complete bin cards at a real scroll position",
+    "commands": [
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            7833,
+            8642
+          ],
+          "props": {
+            "y": -60
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            7878
+          ],
+          "props": {
+            "characters": "B · 13 / BK-02 · Choose bins · scrolled list"
+          }
+        }
+      }
+    ]
+  }
+}

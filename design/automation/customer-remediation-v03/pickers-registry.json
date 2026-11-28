@@ -1,0 +1,44 @@
+{
+  "screens": [
+    {
+      "root": "r12n21",
+      "body": "r12n33",
+      "viewport": "r12n32",
+      "back": "r12n30",
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 152,
+      "end": 808,
+      "label": "Review only · fixture account/scope · no authentication"
+    }
+  ],
+  "V": {
+    "rRecordKey": "r12vrRecordKey",
+    "rRecordScope": "r12vrRecordScope",
+    "rCurrentScope": "r12vrCurrentScope",
+    "rPickerLoading": "r12vrPickerLoading",
+    "rPickerFailed": "r12vrPickerFailed",
+    "rRecordUnavailable": "r12vrRecordUnavailable",
+    "rPickerStatus": "r12vrPickerStatus",
+    "rShowEmpty": "r12vrShowEmpty",
+    "rShowRows": "r12vrShowRows",
+    "rCanSeed": "r12vrCanSeed",
+    "rCanBins": "r12vrCanBins",
+    "rCanPlan": "r12vrCanPlan",
+    "rCanCurrent": "r12vrCanCurrent",
+    "rShowOriginal": "r12vrShowOriginal",
+    "rShowTemporary": "r12vrShowTemporary",
+    "rShowFeb": "r12vrShowFeb",
+    "rShowBooking": "r12vrShowBooking",
+    "rShowPlanPayment": "r12vrShowPlanPayment",
+    "rShowBookingPayment": "r12vrShowBookingPayment",
+    "rShowPlan": "r12vrShowPlan",
+    "rRecordValid": "r12vrRecordValid",
+    "rPickerFailureText": "r12vrPickerFailureText",
+    "rPickerEmptyText": "r12vrPickerEmptyText"
+  }
+}

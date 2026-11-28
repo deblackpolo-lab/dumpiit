@@ -1,0 +1,22 @@
+[
+  {
+    "id": "C1",
+    "screens": "12–24",
+    "fix": "Shop remains 8 Market Lane across booking macros. Home remains 22 Baatsona Road."
+  },
+  {
+    "id": "C2",
+    "screens": "20,21,24,39–42",
+    "fix": "Existing booking and Help destinations replace obsolete held boundaries; Report issue retains selected booking and validates category. Unrelated reports no longer assert an original-bin return."
+  },
+  {
+    "id": "C3",
+    "screens": "24,26",
+    "fix": "Washing Back/footer return to the selected booking; existing bin-service entry still uses View bin return."
+  },
+  {
+    "id": "C4",
+    "screens": "02,06,28,31,33,36,37,44",
+    "fix": "First-use entry resets later review fixtures to no active subscription/no bins/no notices. Home Plans tab is linked; empty inventory has a useful plan exit; fresh deletion opens no-obligation variant."
+  }
+]

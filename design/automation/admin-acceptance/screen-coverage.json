@@ -1,0 +1,5503 @@
+[
+  {
+    "num": 1,
+    "root": 161,
+    "id": "A01",
+    "canonical": "AW-02.01",
+    "registeredTitle": "Dashboard",
+    "name": "A01 · Dashboard · 1440 · main",
+    "title": "Dashboard",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 180,
+    "interactiveNodes": 38,
+    "stateHints": [],
+    "requirements": {
+      "Purpose": "Find the day's actionable work.",
+      "Required information": "Selected date/area, confirmed pickups, unassigned jobs, separate wash/return obligations, payment/system exceptions and data freshness.",
+      "Main actions": "Filter date/area; open each counter's source queue. **Related screens:** A02,A04,A05,A07,A30,A32,A60,A75.",
+      "Dialogs/drawers": "Date/area filter; scoped search results.",
+      "Required states": "L; partial-data and unavailable-metric blocks.",
+      "Permissions": "SA; OPS.read; finance blocks additionally FIN.read.",
+      "Business-rule dependencies": "Internal allocation; separate fulfilment; O4/O7/O8.",
+      "Specific acceptance criterion": "Each count opens the same period/status records; completed collection cannot imply completed washing or return."
+    },
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft"
+  },
+  {
+    "num": 2,
+    "root": 163,
+    "id": "A02",
+    "canonical": "AW-03.01",
+    "registeredTitle": "Bookings",
+    "name": "A02 · Bookings · 1440 · main",
+    "title": "Bookings",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 485,
+    "interactiveNodes": 36,
+    "stateHints": [
+      {
+        "id": 3747,
+        "name": "State heading",
+        "text": "No matching bookings"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find accepted requests and commercial exceptions.",
+      "Required information": "Reference, customer/location, date/window, service, funding, payment, pickup and wash/return statuses.",
+      "Main actions": "Search/filter/sort; open booking; review eligible bulk action. **Related screens:** A01,A03,A04,A18,A34.",
+      "Dialogs/drawers": "Filters/columns; bulk affected-set review.",
+      "Required states": "L; unassigned, paid/service-resolution, cancelled and partial.",
+      "Permissions": "SA; OPS.read; approved booking changes OPS.write.",
+      "Business-rule dependencies": "Accepted snapshot; internal assignment; O1/O3/O4/O6.",
+      "Specific acceptance criterion": "A paid confirmed but internally unassigned booking stays confirmed; customer assignment notices are absent."
+    },
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft"
+  },
+  {
+    "num": 3,
+    "root": 165,
+    "id": "A03",
+    "canonical": "AW-03.02",
+    "registeredTitle": "Booking details",
+    "name": "A03 · Booking details · 1440 · main",
+    "title": "Booking details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 205,
+    "interactiveNodes": 26,
+    "stateHints": [],
+    "requirements": {
+      "Purpose": "Inspect the exact accepted service and its distinct outcomes.",
+      "Required information": "Accepted itemised price/version, location/access, service date, collection, per-bin washing/return, payment and amendment history tabs.",
+      "Main actions": "Review automatically repriced change/cancellation; open payment/custody; dispatch eligible work. **Related screens:** A02,A04,A19,A29,A31,A33,A35,A37,A66.",
+      "Dialogs/drawers": "Change/consequence review; retained receipt preview; reason/confirmation.",
+      "Required states": "R+E; partial collection, late-paid resolution, media unavailable and amendment failure.",
+      "Permissions": "SA; OPS.read/write; financial action FIN.write separately.",
+      "Business-rule dependencies": "Immutable price; temporary rubbish inclusion; media deletion; O1/O3/O5/O6/O8.",
+      "Specific acceptance criterion": "Changes retain the original snapshot; a completed pickup has no accessible pickup gallery and still shows owed bin work."
+    },
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft"
+  },
+  {
+    "num": 4,
+    "root": 167,
+    "id": "A04",
+    "canonical": "AW-04.01",
+    "registeredTitle": "Dispatch and assignment",
+    "name": "A04 · Dispatch and assignment · 1440 · main",
+    "title": "Dispatch and assignment",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 142,
+    "interactiveNodes": 28,
+    "stateHints": [],
+    "requirements": {
+      "Purpose": "Allocate company work internally.",
+      "Required information": "Unassigned/assigned tasks, community/subarea, compatible available drivers/vehicles, load/capacity and booked windows.",
+      "Main actions": "Select/group/ungroup; assign/reassign with reason; preview conflicts. **Related screens:** A02,A03,A05,A07,A23,A27,A32.",
+      "Dialogs/drawers": "Driver/vehicle chooser; affected-job review; conflict and reassignment confirmation.",
+      "Required states": "L+E; unavailable/revoked driver, unavailable vehicle, stale selection and partial bulk failure.",
+      "Permissions": "SA; OPS.dispatch; eligibility read from PEOPLE/FLEET.",
+      "Business-rule dependencies": "Own fleet; no arbitrary price; O4/O8.",
+      "Specific acceptance criterion": "Assignment changes only the authorised internal work; no over-capacity override or customer assignment message is implied."
+    },
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft"
+  },
+  {
+    "num": 5,
+    "root": 169,
+    "id": "A05",
+    "canonical": "AW-04.02",
+    "registeredTitle": "Routes and collection monitoring",
+    "name": "A05 · Routes and collection monitoring · 1440 · main",
+    "title": "Routes & monitoring",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 300,
+    "interactiveNodes": 42,
+    "stateHints": [],
+    "requirements": {
+      "Purpose": "Monitor routes, ordered stops and actual work.",
+      "Required information": "Route list/map and selected-route tabs, saved pins/landmarks, stop order, driver/vehicle, per-bin progress, exceptions and outstanding handovers.",
+      "Main actions": "Select route/stop; switch map/list; reorder with alternative controls; reassign unfinished work; open booking. **Related screens:** A03,A04,A07,A08,A27,A33.",
+      "Dialogs/drawers": "Stop detail; reorder review; unavailable-map recovery.",
+      "Required states": "L+R; map failure/denied location, stale driver updates, mixed completed/unfinished stops.",
+      "Permissions": "SA; OPS.read/dispatch.",
+      "Business-rule dependencies": "Manual routing; saved accepted locations; no assumed live GPS/route optimisation; O4/O8.",
+      "Specific acceptance criterion": "List/map retain the selected route and correct stop; route closure cannot complete unserved pickups or owed returns."
+    },
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft"
+  },
+  {
+    "num": 6,
+    "root": 171,
+    "id": "A06",
+    "canonical": "AW-01.01",
+    "registeredTitle": "Admin access and session recovery",
+    "name": "A06 · Admin access and session recovery · 1440 · main",
+    "title": "Sign in",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 26,
+    "interactiveNodes": 7,
+    "stateHints": [],
+    "requirements": {
+      "Purpose": "Enter the private authorised web workspace.",
+      "Required information": "Staff identity/sign-in context, session recovery, access status and requested permitted destination.",
+      "Main actions": "Sign in through a simulated boundary; recover expired session; sign out. **Related screens:** A01,A70,A72.",
+      "Dialogs/drawers": "Re-authentication/session-expiry; sign-out confirmation.",
+      "Required states": "S; invalid/expired/retry, unavailable/revoked access, safe unauthorised deep link.",
+      "Permissions": "Existing authorised staff only; no self-service Admin grant.",
+      "Business-rule dependencies": "Server authorisation intent; unresolved staff/dual-role identity policy.",
+      "Specific acceptance criterion": "An unauthorised selection never grants Admin; recovery returns only to a permitted destination and retains an eligible draft safely."
+    },
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft"
+  },
+  {
+    "num": 7,
+    "root": 9260,
+    "id": "A07",
+    "canonical": "AW-02.02",
+    "registeredTitle": "Attention and exceptions",
+    "name": "A07 · Attention and exceptions · 1440 · main",
+    "title": "Attention and exceptions",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 258,
+    "interactiveNodes": 33,
+    "stateHints": [
+      {
+        "id": 9455,
+        "name": "Loading records"
+      },
+      {
+        "id": 9456,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9457,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9458,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9459,
+        "name": "Retry loading"
+      },
+      {
+        "id": 9460,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 9477,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 9497,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Give unfinished work an accountable next action.",
+      "Required information": "Failed/uncompleted jobs, overdue originals/temporary bins, access/load/vehicle problems, payment and system issue references, owner and next action.",
+      "Main actions": "Filter category/age; assign follow-up owner; open source; arrange permitted recovery. **Related screens:** A03,A05,A08,A33,A67,A74,A75.",
+      "Dialogs/drawers": "Owner/next-action editor; source issue drawer.",
+      "Required states": "L+E; no issues, unavailable source, reassigned case and stale update.",
+      "Permissions": "SA; OPS.read/write; finance/system detail separately scoped.",
+      "Business-rule dependencies": "No automatic fees or false completion; O3/O4/O5/O8.",
+      "Specific acceptance criterion": "Every issue keeps its source obligation and next action; resolving a report alone does not fulfil physical work."
+    },
+    "batch": "B02",
+    "native": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft"
+  },
+  {
+    "num": 8,
+    "root": 9262,
+    "id": "A08",
+    "canonical": "AW-02.03",
+    "registeredTitle": "Daily close and handover",
+    "name": "A08 · Daily close and handover · 1440 · main",
+    "title": "Daily close and handover",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 321,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 9603,
+        "name": "Loading records"
+      },
+      {
+        "id": 9604,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9605,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9606,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9607,
+        "name": "Retry loading"
+      },
+      {
+        "id": 9608,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 9625,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 9645,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 11734,
+        "name": "Record handover (unavailable)"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review the day without erasing unfinished work.",
+      "Required information": "Date/area, completed and open tasks, custody still owed, unsynced actions, open exceptions, reviewer/handover notes.",
+      "Main actions": "Review source rows; record handover/day-close review; reopen source issue. **Related screens:** A01,A05,A07,A32,A74.",
+      "Dialogs/drawers": "End-day confirmation; outstanding-obligations review.",
+      "Required states": "L+E; pending sync, unresolved custody, saved review and retry/conflict.",
+      "Permissions": "SA; OPS.close; no bulk service-completion permission.",
+      "Business-rule dependencies": "Collection versus custody; O5/O8.",
+      "Specific acceptance criterion": "Closing review retains unfinished pickups, returns and sync issues with their owners and does not trigger their media deletion."
+    },
+    "batch": "B02",
+    "native": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft"
+  },
+  {
+    "num": 9,
+    "root": 9264,
+    "id": "A09",
+    "canonical": "AW-05.01",
+    "registeredTitle": "Communities and subareas",
+    "name": "A09 · Communities and subareas · 1440 · main",
+    "title": "Communities and subareas",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 260,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 9754,
+        "name": "Loading records"
+      },
+      {
+        "id": 9755,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9756,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9757,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9758,
+        "name": "Retry loading"
+      },
+      {
+        "id": 9759,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 9776,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 9796,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 11744,
+        "name": "Add community (unavailable)"
+      },
+      {
+        "id": 11796,
+        "name": "Add subarea (unavailable)"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Manage the configured service hierarchy.",
+      "Required information": "Community/subarea names, coverage status, availability summary and affected-booking count.",
+      "Main actions": "Search; add/edit hierarchy draft; open area and calendar. **Related screens:** A10,A11,A04.",
+      "Dialogs/drawers": "Area add/edit; impact review.",
+      "Required states": "L+E; duplicate hierarchy, draft/unpublished and referenced area unavailable.",
+      "Permissions": "SA; CONFIG.areas.",
+      "Business-rule dependencies": "Community Spintex / Subarea Baatsona; O4.",
+      "Specific acceptance criterion": "Baatsona remains under Spintex; Sector B/C are not silently configured; existing work is previewed before changes."
+    },
+    "batch": "B02",
+    "native": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft"
+  },
+  {
+    "num": 10,
+    "root": 9266,
+    "id": "A10",
+    "canonical": "AW-05.02",
+    "registeredTitle": "Area detail and coverage",
+    "name": "A10 · Area detail and coverage · 1440 · main",
+    "title": "Area detail and coverage",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 234,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 9905,
+        "name": "Loading records"
+      },
+      {
+        "id": 9906,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9907,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9908,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 9909,
+        "name": "Retry loading"
+      },
+      {
+        "id": 9910,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 9917,
+        "name": "State heading",
+        "text": "Area unavailable"
+      },
+      {
+        "id": 9927,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 9947,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 11853,
+        "name": "Edit coverage (unavailable)"
+      },
+      {
+        "id": 11885,
+        "name": "State heading",
+        "text": "Map unavailable"
+      },
+      {
+        "id": 11887,
+        "name": "Retry map"
+      },
+      {
+        "id": 11888,
+        "name": "Label",
+        "text": "Retry map"
+      },
+      {
+        "id": 11897,
+        "name": "Edit area information (unavailable)"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Edit coverage with awareness of paid work.",
+      "Required information": "Hierarchy, coverage boundary/pins, location exceptions, service windows and related current bookings/returns.",
+      "Main actions": "Adjust coverage draft; inspect contradictory pin; preview and publish only valid configuration. **Related screens:** A09,A11,A03,A21.",
+      "Dialogs/drawers": "Coverage/location editor; affected-bookings confirmation.",
+      "Required states": "R+E; map failure, missing coverage, conflicting classification and publish failure.",
+      "Permissions": "SA; CONFIG.areas; OPS affected-work read.",
+      "Business-rule dependencies": "Preserve accepted booking locations/prices; O4.",
+      "Specific acceptance criterion": "An area edit cannot silently move/reprice accepted bookings; unsupported coverage stays explicitly draft."
+    },
+    "batch": "B02",
+    "native": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft"
+  },
+  {
+    "num": 11,
+    "root": 9268,
+    "id": "A11",
+    "canonical": "AW-05.03",
+    "registeredTitle": "Service calendar and capacity",
+    "name": "A11 · Service calendar and capacity · 1440 · main",
+    "title": "Service calendar and capacity",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 352,
+    "interactiveNodes": 61,
+    "stateHints": [
+      {
+        "id": 10056,
+        "name": "Loading records"
+      },
+      {
+        "id": 10057,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 10058,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 10059,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 10060,
+        "name": "Retry loading"
+      },
+      {
+        "id": 10061,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 10078,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 10098,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 11952,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11956,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11960,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11964,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11972,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11976,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11981,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11985,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11989,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 11993,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12001,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12005,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12018,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12030,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12034,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12039,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12043,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12047,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12051,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12059,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12063,
+        "name": "State",
+        "text": "Unavailable"
+      },
+      {
+        "id": 12065,
+        "name": "Available · Full · Unavailable · Special date · Closure",
+        "text": "Available · Full · Unavailable · Special date · Closure"
+      },
+      {
+        "id": 12090,
+        "name": "Edit availability (unavailable)"
+      },
+      {
+        "id": 12096,
+        "name": "A special-date fee cannot make an unavailable date bookable.",
+        "text": "A special-date fee cannot make an unavailable date bookable."
+      }
+    ],
+    "requirements": {
+      "Purpose": "Configure available service dates and limits.",
+      "Required information": "Regular weekdays, custom dates/charges linkage, closures, windows and separately constrained collection/wash/return resources.",
+      "Main actions": "Edit availability/capacity draft; review affected work; open linked price rules. **Related screens:** A09,A10,A16,A04,A32.",
+      "Dialogs/drawers": "Day/window editor; closure/impact review.",
+      "Required states": "L+E; unavailable/full dates, conflicting paid reservations, unset capacity and save failure.",
+      "Permissions": "SA; CONFIG.calendar.",
+      "Business-rule dependencies": "Special fee never overrides capacity; O1/O4/O5.",
+      "Specific acceptance criterion": "A calendar change discloses paid-booking/return impact; missing policy is not replaced with an invented window or hold duration."
+    },
+    "batch": "B02",
+    "native": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft"
+  },
+  {
+    "num": 12,
+    "root": 14287,
+    "id": "A12",
+    "canonical": "AW-09.01",
+    "registeredTitle": "Service catalogue",
+    "name": "A12 · Service catalogue · 1440 · main",
+    "title": "Service catalogue",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 350,
+    "interactiveNodes": 44,
+    "stateHints": [
+      {
+        "id": 14456,
+        "name": "Loading configuration"
+      },
+      {
+        "id": 14457,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14458,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14459,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14460,
+        "name": "Retry loading"
+      },
+      {
+        "id": 14461,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 14468,
+        "name": "State heading",
+        "text": "No matching configuration"
+      },
+      {
+        "id": 14478,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 14483,
+        "name": "Error heading",
+        "text": "Configuration changed"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Maintain pictured service inputs and compatibility.",
+      "Required information": "Tabs for waste categories, bin sizes/images and vehicle categories/images; capacities, availability and compatibility drafts.",
+      "Main actions": "Add/edit/archive eligible catalogue item; preview images/labels; inspect affected prices. **Related screens:** A14,A16,A17,A27,A29.",
+      "Dialogs/drawers": "Catalogue editor; image chooser/preview; archive impact.",
+      "Required states": "L+E; incomplete attributes, unsupported combination and unavailable asset.",
+      "Permissions": "SA; CONFIG.catalogue.",
+      "Business-rule dependencies": "Automatic configured prices; O2/O4.",
+      "Specific acceptance criterion": "All three catalogue types are instantiated; no invented capacity or new vehicle capability becomes published by default."
+    },
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft"
+  },
+  {
+    "num": 13,
+    "root": 14288,
+    "id": "A13",
+    "canonical": "AW-09.02",
+    "registeredTitle": "Plan definitions",
+    "name": "A13 · Plan definitions · 1440 · main",
+    "title": "Plan definitions",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 197,
+    "interactiveNodes": 33,
+    "stateHints": [
+      {
+        "id": 14585,
+        "name": "Loading configuration"
+      },
+      {
+        "id": 14586,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14587,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14588,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14589,
+        "name": "Retry loading"
+      },
+      {
+        "id": 14590,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 14597,
+        "name": "State heading",
+        "text": "No matching configuration"
+      },
+      {
+        "id": 14607,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 14612,
+        "name": "Error heading",
+        "text": "Configuration changed"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find launch service products and publication status.",
+      "Required information": "Pay-as-you-go, weekly and monthly definitions, versions, service eligibility and policy-completeness indicators.",
+      "Main actions": "Open/create draft; compare published/draft definition. **Related screens:** A14,A15,A18.",
+      "Dialogs/drawers": "Definition/version chooser; archive review.",
+      "Required states": "L; weekly unpublished/policy-incomplete is distinct from removed scope.",
+      "Permissions": "SA; CONFIG.plans.",
+      "Business-rule dependencies": "Weekly/monthly/paygo scope; O1/O3/O6.",
+      "Specific acceptance criterion": "Weekly remains present without an invented quota; described monthly product explicitly has four included collections."
+    },
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft"
+  },
+  {
+    "num": 14,
+    "root": 14289,
+    "id": "A14",
+    "canonical": "AW-09.03",
+    "registeredTitle": "Plan definition editor",
+    "name": "A14 · Plan definition editor · 1440 · main",
+    "title": "Plan definition editor",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 203,
+    "interactiveNodes": 40,
+    "stateHints": [
+      {
+        "id": 14714,
+        "name": "Loading configuration"
+      },
+      {
+        "id": 14715,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14716,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14717,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14718,
+        "name": "Retry loading"
+      },
+      {
+        "id": 14719,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 14726,
+        "name": "State heading",
+        "text": "No matching configuration"
+      },
+      {
+        "id": 14736,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 14741,
+        "name": "Error heading",
+        "text": "Configuration changed"
+      },
+      {
+        "id": 16853,
+        "name": "Error heading",
+        "text": "Publication blocked"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review product rules before publication.",
+      "Required information": "Service scope, bin/area eligibility, entitlement count, selected weekdays, date-generation/billing fields and effective version.",
+      "Main actions": "Edit/save draft; preview four-date proposal; review publication consequences. **Related screens:** A13,A11,A16,A17,A19.",
+      "Dialogs/drawers": "Affected-product publish review; discard confirmation.",
+      "Required states": "R+E; missing O1 fields, incompatible service and invalid date generation.",
+      "Permissions": "SA; CONFIG.plans.publish only when required decisions are supplied.",
+      "Business-rule dependencies": "Exactly four described monthly collections; O1/O3/O4/O5/O6.",
+      "Specific acceptance criterion": "No 28-day anchor, fifth visit/fee or weekly quota is inferred; policy-incomplete publication remains blocked."
+    },
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft"
+  },
+  {
+    "num": 15,
+    "root": 14290,
+    "id": "A15",
+    "canonical": "AW-09.04",
+    "registeredTitle": "Pricing versions",
+    "name": "A15 · Pricing versions · 1440 · main",
+    "title": "Pricing versions",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 207,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 14843,
+        "name": "Loading configuration"
+      },
+      {
+        "id": 14844,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14845,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14846,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14847,
+        "name": "Retry loading"
+      },
+      {
+        "id": 14848,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 14855,
+        "name": "State heading",
+        "text": "No matching configuration"
+      },
+      {
+        "id": 14865,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 14870,
+        "name": "Error heading",
+        "text": "Configuration changed"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track automatic rules over time.",
+      "Required information": "Rule versions, effective dates, scope, publication status, change author and affected products.",
+      "Main actions": "Open/compare versions; create successor draft; inspect price preview. **Related screens:** A12,A14,A16,A17,A03.",
+      "Dialogs/drawers": "Version comparison; publish/effective-date review.",
+      "Required states": "L; historical read-only, conflicting dates and incomplete draft.",
+      "Permissions": "SA; CONFIG.pricing.",
+      "Business-rule dependencies": "Accepted-price immutability; O1/O3/O4/O6.",
+      "Specific acceptance criterion": "A new version never edits the stored price of an existing accepted booking."
+    },
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft"
+  },
+  {
+    "num": 16,
+    "root": 14291,
+    "id": "A16",
+    "canonical": "AW-09.05",
+    "registeredTitle": "Pricing rule editor",
+    "name": "A16 · Pricing rule editor · 1440 · main",
+    "title": "Pricing rule editor",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 259,
+    "interactiveNodes": 55,
+    "stateHints": [
+      {
+        "id": 14972,
+        "name": "Loading configuration"
+      },
+      {
+        "id": 14973,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14974,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14975,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 14976,
+        "name": "Retry loading"
+      },
+      {
+        "id": 14977,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 14984,
+        "name": "State heading",
+        "text": "No matching configuration"
+      },
+      {
+        "id": 14994,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 14999,
+        "name": "Error heading",
+        "text": "Configuration changed"
+      },
+      {
+        "id": 17058,
+        "name": "Error heading",
+        "text": "Draft cannot be published"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Configure deterministic price inputs and fees.",
+      "Required information": "Collection and transport rules, washing by bin/count, optional temporary fees, special-date charges, compatibility, coverage and effective dates.",
+      "Main actions": "Edit draft rules; validate overlaps; preview result; review publication. **Related screens:** A11,A12,A14,A15,A17.",
+      "Dialogs/drawers": "Rule condition editor; impact/publish confirmation.",
+      "Required states": "R+E; missing rule, overlap, invalid currency/quantity and unapproved-policy state.",
+      "Permissions": "SA; CONFIG.pricing.write/publish.",
+      "Business-rule dependencies": "Automatic quote; optional replacement includes its rubbish; O1/O3/O4/O5/O6.",
+      "Specific acceptance criterion": "No per-booking manual quote field or duplicate included transport/temporary rubbish charge is introduced."
+    },
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft"
+  },
+  {
+    "num": 17,
+    "root": 14292,
+    "id": "A17",
+    "canonical": "AW-09.06",
+    "registeredTitle": "Automatic price preview",
+    "name": "A17 · Automatic price preview · 1440 · main",
+    "title": "Automatic price preview",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 314,
+    "interactiveNodes": 62,
+    "stateHints": [
+      {
+        "id": 15101,
+        "name": "Loading configuration"
+      },
+      {
+        "id": 15102,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 15103,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 15104,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 15105,
+        "name": "Retry loading"
+      },
+      {
+        "id": 15106,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 15113,
+        "name": "State heading",
+        "text": "No matching configuration"
+      },
+      {
+        "id": 15123,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 15128,
+        "name": "Error heading",
+        "text": "Configuration changed"
+      },
+      {
+        "id": 17185,
+        "name": "Error heading",
+        "text": "Calculation unavailable"
+      },
+      {
+        "id": 17188,
+        "name": "Retry calculation"
+      },
+      {
+        "id": 17189,
+        "name": "Label",
+        "text": "Retry calculation"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Test a configuration without selling it.",
+      "Required information": "Sample location/service, bins/waste/vehicle, date, subscription coverage, washing/temporary choices, rule version and itemised result.",
+      "Main actions": "Change preview inputs; calculate mock quote; compare versions; return to rule. **Related screens:** A03,A14,A15,A16.",
+      "Dialogs/drawers": "Existing item/location chooser; validation details.",
+      "Required states": "E; unsupported/unconfigured input, no capacity and calculation failure.",
+      "Permissions": "SA; CONFIG.preview; no payment or publication effect.",
+      "Business-rule dependencies": "Snapshot and covered-service rules; O1/O3/O4/O5/O6.",
+      "Specific acceptance criterion": "Existing illustrative 20+15+7=42 and optional temporary8=50 are labelled samples; declining washing clears dependent temporary/return charges."
+    },
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft"
+  },
+  {
+    "num": 18,
+    "root": 19189,
+    "id": "A18",
+    "canonical": "AW-10.01",
+    "registeredTitle": "Subscriptions",
+    "name": "A18 · Subscriptions · 1440 · main",
+    "title": "Subscriptions",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 214,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 19378,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19379,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19380,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19381,
+        "name": "Retry loading"
+      },
+      {
+        "id": 19382,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 19389,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 19399,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find paid periods and renewal exceptions.",
+      "Required information": "Customer/location, product, paid period, entitlement summary, generated visits and renewal/payment issue.",
+      "Main actions": "Filter/open; review policy-eligible management proposal. **Related screens:** A19,A21,A14,A34.",
+      "Dialogs/drawers": "Filters; management/consequence review.",
+      "Required states": "L; active/expired/paused draft, no plan and renewal unresolved.",
+      "Permissions": "SA; OPS.subscriptions.read; permitted commercial change separately scoped.",
+      "Business-rule dependencies": "No duplicate sale for generated visits; O1/O3/O5/O6.",
+      "Specific acceptance criterion": "Expired service does not remove owed original returns or temporary-bin retrieval."
+    },
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft"
+  },
+  {
+    "num": 19,
+    "root": 19190,
+    "id": "A19",
+    "canonical": "AW-10.02",
+    "registeredTitle": "Subscription detail and entitlement ledger",
+    "name": "A19 · Subscription detail and entitlement ledger · 1440 · main",
+    "title": "Subscription detail and entitlement ledger",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 323,
+    "interactiveNodes": 42,
+    "stateHints": [
+      {
+        "id": 19591,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19592,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19593,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19594,
+        "name": "Retry loading"
+      },
+      {
+        "id": 19595,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 19602,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 19612,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace each paid collection entitlement.",
+      "Required information": "Period/payment tabs, four dates for described monthly package, available/reserved/used/released entries, visits, renewal and amendment history.",
+      "Main actions": "Open related visit/payment; preview move/cancel/regeneration without silent application. **Related screens:** A18,A03,A14,A35,A33.",
+      "Dialogs/drawers": "Entitlement/history detail; affected-date management review.",
+      "Required states": "R+E; renewal unpaid/unconfirmed, partial use, policy-incomplete and duplicate generation.",
+      "Permissions": "SA; OPS.subscriptions; FIN detail separately scoped.",
+      "Business-rule dependencies": "Four collections; separate funding; O1/O3/O5/O6.",
+      "Specific acceptance criterion": "Four reviewed rows remain tied to the same paid period; combined return has no automatic extra credit debit."
+    },
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft"
+  },
+  {
+    "num": 20,
+    "root": 19191,
+    "id": "A20",
+    "canonical": "AW-06.01",
+    "registeredTitle": "Customer and business accounts",
+    "name": "A20 · Customer and business accounts · 1440 · main",
+    "title": "Customer and business accounts",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 216,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 19909,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19910,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19911,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 19912,
+        "name": "Retry loading"
+      },
+      {
+        "id": 19913,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 19920,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 19930,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find permitted customer/service entities.",
+      "Required information": "Household/business type, authorised contacts, location count and account/service status.",
+      "Main actions": "Search/filter; open account; add permitted customer draft. **Related screens:** A21,A02,A18,A65.",
+      "Dialogs/drawers": "Customer create/contact form; scoped search.",
+      "Required states": "L+E; no customers, duplicate/contact validation and access unavailable.",
+      "Permissions": "SA; PEOPLE.customers.read/write.",
+      "Business-rule dependencies": "Own/authorised locations; unresolved business membership/identity policy.",
+      "Specific acceptance criterion": "Customer and business rows retain meaningful contacts without creating fictional subscriptions or bookings."
+    },
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft"
+  },
+  {
+    "num": 21,
+    "root": 19192,
+    "id": "A21",
+    "canonical": "AW-06.02",
+    "registeredTitle": "Customer account details",
+    "name": "A21 · Customer account details · 1440 · main",
+    "title": "Customer account details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 444,
+    "interactiveNodes": 49,
+    "stateHints": [
+      {
+        "id": 20124,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20125,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20126,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20127,
+        "name": "Retry loading"
+      },
+      {
+        "id": 20128,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 20135,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 20145,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 20239,
+        "name": "Media state",
+        "text": "Pickup media unavailable after completion; deletion is a mock state."
+      },
+      {
+        "id": 20402,
+        "name": "Primary",
+        "text": "Retrieve + empty rubbish"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Inspect service relationships and contact/location history.",
+      "Required information": "Account/contact, authorised business contacts, locations/pins/access, booking/plan/bin/payment timelines and deletion context tabs.",
+      "Main actions": "Edit contact/location; review membership; open source service/deletion case. **Related screens:** A20,A03,A19,A29,A35,A69.",
+      "Dialogs/drawers": "Contact/location editor; membership and affected-booking review.",
+      "Required states": "R+E; lost/revoked access, unavailable location, dirty edit and request pending.",
+      "Permissions": "SA; PEOPLE.customer; sensitive payment/identity actions separately scoped.",
+      "Business-rule dependencies": "Accepted location snapshots; O2/O3/O5; identity/retention unresolved.",
+      "Specific acceptance criterion": "Editing a profile does not silently replace an existing booking's address; no membership or role grant occurs through selection alone."
+    },
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft"
+  },
+  {
+    "num": 22,
+    "root": 19193,
+    "id": "A22",
+    "canonical": "AW-07.01",
+    "registeredTitle": "Drivers",
+    "name": "A22 · Drivers · 1440 · main",
+    "title": "Drivers",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 216,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 20567,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20568,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20569,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20570,
+        "name": "Retry loading"
+      },
+      {
+        "id": 20571,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 20578,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 20588,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 20661,
+        "name": "Primary",
+        "text": "Unavailable for assignment"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Manage company-authorised driver availability.",
+      "Required information": "Driver ID, linked employee, authorised access, invitation/activation and availability, assigned vehicle/route.",
+      "Main actions": "Search/filter; invite; open driver; review activation/deactivation. **Related screens:** A23,A24,A25,A04.",
+      "Dialogs/drawers": "Invite/activation/access-change confirmation.",
+      "Required states": "L+E; invitation expired, unauthorised, unavailable and deactivated with work owed.",
+      "Permissions": "SA; PEOPLE.drivers; access changes SEC.roles separately.",
+      "Business-rule dependencies": "Own fleet; no public collector marketplace; O8 and staff identity policy.",
+      "Specific acceptance criterion": "Only authorised company drivers are assignable; deactivation previews assigned unfinished work."
+    },
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft"
+  },
+  {
+    "num": 23,
+    "root": 19194,
+    "id": "A23",
+    "canonical": "AW-07.02",
+    "registeredTitle": "Driver profile, access and availability",
+    "name": "A23 · Driver profile, access and availability · 1440 · main",
+    "title": "Driver profile, access and availability",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 227,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 20782,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20783,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20784,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 20785,
+        "name": "Retry loading"
+      },
+      {
+        "id": 20786,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 20793,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 20803,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 20851,
+        "name": "State heading",
+        "text": "Unavailable for new assignment"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review an individual driver's work eligibility.",
+      "Required information": "Identity/contact, employee link, existing permissions, availability, vehicle/routes, work history and open custody.",
+      "Main actions": "Edit availability/contact; review authorised access change; open route/history/employee. **Related screens:** A22,A25,A04,A05,A27,A70.",
+      "Dialogs/drawers": "Availability editor; invite/access review; read-only work record.",
+      "Required states": "R+E; revoked, expired invite, conflicting assignment and inactive vehicle.",
+      "Permissions": "SA; PEOPLE.driver; SEC.roles for permission writes; payroll separately restricted.",
+      "Business-rule dependencies": "Permission-aware assignment; O4/O8; dual-role identity unresolved.",
+      "Specific acceptance criterion": "Selecting Customer/Driver cannot grant permissions; driver availability changes do not complete, charge or erase assigned work."
+    },
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft"
+  },
+  {
+    "num": 24,
+    "root": 24489,
+    "id": "A24",
+    "canonical": "AW-16.01",
+    "registeredTitle": "Employees",
+    "name": "A24 · Employees · 1440 · main",
+    "title": "Employees",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 272,
+    "interactiveNodes": 40,
+    "stateHints": [
+      {
+        "id": 24665,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 24666,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 24667,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 24668,
+        "name": "Retry loading"
+      },
+      {
+        "id": 24669,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 24676,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 24686,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Maintain the staff directory beyond driver accounts.",
+      "Required information": "Employee identity, job/team, active status, linked driver access and pay-record availability.",
+      "Main actions": "Search/open; create/edit staff draft; initiate authorised invitation. **Related screens:** A25,A22,A46,A70.",
+      "Dialogs/drawers": "Employee create; invitation/activation review.",
+      "Required states": "L+E; inactive/duplicate/missing contact and forbidden pay details.",
+      "Permissions": "SA; PEOPLE.employees; HR/PAYROLL read separately scoped.",
+      "Business-rule dependencies": "No public staff enrolment; identity and retention unresolved.",
+      "Specific acceptance criterion": "One employee/driver identity can be linked without duplicating salary obligations or exposing pay to ordinary dispatch users."
+    },
+    "batch": "B05",
+    "native": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft"
+  },
+  {
+    "num": 25,
+    "root": 24490,
+    "id": "A25",
+    "canonical": "AW-16.02",
+    "registeredTitle": "Employee profile and pay history",
+    "name": "A25 · Employee profile and pay history · 1440 · main",
+    "title": "Employee profile and pay history",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 290,
+    "interactiveNodes": 43,
+    "stateHints": [
+      {
+        "id": 24928,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 24929,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 24930,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 24931,
+        "name": "Retry loading"
+      },
+      {
+        "id": 24932,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 24939,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 24949,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review employment and pay records in context.",
+      "Required information": "Contact, active status, effective pay agreements, approved changes, period obligations, payments/advances and linked driver profile.",
+      "Main actions": "Edit permitted terms; view source salary/payment; review approved adjustment. **Related screens:** A24,A23,A46,A47,A48,A49.",
+      "Dialogs/drawers": "Effective-term editor; reasoned adjustment; retained document preview.",
+      "Required states": "R+E; future terms, unpaid/part-paid, restricted fields and edit conflict.",
+      "Permissions": "SA; HR/PAYROLL; operational fields separately scoped.",
+      "Business-rule dependencies": "O7; statutory payroll and deduction rules not invented.",
+      "Specific acceptance criterion": "Changing future terms does not rewrite paid history; driver incidents do not automatically create deductions."
+    },
+    "batch": "B05",
+    "native": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft"
+  },
+  {
+    "num": 26,
+    "root": 24491,
+    "id": "A26",
+    "canonical": "AW-08.01",
+    "registeredTitle": "Vehicles",
+    "name": "A26 · Vehicles · 1440 · main",
+    "title": "Vehicles",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 225,
+    "interactiveNodes": 37,
+    "stateHints": [
+      {
+        "id": 25209,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 25210,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 25211,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 25212,
+        "name": "Retry loading"
+      },
+      {
+        "id": 25213,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 25220,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 25230,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find the operable company fleet.",
+      "Required information": "Vehicle identity/class, approved capacity, availability, maintenance restriction and current driver/route.",
+      "Main actions": "Search/open; add/edit vehicle; record restriction. **Related screens:** A27,A04,A05.",
+      "Dialogs/drawers": "Vehicle editor; breakdown/restriction and affected-route review.",
+      "Required states": "L+E; no vehicle, unavailable/restricted and incomplete capacity.",
+      "Permissions": "SA; FLEET.read/write.",
+      "Business-rule dependencies": "Own fleet and configured capabilities; O4/O7.",
+      "Specific acceptance criterion": "Only eligible available vehicles are offered to dispatch; no new load/capacity fact is fabricated."
+    },
+    "batch": "B05",
+    "native": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft"
+  },
+  {
+    "num": 27,
+    "root": 24492,
+    "id": "A27",
+    "canonical": "AW-08.02",
+    "registeredTitle": "Vehicle details, maintenance and fuel history",
+    "name": "A27 · Vehicle details, maintenance and fuel history · 1440 · main",
+    "title": "Vehicle details, maintenance and fuel history",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 287,
+    "interactiveNodes": 40,
+    "stateHints": [
+      {
+        "id": 25425,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 25426,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 25427,
+        "name": "Loading skeleton"
+      },
+      {
+        "id": 25428,
+        "name": "Retry loading"
+      },
+      {
+        "id": 25429,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 25436,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 25446,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace one vehicle's readiness and operating records.",
+      "Required information": "Vehicle/class, driver/route, maintenance/condition timeline, office fuel issues, separately recorded consumption and linked costs.",
+      "Main actions": "Record maintenance/fault/restriction; open issue, dispatch or fuel source. **Related screens:** A26,A04,A05,A41,A58,A64.",
+      "Dialogs/drawers": "Maintenance/fault editor; availability impact review.",
+      "Required states": "R+E; breakdown, no issued fuel, consumption unrecorded and stale history.",
+      "Permissions": "SA; FLEET; FIN/FUEL source detail separately scoped.",
+      "Business-rule dependencies": "Fuel issued is not consumed; O4/O7.",
+      "Specific acceptance criterion": "20L office-issued example stays an issue, not route consumption or efficiency; maintenance cannot silently reassign jobs."
+    },
+    "batch": "B05",
+    "native": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft"
+  },
+  {
+    "num": 28,
+    "root": 28056,
+    "id": "A28",
+    "canonical": "AW-11.01",
+    "registeredTitle": "Company bin register",
+    "name": "A28 · Company bin register · 1440",
+    "title": "Company bin register",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 270,
+    "interactiveNodes": 42,
+    "stateHints": [
+      {
+        "id": 28239,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 28241,
+        "name": "Retry loading"
+      },
+      {
+        "id": 28242,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 28249,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 28259,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 28376,
+        "name": "Primary",
+        "text": "Original · Unavailable"
+      },
+      {
+        "id": 28382,
+        "name": "Primary",
+        "text": "Unavailable"
+      },
+      {
+        "id": 28389,
+        "name": "Primary",
+        "text": "Original · Unavailable"
+      },
+      {
+        "id": 28395,
+        "name": "Primary",
+        "text": "Unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Locate original and temporary company bins.",
+      "Required information": "Unique ID/QR, size, condition, original/temporary purpose, current custody/location and open return/retrieval.",
+      "Main actions": "Search/filter; open bin; review configured placement/reclaim. **Related screens:** A29,A21,A30,A32,A54,A55.",
+      "Dialogs/drawers": "Bin identity/label preview; issue/reclaim review.",
+      "Required states": "L+E; unplaced, reserved, missing/damaged, unreturned temporary and policy-incomplete issuance.",
+      "Permissions": "SA; CUSTODY.read/write.",
+      "Business-rule dependencies": "Company ownership; O2/O5.",
+      "Specific acceptance criterion": "Issuance is custody, never an automatic sale; unpaid future service does not hide owed returns."
+    },
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft"
+  },
+  {
+    "num": 29,
+    "root": 28057,
+    "id": "A29",
+    "canonical": "AW-11.02",
+    "registeredTitle": "Bin identity and custody timeline",
+    "name": "A29 · Bin identity and custody timeline · 1440",
+    "title": "Bin identity and custody timeline",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 249,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 28508,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 28510,
+        "name": "Retry loading"
+      },
+      {
+        "id": 28511,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 28518,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 28528,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 28650,
+        "name": "Media boundary",
+        "text": "Pickup media unavailable after accepted collection. Structured custody and wash events remain."
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace the same physical asset through each handover.",
+      "Required information": "ID/QR, condition, company ownership, customer/driver/depot events, wash record and related original/temporary links.",
+      "Main actions": "Inspect/record authorised handover; review correction/incident; open wash/return source. **Related screens:** A28,A31,A33,A21,A55,A71.",
+      "Dialogs/drawers": "Handover/condition editor; reasoned correction; label preview.",
+      "Required states": "R+E; wrong/unknown ID, quantity mismatch, partial custody and stale event.",
+      "Permissions": "SA; CUSTODY; corrections attributed/audited.",
+      "Business-rule dependencies": "Scan is identity only; O2/O5/O8.",
+      "Specific acceptance criterion": "A physical handover is separately recorded; no correction silently substitutes a different original or restores pickup media."
+    },
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft"
+  },
+  {
+    "num": 30,
+    "root": 28058,
+    "id": "A30",
+    "canonical": "AW-12.01",
+    "registeredTitle": "Washing queue",
+    "name": "A30 · Washing queue · 1440",
+    "title": "Washing queue",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 200,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 28756,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 28758,
+        "name": "Retry loading"
+      },
+      {
+        "id": 28759,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 28766,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 28776,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track bins received, in washing and ready for return.",
+      "Required information": "Per-original ID, source pickup, taken/received/washing/washed states, depot and owed return.",
+      "Main actions": "Filter/group; open wash; receive eligible originals; mark actual washing stage. **Related screens:** A31,A29,A32,A03.",
+      "Dialogs/drawers": "Depot intake/quantity discrepancy; stage review.",
+      "Required states": "L+E; taken not received, partial multi-bin intake, delayed and unavailable record.",
+      "Permissions": "SA; CUSTODY.washing.",
+      "Business-rule dependencies": "Initial collection can be complete; O5/O8.",
+      "Specific acceptance criterion": "Received and washed are distinct from returned; completing washing does not fulfil customer handback."
+    },
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft"
+  },
+  {
+    "num": 31,
+    "root": 28059,
+    "id": "A31",
+    "canonical": "AW-12.02",
+    "registeredTitle": "Per-bin wash details",
+    "name": "A31 · Per-bin wash details · 1440",
+    "title": "Per-bin wash details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 184,
+    "interactiveNodes": 34,
+    "stateHints": [
+      {
+        "id": 28955,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 28957,
+        "name": "Retry loading"
+      },
+      {
+        "id": 28958,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 28965,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 28975,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Inspect one original's cleaning and custody.",
+      "Required information": "Same original ID, collection outcome, intake/condition, wash events, readiness, return appointment and optional replacement.",
+      "Main actions": "Record valid intake/wash stage; arrange return; open source booking/bin. **Related screens:** A30,A29,A03,A32,A33.",
+      "Dialogs/drawers": "Depot receive; readiness/condition review.",
+      "Required states": "R+E; wrong location/ID, incomplete intake, partial wash and update conflict.",
+      "Permissions": "SA; CUSTODY.washing.",
+      "Business-rule dependencies": "Same original returns; no media retention extension; O5/O8.",
+      "Specific acceptance criterion": "DMP-M02 received at depot still owes washing/return; a pickup-complete state does not imply washed or returned."
+    },
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft"
+  },
+  {
+    "num": 32,
+    "root": 28060,
+    "id": "A32",
+    "canonical": "AW-12.03",
+    "registeredTitle": "Return and retrieval planner",
+    "name": "A32 · Return and retrieval planner · 1440",
+    "title": "Return and retrieval planner",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 205,
+    "interactiveNodes": 37,
+    "stateHints": [
+      {
+        "id": 29136,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 29138,
+        "name": "Retry loading"
+      },
+      {
+        "id": 29139,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 29146,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 29156,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Arrange owed bin work independently of new sales.",
+      "Required information": "Ready originals, return dates/access, optional temporary retrieval/rubbish, multiple-bin partials and existing routes.",
+      "Main actions": "Filter/group; schedule permitted return; add to internal route; open task. **Related screens:** A33,A04,A05,A29,A31,A19.",
+      "Dialogs/drawers": "Appointment and route chooser; partial/failed-return review.",
+      "Required states": "L+E; no future subscription, failed access, no temporary and timing unresolved.",
+      "Permissions": "SA; CUSTODY.plan; OPS.dispatch separately.",
+      "Business-rule dependencies": "Temporary fee includes rubbish; O1/O2/O5.",
+      "Specific acceptance criterion": "Paygo or expired subscription retains a return path without compulsory new paid collection or implicit entitlement debit."
+    },
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft"
+  },
+  {
+    "num": 33,
+    "root": 28061,
+    "id": "A33",
+    "canonical": "AW-12.04",
+    "registeredTitle": "Return task details",
+    "name": "A33 · Return task details · 1440",
+    "title": "Return task details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 199,
+    "interactiveNodes": 41,
+    "stateHints": [
+      {
+        "id": 29340,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 29342,
+        "name": "Retry loading"
+      },
+      {
+        "id": 29343,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 29350,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 29360,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review independently fulfilled handovers.",
+      "Required information": "Task/customer/address/window, original IDs and readiness, temporary IDs, physical original return, retrieval, included rubbish and exception history.",
+      "Main actions": "Inspect actual outcomes; arrange recovery; review attributed correction. **Related screens:** A32,A29,A03,A05,A67.",
+      "Dialogs/drawers": "Per-bin handover detail; failed/partial outcome and recovery review.",
+      "Required states": "R+E; wrong bin, original-only, multiple originals, partial/failed and pending/accepted sync.",
+      "Permissions": "SA; CUSTODY; authorised correction separately scoped.",
+      "Business-rule dependencies": "Same original; independent temporary/rubbish outcomes; O1/O3/O5/O8.",
+      "Specific acceptance criterion": "Ama RET-FEB-02 completes only after applicable handovers succeed; no second rubbish charge or new paid order is created."
+    },
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft"
+  },
+  {
+    "num": 34,
+    "root": 32234,
+    "id": "A34",
+    "canonical": "AW-13.01",
+    "registeredTitle": "Customer payments",
+    "name": "A34 · Customer payments · 1440",
+    "title": "Customer payments",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 344,
+    "interactiveNodes": 43,
+    "stateHints": [
+      {
+        "id": 32436,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 32438,
+        "name": "Retry loading"
+      },
+      {
+        "id": 32439,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 32451,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 32457,
+        "name": "State detail",
+        "text": "Do not accept a financial action against stale evidence."
+      },
+      {
+        "id": 32461,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find customer money and unresolved attempts.",
+      "Required information": "Payment reference/purpose, payer, amount GH₵, status/channel/date, booking/period, gross/fee/refund/settlement links.",
+      "Main actions": "Search/filter; open verified or uncertain attempt; open refund/reconciliation. **Related screens:** A35,A36,A38,A03,A19.",
+      "Dialogs/drawers": "Filters; purpose/unmatched detail.",
+      "Required states": "L; pending/failed/verified, late-paid/service-resolution and duplicate event.",
+      "Permissions": "SA; FIN.payments.read; controlled correction separately.",
+      "Business-rule dependencies": "Paystack selected, redirect not proof; O6/O7.",
+      "Specific acceptance criterion": "Duplicate attempt/webhook fixture cannot appear as a second commercial receipt or a second booked service."
+    },
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft"
+  },
+  {
+    "num": 35,
+    "root": 32235,
+    "id": "A35",
+    "canonical": "AW-13.02",
+    "registeredTitle": "Payment details and receipt",
+    "name": "A35 · Payment details and receipt · 1440",
+    "title": "Payment details and receipt",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 222,
+    "interactiveNodes": 37,
+    "stateHints": [
+      {
+        "id": 32778,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 32780,
+        "name": "Retry loading"
+      },
+      {
+        "id": 32781,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 32793,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 32799,
+        "name": "State detail",
+        "text": "Do not accept a financial action against stale evidence."
+      },
+      {
+        "id": 32803,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace one payment to what it funded.",
+      "Required information": "Attempt/reference, amount/currency, verification, itemised purpose, fees/refunds, receipt and settlement events.",
+      "Main actions": "Open source booking/period; preview receipt; initiate eligible refund review. **Related screens:** A34,A03,A19,A37,A39.",
+      "Dialogs/drawers": "Receipt preview; refund review; discrepancy detail.",
+      "Required states": "R+E; unverified/pending, amount mismatch, partial refund and unavailable receipt.",
+      "Permissions": "SA; FIN.payments; refund action FIN.refunds separately.",
+      "Business-rule dependencies": "Immutable transaction history; O3/O6/O7.",
+      "Specific acceptance criterion": "Customer return success alone is not verified payment; receipt and later refund/settlement remain separate."
+    },
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft"
+  },
+  {
+    "num": 36,
+    "root": 32236,
+    "id": "A36",
+    "canonical": "AW-13.03",
+    "registeredTitle": "Refunds",
+    "name": "A36 · Refunds · 1440",
+    "title": "Refunds",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 198,
+    "interactiveNodes": 34,
+    "stateHints": [
+      {
+        "id": 32998,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 33000,
+        "name": "Retry loading"
+      },
+      {
+        "id": 33001,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 33013,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 33019,
+        "name": "State detail",
+        "text": "Do not accept a financial action against stale evidence."
+      },
+      {
+        "id": 33023,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track requests separately from returned money.",
+      "Required information": "Source payment/service lines, requested/refunded/remaining amounts, reason, processing and failure state.",
+      "Main actions": "Filter/open; review eligible request; inspect failed retry. **Related screens:** A37,A35,A38,A66.",
+      "Dialogs/drawers": "Refund review and confirmation.",
+      "Required states": "L+E; requested, processing, succeeded, partial and failed/retrying.",
+      "Permissions": "SA; FIN.refunds; no policy-invented auto refund.",
+      "Business-rule dependencies": "O3/O6; remaining-refundable amount and idempotency.",
+      "Specific acceptance criterion": "Requested is not paid back; repeated requests do not exceed the remaining refundable amount."
+    },
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft"
+  },
+  {
+    "num": 37,
+    "root": 32237,
+    "id": "A37",
+    "canonical": "AW-13.04",
+    "registeredTitle": "Refund details",
+    "name": "A37 · Refund details · 1440",
+    "title": "Refund details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 275,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 33194,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 33196,
+        "name": "Retry loading"
+      },
+      {
+        "id": 33197,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 33209,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 33215,
+        "name": "State detail",
+        "text": "Do not accept a financial action against stale evidence."
+      },
+      {
+        "id": 33219,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 33357,
+        "name": "State detail",
+        "text": "Use the same request reference to retry. The source payment and completed service remain unchanged."
+      },
+      {
+        "id": 33358,
+        "name": "Retry same refund"
+      },
+      {
+        "id": 33359,
+        "name": "Label",
+        "text": "Retry same refund"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review an attributable line-level refund outcome.",
+      "Required information": "Original payment, affected fulfilled/unfulfilled lines, decision/reason, amount, provider status and retry history.",
+      "Main actions": "Review/confirm allowed proposal; inspect status; retry only appropriate mock failure. **Related screens:** A36,A35,A03,A66.",
+      "Dialogs/drawers": "Consequence confirmation; failed retry and source-line chooser.",
+      "Required states": "R+E; ineligible, partial, pending and failed/duplicate.",
+      "Permissions": "SA; FIN.refunds.write.",
+      "Business-rule dependencies": "O3/O6; no erased payment or completed-service fact.",
+      "Specific acceptance criterion": "A completed collection and its payment remain traceable while an approved unfulfilled service refund is recorded once."
+    },
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft"
+  },
+  {
+    "num": 38,
+    "root": 32238,
+    "id": "A38",
+    "canonical": "AW-14.01",
+    "registeredTitle": "Payment reconciliation",
+    "name": "A38 · Payment reconciliation · 1440",
+    "title": "Payment reconciliation",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 301,
+    "interactiveNodes": 43,
+    "stateHints": [
+      {
+        "id": 33467,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 33469,
+        "name": "Retry loading"
+      },
+      {
+        "id": 33470,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 33482,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 33488,
+        "name": "State detail",
+        "text": "Do not accept a financial action against stale evidence."
+      },
+      {
+        "id": 33492,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 33574,
+        "name": "Cell supporting",
+        "text": "No matching source"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Resolve differences across provider and business accounts.",
+      "Required information": "Provider/bank/MoMo/cash statement rows, internal payments, fees, settlements, matches, split allocations and differences.",
+      "Main actions": "Select mock import; compare/match; review split/correction; open source. **Related screens:** A34,A35,A39,A49,A62,A73.",
+      "Dialogs/drawers": "Match/split allocation; discrepancy and correction review.",
+      "Required states": "L+E; unmatched/duplicate/missing rows, partial match, stale and import failure.",
+      "Permissions": "SA; FIN.reconcile.",
+      "Business-rule dependencies": "Transfers are not sales; O6/O7.",
+      "Specific acceptance criterion": "A Paystack settlement is not counted as new revenue; unmatched money remains visible and source-linked."
+    },
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft"
+  },
+  {
+    "num": 39,
+    "root": 32239,
+    "id": "A39",
+    "canonical": "AW-14.02",
+    "registeredTitle": "Settlement details",
+    "name": "A39 · Settlement details · 1440",
+    "title": "Settlement details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 285,
+    "interactiveNodes": 36,
+    "stateHints": [
+      {
+        "id": 33766,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 33768,
+        "name": "Retry loading"
+      },
+      {
+        "id": 33769,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 33781,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 33787,
+        "name": "State detail",
+        "text": "Do not accept a financial action against stale evidence."
+      },
+      {
+        "id": 33791,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Explain a provider payout and its differences.",
+      "Required information": "Settlement reference/date/account, included payments, gross/fees/refunds/net and matched statement transfer.",
+      "Main actions": "Open transactions; review match/discrepancy; return to reconciliation. **Related screens:** A38,A35,A37,A49.",
+      "Dialogs/drawers": "Match or fee discrepancy detail.",
+      "Required states": "R+E; unsettled/partial/failed match and unavailable statement.",
+      "Permissions": "SA; FIN.reconcile.read/write.",
+      "Business-rule dependencies": "Paystack and source totals; O6/O7.",
+      "Specific acceptance criterion": "Net settlement can be traced to its components without recording the transfer as another sale."
+    },
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft"
+  },
+  {
+    "num": 40,
+    "root": 37493,
+    "id": "A40",
+    "canonical": "AW-15.01",
+    "registeredTitle": "Expenses",
+    "name": "A40 · Expenses · 1440",
+    "title": "Expenses",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 236,
+    "interactiveNodes": 40,
+    "stateHints": [
+      {
+        "id": 37733,
+        "name": "State heading",
+        "text": "Loading business records"
+      },
+      {
+        "id": 37735,
+        "name": "Retry loading"
+      },
+      {
+        "id": 37736,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 37743,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 37753,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find incurred costs and outstanding amounts.",
+      "Required information": "Category/payee, incurred date, amount, source classification, receipt, vehicle/route and paid/unpaid balance.",
+      "Main actions": "Search/open; create expense draft; open actual outgoing payment. **Related screens:** A41,A43,A45,A49.",
+      "Dialogs/drawers": "Filters; payment allocation/source chooser.",
+      "Required states": "L+E; missing receipt, unpaid/part-paid, disputed and corrected.",
+      "Permissions": "SA; FIN.expenses.",
+      "Business-rule dependencies": "Expense versus payment/stock/asset; O7.",
+      "Specific acceptance criterion": "Recording a payment settles the same obligation and does not create another expense."
+    },
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft"
+  },
+  {
+    "num": 41,
+    "root": 37494,
+    "id": "A41",
+    "canonical": "AW-15.02",
+    "registeredTitle": "Expense details",
+    "name": "A41 · Expense details · 1440",
+    "title": "Expense details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 216,
+    "interactiveNodes": 37,
+    "stateHints": [
+      {
+        "id": 37965,
+        "name": "State heading",
+        "text": "Loading business records"
+      },
+      {
+        "id": 37967,
+        "name": "Retry loading"
+      },
+      {
+        "id": 37968,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 37970,
+        "name": "State heading",
+        "text": "Record unavailable"
+      },
+      {
+        "id": 37975,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 37985,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review a cost and its settlement evidence.",
+      "Required information": "Amount/category/basis, payee, source receipt, operational links, due/paid balance and correction history.",
+      "Main actions": "Edit draft; preview retained receipt; allocate payment; review reasoned correction. **Related screens:** A40,A43,A45,A49,A62.",
+      "Dialogs/drawers": "Receipt preview; payment allocation; correction review.",
+      "Required states": "R+E; invalid amount, missing source, partial payment and posted/read-only history.",
+      "Permissions": "SA; FIN.expenses.write; FIN.payments for settlement.",
+      "Business-rule dependencies": "O7; exact currency and source linkage.",
+      "Specific acceptance criterion": "A posted correction preserves the earlier record; an asset purchase is not silently treated as consumption expense."
+    },
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft"
+  },
+  {
+    "num": 42,
+    "root": 37495,
+    "id": "A42",
+    "canonical": "AW-15.03",
+    "registeredTitle": "Suppliers",
+    "name": "A42 · Suppliers · 1440",
+    "title": "Suppliers",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 230,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 38177,
+        "name": "State heading",
+        "text": "Loading business records"
+      },
+      {
+        "id": 38179,
+        "name": "Retry loading"
+      },
+      {
+        "id": 38180,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 38187,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 38197,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find vendors and source-linked obligations.",
+      "Required information": "Supplier identity/contact, purchase/expense references and outstanding payable summary.",
+      "Main actions": "Search/add/open; edit contact. **Related screens:** A43,A40,A44,A57.",
+      "Dialogs/drawers": "Supplier create/contact editor.",
+      "Required states": "L+E; duplicate contact, no purchases and access restriction.",
+      "Permissions": "SA; PROCUREMENT.suppliers; payable figures FIN.read.",
+      "Business-rule dependencies": "O7; purchasing versus receipt/payment.",
+      "Specific acceptance criterion": "Supplier payment history links to actual cashbook records rather than inventing a second expense."
+    },
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft"
+  },
+  {
+    "num": 43,
+    "root": 37496,
+    "id": "A43",
+    "canonical": "AW-15.04",
+    "registeredTitle": "Supplier details and payables",
+    "name": "A43 · Supplier details and payables · 1440",
+    "title": "Supplier details and payables",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 270,
+    "interactiveNodes": 42,
+    "stateHints": [
+      {
+        "id": 38403,
+        "name": "State heading",
+        "text": "Loading business records"
+      },
+      {
+        "id": 38405,
+        "name": "Retry loading"
+      },
+      {
+        "id": 38406,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 38408,
+        "name": "State heading",
+        "text": "Record unavailable"
+      },
+      {
+        "id": 38413,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 38423,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace one supplier's orders, receipts and payments.",
+      "Required information": "Contact, purchase/partial receipt history, bills/expenses, due balance and payment/credit sources.",
+      "Main actions": "Edit contact; open order/expense; review allocated outgoing payment. **Related screens:** A42,A45,A41,A49,A57.",
+      "Dialogs/drawers": "Contact; payable allocation and retained document preview.",
+      "Required states": "R+E; part-paid, disputed, missing source and corrected balance.",
+      "Permissions": "SA; PROCUREMENT.read; FIN.write for payment allocations.",
+      "Business-rule dependencies": "O7; no unapproved payment terms/rates.",
+      "Specific acceptance criterion": "Outstanding balance reconciles to source obligations minus actual linked payments/credits, not inferred bank transfers."
+    },
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft"
+  },
+  {
+    "num": 44,
+    "root": 37497,
+    "id": "A44",
+    "canonical": "AW-15.05",
+    "registeredTitle": "Purchases and orders",
+    "name": "A44 · Purchases and orders · 1440",
+    "title": "Purchases and orders",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 220,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 38669,
+        "name": "State heading",
+        "text": "Loading business records"
+      },
+      {
+        "id": 38671,
+        "name": "Retry loading"
+      },
+      {
+        "id": 38672,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 38679,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 38689,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track ordered goods separately from receipt.",
+      "Required information": "Order/reference, supplier, stock/asset/fuel classification, quantities/costs, ordered/received and paid state.",
+      "Main actions": "Create/open draft; review order; open goods receipt or payment source. **Related screens:** A45,A43,A50,A54,A57,A49.",
+      "Dialogs/drawers": "Order approval/consequence review.",
+      "Required states": "L+E; draft/ordered, partial delivery, cancelled and supplier unavailable.",
+      "Permissions": "SA; PROCUREMENT; stock/finance actions separately scoped.",
+      "Business-rule dependencies": "Ordered is not received; O7.",
+      "Specific acceptance criterion": "An order alone increases neither available stock nor recorded fuel received."
+    },
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft"
+  },
+  {
+    "num": 45,
+    "root": 37498,
+    "id": "A45",
+    "canonical": "AW-15.06",
+    "registeredTitle": "Purchase details and goods receipt",
+    "name": "A45 · Purchase details and goods receipt · 1440",
+    "title": "Purchase details and goods receipt",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 251,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 38885,
+        "name": "State heading",
+        "text": "Loading business records"
+      },
+      {
+        "id": 38887,
+        "name": "Retry loading"
+      },
+      {
+        "id": 38888,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 38890,
+        "name": "State heading",
+        "text": "Record unavailable"
+      },
+      {
+        "id": 38895,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 38905,
+        "name": "State heading",
+        "text": "Access unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Record actual delivery against an order.",
+      "Required information": "Line items, ordered/received/rejected quantities, stock/asset destination, receipt/expense/payment references.",
+      "Main actions": "Edit draft order; record partial/full receipt; inspect discrepancy; allocate payment. **Related screens:** A44,A43,A51,A52,A54,A57,A49.",
+      "Dialogs/drawers": "Goods receipt/discrepancy; source document; payment allocation.",
+      "Required states": "R+E; partial/over-receipt, wrong unit, duplicate receipt and correction.",
+      "Permissions": "SA; PROCUREMENT.receive; INV/FIN boundaries.",
+      "Business-rule dependencies": "O7; distinct reusable assets and consumables.",
+      "Specific acceptance criterion": "Partial receipt adds only accepted received quantities once; later payment is not another stock receipt or expense."
+    },
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft"
+  },
+  {
+    "num": 46,
+    "root": 42573,
+    "id": "A46",
+    "canonical": "AW-16.03",
+    "registeredTitle": "Salary periods",
+    "name": "A46 · Salary periods · 1440",
+    "title": "Salary periods",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 231,
+    "interactiveNodes": 23,
+    "stateHints": [
+      {
+        "id": 42864,
+        "name": "State heading",
+        "text": "Loading financial records"
+      },
+      {
+        "id": 42866,
+        "name": "Action / Retry loading"
+      },
+      {
+        "id": 42867,
+        "name": "Retry loading"
+      },
+      {
+        "id": 42868,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 42882,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 42894,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find approved obligations and unpaid balances.",
+      "Required information": "Period, employee count, owed/approved/paid amounts and approval/payment status.",
+      "Main actions": "Open/create period draft; filter unpaid/part-paid; open employee pay history. **Related screens:** A47,A25,A48,A49.",
+      "Dialogs/drawers": "Period creation/consequence review.",
+      "Required states": "L+E; draft/unapproved, unpaid, partial, paid and corrected.",
+      "Permissions": "SA; PAYROLL.read/write.",
+      "Business-rule dependencies": "O7; agreed terms, no invented tax tables.",
+      "Specific acceptance criterion": "Salary owed and salary actually paid are separate totals; no automatic deduction from a service incident."
+    },
+    "batch": "B09",
+    "native": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft"
+  },
+  {
+    "num": 47,
+    "root": 42574,
+    "id": "A47",
+    "canonical": "AW-16.04",
+    "registeredTitle": "Salary period review",
+    "name": "A47 · Salary period review · 1440",
+    "title": "Salary period review",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 263,
+    "interactiveNodes": 23,
+    "stateHints": [
+      {
+        "id": 43094,
+        "name": "State heading",
+        "text": "Loading financial records"
+      },
+      {
+        "id": 43096,
+        "name": "Action / Retry loading"
+      },
+      {
+        "id": 43097,
+        "name": "Retry loading"
+      },
+      {
+        "id": 43098,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 43112,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 43124,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review employee-level amounts before payment.",
+      "Required information": "Effective agreed pay, approved allowances/adjustments/advance treatment, obligation, paid and remaining per employee.",
+      "Main actions": "Review allowed adjustment; approve draft obligation; allocate full/partial payment. **Related screens:** A46,A25,A48,A49,A62.",
+      "Dialogs/drawers": "Pay adjustment and payment confirmation; source/history drawer.",
+      "Required states": "R+E; invalid/unapproved adjustment, partial pay, retry and posted correction.",
+      "Permissions": "SA; PAYROLL.approve/pay; final authority matrix unresolved.",
+      "Business-rule dependencies": "O7; no statutory rates or extra expense on settlement.",
+      "Specific acceptance criterion": "Paying an already-recorded salary reduces its balance once; repeated payment cannot duplicate salary cost."
+    },
+    "batch": "B09",
+    "native": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft"
+  },
+  {
+    "num": 48,
+    "root": 42575,
+    "id": "A48",
+    "canonical": "AW-16.05",
+    "registeredTitle": "Advances and driver floats",
+    "name": "A48 · Advances and driver floats · 1440",
+    "title": "Advances and driver floats",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 232,
+    "interactiveNodes": 22,
+    "stateHints": [
+      {
+        "id": 43356,
+        "name": "State heading",
+        "text": "Loading financial records"
+      },
+      {
+        "id": 43358,
+        "name": "Action / Retry loading"
+      },
+      {
+        "id": 43359,
+        "name": "Retry loading"
+      },
+      {
+        "id": 43360,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 43374,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 43386,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Keep advances and accountable cash distinct from salary/expense.",
+      "Required information": "Employee/driver, issued advance/float, approved settlement, supported spend, returned cash and discrepancy.",
+      "Main actions": "Record authorised draft; allocate supporting spend/return; review outstanding settlement. **Related screens:** A25,A41,A49,A55,A62.",
+      "Dialogs/drawers": "Advance/float settlement; receipt and reason review.",
+      "Required states": "L+E; partially supported, overdue/disputed, returned and corrected.",
+      "Permissions": "SA; PAYROLL for advances; FIN.float for accountable cash.",
+      "Business-rule dependencies": "O7; no automatic employee loss/deduction rule.",
+      "Specific acceptance criterion": "Issuing a float is a custody transfer, not an expense; supported spending and returned cash explain settlement without double counting."
+    },
+    "batch": "B09",
+    "native": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft"
+  },
+  {
+    "num": 49,
+    "root": 42576,
+    "id": "A49",
+    "canonical": "AW-19.01",
+    "registeredTitle": "Business accounts and cashbook",
+    "name": "A49 · Business accounts and cashbook · 1440",
+    "title": "Business accounts and cashbook",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 372,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 43587,
+        "name": "State heading",
+        "text": "Loading financial records"
+      },
+      {
+        "id": 43589,
+        "name": "Action / Retry loading"
+      },
+      {
+        "id": 43590,
+        "name": "Retry loading"
+      },
+      {
+        "id": 43591,
+        "name": "Label",
+        "text": "Retry loading"
+      },
+      {
+        "id": 43605,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 43617,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace bank, MoMo and cash movements.",
+      "Required information": "Business accounts, recorded balances/basis, incoming/outgoing entries, transfers, source obligations and allocated/unmatched amounts.",
+      "Main actions": "Filter account/direction; record authorised mock movement/transfer; allocate supplier/salary payments; inspect source. **Related screens:** A35,A38,A39,A41,A43,A47,A48,A60,A62.",
+      "Dialogs/drawers": "Movement/transfer; payment allocation; account editor and source drawer.",
+      "Required states": "L+E; opening balance unconfigured, unmatched/partial, failed and duplicate/corrected.",
+      "Permissions": "SA; FIN.accounts/payments.",
+      "Business-rule dependencies": "Cash is not revenue; transfers are not sales; O6/O7.",
+      "Specific acceptance criterion": "Bank/MoMo/cash records and outgoing payments are visible; business cash recording does not approve customer cash checkout."
+    },
+    "batch": "B09",
+    "native": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft"
+  },
+  {
+    "num": 50,
+    "root": 46927,
+    "id": "A50",
+    "canonical": "AW-17.01",
+    "registeredTitle": "Consumable stock",
+    "name": "A50 · Consumable stock · 1440",
+    "title": "Consumable stock",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 293,
+    "interactiveNodes": 33,
+    "stateHints": [
+      {
+        "id": 47240,
+        "name": "State heading",
+        "text": "Loading stock records"
+      },
+      {
+        "id": 47254,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 47255,
+        "name": "Retry load"
+      },
+      {
+        "id": 47256,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 47258,
+        "name": "State heading",
+        "text": "Inventory access unavailable"
+      },
+      {
+        "id": 47270,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 47399,
+        "name": "Supporting",
+        "text": "Unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find available supplies and low-stock items.",
+      "Required information": "Item/unit, store, received/on-hand/reserved/issued, count freshness and low-stock configuration.",
+      "Main actions": "Search/open; create item draft; open purchase/movement/count. **Related screens:** A51,A44,A52,A53.",
+      "Dialogs/drawers": "Item/store editor; scoped low-stock configuration.",
+      "Required states": "L+E; no stock, insufficient stock, unset threshold and stale count.",
+      "Permissions": "SA; INV.read/write.",
+      "Business-rule dependencies": "Consumables distinct from assets/fuel; O7.",
+      "Specific acceptance criterion": "Available quantity derives from received movements, not purchase orders; an unset threshold is not an invented replenishment rule."
+    },
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft"
+  },
+  {
+    "num": 51,
+    "root": 46928,
+    "id": "A51",
+    "canonical": "AW-17.02",
+    "registeredTitle": "Stock item details",
+    "name": "A51 · Stock item details · 1440",
+    "title": "Stock item details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 340,
+    "interactiveNodes": 30,
+    "stateHints": [
+      {
+        "id": 47532,
+        "name": "State heading",
+        "text": "Loading stock records"
+      },
+      {
+        "id": 47546,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 47547,
+        "name": "Retry load"
+      },
+      {
+        "id": 47548,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 47550,
+        "name": "State heading",
+        "text": "Inventory access unavailable"
+      },
+      {
+        "id": 47562,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Explain an item's quantity and sources.",
+      "Required information": "Unit/store, opening basis, receipts/issues/returns/transfers, physical counts and linked purchasing/cost data.",
+      "Main actions": "Inspect ledger; record eligible issue/return; open purchase/count. **Related screens:** A50,A52,A53,A45,A55.",
+      "Dialogs/drawers": "Issue/return/transfer; source document drawer.",
+      "Required states": "R+E; insufficient stock, wrong units, partial receipt and conflict.",
+      "Permissions": "SA; INV; cost information FIN.read separately.",
+      "Business-rule dependencies": "O7; quantity and costing separate.",
+      "Specific acceptance criterion": "A transfer changes locations without becoming a new purchase or consumption; no negative stock is silently accepted."
+    },
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft"
+  },
+  {
+    "num": 52,
+    "root": 46929,
+    "id": "A52",
+    "canonical": "AW-17.03",
+    "registeredTitle": "Stock movement ledger",
+    "name": "A52 · Stock movement ledger · 1440",
+    "title": "Stock movement ledger",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 367,
+    "interactiveNodes": 36,
+    "stateHints": [
+      {
+        "id": 47871,
+        "name": "State heading",
+        "text": "Loading stock records"
+      },
+      {
+        "id": 47885,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 47886,
+        "name": "Retry load"
+      },
+      {
+        "id": 47887,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 47889,
+        "name": "State heading",
+        "text": "Inventory access unavailable"
+      },
+      {
+        "id": 47901,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Trace each quantity-changing event.",
+      "Required information": "Item/asset/store/unit, movement type, quantity, actor/time, source and correction history.",
+      "Main actions": "Filter; inspect source; record/review eligible transfer/adjustment. **Related screens:** A51,A45,A53,A54,A55,A56.",
+      "Dialogs/drawers": "Movement/source detail; correction reason.",
+      "Required states": "L+E; missing source, duplicate, unit mismatch and corrected/read-only rows.",
+      "Permissions": "SA; INV.read; INV.adjust for corrections.",
+      "Business-rule dependencies": "O7; identity and quantity ledger integrity.",
+      "Specific acceptance criterion": "Receipt, issue, return, transfer, adjustment and disposal remain distinguishable and reconcile to on-hand quantity."
+    },
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft"
+  },
+  {
+    "num": 53,
+    "root": 46930,
+    "id": "A53",
+    "canonical": "AW-17.04",
+    "registeredTitle": "Physical stock count",
+    "name": "A53 · Physical stock count · 1440",
+    "title": "Physical stock count",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 237,
+    "interactiveNodes": 26,
+    "stateHints": [
+      {
+        "id": 48186,
+        "name": "State heading",
+        "text": "Loading stock records"
+      },
+      {
+        "id": 48200,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 48201,
+        "name": "Retry load"
+      },
+      {
+        "id": 48202,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 48204,
+        "name": "State heading",
+        "text": "Inventory access unavailable"
+      },
+      {
+        "id": 48216,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Compare actual measured stock with records.",
+      "Required information": "Count scope/as-of, expected versus counted quantities, units, discrepancies and reviewer.",
+      "Main actions": "Start/save draft count; review discrepancies; apply only authorised reasoned adjustment. **Related screens:** A50,A51,A52,A55.",
+      "Dialogs/drawers": "Count discrepancy/adjustment confirmation.",
+      "Required states": "E; incomplete count, stale baseline, invalid unit and saved/posted conflict.",
+      "Permissions": "SA; INV.count/adjust.",
+      "Business-rule dependencies": "O7; variance is not automatically theft or payroll deduction.",
+      "Specific acceptance criterion": "A count does not silently overwrite history; accepted differences create attributable adjustments with before/after quantities."
+    },
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft"
+  },
+  {
+    "num": 54,
+    "root": 46931,
+    "id": "A54",
+    "canonical": "AW-17.05",
+    "registeredTitle": "Company equipment and assets",
+    "name": "A54 · Company equipment and assets · 1440",
+    "title": "Company equipment and assets",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 256,
+    "interactiveNodes": 28,
+    "stateHints": [
+      {
+        "id": 48422,
+        "name": "State heading",
+        "text": "Loading stock records"
+      },
+      {
+        "id": 48436,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 48437,
+        "name": "Retry load"
+      },
+      {
+        "id": 48438,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 48440,
+        "name": "State heading",
+        "text": "Inventory access unavailable"
+      },
+      {
+        "id": 48452,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 48519,
+        "name": "Primary",
+        "text": "Unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track reusable company property beyond consumables.",
+      "Required information": "Asset ID/type, ownership, condition, location/custodian, bin/vehicle links and repair/loss/disposal events.",
+      "Main actions": "Register/edit eligible asset; record transfer/condition; open specialised bin/vehicle detail. **Related screens:** A29,A27,A45,A52,A55.",
+      "Dialogs/drawers": "Equipment detail/editor; transfer/condition/disposal review.",
+      "Required states": "L+E; missing/damaged/repair, unassigned custodian and historical read-only.",
+      "Permissions": "SA; INV.assets; financial treatment FIN separately.",
+      "Business-rule dependencies": "Company ownership; O2/O7.",
+      "Specific acceptance criterion": "Bins and vehicles link to existing detailed records rather than duplicate their ownership/stock or treat a loan as a sale."
+    },
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft"
+  },
+  {
+    "num": 55,
+    "root": 46932,
+    "id": "A55",
+    "canonical": "AW-17.06",
+    "registeredTitle": "Losses and damage",
+    "name": "A55 · Losses and damage · 1440",
+    "title": "Losses and damage",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 229,
+    "interactiveNodes": 27,
+    "stateHints": [
+      {
+        "id": 48677,
+        "name": "State heading",
+        "text": "Loading stock records"
+      },
+      {
+        "id": 48691,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 48692,
+        "name": "Retry load"
+      },
+      {
+        "id": 48693,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 48695,
+        "name": "State heading",
+        "text": "Inventory access unavailable"
+      },
+      {
+        "id": 48707,
+        "name": "State heading",
+        "text": "No matching records"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Record incidents without invented financial penalties.",
+      "Required information": "Affected equipment/bin/vehicle/stock, facts, condition, custody, recovery/repair/write-off and linked financial source.",
+      "Main actions": "Record incident; review recovery or authorised write-off/correction; open asset. **Related screens:** A29,A27,A51,A54,A41,A48,A62.",
+      "Dialogs/drawers": "Incident detail; repair/loss/write-off and reason review.",
+      "Required states": "L+E; recovered, unresolved, partial loss, duplicate/corrected and no financial decision.",
+      "Permissions": "SA; INV.incidents; FIN adjustments separately.",
+      "Business-rule dependencies": "O2/O3/O7; no automatic employee/customer liability.",
+      "Specific acceptance criterion": "A loss and replacement are not counted twice; recording damage creates no unapproved charge or salary deduction."
+    },
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft"
+  },
+  {
+    "num": 56,
+    "root": 53134,
+    "id": "A56",
+    "canonical": "AW-18.01",
+    "registeredTitle": "Office fuel balances",
+    "name": "A56 · Office fuel balances · 1440",
+    "title": "Office fuel balances",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 356,
+    "interactiveNodes": 33,
+    "stateHints": [
+      {
+        "id": 53389,
+        "name": "State heading",
+        "text": "Loading fuel records"
+      },
+      {
+        "id": 53403,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 53404,
+        "name": "Retry load"
+      },
+      {
+        "id": 53405,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 53407,
+        "name": "State heading",
+        "text": "Fuel access unavailable"
+      },
+      {
+        "id": 53413,
+        "name": "State heading",
+        "text": "No matching movements"
+      },
+      {
+        "id": 53419,
+        "name": "State heading",
+        "text": "Measurement is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "See measured fuel stock independently of spending and consumption.",
+      "Required information": "Store/container, measured litres, receipts/issues/returns/transfers, count freshness and variance.",
+      "Main actions": "Filter/open movements; record source receipt/issue; start physical count. **Related screens:** A57,A58,A59,A52,A27,A60.",
+      "Dialogs/drawers": "Container/store detail; transfer/return review.",
+      "Required states": "L+E; no fuel, stale count, insufficient stock and unconfigured opening balance.",
+      "Permissions": "SA; FUEL.read/write.",
+      "Business-rule dependencies": "Measured litres; no fixed tank/gallon assumption; O7.",
+      "Specific acceptance criterion": "Fuel held in office, issued to a vehicle and actually consumed are different quantities and do not form three expenses."
+    },
+    "batch": "B11",
+    "native": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft"
+  },
+  {
+    "num": 57,
+    "root": 53135,
+    "id": "A57",
+    "canonical": "AW-18.02",
+    "registeredTitle": "Fuel purchases and receipts",
+    "name": "A57 · Fuel purchases and receipts · 1440",
+    "title": "Fuel purchases and receipts",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 225,
+    "interactiveNodes": 25,
+    "stateHints": [
+      {
+        "id": 53742,
+        "name": "State heading",
+        "text": "Loading fuel records"
+      },
+      {
+        "id": 53756,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 53757,
+        "name": "Retry load"
+      },
+      {
+        "id": 53758,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 53760,
+        "name": "State heading",
+        "text": "Fuel access unavailable"
+      },
+      {
+        "id": 53766,
+        "name": "State heading",
+        "text": "No matching movements"
+      },
+      {
+        "id": 53772,
+        "name": "State heading",
+        "text": "Measurement is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Record fuel bought and actual litres received.",
+      "Required information": "Supplier/order, measured container capacity/litres, receipt date/store, purchase cost and payment source.",
+      "Main actions": "Record receipt; inspect source purchase/payment; correct with reason. **Related screens:** A56,A43,A45,A49,A59.",
+      "Dialogs/drawers": "Fuel receipt form; retained purchase document; discrepancy review.",
+      "Required states": "L+E; partial receipt, invalid unit/capacity, duplicate and unpaid/part-paid.",
+      "Permissions": "SA; FUEL.receive; FIN settlement separately.",
+      "Business-rule dependencies": "Actual litres and quantity receipt; O7.",
+      "Specific acceptance criterion": "Money paid without received fuel does not inflate stock; receipt and its payment remain separately linked."
+    },
+    "batch": "B11",
+    "native": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft"
+  },
+  {
+    "num": 58,
+    "root": 53136,
+    "id": "A58",
+    "canonical": "AW-18.03",
+    "registeredTitle": "Fuel issues to vehicles",
+    "name": "A58 · Fuel issues to vehicles · 1440",
+    "title": "Fuel issues to vehicles",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 231,
+    "interactiveNodes": 25,
+    "stateHints": [
+      {
+        "id": 53966,
+        "name": "State heading",
+        "text": "Loading fuel records"
+      },
+      {
+        "id": 53980,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 53981,
+        "name": "Retry load"
+      },
+      {
+        "id": 53982,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 53984,
+        "name": "State heading",
+        "text": "Fuel access unavailable"
+      },
+      {
+        "id": 53990,
+        "name": "State heading",
+        "text": "No matching movements"
+      },
+      {
+        "id": 53996,
+        "name": "State heading",
+        "text": "Measurement is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Record actual office-issued fuel.",
+      "Required information": "Litres, source container/store, vehicle/driver, issuing staff/time, optional route/mileage and return linkage.",
+      "Main actions": "Review/record issue; inspect vehicle history; record eligible fuel return. **Related screens:** A56,A27,A23,A05,A59.",
+      "Dialogs/drawers": "Issue/return form; insufficient-stock recovery.",
+      "Required states": "L+E; unavailable vehicle, missing driver, invalid quantity, insufficient stock and repeat attempt.",
+      "Permissions": "SA; FUEL.issue; assigned resource read.",
+      "Business-rule dependencies": "Fuel issued is not consumed; O4/O7.",
+      "Specific acceptance criterion": "The sample20L issue reduces office stock once and appears in vehicle history without invented consumption or efficiency."
+    },
+    "batch": "B11",
+    "native": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft"
+  },
+  {
+    "num": 59,
+    "root": 53137,
+    "id": "A59",
+    "canonical": "AW-18.04",
+    "registeredTitle": "Fuel count and variances",
+    "name": "A59 · Fuel count and variances · 1440",
+    "title": "Fuel count and variances",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 221,
+    "interactiveNodes": 23,
+    "stateHints": [
+      {
+        "id": 54196,
+        "name": "State heading",
+        "text": "Loading fuel records"
+      },
+      {
+        "id": 54210,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 54211,
+        "name": "Retry load"
+      },
+      {
+        "id": 54212,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 54214,
+        "name": "State heading",
+        "text": "Fuel access unavailable"
+      },
+      {
+        "id": 54220,
+        "name": "State heading",
+        "text": "No matching movements"
+      },
+      {
+        "id": 54226,
+        "name": "State heading",
+        "text": "Measurement is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Reconcile physical litres with the fuel ledger.",
+      "Required information": "Container/store, expected/measured litres, method/as-of, transfer/return context and discrepancy reason.",
+      "Main actions": "Save count; review variance; inspect or apply authorised adjustment. **Related screens:** A56,A57,A58,A52,A55.",
+      "Dialogs/drawers": "Measurement/adjustment and transfer detail.",
+      "Required states": "E; invalid measurement, stale baseline, unexplained difference and posted correction.",
+      "Permissions": "SA; FUEL.count/adjust; FIN costing separately.",
+      "Business-rule dependencies": "O7; no assumed gallon conversion/theft deduction.",
+      "Specific acceptance criterion": "Quantity differences remain attributable; approving a litre adjustment does not automatically choose an expense or employee liability treatment."
+    },
+    "batch": "B11",
+    "native": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft"
+  },
+  {
+    "num": 60,
+    "root": 56918,
+    "id": "A60",
+    "canonical": "AW-19.02",
+    "registeredTitle": "Financial overview",
+    "name": "A60 · Financial overview · 1440",
+    "title": "Financial overview",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 215,
+    "interactiveNodes": 49,
+    "stateHints": [
+      {
+        "id": 57170,
+        "name": "State heading",
+        "text": "Loading report"
+      },
+      {
+        "id": 57184,
+        "name": "Action / Retry calculation"
+      },
+      {
+        "id": 57185,
+        "name": "Retry calculation"
+      },
+      {
+        "id": 57186,
+        "name": "Label",
+        "text": "Retry calculation"
+      },
+      {
+        "id": 57188,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 57194,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 57200,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Show the owner's financial position with a stated basis.",
+      "Required information": "Period/basis, money received/paid, earned revenue, costs, receivables/payables, asset context and provisional results.",
+      "Main actions": "Filter; drill to source; inspect missing-cost/basis warnings. **Related screens:** A34,A38,A40,A46,A49,A61,A63,A64.",
+      "Dialogs/drawers": "Basis/period filters; source/data detail.",
+      "Required states": "L; incomplete/unconfigured accounting basis, partial cost data and failed aggregation.",
+      "Permissions": "SA; FIN.reports.",
+      "Business-rule dependencies": "Cash versus revenue/cost/assets/profit; O7.",
+      "Specific acceptance criterion": "A cash receipt is not automatically earned revenue; no invented precise profit is shown when recognition/cost basis is unresolved."
+    },
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft"
+  },
+  {
+    "num": 61,
+    "root": 56919,
+    "id": "A61",
+    "canonical": "AW-19.03",
+    "registeredTitle": "Income and earned-revenue ledger",
+    "name": "A61 · Income and earned-revenue ledger · 1440",
+    "title": "Income and earned-revenue ledger",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 243,
+    "interactiveNodes": 41,
+    "stateHints": [
+      {
+        "id": 57384,
+        "name": "State heading",
+        "text": "Loading report"
+      },
+      {
+        "id": 57398,
+        "name": "Action / Retry calculation"
+      },
+      {
+        "id": 57399,
+        "name": "Retry calculation"
+      },
+      {
+        "id": 57400,
+        "name": "Label",
+        "text": "Retry calculation"
+      },
+      {
+        "id": 57402,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 57408,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 57414,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      },
+      {
+        "id": 57434,
+        "name": "State heading",
+        "text": "Recognition basis unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Explain recognised income separately from receipts.",
+      "Required information": "Service line/period, cash source, applicable recognition basis/date, deferred/unrecognised status and correction links.",
+      "Main actions": "Filter; open source; inspect eligible adjustment. **Related screens:** A60,A35,A03,A19,A62,A63.",
+      "Dialogs/drawers": "Source/recognition detail; policy-unconfigured state.",
+      "Required states": "L+R; unrecognised, partial, corrected and unavailable basis.",
+      "Permissions": "SA; FIN.revenue.",
+      "Business-rule dependencies": "No second sale for visits or settlements; O1/O6/O7.",
+      "Specific acceptance criterion": "Package receipt and generated collections do not duplicate revenue; chosen basis and source remain visible."
+    },
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft"
+  },
+  {
+    "num": 62,
+    "root": 56920,
+    "id": "A62",
+    "canonical": "AW-19.04",
+    "registeredTitle": "Financial adjustments",
+    "name": "A62 · Financial adjustments · 1440",
+    "title": "Financial adjustments",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 234,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 57626,
+        "name": "State heading",
+        "text": "Loading report"
+      },
+      {
+        "id": 57640,
+        "name": "Action / Retry calculation"
+      },
+      {
+        "id": 57641,
+        "name": "Retry calculation"
+      },
+      {
+        "id": 57642,
+        "name": "Label",
+        "text": "Retry calculation"
+      },
+      {
+        "id": 57644,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 57650,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 57656,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review corrections without erasing originals.",
+      "Required information": "Source records, reason, proposed affected balances/lines, actor, draft/posted state and reversal links.",
+      "Main actions": "Prepare permitted correction; validate/compare impact; review post/reversal proposal. **Related screens:** A35,A37,A41,A47,A49,A55,A61,A71.",
+      "Dialogs/drawers": "Reason/consequence confirmation; related-source chooser.",
+      "Required states": "E+R; missing source, unbalanced/ineligible correction, duplicate and policy-incomplete.",
+      "Permissions": "SA; FIN.adjust; final approval matrix unresolved.",
+      "Business-rule dependencies": "O3/O6/O7; no hidden manual quote editor.",
+      "Specific acceptance criterion": "Corrections preserve original history and create one explained effect; no pricing/fee policy is bypassed through an adjustment."
+    },
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft"
+  },
+  {
+    "num": 63,
+    "root": 56921,
+    "id": "A63",
+    "canonical": "AW-19.05",
+    "registeredTitle": "Provisional profit and loss",
+    "name": "A63 · Provisional profit and loss · 1440",
+    "title": "Provisional profit and loss",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 269,
+    "interactiveNodes": 42,
+    "stateHints": [
+      {
+        "id": 57859,
+        "name": "State heading",
+        "text": "Loading report"
+      },
+      {
+        "id": 57873,
+        "name": "Action / Retry calculation"
+      },
+      {
+        "id": 57874,
+        "name": "Retry calculation"
+      },
+      {
+        "id": 57875,
+        "name": "Label",
+        "text": "Retry calculation"
+      },
+      {
+        "id": 57877,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 57883,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 57889,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Explain an estimate with missing-cost awareness.",
+      "Required information": "Period, approved basis or unconfigured state, earned income, recognised costs, salary/stock/fuel allocation, losses and exclusions.",
+      "Main actions": "Filter; drill into lines; compare periods only on the same basis; preview export. **Related screens:** A60,A61,A40,A47,A55,A64.",
+      "Dialogs/drawers": "Line/source detail; basis/export preview.",
+      "Required states": "L+R; missing costs, unconfigured costing, provisional and failed load.",
+      "Permissions": "SA; FIN.reports.",
+      "Business-rule dependencies": "O7; no audited/statutory claim.",
+      "Specific acceptance criterion": "Profit differs visibly from cash movement; fuel purchase/issue/consumption and salary owed/paid are not counted repeatedly as expenses."
+    },
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft"
+  },
+  {
+    "num": 64,
+    "root": 56922,
+    "id": "A64",
+    "canonical": "AW-19.06",
+    "registeredTitle": "Reports and analytics",
+    "name": "A64 · Reports and analytics · 1440",
+    "title": "Reports and analytics",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 371,
+    "interactiveNodes": 49,
+    "stateHints": [
+      {
+        "id": 58127,
+        "name": "State heading",
+        "text": "Loading report"
+      },
+      {
+        "id": 58141,
+        "name": "Action / Retry calculation"
+      },
+      {
+        "id": 58142,
+        "name": "Retry calculation"
+      },
+      {
+        "id": 58143,
+        "name": "Label",
+        "text": "Retry calculation"
+      },
+      {
+        "id": 58145,
+        "name": "State heading",
+        "text": "Financial access unavailable"
+      },
+      {
+        "id": 58151,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 58157,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Choose operational and financial reports with traceable data.",
+      "Required information": "Report catalogue, scope/period/units/basis, underlying rows, activity definitions, vehicle/route costs and missing-cost labels.",
+      "Main actions": "Select report; filter; drill down; preview/export mock data. **Related screens:** A01,A05,A30,A32,A60,A63,A49.",
+      "Dialogs/drawers": "Report parameters; chart table; export preview.",
+      "Required states": "L+R; no data versus load error, forbidden report and incomplete allocation.",
+      "Permissions": "SA; OPS reports or FIN reports according to capability.",
+      "Business-rule dependencies": "No decorative metrics; O1/O4/O5/O7/O8.",
+      "Specific acceptance criterion": "Operational charts use valid definitions/denominators; route costs separate actual linked costs from estimates and unrecorded consumption."
+    },
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft"
+  },
+  {
+    "num": 65,
+    "root": 61544,
+    "id": "A65",
+    "canonical": "AW-20.01",
+    "registeredTitle": "Support cases",
+    "name": "A65 · Support cases · 1440",
+    "title": "Support cases",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 224,
+    "interactiveNodes": 38,
+    "stateHints": [
+      {
+        "id": 61820,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 61833,
+        "name": "State detail",
+        "text": "Keep the selected scope and retry."
+      },
+      {
+        "id": 61834,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 61835,
+        "name": "Retry load"
+      },
+      {
+        "id": 61836,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 61838,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 61844,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 61850,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Find customer/staff service issues.",
+      "Required information": "Case/reference, permitted customer, related booking/bin/payment, category, owner, state and latest response.",
+      "Main actions": "Filter/open; assign owner; start permitted case. **Related screens:** A66,A67,A21,A03.",
+      "Dialogs/drawers": "Owner/category/source chooser.",
+      "Required states": "L+E; empty, overdue, lost source and concurrent ownership.",
+      "Permissions": "SA; SUPPORT.read/write; sensitive source scope separately.",
+      "Business-rule dependencies": "No media restoration or invented remedy; O3/O5.",
+      "Specific acceptance criterion": "Cases link to the actual owning record; a new account does not inherit unrelated seeded service data."
+    },
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft"
+  },
+  {
+    "num": 66,
+    "root": 61545,
+    "id": "A66",
+    "canonical": "AW-20.02",
+    "registeredTitle": "Support case details",
+    "name": "A66 · Support case details · 1440",
+    "title": "Support case details",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 249,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 62043,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 62056,
+        "name": "State detail",
+        "text": "Keep the selected scope and retry."
+      },
+      {
+        "id": 62057,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 62058,
+        "name": "Retry load"
+      },
+      {
+        "id": 62059,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 62061,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 62067,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 62073,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      },
+      {
+        "id": 62166,
+        "name": "Value",
+        "text": "Unavailable after collection completion · Never restored for support"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Coordinate a source-linked response and resolution.",
+      "Required information": "Issue facts/history, customer/contact, source service, requested information, owner and actual next action.",
+      "Main actions": "Reply draft; request information; arrange recovery; review resolution. **Related screens:** A65,A67,A03,A33,A35,A37,A69.",
+      "Dialogs/drawers": "Reply/recipient preview; recovery/resolution review.",
+      "Required states": "R+E; pending delivery, customer information needed, failed send and reopened.",
+      "Permissions": "SA; SUPPORT; finance/custody actions retain their own capability.",
+      "Business-rule dependencies": "O3/O5/O6; retained legal/identity questions.",
+      "Specific acceptance criterion": "Closing the case does not claim an unperformed return, refund or restored media; messages retain functional service context."
+    },
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft"
+  },
+  {
+    "num": 67,
+    "root": 61546,
+    "id": "A67",
+    "canonical": "AW-20.03",
+    "registeredTitle": "Service recovery queue",
+    "name": "A67 · Service recovery queue · 1440",
+    "title": "Service recovery queue",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 229,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 62291,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 62304,
+        "name": "State detail",
+        "text": "Keep the selected scope and retry."
+      },
+      {
+        "id": 62305,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 62306,
+        "name": "Retry load"
+      },
+      {
+        "id": 62307,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 62309,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 62315,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 62321,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track agreed corrective work across failed service.",
+      "Required information": "Source exception, responsible team, customer arrangement, date/capacity, custody still owed and remedy decision state.",
+      "Main actions": "Assign owner; review recovery appointment; open service/refund/route source. **Related screens:** A07,A66,A33,A04,A37,A11.",
+      "Dialogs/drawers": "Recovery arrangement and affected-work review.",
+      "Required states": "L+E; policy undecided, failed access, partial recovery and conflicting appointment.",
+      "Permissions": "SA; SUPPORT.recovery; OPS/FIN actions separately scoped.",
+      "Business-rule dependencies": "O3/O4/O5/O6/O8.",
+      "Specific acceptance criterion": "Recovery keeps completed collection and outstanding returns distinct; no unapproved fee, compensation or extra-credit rule is fabricated."
+    },
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft"
+  },
+  {
+    "num": 68,
+    "root": 61547,
+    "id": "A68",
+    "canonical": "AW-20.04",
+    "registeredTitle": "Notifications and templates",
+    "name": "A68 · Notifications and templates · 1440",
+    "title": "Notifications and templates",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 220,
+    "interactiveNodes": 37,
+    "stateHints": [
+      {
+        "id": 62519,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 62532,
+        "name": "State detail",
+        "text": "Keep the selected scope and retry."
+      },
+      {
+        "id": 62533,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 62534,
+        "name": "Retry load"
+      },
+      {
+        "id": 62535,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 62537,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 62543,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 62549,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Prepare permitted service communications and inspect delivery.",
+      "Required information": "Templates, recipients/scope, service reference, channel/configuration, delivery history and failures.",
+      "Main actions": "Edit draft; preview recipient/message; review mock send/resend; inspect failure. **Related screens:** A66,A03,A19,A33,A72,A74.",
+      "Dialogs/drawers": "Template editor; recipient and send/resend confirmation.",
+      "Required states": "L+E; channel unconfigured, suppressed/failed delivery and duplicate resend.",
+      "Permissions": "SA; SUPPORT.notifications; sensitive recipient scope enforced in later implementation.",
+      "Business-rule dependencies": "No customer assignment notice; O6 and contact/privacy policy.",
+      "Specific acceptance criterion": "Templates never expose internal driver allocation, salary or unrelated customer details; prototype send creates no real message."
+    },
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft"
+  },
+  {
+    "num": 69,
+    "root": 61548,
+    "id": "A69",
+    "canonical": "AW-20.05",
+    "registeredTitle": "Account deletion requests and service coordination",
+    "name": "A69 · Account deletion requests and service coordination · 1440",
+    "title": "Account deletion requests",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 207,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 62738,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 62751,
+        "name": "State detail",
+        "text": "Keep the selected scope and retry."
+      },
+      {
+        "id": 62752,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 62753,
+        "name": "Retry load"
+      },
+      {
+        "id": 62754,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 62756,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 62762,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 62768,
+        "name": "State heading",
+        "text": "Source snapshot is stale"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Track requests without false completed deletion or a blanket block.",
+      "Required information": "Request ID, identity/control status, requested account scope, outstanding services/company bins, permitted retention decision and status history.",
+      "Main actions": "Inspect request; review identity/service coordination; update mock processing/failure/status. **Related screens:** A21,A66,A33,A74,A71.",
+      "Dialogs/drawers": "Request detail; identity/retention decision review; service-owner coordination.",
+      "Required states": "L+E; received, verification needed, action required, processing, failed and completed fixture.",
+      "Permissions": "SA; SEC.privacy and SUPPORT coordination; final authority unresolved.",
+      "Business-rule dependencies": "NF-13; legal/retention/dual-role policy; O2/O5.",
+      "Specific acceptance criterion": "Received is not completed deletion; outstanding bins do not invent an indefinite refusal, cancel debt or erase the company's duty to return originals."
+    },
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft"
+  },
+  {
+    "num": 70,
+    "root": 65923,
+    "id": "A70",
+    "canonical": "AW-21.01",
+    "registeredTitle": "Roles and permissions",
+    "name": "A70 · Roles and permissions · 1440",
+    "title": "Roles and permissions",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 223,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 66222,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 66236,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 66237,
+        "name": "Retry load"
+      },
+      {
+        "id": 66238,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 66240,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 66246,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 66252,
+        "name": "State heading",
+        "text": "Snapshot is stale"
+      },
+      {
+        "id": 66268,
+        "name": "Review invitation · Unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review staff access with explicit boundaries.",
+      "Required information": "Capability matrix, authorised identities/invitations, existing grants, sensitive scope and affected assignments.",
+      "Main actions": "Review invite/grant/revoke proposal; inspect access changes and affected work. **Related screens:** A06,A23,A25,A71,A72.",
+      "Dialogs/drawers": "Invitation; grant/revoke consequence and re-auth review.",
+      "Required states": "L+E; expired invite, forbidden escalation, revoked staff and stale matrix.",
+      "Permissions": "Existing SA; SEC.roles; other capability profiles are proposals, not approved grants.",
+      "Business-rule dependencies": "Server-side authority intent; staff/dual-role scope unresolved.",
+      "Specific acceptance criterion": "No public role selector grants Admin/Driver; revocation preserves accountable unfinished work and has an audit record."
+    },
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft"
+  },
+  {
+    "num": 71,
+    "root": 65924,
+    "id": "A71",
+    "canonical": "AW-21.02",
+    "registeredTitle": "Audit history",
+    "name": "A71 · Audit history · 1440",
+    "title": "Audit history",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 302,
+    "interactiveNodes": 43,
+    "stateHints": [
+      {
+        "id": 66444,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 66458,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 66459,
+        "name": "Retry load"
+      },
+      {
+        "id": 66460,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 66462,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 66468,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 66474,
+        "name": "State heading",
+        "text": "Snapshot is stale"
+      },
+      {
+        "id": 71183,
+        "name": "Row AUD-B14-SCHED-RETRY-01"
+      },
+      {
+        "id": 71185,
+        "name": "Primary",
+        "text": "AUD-B14-SCHED-RETRY-01"
+      },
+      {
+        "id": 71188,
+        "name": "Primary",
+        "text": "Scheduled retry confirmed"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Attribute sensitive changes without rewriting the log.",
+      "Required information": "Actor/time, action/reason, before/after reference, assignment/finance/custody/access source and correlation ID.",
+      "Main actions": "Filter/search; inspect change/source; preview authorised export. **Related screens:** A03,A04,A29,A62,A69,A70,A74.",
+      "Dialogs/drawers": "Read-only event/change/source detail.",
+      "Required states": "L+R; unavailable/redacted source, restricted event and failed query.",
+      "Permissions": "SA; AUDIT.read; sensitive event detail separately scoped.",
+      "Business-rule dependencies": "Append correction not erasure; O7/O8 and retention policy.",
+      "Specific acceptance criterion": "Important assignment, money, stock, custody and access changes have attributable reasons; audit is not an editor for original records."
+    },
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft"
+  },
+  {
+    "num": 72,
+    "root": 65925,
+    "id": "A72",
+    "canonical": "AW-21.03",
+    "registeredTitle": "Settings and policy configuration",
+    "name": "A72 · Settings and policy configuration · 1440",
+    "title": "Settings and policy configuration",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 216,
+    "interactiveNodes": 36,
+    "stateHints": [
+      {
+        "id": 66693,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 66707,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 66708,
+        "name": "Retry load"
+      },
+      {
+        "id": 66709,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 66711,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 66717,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 66723,
+        "name": "State heading",
+        "text": "Snapshot is stale"
+      },
+      {
+        "id": 66733,
+        "name": "Edit support contact · Unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Expose controlled business configuration without inventing policy.",
+      "Required information": "Company/support details, currency/timezone proposals, permitted channels, unresolved O1–O8 fields and configuration history.",
+      "Main actions": "Edit allowed draft; validate; preview/publish scoped changes; open specialised module. **Related screens:** A09,A11,A14,A16,A68,A70,A73.",
+      "Dialogs/drawers": "Setting editor; impact/publish review.",
+      "Required states": "R+E; unset/unapproved policy, invalid field, dirty/conflict and failed save.",
+      "Permissions": "SA; CONFIG.settings; secrets never displayed.",
+      "Business-rule dependencies": "O1–O8; Ghana GH₵; proposed Africa/Accra; no integration now.",
+      "Specific acceptance criterion": "A setting cannot extend completed-pickup media retention or silently decide billing/refund/accounting/offline rules."
+    },
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft"
+  },
+  {
+    "num": 73,
+    "root": 65926,
+    "id": "A73",
+    "canonical": "AW-21.04",
+    "registeredTitle": "Imports and opening balances",
+    "name": "A73 · Imports and opening balances · 1440",
+    "title": "Imports and opening balances",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 303,
+    "interactiveNodes": 36,
+    "stateHints": [
+      {
+        "id": 66908,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 66922,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 66923,
+        "name": "Retry load"
+      },
+      {
+        "id": 66924,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 66926,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 66932,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 66938,
+        "name": "State heading",
+        "text": "Snapshot is stale"
+      },
+      {
+        "id": 66948,
+        "name": "Source / field mapping · Unavailable"
+      },
+      {
+        "id": 66953,
+        "name": "Validate dry run · Unavailable"
+      },
+      {
+        "id": 66958,
+        "name": "Review import proposal · Unavailable"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Review data mapping and proposed starting records safely.",
+      "Required information": "Source/type, field/unit/currency mapping, row preview, duplicates/errors, reconciled totals and opening-balance basis.",
+      "Main actions": "Choose mock file; map/validate; correct rows; review dry-run/import proposal. **Related screens:** A38,A49,A50,A56,A60,A72.",
+      "Dialogs/drawers": "Row-error correction; duplicate/source detail; import confirmation.",
+      "Required states": "E; wrong type/unit, duplicate/partial validation, unset basis and retry.",
+      "Permissions": "SA; scoped FIN/INV/FUEL import authority; no unrestricted overwrite.",
+      "Business-rule dependencies": "O7; O6 payment sources; no production imports.",
+      "Specific acceptance criterion": "Preview identifies duplicates and balance effects before application; import retry cannot duplicate money, stock or opening balances."
+    },
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft"
+  },
+  {
+    "num": 74,
+    "root": 65927,
+    "id": "A74",
+    "canonical": "AW-21.05",
+    "registeredTitle": "System recovery and background jobs",
+    "name": "A74 · System recovery and background jobs · 1440",
+    "title": "System recovery and background jobs",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 242,
+    "interactiveNodes": 39,
+    "stateHints": [
+      {
+        "id": 67210,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 67224,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 67225,
+        "name": "Retry load"
+      },
+      {
+        "id": 67226,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 67228,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 67234,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 67240,
+        "name": "State heading",
+        "text": "Snapshot is stale"
+      },
+      {
+        "id": 67278,
+        "name": "Primary",
+        "text": "Inspect safe retry"
+      },
+      {
+        "id": 67302,
+        "name": "Supporting",
+        "text": "Provider evidence unavailable"
+      },
+      {
+        "id": 67305,
+        "name": "Supporting",
+        "text": "No blind payment retry"
+      },
+      {
+        "id": 67334,
+        "name": "Unavailable monitors",
+        "text": "Notification/settlement exceptions, custody conflicts, incomplete subscriptions and unprocessed tasks: no live query is connected. Unavailable results are not labelled healthy."
+      }
+    ],
+    "requirements": {
+      "Purpose": "Inspect recoverable system failures and backup status.",
+      "Required information": "Job type/source, requested/in-progress/failed/retry/accepted, correlation, attempts, notification/payment/sync work and backup/restore-status mock.",
+      "Main actions": "Filter/open; review safe retry proposal; inspect linked task/deletion monitor. **Related screens:** A07,A68,A69,A71,A75.",
+      "Dialogs/drawers": "Read-only job detail; retry consequence/confirmation.",
+      "Required states": "L+E; failed retry, stale/conflicting job, unavailable backup and recovery pending.",
+      "Permissions": "SA; SYS.recovery; sensitive task scope retained.",
+      "Business-rule dependencies": "Idempotent effects; no live restore; O6/O8 and retention policy.",
+      "Specific acceptance criterion": "Retry does not duplicate payment/service effects; backup status never promises completed-job media can be restored."
+    },
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft"
+  },
+  {
+    "num": 75,
+    "root": 65928,
+    "id": "A75",
+    "canonical": "AW-21.06",
+    "registeredTitle": "Pickup-media deletion monitor",
+    "name": "A75 · Pickup-media deletion monitor · 1440",
+    "title": "Pickup-media deletion monitor",
+    "exists": true,
+    "widths": [
+      {
+        "width": 1440,
+        "exists": true
+      },
+      {
+        "width": 1366,
+        "exists": true
+      },
+      {
+        "width": 1024,
+        "exists": true
+      }
+    ],
+    "descendants": 206,
+    "interactiveNodes": 35,
+    "stateHints": [
+      {
+        "id": 67451,
+        "name": "State heading",
+        "text": "Loading records"
+      },
+      {
+        "id": 67465,
+        "name": "Action / Retry load"
+      },
+      {
+        "id": 67466,
+        "name": "Retry load"
+      },
+      {
+        "id": 67467,
+        "name": "Label",
+        "text": "Retry load"
+      },
+      {
+        "id": 67469,
+        "name": "State heading",
+        "text": "Access unavailable"
+      },
+      {
+        "id": 67475,
+        "name": "State heading",
+        "text": "No matching records"
+      },
+      {
+        "id": 67481,
+        "name": "State heading",
+        "text": "Snapshot is stale"
+      },
+      {
+        "id": 67497,
+        "name": "Inspect cleanup task · Unavailable"
+      },
+      {
+        "id": 67519,
+        "name": "Supporting",
+        "text": "Failed derivative cleanup · Retry available"
+      },
+      {
+        "id": 67530,
+        "name": "Value",
+        "text": "Accepted complete · No new completion from cleanup retry"
+      }
+    ],
+    "requirements": {
+      "Purpose": "Verify cleanup status without providing a retained gallery.",
+      "Required information": "Accepted pickup/event ID, access-revoked state, original/derivative/cache cleanup requests, failed/retrying/completed and late-upload rejection.",
+      "Main actions": "Filter/open structured task; review safe retry; inspect linked completion/system failure. **Related screens:** A03,A07,A71,A74.",
+      "Dialogs/drawers": "Structured cleanup detail; retry confirmation.",
+      "Required states": "L+R; failed/partial cleanup, pending device cache, late upload and retry.",
+      "Permissions": "SA; SYS.media-cleanup; no media restoration capability.",
+      "Business-rule dependencies": "Completed-pickup deletion fixed; O8/cache policy.",
+      "Specific acceptance criterion": "Pickup completion removes access independently of washing/return; failed cleanup is visible and retryable, never labelled deleted until the relevant mock result confirms it."
+    },
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft"
+  }
+]

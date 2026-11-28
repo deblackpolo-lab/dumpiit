@@ -1,0 +1,6 @@
+[
+ {"name":"export","arguments":{"ids":[66],"path":"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/automation/driver-task-attached-check.png","scale":2}},
+ {"name":"screenshot","arguments":{"ids":[2,66,97],"maxSize":2000}},
+ {"name":"inspect_document","arguments":{"depth":6,"maxBytes":800000}},
+ {"name":"inspect_ui","arguments":{}}
+]

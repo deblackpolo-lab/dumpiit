@@ -1,0 +1,656 @@
+{
+  "primaryCount": 75,
+  "uniqueIds": 75,
+  "allGroups": [
+    "AW-01",
+    "AW-02",
+    "AW-03",
+    "AW-04",
+    "AW-05",
+    "AW-06",
+    "AW-07",
+    "AW-08",
+    "AW-09",
+    "AW-10",
+    "AW-11",
+    "AW-12",
+    "AW-13",
+    "AW-14",
+    "AW-15",
+    "AW-16",
+    "AW-17",
+    "AW-18",
+    "AW-19",
+    "AW-20",
+    "AW-21"
+  ],
+  "groupCount": 21,
+  "batches": [
+    {
+      "id": "B01",
+      "first": 1,
+      "last": 6,
+      "name": "Operations foundation and private access",
+      "count": 6
+    },
+    {
+      "id": "B02",
+      "first": 7,
+      "last": 11,
+      "name": "Exceptions, handover and service areas",
+      "count": 5
+    },
+    {
+      "id": "B03",
+      "first": 12,
+      "last": 17,
+      "name": "Catalogue, plans and automatic pricing",
+      "count": 6
+    },
+    {
+      "id": "B04",
+      "first": 18,
+      "last": 23,
+      "name": "Subscriptions, customers and drivers",
+      "count": 6
+    },
+    {
+      "id": "B05",
+      "first": 24,
+      "last": 27,
+      "name": "Employees and fleet",
+      "count": 4
+    },
+    {
+      "id": "B06",
+      "first": 28,
+      "last": 33,
+      "name": "Bin custody, washing and returns",
+      "count": 6
+    },
+    {
+      "id": "B07",
+      "first": 34,
+      "last": 39,
+      "name": "Payments, refunds and reconciliation",
+      "count": 6
+    },
+    {
+      "id": "B08",
+      "first": 40,
+      "last": 45,
+      "name": "Expenses, suppliers and purchasing",
+      "count": 6
+    },
+    {
+      "id": "B09",
+      "first": 46,
+      "last": 49,
+      "name": "Salary obligations, advances and money accounts",
+      "count": 4
+    },
+    {
+      "id": "B10",
+      "first": 50,
+      "last": 55,
+      "name": "Consumables, equipment and losses",
+      "count": 6
+    },
+    {
+      "id": "B11",
+      "first": 56,
+      "last": 59,
+      "name": "Office fuel",
+      "count": 4
+    },
+    {
+      "id": "B12",
+      "first": 60,
+      "last": 64,
+      "name": "Financial reporting and adjustments",
+      "count": 5
+    },
+    {
+      "id": "B13",
+      "first": 65,
+      "last": 69,
+      "name": "Support, notifications and deletion coordination",
+      "count": 5
+    },
+    {
+      "id": "B14",
+      "first": 70,
+      "last": 75,
+      "name": "Access, audit, configuration and system recovery",
+      "count": 6
+    }
+  ],
+  "coverage": [
+    {
+      "number": 1,
+      "id": "AW-02.01",
+      "name": "Dashboard",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 2,
+      "id": "AW-03.01",
+      "name": "Bookings",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 3,
+      "id": "AW-03.02",
+      "name": "Booking details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 4,
+      "id": "AW-04.01",
+      "name": "Dispatch and assignment",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 5,
+      "id": "AW-04.02",
+      "name": "Routes and collection monitoring",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 6,
+      "id": "AW-01.01",
+      "name": "Admin access and session recovery",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 7,
+      "id": "AW-02.02",
+      "name": "Attention and exceptions",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 8,
+      "id": "AW-02.03",
+      "name": "Daily close and handover",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 9,
+      "id": "AW-05.01",
+      "name": "Communities and subareas",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 10,
+      "id": "AW-05.02",
+      "name": "Area detail and coverage",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 11,
+      "id": "AW-05.03",
+      "name": "Service calendar and capacity",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 12,
+      "id": "AW-09.01",
+      "name": "Service catalogue",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 13,
+      "id": "AW-09.02",
+      "name": "Plan definitions",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 14,
+      "id": "AW-09.03",
+      "name": "Plan definition editor",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 15,
+      "id": "AW-09.04",
+      "name": "Pricing versions",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 16,
+      "id": "AW-09.05",
+      "name": "Pricing rule editor",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 17,
+      "id": "AW-09.06",
+      "name": "Automatic price preview",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 18,
+      "id": "AW-10.01",
+      "name": "Subscriptions",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 19,
+      "id": "AW-10.02",
+      "name": "Subscription detail and entitlement ledger",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 20,
+      "id": "AW-06.01",
+      "name": "Customer and business accounts",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 21,
+      "id": "AW-06.02",
+      "name": "Customer account details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 22,
+      "id": "AW-07.01",
+      "name": "Drivers",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 23,
+      "id": "AW-07.02",
+      "name": "Driver profile, access and availability",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 24,
+      "id": "AW-16.01",
+      "name": "Employees",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 25,
+      "id": "AW-16.02",
+      "name": "Employee profile and pay history",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 26,
+      "id": "AW-08.01",
+      "name": "Vehicles",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 27,
+      "id": "AW-08.02",
+      "name": "Vehicle details, maintenance and fuel history",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 28,
+      "id": "AW-11.01",
+      "name": "Company bin register",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 29,
+      "id": "AW-11.02",
+      "name": "Bin identity and custody timeline",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 30,
+      "id": "AW-12.01",
+      "name": "Washing queue",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 31,
+      "id": "AW-12.02",
+      "name": "Per-bin wash details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 32,
+      "id": "AW-12.03",
+      "name": "Return and retrieval planner",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 33,
+      "id": "AW-12.04",
+      "name": "Return task details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 34,
+      "id": "AW-13.01",
+      "name": "Customer payments",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 35,
+      "id": "AW-13.02",
+      "name": "Payment details and receipt",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 36,
+      "id": "AW-13.03",
+      "name": "Refunds",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 37,
+      "id": "AW-13.04",
+      "name": "Refund details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 38,
+      "id": "AW-14.01",
+      "name": "Payment reconciliation",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 39,
+      "id": "AW-14.02",
+      "name": "Settlement details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 40,
+      "id": "AW-15.01",
+      "name": "Expenses",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 41,
+      "id": "AW-15.02",
+      "name": "Expense details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 42,
+      "id": "AW-15.03",
+      "name": "Suppliers",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 43,
+      "id": "AW-15.04",
+      "name": "Supplier details and payables",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 44,
+      "id": "AW-15.05",
+      "name": "Purchases and orders",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 45,
+      "id": "AW-15.06",
+      "name": "Purchase details and goods receipt",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 46,
+      "id": "AW-16.03",
+      "name": "Salary periods",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 47,
+      "id": "AW-16.04",
+      "name": "Salary period review",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 48,
+      "id": "AW-16.05",
+      "name": "Advances and driver floats",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 49,
+      "id": "AW-19.01",
+      "name": "Business accounts and cashbook",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 50,
+      "id": "AW-17.01",
+      "name": "Consumable stock",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 51,
+      "id": "AW-17.02",
+      "name": "Stock item details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 52,
+      "id": "AW-17.03",
+      "name": "Stock movement ledger",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 53,
+      "id": "AW-17.04",
+      "name": "Physical stock count",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 54,
+      "id": "AW-17.05",
+      "name": "Company equipment and assets",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 55,
+      "id": "AW-17.06",
+      "name": "Losses and damage",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 56,
+      "id": "AW-18.01",
+      "name": "Office fuel balances",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 57,
+      "id": "AW-18.02",
+      "name": "Fuel purchases and receipts",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 58,
+      "id": "AW-18.03",
+      "name": "Fuel issues to vehicles",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 59,
+      "id": "AW-18.04",
+      "name": "Fuel count and variances",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 60,
+      "id": "AW-19.02",
+      "name": "Financial overview",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 61,
+      "id": "AW-19.03",
+      "name": "Income and earned-revenue ledger",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 62,
+      "id": "AW-19.04",
+      "name": "Financial adjustments",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 63,
+      "id": "AW-19.05",
+      "name": "Provisional profit and loss",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 64,
+      "id": "AW-19.06",
+      "name": "Reports and analytics",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 65,
+      "id": "AW-20.01",
+      "name": "Support cases",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 66,
+      "id": "AW-20.02",
+      "name": "Support case details",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 67,
+      "id": "AW-20.03",
+      "name": "Service recovery queue",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 68,
+      "id": "AW-20.04",
+      "name": "Notifications and templates",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 69,
+      "id": "AW-20.05",
+      "name": "Account deletion requests and service coordination",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 70,
+      "id": "AW-21.01",
+      "name": "Roles and permissions",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 71,
+      "id": "AW-21.02",
+      "name": "Audit history",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 72,
+      "id": "AW-21.03",
+      "name": "Settings and policy configuration",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 73,
+      "id": "AW-21.04",
+      "name": "Imports and opening balances",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 74,
+      "id": "AW-21.05",
+      "name": "System recovery and background jobs",
+      "requiredFields": 11,
+      "hasAllFields": true
+    },
+    {
+      "number": 75,
+      "id": "AW-21.06",
+      "name": "Pickup-media deletion monitor",
+      "requiredFields": 11,
+      "hasAllFields": true
+    }
+  ],
+  "invalidRelated": []
+}

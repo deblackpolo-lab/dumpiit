@@ -1,0 +1,127 @@
+{
+  "id": "A74",
+  "route": "/system-recovery",
+  "heading": "System recovery and background jobs",
+  "text": "System recovery and background jobs19 Feb · Spintex / Baatsona · Updated 10:40AccessAuditSettingsImportsRecoveryMedia cleanupSynthetic administration fixtures · 19 February 2027. Client mock controls; server enforcement remains later work.Find job or sourceJob state filterAll job statesQueuedProcessingCompleted with evidenceFailedUnknown outcomeRetry pendingConflict requiring reviewCancelledJob category filterAll job categoriesScheduled booking generationNotification dispatchPayment verification follow-upSettlement reconciliationDriver update reconciliationBin custody synchronisationInventory import processingBackup metadata verificationMedia deletionClear recovery filtersScroll horizontally for more columns.Job / sourceCategory / impactState / correlationActionJOB-SCHEDULE-M15COL-SUB-AMA03Scheduled booking generationMock metadata reconciliation against the existing booked monthly slot. Retry reuses it; no new booking or entitlement.FailedCORRELATION:JOB-SCHEDULE-M15Open job JOB-SCHEDULE-M15JOB-NOTIFY:NOT-SUP-DEMO-02NOT-SUP-DEMO-02Notification dispatchRetry only through A68 with the original recipient/template/correlation; no independent send here.FailedNOT-SUP-DEMO-02 / B13-RETAINED-TEST-NOT-SUP-DEMO-02Open job JOB-NOTIFY:NOT-SUP-DEMO-02JOB-NOTIFY:NOT-SUP-DEMO-03NOT-SUP-DEMO-03Notification dispatchRetry only through A68 with the original recipient/template/correlation; no independent send here.Unknown outcomeNOT-SUP-DEMO-03 / B13-RETAINED-TEST-NOT-SUP-DEMO-03Open job JOB-NOTIFY:NOT-SUP-DEMO-03JOB-PAYMENT-M15PAY-UNRESOLVED-07Payment verification follow-upProvider outcome unverified. Inspect A35; no blind payment retry.Unknown outcomeCORRELATION:JOB-PAYMENT-M15Open job JOB-PAYMENT-M15JOB-SETTLEMENT-M15SET-DEMO-02Settlement reconciliationRecorded reconciliation mismatch. Owning financial evidence governs acceptance.Conflict requiring reviewCORRELATION:JOB-SETTLEMENT-M15Open job JOB-SETTLEMENT-M15JOB-DRIVER-M15DRV-007Driver update reconciliationExplicit offline-conflict study; O8 authority unresolved. Existing accepted work retained.Conflict requiring reviewCORRELATION:JOB-DRIVER-M15Open job JOB-DRIVER-M15JOB-CUSTODY-M15RET-FEB-02Bin custody synchronisationA33 physical evidence is authoritative; a background retry cannot hand over a bin.Conflict requiring reviewCORRELATION:JOB-CUSTODY-M15Open job JOB-CUSTODY-M15JOB-CSV-M15CSV-VALIDATION-STUDYInventory import processingIsolated parser-metadata study. No source rows are imported by this retry.FailedCORRELATION:JOB-CSV-M15Open job JOB-CSV-M15JOB-BACKUP-M15BACKUP-METADATABackup metadata verificationScheduled metadata only. No valid backup or restore test proven; no restore function.FailedCORRELATION:JOB-BACKUP-M15Open job JOB-BACKUP-M15JOB-MEDIA:CLEANUP:COL-M5-01CLEANUP:COL-M5-01Media deletionUse A75 acknowledgement workflow; metadata retry cannot confirm storage/cache cleanup.QueuedIMPORTED-COMPLETION:COL-M5-01 / PICKUP-REF:COL-M5-01Open job JOB-MEDIA:CLEANUP:COL-M5-01JOB-MEDIA:CLEANUP:COL-M5-04CLEANUP:COL-M5-04Media deletionUse A75 acknowledgement workflow; metadata retry cannot confirm storage/cache cleanup.QueuedIMPORTED-COMPLETION:COL-M5-04 / PICKUP-REF:COL-M5-04Open job JOB-MEDIA:CLEANUP:COL-M5-04JOB-MEDIA:CLEANUP:COL-SUB-AMA01CLEANUP:COL-SUB-AMA01Media deletionUse A75 acknowledgement workflow; metadata retry cannot confirm storage/cache cleanup.QueuedIMPORTED-COMPLETION:COL-SUB-AMA01 / PICKUP-REF:COL-SUB-AMA01Open job JOB-MEDIA:CLEANUP:COL-SUB-AMA01JOB-MEDIA:CLEANUP:COL-SUB-AMA02CLEANUP:COL-SUB-AMA02Media deletionUse A75 acknowledgement workflow; metadata retry cannot confirm storage/cache cleanup.QueuedIMPORTED-COMPLETION:COL-SUB-AMA02 / PICKUP-REF:COL-SUB-AMA02Open job JOB-MEDIA:CLEANUP:COL-SUB-AMA02Job details · JOB-SCHEDULE-M15CategoryScheduled booking generationStateFailedSourceCOL-SUB-AMA03CorrelationCORRELATION:JOB-SCHEDULE-M15BoundaryMock metadata reconciliation against the existing booked monthly slot. Retry reuses it; no new booking or entitlement.Open recovery sourceScroll horizontally for more columns.Attempt / priorStateTime / evidenceReasonORIGINAL:JOB-SCHEDULE-M15Original attemptFailed2027-02-19T14:00:00ZRetained labelled synthetic metadata; no provider runMock metadata reconciliation against the existing booked monthly slot. Retry reuses it; no new booking or entitlement.Recovery attempt referenceRecovery attempt reasonSynthetic job evidenceReview correlated retryInspect recovery auditAdministration historyNo accepted administration changes for this source.Backup and restore-test metadataSchedule: synthetic metadata only. A schedule is not a valid backup. Backup verification and restore-test verification are separate.Backup metadataNot verifiedRestore-test evidenceNot performed / unavailableProduction restoreUnavailable; no external data or media is restoredSynthetic backup metadata evidenceSeparate synthetic restore-test evidenceBackup metadata reasonReview metadata evidence",
+  "buttons": [
+    {
+      "text": "Clear recovery filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-SCHEDULE-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-NOTIFY:NOT-SUP-DEMO-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-NOTIFY:NOT-SUP-DEMO-03",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-PAYMENT-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-SETTLEMENT-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-DRIVER-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-CUSTODY-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-CSV-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-BACKUP-M15",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-MEDIA:CLEANUP:COL-M5-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-MEDIA:CLEANUP:COL-M5-04",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-MEDIA:CLEANUP:COL-SUB-AMA01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open job JOB-MEDIA:CLEANUP:COL-SUB-AMA02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review correlated retry",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review metadata evidence",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Access",
+      "href": "/roles"
+    },
+    {
+      "text": "Audit",
+      "href": "/audit"
+    },
+    {
+      "text": "Settings",
+      "href": "/settings"
+    },
+    {
+      "text": "Imports",
+      "href": "/imports"
+    },
+    {
+      "text": "Recovery",
+      "href": "/system-recovery"
+    },
+    {
+      "text": "Media cleanup",
+      "href": "/media-cleanup"
+    },
+    {
+      "text": "Open recovery source",
+      "href": "/bookings/COL-SUB-AMA03"
+    },
+    {
+      "text": "Inspect recovery audit",
+      "href": "/audit?q=JOB-SCHEDULE-M15"
+    }
+  ],
+  "inputs": 9,
+  "rows": 14,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

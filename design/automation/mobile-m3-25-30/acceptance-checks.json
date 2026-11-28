@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-18",
+  "acceptance": "19–24 v0.3 visual direction accepted subject to these checks; checks pass. Not full Customer/runtime acceptance.",
+  "frame19": {
+    "export": "design/exports/mobile-M2-19-24-v0.3/19-bk-09.png",
+    "greenRectangle": false,
+    "oversizedEmptyPlaceholder": false,
+    "contentHeight": 252,
+    "note": "Compact 252-point content stack; remaining lower phone area is unfilled canvas, with no large placeholder panel. Primary layout preserved."
+  },
+  "frame20": {
+    "export": "design/exports/mobile-M2-19-24-v0.3/focused/20-full-scroll-overview.png",
+    "collection": 20,
+    "customDate": 15,
+    "washing": 7,
+    "total": 42,
+    "temporary": false,
+    "returnAppointment": "2026-11-30 09:00–12:00",
+    "result": "All visible in complete export; prior actual v0.3 playback reached charges/return above fixed action before payment."
+  },
+  "overview": "Actual v0.3 overview inspected; authored labels/disclosures do not overlap. No redesign required.",
+  "scope": "Exactly25–30 and required states/sheets/links;31+ and later roles/implementation held"
+}

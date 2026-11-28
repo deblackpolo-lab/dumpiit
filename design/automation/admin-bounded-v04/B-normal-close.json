@@ -1,0 +1,19 @@
+{
+  "target": {
+    "active": true,
+    "dirty": false,
+    "id": 3,
+    "index": 1,
+    "name": "DumpIt bounded diagnostic B v0.4"
+  },
+  "result": {
+    "content": [
+      {
+        "text": "{\n  \"ok\": true\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  "processTerminated": false
+}

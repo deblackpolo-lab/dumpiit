@@ -1,0 +1,155 @@
+{
+  "date": "2026-11-27",
+  "milestone": "Admin A34-A39",
+  "medium": "Actual React frontend in installed Chrome; screenshots, not FigCraft playback",
+  "inspectedCount": 21,
+  "scope": [
+    "Six primary pages at 1024px and 390px widths",
+    "Verified 42 receipt and unverified redirect",
+    "Refund processing with zero confirmed returned, confirmed 7 with 35 retained, and uncertain/no-resend",
+    "Mismatch rejection, alternative and split matching, original differing evidence retained",
+    "Focused 390px allocation controls operated in Chrome"
+  ],
+  "findings": [
+    "Primary labels and actions readable; compact tables use contained horizontal scrolling",
+    "A39 allocation inputs inherited sticky-last-column behaviour; corrected with a rule scoped to the allocation form and repeated evidence ID beside each input",
+    "Verified payment without settlement now says No settlement linked",
+    "Historical zero-value accepted payment is not labelled Fully refunded without a positive refund",
+    "Financial dates and Card method label aligned to the explicit B07 study fixtures",
+    "Original 18.50 evidence remains visible after a compatible 19.50 alternative or 10 plus 9.50 split match"
+  ],
+  "captureContext": "Primary captures follow an explicit PAY-VERIFY-07 study verification in an isolated test context. Default seed keeps that study pending. Operating records and owner browser data are not changed by capture tests.",
+  "limits": [
+    "Functional usability inspection; no broad visual polish or formal WCAG certification",
+    "No native-runtime, OS-keyboard or screen-reader test",
+    "Synthetic test evidence; no external provider verification or real financial processing"
+  ],
+  "captures": [
+    {
+      "name": "A34-1024.png",
+      "bytes": 156312,
+      "sha256": "4dcdc23eae0d14fb00529719281c35e0ed6c2f720dc6c1a90ee530d807c3b4b6",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A34-390.png",
+      "bytes": 79582,
+      "sha256": "004843ad4926970b343c051bd39c176bbcf3f10735ab590e9699334763b2641b",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A35-1024.png",
+      "bytes": 145956,
+      "sha256": "1f2d626953d34a728d3b78463f162ddf88cae4355b2c997e9564070db9fa2411",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A35-390.png",
+      "bytes": 132716,
+      "sha256": "b47eae1bc10cfea95cdcb1532e491e7e948ef121a5705895f27fc868159e7722",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A35-mock-verified42-receipt.png",
+      "bytes": 115970,
+      "sha256": "ba291aa6a5a5a1e991aecc5ef1023e7bccc16502736a33eed1c4ebaee74a0539",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A35-redirect-not-verified.png",
+      "bytes": 106968,
+      "sha256": "9021ad0e89fcca99520457ab365e1acb6d1dc4b19ddf186da81b10d3ad814030",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A36-1024.png",
+      "bytes": 54040,
+      "sha256": "1b77783448380ef7022372551cc2aeed865aae4f8638d7ac9d651f4524fc3844",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A36-390.png",
+      "bytes": 33751,
+      "sha256": "96abd872d4d316636cab47b3d258549589e34ac3c6c9b475a67f64a83d5df61e",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A37-1024.png",
+      "bytes": 120578,
+      "sha256": "12e9e1aa2ab93a6a4ed5050bc92dc72fac3895c44e7724c5e7a8193b0482c0d2",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A37-390.png",
+      "bytes": 110299,
+      "sha256": "095892cff5cfe34cefb93b0883f12fb115e0c027c050efab643a959d87206909",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A37-processing-zero-confirmed.png",
+      "bytes": 164159,
+      "sha256": "f2d5ae60c82e243fe4eb6dcd927ef494e1a88ff599a907712695e778bf198eff",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A37-refund7-confirmed-retained35.png",
+      "bytes": 170042,
+      "sha256": "2c29922086ff6646641514c6407dce7362b8d15f4acb6e42c1b7b61c1cc4070a",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A37-uncertain-no-resend.png",
+      "bytes": 114651,
+      "sha256": "d8a05754cdfd3aa1b94f4c9c30d73f897163099402c00fff9f6ab12d7aa05ca4",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A38-1024.png",
+      "bytes": 110214,
+      "sha256": "02cc52f1a3995ac8bc82b6289d7144493b38f84a56dd27207ec74f3bfc7615b8",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A38-390.png",
+      "bytes": 74633,
+      "sha256": "89b12f86522fd9e0cebc242bf8bc4793bee573b12685393aad50cb38f8bed029",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A39-1024.png",
+      "bytes": 155609,
+      "sha256": "bc55d998c536accac4e7010ac5c28405ff39e2428aec23c47011e38bfd30c4fd",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A39-390-allocation-controls.png",
+      "bytes": 30610,
+      "sha256": "601e7eeda9f2a463adb6f600eec2b74c92137db480e2fb4fb04aa421a17c16a0",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A39-390.png",
+      "bytes": 123804,
+      "sha256": "2c544f0d5ae51c4e434b794f1fab6ef7a187719ff09ac85514dfa763793cbbb0",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A39-alternative-matched-original-retained.png",
+      "bytes": 209886,
+      "sha256": "ce570483ab62cfb5bf3f30909ee50d74d5d1d992a702cdcd1835dcfb6152fe9f",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A39-mismatch1950-1850-rejected.png",
+      "bytes": 99545,
+      "sha256": "dcddc3f71f1d9cda682c6a8822113570ec1df26145cadf66f7c960343b498dd0",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A39-split-matched1950.png",
+      "bytes": 205058,
+      "sha256": "cb9254b4e7c22ffea667620734be2d33376814af0b0b86378adbd911427a9137",
+      "inspection": "Opened and visually inspected"
+    }
+  ]
+}

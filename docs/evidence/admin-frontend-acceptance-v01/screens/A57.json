@@ -1,0 +1,53 @@
+{
+  "id": "A57",
+  "route": "/fuel-purchases",
+  "heading": "Fuel purchases and receipts",
+  "text": "Fuel purchases and receipts19 Feb · Spintex / Baatsona · Updated 10:40BalancesPurchases & receiptsVehicle issuesCount & variancesB11 review studyOffice opening measurements and real vehicle compatibility are unconfigured. Load the separate test study to exercise 60 L received − 12 L issued − 8 L issued = 40 L. These are synthetic records.Load B11 fuel studyFind fuel purchase or supplierRecord measured receiptScroll horizontally for more columns.Purchase / supplierOriginal order / measured receiptInvoice / confirmed payment / payableReceipt / financial sourcePO-FUEL-DEMO-01Office Fuel SupplyDraft40 litres ordered0 L delivered / 0 L rejected0 L accepted / 40 L undeliveredGH₵15.00 per ordered unit · sampleNo verified invoice or finance accessPayment does not prove physical receipt.Open cashbook sourceFuel receipt requestsFind fuel request or vehicleFuel request date filterFuel request status filterAll statusesPendingConfirmedFailedUncertainRejectedPending retryScroll horizontally for more columns.Reference / dateFuel / measured quantityStorage / vehicle / employeeStatus / outcomeNo matching fuel request.Fuel outcome evidenceFuel outcome reasonAccepted fuel movementsFind accepted fuel movementScroll horizontally for more columns.Source / movementFuel / litresFrom / toVehicle / employeeActor / timeNo matching accepted fuel movement.",
+  "buttons": [
+    {
+      "text": "Load B11 fuel study",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record measured receipt",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Balances",
+      "href": "/fuel"
+    },
+    {
+      "text": "Purchases & receipts",
+      "href": "/fuel-purchases"
+    },
+    {
+      "text": "Vehicle issues",
+      "href": "/fuel-issues"
+    },
+    {
+      "text": "Count & variances",
+      "href": "/fuel-counts"
+    },
+    {
+      "text": "PO-FUEL-DEMO-01",
+      "href": "/purchases/PO-FUEL-DEMO-01"
+    },
+    {
+      "text": "Office Fuel Supply",
+      "href": "/suppliers/SUP-DEMO-04"
+    },
+    {
+      "text": "Open cashbook source",
+      "href": "/money-accounts?q=PO-FUEL-DEMO-01"
+    }
+  ],
+  "inputs": 7,
+  "rows": 1,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

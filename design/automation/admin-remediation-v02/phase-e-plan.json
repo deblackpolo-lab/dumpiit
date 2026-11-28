@@ -1,0 +1,41 @@
+{
+  "commands": 128,
+  "maxDepth": 38,
+  "specs": [
+    {
+      "screen": 47,
+      "name": "Record salary payment",
+      "stage": "b9payStage",
+      "pending": 2,
+      "failed": 3
+    },
+    {
+      "screen": 57,
+      "name": "Record measured receipt",
+      "stage": "b11receiptStage",
+      "pending": 2,
+      "failed": 3
+    },
+    {
+      "screen": 58,
+      "name": "Record fuel issue",
+      "stage": "b11issueStage",
+      "pending": 2,
+      "failed": 3
+    },
+    {
+      "screen": 45,
+      "name": "Record goods receipt",
+      "stage": "b8receiptStage",
+      "pending": 1,
+      "failed": 3
+    },
+    {
+      "screen": 45,
+      "name": "Allocate payment",
+      "stage": "b8payStage",
+      "pending": 1,
+      "failed": 3
+    }
+  ]
+}

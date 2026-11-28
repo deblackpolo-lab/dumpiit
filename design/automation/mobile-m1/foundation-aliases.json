@@ -1,0 +1,170 @@
+{
+  "inventory": {
+    "icons": {
+      "home": "m28",
+      "calendar": "m29",
+      "stack-2": "m30",
+      "user": "m31",
+      "bell": "m32",
+      "arrow-left": "m33",
+      "arrow-right": "m34",
+      "shield-lock": "m35",
+      "check": "m36",
+      "exclamation-circle": "m37",
+      "x": "m38",
+      "mail": "m39"
+    },
+    "buttons": {
+      "Primary": "m40",
+      "Pressed": "m42",
+      "Loading": "m44",
+      "Disabled": "m46",
+      "Secondary": "m48",
+      "Text": "m50",
+      "Back": "m52"
+    },
+    "fields": {
+      "Default": "m53",
+      "Focused": "m57",
+      "Error": "m61"
+    },
+    "code": "m65",
+    "art": "m78",
+    "bag": "m79",
+    "palette": {
+      "Canvas": "#070707",
+      "Surface": "#191919",
+      "Raised": "#242424",
+      "Text": "#F6F6F6",
+      "Supporting": "#B9B9B9",
+      "Placeholder": "#A3A3A3",
+      "ControlOutline": "#6F6F6F",
+      "Divider": "#424242",
+      "Success": "#67D578"
+    },
+    "roles": {
+      "Brand": [
+        30,
+        "Bold",
+        40
+      ],
+      "Heading": [
+        28,
+        "Bold",
+        36
+      ],
+      "Section": [
+        22,
+        "SemiBold",
+        30
+      ],
+      "Body": [
+        16,
+        "Regular",
+        24
+      ],
+      "Action": [
+        16,
+        "SemiBold",
+        24
+      ],
+      "Label": [
+        14,
+        "Medium",
+        20
+      ],
+      "Supporting": [
+        14,
+        "Regular",
+        20
+      ],
+      "Tab": [
+        12,
+        "Medium",
+        18
+      ]
+    }
+  },
+  "names": {
+    "M1/Library title": "m0",
+    "M1/Library note": "m1",
+    "M1/Swatch/Canvas": "m2",
+    "M1/Swatch name/Canvas": "m3",
+    "M1/Swatch/Surface": "m4",
+    "M1/Swatch name/Surface": "m5",
+    "M1/Swatch/Raised": "m6",
+    "M1/Swatch name/Raised": "m7",
+    "M1/Swatch/Text": "m8",
+    "M1/Swatch name/Text": "m9",
+    "M1/Swatch/Supporting": "m10",
+    "M1/Swatch name/Supporting": "m11",
+    "M1/Swatch/Placeholder": "m12",
+    "M1/Swatch name/Placeholder": "m13",
+    "M1/Swatch/ControlOutline": "m14",
+    "M1/Swatch name/ControlOutline": "m15",
+    "M1/Swatch/Divider": "m16",
+    "M1/Swatch name/Divider": "m17",
+    "M1/Swatch/Success": "m18",
+    "M1/Swatch name/Success": "m19",
+    "M1/Type/Brand": "m20",
+    "M1/Type/Heading": "m21",
+    "M1/Type/Section": "m22",
+    "M1/Type/Body": "m23",
+    "M1/Type/Action": "m24",
+    "M1/Type/Label": "m25",
+    "M1/Type/Supporting": "m26",
+    "M1/Type/Tab": "m27",
+    "M1/Icon/home": "m28",
+    "M1/Icon/calendar": "m29",
+    "M1/Icon/stack-2": "m30",
+    "M1/Icon/user": "m31",
+    "M1/Icon/bell": "m32",
+    "M1/Icon/arrow-left": "m33",
+    "M1/Icon/arrow-right": "m34",
+    "M1/Icon/shield-lock": "m35",
+    "M1/Icon/check": "m36",
+    "M1/Icon/exclamation-circle": "m37",
+    "M1/Icon/x": "m38",
+    "M1/Icon/mail": "m39",
+    "M1/Button/Primary": "m40",
+    "M1/Button/Primary/Label": "m41",
+    "M1/Button/Pressed": "m42",
+    "M1/Button/Pressed/Label": "m43",
+    "M1/Button/Loading": "m44",
+    "M1/Button/Loading/Label": "m45",
+    "M1/Button/Disabled": "m46",
+    "M1/Button/Disabled/Label": "m47",
+    "M1/Button/Secondary": "m48",
+    "M1/Button/Secondary/Label": "m49",
+    "M1/Button/Text": "m50",
+    "M1/Button/Text/Label": "m51",
+    "M1/Button/Back": "m52",
+    "M1/Field/Email/Default": "m53",
+    "M1/Field/Default/Label": "m54",
+    "M1/Field/Default/Input": "m55",
+    "M1/Field/Default/Value": "m56",
+    "M1/Field/Email/Focused": "m57",
+    "M1/Field/Focused/Label": "m58",
+    "M1/Field/Focused/Input": "m59",
+    "M1/Field/Focused/Value": "m60",
+    "M1/Field/Email/Error": "m61",
+    "M1/Field/Error/Label": "m62",
+    "M1/Field/Error/Input": "m63",
+    "M1/Field/Error/Value": "m64",
+    "M1/Field/VerificationCode": "m65",
+    "M1/Code/Cell 0": "m66",
+    "M1/Code/Digit 0": "m67",
+    "M1/Code/Cell 1": "m68",
+    "M1/Code/Digit 1": "m69",
+    "M1/Code/Cell 2": "m70",
+    "M1/Code/Digit 2": "m71",
+    "M1/Code/Cell 3": "m72",
+    "M1/Code/Digit 3": "m73",
+    "M1/Code/Cell 4": "m74",
+    "M1/Code/Digit 4": "m75",
+    "M1/Code/Cell 5": "m76",
+    "M1/Code/Digit 5": "m77",
+    "M1/Illustration/Verification character": "m78",
+    "M1/Illustration/Rubbish bag": "m79"
+  }
+}

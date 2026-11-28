@@ -1,0 +1,100 @@
+{
+  "focusedLegacyDenialChrome": {
+    "startTime": "2026-11-28T02:40:32.984Z",
+    "duration": 9213.743,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "remaining": [
+    "Owner functional review of A70–A75",
+    "Separate authority for consolidated 75-screen coded acceptance audit",
+    "O1–O8 and permanent staff/approval/publication authority",
+    "Legal identity/retention and device finalisation",
+    "Real fuel eligibility and O7 opening/recognition/costing basis",
+    "Final Admin-logo policy",
+    "Existing Vite bundle-size advisory; polish/optimisation deferred"
+  ],
+  "scope": "A70–A75 batch verification; complete coded Super Admin acceptance remains separately held",
+  "codeChecks": {
+    "build": 0,
+    "lint": 0,
+    "typecheck": 0
+  },
+  "unit": {
+    "failed": 0,
+    "success": true,
+    "files": 16,
+    "passed": 334,
+    "total": 334
+  },
+  "historicalFullFigCraftAcceptance": "BLOCKED",
+  "previews": {
+    "changedInspected": 0,
+    "inspected": 19,
+    "total": 383
+  },
+  "notRun": [
+    "Native mobile/runtime",
+    "OS keyboard",
+    "Screen reader",
+    "FigCraft playback",
+    "Backend authorisation",
+    "Real provider delivery",
+    "Real storage/device deletion",
+    "Production backup/restore"
+  ],
+  "catalogueCopies": {
+    "changed": 0,
+    "checked": 5
+  },
+  "sourceFiles": {
+    "changed": 0,
+    "checked": 101
+  },
+  "initialFullChrome": {
+    "startTime": "2026-11-28T02:25:10.672Z",
+    "duration": 865828.6290000001,
+    "expected": 204,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "focusedSalaryChrome": {
+    "startTime": "2026-11-28T02:16:23.354Z",
+    "duration": 4616.679,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "completedAt": "2026-11-28T02:48:46.1823331Z",
+  "focusedNewChrome": {
+    "startTime": "2026-11-28T02:07:55.107Z",
+    "duration": 73611.913,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "preservedOriginals": {
+    "changed": 0,
+    "checked": 2731
+  },
+  "fullChrome": {
+    "workers": 2,
+    "stats": {
+      "startTime": "2026-11-28T02:41:28.326Z",
+      "duration": 384111.866,
+      "expected": 206,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "newAdministrationCases": 24,
+    "sourceHeldFixed": true,
+    "completeSingleRun": true,
+    "earlierCases": 182
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-24",
+  "application": "Installed FigCraft 0.18.1, attached port 7979",
+  "method": "Visible Windows FigCraft presenter operated through CUA, not browser automation",
+  "window": 1311742,
+  "journeys": [
+    {
+      "id": "A",
+      "observed": true,
+      "flow": "Support cases → Ama complaint → owning RET-FEB-02/DMP-M01/TMP-M01 obligation → return to case → follow-up reason/save/result → public update input/preview/confirm/result → return to case",
+      "result": "Follow-up recorded; Sent / Delivery unknown; case stays open and original return/temporary retrieval remain owed"
+    },
+    {
+      "id": "B",
+      "observed": true,
+      "flow": "Esi missed case → original booking/payment source → recovery reason/proposal review → record proposed recovery → pending/result → recovery queue",
+      "result": "Proposal recorded, not booked; original booking/payment and reservation retained; no extra charge or entitlement debit"
+    },
+    {
+      "id": "C",
+      "observed": true,
+      "flow": "Notification history → failed reminder → recipient/failure/v1 snapshot → original booking → R1 retry pending → processing → sent result",
+      "result": "R1 Sent / Delivery unknown; original Failed and historical v1 retained; commercial booking remains valid"
+    },
+    {
+      "id": "D",
+      "observed": true,
+      "flow": "Template library → reminder → edit permitted draft → resolved synthetic recipient/message → publication review → cancel; repeat after idempotence correction → scoped test-case review → simulated publication → result → editor",
+      "result": "No repeated appended sentence; published v2 retains edited content; previous v1 snapshots unchanged"
+    },
+    {
+      "id": "E",
+      "observed": true,
+      "flow": "DEL-027 → paid visits and company-bin source → coordination note/review/confirm → result → request detail",
+      "result": "Processing coordination / Privacy decision pending, not deleted; paid services, bin custody and financial references retained"
+    }
+  ],
+  "narrowStudy": {
+    "width": 1024,
+    "horizontalColumnsObserved": true,
+    "stackedDetailsAndLowerControlsObserved": true,
+    "sameWidthCaseTabObserved": true,
+    "sameWidthCaseRowObservedAfterCallbackCorrection": true
+  },
+  "correctionsObservedDuringPlayback": [
+    "Template review repeated an appended sentence: replaced cumulative display calculations with idempotent values; repeated and confirmed the corrected publication journey",
+    "Case/recovery/deletion list context could remain stale: added case-scoped bindings",
+    "Narrow links used wide targets: added direct matching-width frame links; trimmed unrelated recalculation so the row callback completes; observed corrected row open 1024px details"
+  ],
+  "evidenceBoundary": "The five original journeys, corrected template journey and final narrow links were visibly inspected. Callback assertions independently cover all final saved business guards and state bindings. Not every fixture was manually played in the UI.",
+  "notRun": [
+    "Browser frontend runtime",
+    "OS keyboard or arbitrary typed input",
+    "Screen-reader semantics",
+    "Real email or push delivery",
+    "Real account deletion",
+    "Backend/provider or concurrency testing"
+  ],
+  "laterCoverageRefinement": {
+    "findings": [
+      "F1",
+      "F2"
+    ],
+    "states": [
+      "Overdue staff follow-up",
+      "Recovery access failed",
+      "Recovery appointment conflict"
+    ],
+    "verification": "Actual native exports inspected and actual saved callback AST checked; these three added fixtures were not manually replayed through CUA",
+    "sourceGuards": "Unavailable or restricted sources keep exception evidence masked",
+    "chronology": "Case reported 19 February 2027 13:00; staff follow-up 13:15; fixture clock 13:30. No response-time policy."
+  }
+}

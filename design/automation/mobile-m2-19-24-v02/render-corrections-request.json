@@ -1,0 +1,1933 @@
+[
+  {
+    "name": "batch",
+    "arguments": {
+      "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "label": "Batched first-render corrections · stage separation, enlarged action labels, return text",
+      "commands": [
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              9015
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10906
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10963
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11020
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11077
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11134
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11191
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11248
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11305
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11362
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11716
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12070
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12424
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14058
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12960
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13308
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13493
+            ],
+            "props": {
+              "gap": 32
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11783
+            ],
+            "props": {
+              "height": 176
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11786
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11788
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11786
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11787
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11788
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11789
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11790
+            ],
+            "props": {
+              "height": 176
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11793
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11795
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11793
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11794
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11795
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11796
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11776
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11777
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11849
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11850
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11832
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11833
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11838
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11839
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11844
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11845
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11854
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11855
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11858
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11859
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11864
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11865
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11907
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11908
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11935
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11936
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11965
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11966
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12000
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12001
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12008
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12009
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12016
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12017
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12024
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12025
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13950
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13951
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13022
+            ],
+            "props": {
+              "height": 176
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13025
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13027
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13025
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13026
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13027
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13028
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13029
+            ],
+            "props": {
+              "height": 176
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13032
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13034
+            ],
+            "props": {
+              "y": 112
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13032
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13033
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13034
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13035
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 143,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13047
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13048
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13086
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13087
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13069
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13070
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13075
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13076
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13081
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13082
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13091
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13092
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13095
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13096
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13101
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13102
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13154
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13155
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13185
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13186
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13204
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13205
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13239
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13240
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13247
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13248
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13255
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13256
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13263
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13264
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14021
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14022
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14298
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14299
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 326,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14305
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14306
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14311
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14312
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14318
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14319
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14326
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14327
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14331
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14332
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14341
+            ],
+            "props": {
+              "padding": [
+                8,
+                8
+              ]
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14342
+            ],
+            "props": {
+              "fontSize": 20,
+              "lineHeight": 28,
+              "width": 88,
+              "textAutoResize": "height"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10410
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10516
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10622
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10728
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              10834
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11644
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              11998
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12352
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              12889
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              13237
+            ],
+            "props": {
+              "characters": "1 medium · General waste"
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14079
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14080
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14081
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14083
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.set",
+          "params": {
+            "ids": [
+              14084
+            ],
+            "props": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "command": "node.create",
+          "params": {
+            "type": "text",
+            "parent": 14078,
+            "name": "Washing heading",
+            "x": 0,
+            "y": 0,
+            "width": 342,
+            "height": 24,
+            "text": "Bin washing",
+            "props": {
+              "fontFamily": "Poppins",
+              "fontStyle": "SemiBold",
+              "fontSize": 16,
+              "lineHeight": 24,
+              "fill": "#F6F6F6",
+              "textAutoResize": "height"
+            },
+            "select": false
+          },
+          "as": "returnFresh0"
+        },
+        {
+          "command": "node.create",
+          "params": {
+            "type": "text",
+            "parent": 14078,
+            "name": "Originals",
+            "x": 0,
+            "y": 0,
+            "width": 342,
+            "height": 20,
+            "text": "Medium · DMP-M01",
+            "props": {
+              "fontFamily": "Poppins",
+              "fontStyle": "Regular",
+              "fontSize": 14,
+              "lineHeight": 20,
+              "fill": "#B9B9B9",
+              "textAutoResize": "height"
+            },
+            "select": false
+          },
+          "as": "returnFresh1"
+        },
+        {
+          "command": "node.create",
+          "params": {
+            "type": "text",
+            "parent": 14078,
+            "name": "Washing progress",
+            "x": 0,
+            "y": 0,
+            "width": 342,
+            "height": 24,
+            "text": "Washed · ready for return",
+            "props": {
+              "fontFamily": "Poppins",
+              "fontStyle": "Regular",
+              "fontSize": 16,
+              "lineHeight": 24,
+              "fill": "#F6F6F6",
+              "textAutoResize": "height"
+            },
+            "select": false
+          },
+          "as": "returnFresh2"
+        },
+        {
+          "command": "node.create",
+          "params": {
+            "type": "text",
+            "parent": 14082,
+            "name": "Return heading",
+            "x": 0,
+            "y": 0,
+            "width": 342,
+            "height": 24,
+            "text": "Bin return",
+            "props": {
+              "fontFamily": "Poppins",
+              "fontStyle": "SemiBold",
+              "fontSize": 16,
+              "lineHeight": 24,
+              "fill": "#F6F6F6",
+              "textAutoResize": "height"
+            },
+            "select": false
+          },
+          "as": "returnFresh3"
+        },
+        {
+          "command": "node.create",
+          "params": {
+            "type": "text",
+            "parent": 14082,
+            "name": "Return progress",
+            "x": 0,
+            "y": 0,
+            "width": 342,
+            "height": 24,
+            "text": "Mon 30 Nov · 09:00–12:00\nUnsuccessful · access unavailable\nOriginal bin still owed\nContact support",
+            "props": {
+              "fontFamily": "Poppins",
+              "fontStyle": "Regular",
+              "fontSize": 16,
+              "lineHeight": 24,
+              "fill": "#F6F6F6",
+              "textAutoResize": "height"
+            },
+            "select": false
+          },
+          "as": "returnFresh4"
+        }
+      ]
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 15,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.2.figcraft"
+    }
+  }
+]

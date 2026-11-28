@@ -1,0 +1,116 @@
+{
+  "id": "A49",
+  "route": "/money-accounts",
+  "heading": "Business accounts and cashbook",
+  "text": "Business accounts and cashbook17 Feb · Spintex / Baatsona · Updated 10:40Salary periodsAdvances & floatsMoney accountsRecorded synthetic balances; not externally bank-verified. Unmatched sources remain separate from this configured account cohort.Money account filterAll accountsBusiness bank A · ••2048Business MoMo B · ••4107Office cashMoney direction filterAll directionsInOutCustody explanationCashbook source filterCashbook date filterClear cashbook filtersScroll horizontally for more columns.Account / basisOpeningConfirmed inConfirmed outInternal transfersRecorded closingBusiness bank A · ••2048BANK-DEMO-A · GHS · B09 synthetic opening 10,000; not externally bank-verifiedGH₵10,000.00GH₵139.00GH₵2,000.00GH₵0.00GH₵8,139.00Business MoMo B · ••4107MOMO-DEMO-B · GHS · B09 synthetic opening 3,000; not externally verifiedGH₵3,000.00GH₵0.00GH₵1,350.00GH₵0.00GH₵1,650.00Office cashCASH-DEMO · GHS · B09 synthetic opening 800; no physical cash count certifiedGH₵800.00GH₵0.00GH₵0.00GH₵0.00GH₵800.00Recorded money across configured accountsAll constituent accounts3Recorded aggregateGH₵10,589.00Opening plus confirmed movements only. This is not company profit or complete financial reporting.New account draftNew internal transferRecord cash movement B09-TRANSFER-500Transfer identityTRF-MOMO-BANK-500SourceMOMO-DEMO-BDestinationBANK-DEMO-AAmountGH₵500.00StatePendingTransfer reason TRF-MOMO-BANK-500Simulate transfer processing TRF-MOMO-BANK-500Record transfer failure TRF-MOMO-BANK-500Record transfer uncertainty TRF-MOMO-BANK-500Confirm internal transfer TRF-MOMO-BANK-500Treasury source historyCashbook source movementsProvider net settlement · GH₵139.00SET-DEMO-01 · 2027-02-16BANK-DEMO-A · Recorded mock · not externally bank-verifiedEvidence BANK-DEMO-01Open source SET-DEMO-01Supplier payment · GH₵2,000.00SPAY-TCW-01 · 2027-02-17BANK-DEMO-A · Confirmed supplier sourceEvidence CONFIRMED-TCW-2000-DEMOOpen source SPAY-TCW-01Supplier payment · GH₵150.00SPAY-REPAIR-01 · 2027-02-17MOMO-DEMO-B · Confirmed supplier sourceEvidence CONFIRMED-REPAIR-150-DEMOOpen source SPAY-REPAIR-01Direct expense payment · GH₵180.00DPAY-NET-180 · 2027-02-16Unmatched company account · Confirmed source · account not inferredEvidence CONFIRMED-NET-180-DEMOOpen source DPAY-NET-180Source account EXPENSE:DPAY-NET-180Business bank A · ••2048Business MoMo B · ••4107Office cashAccount link evidence EXPENSE:DPAY-NET-180Account link reason EXPENSE:DPAY-NET-180Review source account DPAY-NET-180Salary payment · GH₵1,200.00SALPAY-ABENA-1200 · 2027-02-17MOMO-DEMO-B · Confirmed synthetic salaryEvidence B09-CONFIRMED-ABENA-1200Open source SALPAY-ABENA-1200Pending and unresolved actionsSALPAY-YAW-500 · PendingADV-EMP007-DEMO-01 · RequestedFLT-DRV007-DEMO-01 · RequestedSET-DEMO-02 · expected GH₵19.50 · reconciliation unresolved; no account inflowSET-DEMO-03 · expected Amount not recorded · reconciliation unresolved; no account inflowPending instructions, unverified provider outcomes and unknown company-account links change no confirmed balance.B09-TRANSFER-500 · PendingOpen payment reconciliation",
+  "buttons": [
+    {
+      "text": "Clear cashbook filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "New account draft",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "New internal transfer",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record cash movement",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate transfer processing TRF-MOMO-BANK-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record transfer failure TRF-MOMO-BANK-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record transfer uncertainty TRF-MOMO-BANK-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm internal transfer TRF-MOMO-BANK-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review source account DPAY-NET-180",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Salary periods",
+      "href": "/salary-periods"
+    },
+    {
+      "text": "Advances & floats",
+      "href": "/staff-funds"
+    },
+    {
+      "text": "Money accounts",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Business bank A · ••2048",
+      "href": "/money-accounts?account=BANK-DEMO-A"
+    },
+    {
+      "text": "Business MoMo B · ••4107",
+      "href": "/money-accounts?account=MOMO-DEMO-B"
+    },
+    {
+      "text": "Office cash",
+      "href": "/money-accounts?account=CASH-DEMO"
+    },
+    {
+      "text": "Open source SET-DEMO-01",
+      "href": "/settlements/SET-DEMO-01"
+    },
+    {
+      "text": "Open source SPAY-TCW-01",
+      "href": "/suppliers/SUP-DEMO-01"
+    },
+    {
+      "text": "Open source SPAY-REPAIR-01",
+      "href": "/suppliers/SUP-DEMO-02"
+    },
+    {
+      "text": "Open source DPAY-NET-180",
+      "href": "/expenses/EXP-NET-DEMO-01"
+    },
+    {
+      "text": "Open source SALPAY-ABENA-1200",
+      "href": "/salary-periods/SAL-FEB-DEMO-01"
+    },
+    {
+      "text": "SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "SET-DEMO-03",
+      "href": "/settlements/SET-DEMO-03"
+    },
+    {
+      "text": "Open payment reconciliation",
+      "href": "/reconciliation"
+    }
+  ],
+  "inputs": 8,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

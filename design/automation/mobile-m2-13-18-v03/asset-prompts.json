@@ -1,0 +1,35 @@
+{
+  "method": "Built-in image_gen, transparent colour-edit derivatives; originals preserved",
+  "assets": [
+    {
+      "key": "small",
+      "source": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/booking-catalogue-v1/small.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied catalogue object only. Recolour the main moulded-plastic bin body to a muted forest green, approximately #3C8663. Keep the lid, hinge, wheels and undercarriage charcoal. Preserve the exact vehicle/bin class, geometry, camera angle, silhouette, proportions, object placement, 3D illustration style, realistic shading, soft lighting, textures, and all hardware. This is a tasteful premium product selector asset for a black mobile interface: controlled pigment, never neon, childish or toy-like. Preserve clean true transparency around the complete object. Do not add any text, logo, numbers, colour swatch, floor, scene, frame, shadow backdrop or extra object. Change only the material colour. Keep all wheels and edges fully in frame.",
+      "generated": "C:\\Users\\Nana Kwadwo\\.codex\\generated_images\\01a1e5b8-c3ce-7cf2-b3e8-098390e072bb\\exec-ff6cb81e-e2a0-4029-a0b7-fd02a672d810.png"
+    },
+    {
+      "key": "medium",
+      "source": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/booking-catalogue-v1/medium.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied catalogue object only. Recolour the main moulded-plastic bin body to a muted ochre yellow, approximately #C0A24B. Keep the lid, hinge, wheels and undercarriage charcoal. Preserve the exact vehicle/bin class, geometry, camera angle, silhouette, proportions, object placement, 3D illustration style, realistic shading, soft lighting, textures, and all hardware. This is a tasteful premium product selector asset for a black mobile interface: controlled pigment, never neon, childish or toy-like. Preserve clean true transparency around the complete object. Do not add any text, logo, numbers, colour swatch, floor, scene, frame, shadow backdrop or extra object. Change only the material colour. Keep all wheels and edges fully in frame.",
+      "generated": "C:\\Users\\Nana Kwadwo\\.codex\\generated_images\\01a1e5b8-c3ce-7cf2-b3e8-098390e072bb\\exec-28d02f6a-4d5a-4f8d-ae6d-d121844bb4e9.png"
+    },
+    {
+      "key": "large",
+      "source": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/booking-catalogue-v1/large.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied catalogue object only. Recolour the main moulded-plastic bin body to a muted clay red, approximately #A65B53. Keep the lid, hinge, handles, wheels and undercarriage charcoal. Preserve the exact vehicle/bin class, geometry, camera angle, silhouette, proportions, object placement, 3D illustration style, realistic shading, soft lighting, textures, and all hardware. This is a tasteful premium product selector asset for a black mobile interface: controlled pigment, never neon, childish or toy-like. Preserve clean true transparency around the complete object. Do not add any text, logo, numbers, colour swatch, floor, scene, frame, shadow backdrop or extra object. Change only the material colour. Keep all wheels and edges fully in frame.",
+      "generated": "C:\\Users\\Nana Kwadwo\\.codex\\generated_images\\01a1e5b8-c3ce-7cf2-b3e8-098390e072bb\\exec-f7570598-42c7-4deb-aeac-0fd899e998b7.png"
+    },
+    {
+      "key": "open-bed-truck",
+      "source": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/booking-catalogue-v1/pickup.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied catalogue object only. Recolour the cab painted body panels and outer open-bed side panels to a subdued dark teal, approximately #507C7B. Keep tyres, glass, grille, chassis and metal details neutral charcoal. Preserve the exact vehicle/bin class, geometry, camera angle, silhouette, proportions, object placement, 3D illustration style, realistic shading, soft lighting, textures, and all hardware. This is a tasteful premium product selector asset for a black mobile interface: controlled pigment, never neon, childish or toy-like. Preserve clean true transparency around the complete object. Do not add any text, logo, numbers, colour swatch, floor, scene, frame, shadow backdrop or extra object. Change only the material colour. Keep all wheels and edges fully in frame.",
+      "generated": "C:\\Users\\Nana Kwadwo\\.codex\\generated_images\\01a1e5b8-c3ce-7cf2-b3e8-098390e072bb\\exec-6805b54f-6332-4cf5-abe0-a349a80a329c.png"
+    },
+    {
+      "key": "box-truck",
+      "source": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/booking-catalogue-v1/van.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied catalogue object only. Recolour the cab painted body panels and cargo-box side panels to a subdued slate blue, approximately #62748B. Keep tyres, glass, grille, chassis and metal details neutral charcoal. Preserve the exact vehicle/bin class, geometry, camera angle, silhouette, proportions, object placement, 3D illustration style, realistic shading, soft lighting, textures, and all hardware. This is a tasteful premium product selector asset for a black mobile interface: controlled pigment, never neon, childish or toy-like. Preserve clean true transparency around the complete object. Do not add any text, logo, numbers, colour swatch, floor, scene, frame, shadow backdrop or extra object. Change only the material colour. Keep all wheels and edges fully in frame.",
+      "generated": "C:\\Users\\Nana Kwadwo\\.codex\\generated_images\\01a1e5b8-c3ce-7cf2-b3e8-098390e072bb\\exec-75ec78a0-a9a5-4efe-a928-0076737b61f4.png"
+    }
+  ]
+}

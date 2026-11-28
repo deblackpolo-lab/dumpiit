@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const b='design/automation/mobile-m3-25-30/',chunks=JSON.parse(fs.readFileSync(b+'flows-chunks.json')),aliases={};
+for(let i=0;i<chunks.length;i++){const q=JSON.parse(fs.readFileSync(b+chunks[i].file)),z=JSON.parse(fs.readFileSync(b+'flows-chunk-'+i+'-results.json'));if(z.isError)throw Error('Failed flow chunk '+i);const a=JSON.parse(z.content[0].text);q.commands.forEach((c,k)=>{if(c.as)aliases[c.as]=a[k];});}
+function resolve(x){if(typeof x==='string'&&aliases[x])return aliases[x].id;if(Array.isArray(x))return x.map(resolve);if(x&&typeof x==='object'){if(x.$ref){let a=aliases[x.$ref];if(!a)throw Error('Unknown alias '+x.$ref);if(x.field)for(const k of x.field.split('/'))a=a[k];else a=a.id;return a;}return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)]));}return x;}
+const r=resolve(JSON.parse(fs.readFileSync(b+'screen-ids-flow-pending.json')));fs.writeFileSync(b+'screen-ids.json',JSON.stringify(r,null,2));console.log({main:Object.values(r.main).map(s=>s.root),variables:Object.keys(r.vars).length,compatibleLinks:r.compatibleLinks});

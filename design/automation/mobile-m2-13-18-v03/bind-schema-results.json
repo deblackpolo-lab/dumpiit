@@ -1,0 +1,11 @@
+[
+  {
+    "content": [
+      {
+        "text": "3 commands (id — label [menu] (shortcut) params; * = undoable):\nvariable.bind* — Bind variable {ids?, field (fill|stroke (first paint)|fills/<i>/color|strokes/<i>/color|fills/<i>/stops/<j>/color (gradient stops)|effects/<i>/<offsetX|offsetY|radius|startRadius|spread|color|lightAngle|lightIntensity|refraction|depth|dispersion|splay> (glass: `radius` is its frost; intensity, refraction, dispersion and splay in percent)|layoutGrids/<i>/<size|count|gutter|offset>|componentProperties/<name> (instances: boolean/text properties; variant properties take string variables naming a value)|width|height|opacity (percent)|cornerRadius|gap|paddingHorizontal|characters|visible|fontSize…; list indices bottom first), variable (null unbinds)}\nlibrary.importVariable* — Import library variable {library, variable (id or name of a published variable)}  → {variable (local, read-only linked copy to use with variable.bind, or as an alias in variable.set)}\nlibrary.bindVariable* — Bind library variable {library, variable (id or name of a published variable), field (as variable.bind), ids?}  copies the variable in (linked, read-only) and binds it\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+]

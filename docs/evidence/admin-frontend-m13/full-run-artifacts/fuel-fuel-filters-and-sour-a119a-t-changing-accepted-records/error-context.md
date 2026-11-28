@@ -1,0 +1,221 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: fuel.spec.ts >> fuel filters and source disclosure operate without changing accepted records
+- Location: e2e\fuel.spec.ts:855:1
+
+# Error details
+
+```
+Test timeout of 60000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f5e3]:
+  - link "Skip to content" [ref=f5e4] [cursor=pointer]:
+    - /url: "#main"
+  - complementary "Admin navigation" [ref=f5e5]:
+    - generic [ref=f5e6]: Dumpiit
+    - navigation [ref=f5e7]:
+      - link "Dashboard" [ref=f5e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f5e12]:
+        - paragraph [ref=f5e13]: Operations
+        - link "Bookings" [ref=f5e14] [cursor=pointer]:
+          - /url: /bookings
+        - link "Dispatch" [ref=f5e18] [cursor=pointer]:
+          - /url: /dispatch
+        - link "Routes & monitoring" [ref=f5e22] [cursor=pointer]:
+          - /url: /routes
+        - link "Attention" [ref=f5e26] [cursor=pointer]:
+          - /url: /attention
+        - link "Daily handover" [ref=f5e30] [cursor=pointer]:
+          - /url: /handover
+      - generic [ref=f5e34]:
+        - paragraph [ref=f5e35]: Services
+        - link "Areas & calendar" [ref=f5e36] [cursor=pointer]:
+          - /url: /areas
+        - link "Catalogue & pricing" [ref=f5e40] [cursor=pointer]:
+          - /url: /catalogue
+        - link "Subscriptions" [ref=f5e44] [cursor=pointer]:
+          - /url: /subscriptions
+      - generic [ref=f5e48]:
+        - paragraph [ref=f5e49]: People & resources
+        - link "Customers" [ref=f5e50] [cursor=pointer]:
+          - /url: /customers
+        - link "Employees" [ref=f5e54] [cursor=pointer]:
+          - /url: /employees
+        - link "Drivers & vehicles" [ref=f5e58] [cursor=pointer]:
+          - /url: /drivers
+        - link "Vehicles" [ref=f5e62] [cursor=pointer]:
+          - /url: /vehicles
+        - link "Bins & washing" [ref=f5e66] [cursor=pointer]:
+          - /url: /bins
+      - generic [ref=f5e70]:
+        - paragraph [ref=f5e71]: Finance
+        - link "Payments & reports" [ref=f5e72] [cursor=pointer]:
+          - /url: /payments
+        - link "Financial overview" [ref=f5e76] [cursor=pointer]:
+          - /url: /financial-overview
+        - link "Expenses & purchasing" [ref=f5e80] [cursor=pointer]:
+          - /url: /expenses
+        - link "Payroll & accounts" [ref=f5e84] [cursor=pointer]:
+          - /url: /salary-periods
+      - generic [ref=f5e88]:
+        - paragraph [ref=f5e89]: Inventory & fuel
+        - link "Stock & assets" [ref=f5e90] [cursor=pointer]:
+          - /url: /stock
+        - link "Office fuel" [ref=f5e94] [cursor=pointer]:
+          - /url: /fuel
+      - generic [ref=f5e98]:
+        - paragraph [ref=f5e99]: Administration
+        - generic "Support & settings — not implemented in this milestone" [ref=f5e100]:
+          - button "Support & settings" [disabled] [ref=f5e101]:
+            - generic [aria-hidden] [ref=f5e103]: —
+    - generic [ref=f5e104]:
+      - paragraph [ref=f5e105]: Other modules unavailable
+      - button "Super Admin" [ref=f5e106] [cursor=pointer]
+  - banner [ref=f5e108]:
+    - search [ref=f5e109]:
+      - generic [ref=f5e110]: Search bookings
+      - textbox "Search bookings" [ref=f5e111]:
+        - /placeholder: Search bookings…
+      - generic [ref=f5e112]: Ctrl K
+    - generic [ref=f5e113]: Mock workspace
+    - button "Notifications" [ref=f5e114] [cursor=pointer]
+    - button "Super Admin" [ref=f5e117] [cursor=pointer]
+  - main [ref=f5e118]:
+    - generic [ref=f5e119]:
+      - generic [ref=f5e121]:
+        - heading "Fuel issues to vehicles" [level=1] [ref=f5e122]
+        - paragraph [ref=f5e123]: 19 Feb · Spintex / Baatsona · Updated 10:40
+      - navigation "Office fuel navigation" [ref=f5e124]:
+        - link "Balances" [ref=f5e125] [cursor=pointer]:
+          - /url: /fuel
+        - link "Purchases & receipts" [ref=f5e126] [cursor=pointer]:
+          - /url: /fuel-purchases
+        - link "Vehicle issues" [ref=f5e127] [cursor=pointer]:
+          - /url: /fuel-issues
+        - link "Count & variances" [ref=f5e128] [cursor=pointer]:
+          - /url: /fuel-counts
+      - paragraph [ref=f5e129]: Isolated B11 study · test-only containers and compatibility. Actual office openings, vehicle fuel eligibility and O7 costing remain unresolved.
+      - generic [ref=f5e130]:
+        - button "Record fuel issue" [ref=f5e131] [cursor=pointer]
+        - button "Record fuel return" [ref=f5e132] [cursor=pointer]
+        - button "Record fuel transfer" [ref=f5e133] [cursor=pointer]
+      - generic [ref=f5e134]:
+        - heading "Fuel issues, returns and transfers" [level=2] [ref=f5e135]
+        - generic [ref=f5e136]:
+          - generic [ref=f5e137]:
+            - text: Find fuel request or vehicle
+            - textbox "Find fuel request or vehicle" [active] [ref=f5e138]: FUEL-TEST-B
+          - generic [ref=f5e139]:
+            - text: Fuel request date filter
+            - textbox "Fuel request date filter" [ref=f5e140]
+          - generic [ref=f5e141]:
+            - text: Fuel request status filter
+            - combobox "Fuel request status filter" [ref=f5e142] [cursor=pointer]:
+              - option "All statuses"
+              - option "Pending" [selected]
+              - option "Confirmed"
+              - option "Failed"
+              - option "Uncertain"
+              - option "Rejected"
+              - option "Pending retry"
+        - paragraph [ref=f5e143]: Scroll horizontally for more columns.
+        - region "Fuel request table" [ref=f5e144]:
+          - table [ref=f5e145]:
+            - rowgroup [ref=f5e146]:
+              - row [ref=f5e147]:
+                - columnheader "Reference / date" [ref=f5e148]
+                - columnheader "Fuel / measured quantity" [ref=f5e149]
+                - columnheader "Storage / vehicle / employee" [ref=f5e150]
+                - columnheader "Status / outcome" [ref=f5e151]
+            - rowgroup
+        - paragraph [ref=f5e152]: No matching fuel request.
+        - generic [ref=f5e153]:
+          - text: Fuel outcome evidence
+          - textbox "Fuel outcome evidence" [ref=f5e154]
+        - generic [ref=f5e155]:
+          - text: Fuel outcome reason
+          - textbox "Fuel outcome reason" [ref=f5e156]
+      - generic [ref=f5e157]:
+        - heading "Consumption" [level=2] [ref=f5e158]
+        - paragraph [ref=f5e159]: Issued litres are physical vehicle handover records. Actual consumption, mileage, efficiency and route-cost allocation remain unmeasured.
+      - generic [ref=f5e160]:
+        - heading "Accepted fuel movements" [level=2] [ref=f5e161]
+        - generic [ref=f5e162]:
+          - text: Find accepted fuel movement
+          - textbox "Find accepted fuel movement" [ref=f5e163]
+        - paragraph [ref=f5e164]: Scroll horizontally for more columns.
+        - region "Accepted fuel movement table" [ref=f5e165]:
+          - table [ref=f5e166]:
+            - rowgroup [ref=f5e167]:
+              - row [ref=f5e168]:
+                - columnheader "Source / movement" [ref=f5e169]
+                - columnheader "Fuel / litres" [ref=f5e170]
+                - columnheader "From / to" [ref=f5e171]
+                - columnheader "Vehicle / employee" [ref=f5e172]
+                - columnheader "Actor / time" [ref=f5e173]
+            - rowgroup [ref=f5e174]:
+              - row [ref=f5e175]:
+                - cell [ref=f5e176]:
+                  - strong [ref=f5e177]: FR-B11-60
+                  - paragraph [ref=f5e178]: Receipt · 429ec997-3a5a-4aff-939d-39e7d385109e
+                  - group [ref=f5e179]:
+                    - generic "Fuel source details" [ref=f5e180]
+                - cell [ref=f5e181]:
+                  - text: DIESEL
+                  - paragraph [ref=f5e182]: 60 L
+                - cell "Supplier → FC-DEMO-01" [ref=f5e183]
+                - cell [ref=f5e184]:
+                  - text: Not applicable
+                  - paragraph [ref=f5e185]: EMP-DEMO-011
+                  - text: Test-only
+                - cell [ref=f5e186]:
+                  - text: staff@example.test
+                  - paragraph [ref=f5e187]: 2027-02-19T10:40:02.000Z
+              - row [ref=f5e188]:
+                - cell [ref=f5e189]:
+                  - strong [ref=f5e190]: FI-B11-12
+                  - paragraph [ref=f5e191]: Issue · 44cd0145-cda3-4a2b-a45d-6b1a020cc17f
+                  - group [ref=f5e192]:
+                    - generic "Fuel source details" [ref=f5e193]
+                - cell [ref=f5e194]:
+                  - text: DIESEL
+                  - paragraph [ref=f5e195]: 12 L
+                - cell "FC-DEMO-01 → Vehicle" [ref=f5e196]
+                - cell [ref=f5e197]:
+                  - link "FUEL-TEST-A" [ref=f5e198] [cursor=pointer]:
+                    - /url: /vehicles/FUEL-TEST-A
+                  - paragraph [ref=f5e199]: EMP-007
+                  - text: Test-only
+                - cell [ref=f5e200]:
+                  - text: staff@example.test
+                  - paragraph [ref=f5e201]: 2027-02-19T10:40:04.000Z
+              - row [ref=f5e202]:
+                - cell [ref=f5e203]:
+                  - strong [ref=f5e204]: FI-B11-8
+                  - paragraph [ref=f5e205]: Issue · 7d60e14d-8122-4fe2-a5f9-8251913b2529
+                  - group [ref=f5e206]:
+                    - generic "Fuel source details" [ref=f5e207]
+                - cell [ref=f5e208]:
+                  - text: DIESEL
+                  - paragraph [ref=f5e209]: 8 L
+                - cell "FC-DEMO-01 → Vehicle" [ref=f5e210]
+                - cell [ref=f5e211]:
+                  - link "FUEL-TEST-B" [ref=f5e212] [cursor=pointer]:
+                    - /url: /vehicles/FUEL-TEST-B
+                  - paragraph [ref=f5e213]: EMP-008
+                  - text: Test-only
+                - cell [ref=f5e214]:
+                  - text: staff@example.test
+                  - paragraph [ref=f5e215]: 2027-02-19T10:40:06.000Z
+```

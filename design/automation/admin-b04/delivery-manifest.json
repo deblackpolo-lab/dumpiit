@@ -1,0 +1,325 @@
+{
+  "native": {
+    "path": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft",
+    "bytes": 80972525,
+    "sha256": "008673963062040e97a6dbde5ad0862b0676ba8c6d8d772af53d928e9b657355"
+  },
+  "pngs": [
+    {
+      "path": "design/exports/admin-B04-v0.1/A18-state-1.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 106599,
+      "sha256": "0f051f68e24bb2da5ae267d08fa7afdbca78c6f1b5113ab9149ab54b9d457338"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A18-state-2.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 114842,
+      "sha256": "60714d5b27233e3dda2c696b399503803b5669814f359b7099837de0d8beeb2a"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A18-state-3.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 113618,
+      "sha256": "910fde27becef39e333cc7a61d578b3f7dfcfc000e489ac09c7d9b358ee2cf11"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A18-state-4.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 112686,
+      "sha256": "53d443a0e65282b5f1909867812cc083900ca172bf0e32159e46bbf5a95e4758"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A18-state-5.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 114678,
+      "sha256": "160ed62b43bd85a6e434ee1e8c8686d7c198fd4bb11aedde0f1ec3b3248a9019"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A18-state-6.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 194615,
+      "sha256": "ee5d23152d67632123390ff288641bbc625089d30fe514947478954f542ce191"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A18.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 182967,
+      "sha256": "d513fd4e4cc9252151edb9ce7c4023b0f8900ca895a3f5b850005832b067a0b2"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-additional-paid-service.png",
+      "width": 1136,
+      "height": 986,
+      "bytes": 167412,
+      "sha256": "d61e85f8d47032bcda1478834d5d9f7573bb1b1b6d514adc140bb29491d75670"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-Ama-two-of-four-remaining.png",
+      "width": 1136,
+      "height": 840,
+      "bytes": 138069,
+      "sha256": "b35017e09388ec7eca87d9b1c1f12cece986ff4718c68b9dc26ad7e3ed4b3f2f"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-expired-return-still-owed.png",
+      "width": 1136,
+      "height": 840,
+      "bytes": 139368,
+      "sha256": "ec8c1c6a36138bd686f668847e02d35949d7d8c5f692df41047d442f769d8d73"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-missed-visit-not-consumed.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 191227,
+      "sha256": "a8224c722d4d30fe9e51f9e97bc73742242c1fa1381749b65b12467f61caf623"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 159950,
+      "sha256": "7fe63c2d8b665f0a75ef157ac77d34299e0c509f6bce7d0c64b682d8e0e1271a"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-original-return-and-temporary-retrieval.png",
+      "width": 760,
+      "height": 580,
+      "bytes": 96270,
+      "sha256": "96fc68b6e932641ead204f385bb23443b6b76b57c6ed44773b9d2bc7799cab57"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-paid-period-and-renewal.png",
+      "width": 1136,
+      "height": 748,
+      "bytes": 114564,
+      "sha256": "f7e71264e0158b17edcb49b9f04728ea7a09b3a45f46452de889946446a8be55"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-pending-renewal-payment.png",
+      "width": 640,
+      "height": 388,
+      "bytes": 52841,
+      "sha256": "5bd4f0fafe33e4bb46b768044101a3378de6adafe13264d03b39c42545b3cbbb"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-proposal-recorded-no-terms-changed.png",
+      "width": 680,
+      "height": 226,
+      "bytes": 26921,
+      "sha256": "97beb151996974b27e90702fd60aeb78a3868777098a5705625bf66d5943c92b"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19-proposal-save-failed.png",
+      "width": 680,
+      "height": 226,
+      "bytes": 27959,
+      "sha256": "8874c07d5155812e13f43def985ad20f163452b8f666926b4d53dc1323f25895"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A19.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 204142,
+      "sha256": "eb0f9038d7cfe19c392066f4c051457c8e3c07b2f6b3c7e6b62e7c20aa2f9225"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A20-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 165348,
+      "sha256": "53d419d5310f3e8188106ad2574df183441b0d0e6a672bc31f19a75d08962d1c"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A20.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 214138,
+      "sha256": "24132d5f0802574aa34eada2c621f0a0cff1bf0ebbe04a18441cabffff52279c"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-business-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 136439,
+      "sha256": "8c786e6586bd2a51f4207b90a55817fbd0a4a0f83d88d54d404c105f4f01dd9c"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-FIN-restricted.png",
+      "width": 560,
+      "height": 216,
+      "bytes": 25839,
+      "sha256": "e2ce0cab9d8a0842a7b99e568974a6b7f145ec176e6eb31bdcd05d7e5b1468f1"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-invalid-contact.png",
+      "width": 600,
+      "height": 384,
+      "bytes": 25471,
+      "sha256": "9dcc4d603adad653ccc5da82cf62c5b0024cbdf0c67acf46b1108366a94bd6fb"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-Kofi-payment-source.png",
+      "width": 640,
+      "height": 254,
+      "bytes": 31349,
+      "sha256": "4f505f394a02d65232e13b2cdba9dd2ae28be30c3b1f4f8bffc29e4e0aa9ba9d"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-location-edit-snapshot-retained.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 174500,
+      "sha256": "60779f953d90403228b8e4a6d6859d3872a2642c9ce40bb704e41de744b5dd58"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-long-business-name.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 210221,
+      "sha256": "d611508f33ced2c9d416077b5717f0ae68a7f6a31162811e1f65e7ebd73ec6cf"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-multi-location-business.png",
+      "width": 1136,
+      "height": 640,
+      "bytes": 88527,
+      "sha256": "e51724bdd725f2b55eba68532e7c689b74814f655eaca7407d47f6690d1bc22d"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-original-and-temporary-bins.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 171366,
+      "sha256": "da1e2555b8b98bc8e82c73ca657dd14f4060e87059e22c60458a2483c9cd6ffe"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21-pay-as-you-go-no-plan.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 148227,
+      "sha256": "cd7ca2f61cefe0a42d93eaa4eaf0550750d630ca7c1bc94d7e222f19c56c57b7"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A21.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 193974,
+      "sha256": "05a4d69cad1a03123800d370e075f15bad9b9b2537289cdd9547cc994cdd555f"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A22-Kwame-revoked-in-list.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 203370,
+      "sha256": "19bafac3a152c1c83ad1ac73df26d1bb8a8172ad0d662e7e29c1c3b6fa5d4947"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A22.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 202961,
+      "sha256": "dfe3c7401aec7721e17e4ae8e25377d1b204c80fbba22ad479e53665a8b770d8"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-access-revoked-work-retained.png",
+      "width": 720,
+      "height": 226,
+      "bytes": 26528,
+      "sha256": "e8d0a8097f8041c46a79bd069879f1a804b8153f1586bce4953d46708b77fda8"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-access-update-failed.png",
+      "width": 720,
+      "height": 226,
+      "bytes": 25995,
+      "sha256": "85cb0c225393f6c249c7e0ffaa1ae4bd5e86783c6a5b8e07e272411f500bf2fa"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-assigned-delivery-task.png",
+      "width": 720,
+      "height": 522,
+      "bytes": 52015,
+      "sha256": "5dd770b8d1108c931beec1eb613dfd41bb2e5e80951f8b981a0010e5b9e62ac6"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-driver-deactivation-impact.png",
+      "width": 720,
+      "height": 648,
+      "bytes": 91772,
+      "sha256": "ef0f6928c46a289c0b3b2761ef8dc032b9fafce7015e7c0cc1cb13b6246a1f9d"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-inactive-driver.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 214656,
+      "sha256": "f890e1dbb7ea0e974c7f35d8da399a08c00e62d3b6215c506d23f227bbb48489"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-Kwame-revocation-one-collection.png",
+      "width": 720,
+      "height": 226,
+      "bytes": 26362,
+      "sha256": "8e286fc2c6c96a293004507408c4313b0a88427e62299de840b3d5c2be8290d1"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-Kwame-revoked-profile.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 216768,
+      "sha256": "5f01e4a721edbaaaccb883f7d2627657afc1150b6261b01554c5fcc2e0182701"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-multi-area-driver-draft.png",
+      "width": 1136,
+      "height": 808,
+      "bytes": 165491,
+      "sha256": "dd1f49d8196d18129c7220aeab6793f39d85ad1eb2ce1f89a760398db628e0e7"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-multi-area-narrow-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 134662,
+      "sha256": "064c8d04ef1c162a4edb5e8c7abd63a60b28376eea17236d1c794f005c0c1341"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-revoked-profile-tasks-retained.png",
+      "width": 1136,
+      "height": 768,
+      "bytes": 153745,
+      "sha256": "5b483984100a0234493be44c82298cd51b0aada3bca96befa16d0ba0b7489747"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23-SEC-restricted.png",
+      "width": 560,
+      "height": 216,
+      "bytes": 25839,
+      "sha256": "e2ce0cab9d8a0842a7b99e568974a6b7f145ec176e6eb31bdcd05d7e5b1468f1"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/A23.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 212883,
+      "sha256": "dc20f42591e95e7a69ce116c9f6ea7429e67559c20c05da1d7a6370ae38d076f"
+    },
+    {
+      "path": "design/exports/admin-B04-v0.1/B04-A18-23-overview.png",
+      "width": 2256,
+      "height": 1130,
+      "bytes": 642920,
+      "sha256": "96e5008c7b1abac6b0da6b6b5d54b36cdb497b54e456183d5d362bffa08c0fd2"
+    }
+  ],
+  "publicPNGs": 45
+}

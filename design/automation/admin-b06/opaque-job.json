@@ -1,0 +1,1 @@
+{"name":"batch","arguments":{"document":16,"label":"B06 opaque full-content previews","onError":"abort","commands":[{"command":"node.set","params":{"ids":[28268,28537,28785,28984,29165,29369,29567,29836,30084,30283,30464,30668,30827,31064,31273,31440,31582,31754],"props":{"fill":"#080808"}}}]}}

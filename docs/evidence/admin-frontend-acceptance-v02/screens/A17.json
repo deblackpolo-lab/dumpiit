@@ -1,0 +1,49 @@
+{
+  "id": "A17",
+  "route": "/price-preview",
+  "heading": "Automatic price preview",
+  "text": "Automatic price previewMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CataloguePlansPricingPrice previewCalculation inputsSynthetic fixtures only. This preview creates no booking, payment, reservation or entitlement.Preview pricing versionApplicable current sample / draft-plan linkSAMPLE-PRICE-00 · HistoricalSAMPLE-PRICE-01 · Current sampleSAMPLE-PRICE-02 · DraftCommunity / subareaSpintex / BaatsonaCollection dateSpecial date · 2 remaining configured slots · Inspect calendarService typeBinsLoose loadPlan definitionPay as you go · Configured sampleMonthly · four collections · Policy incompleteWeekly plan · Policy incompletePay-as-you-go calculation; no subscription purchase.Small binsMedium binsLarge binsNo washingAll binsWash small binsWash medium binsWash large binsTemporary small replacementsTemporary medium replacementsTemporary large replacementsOptional temporary fees include retrieval and ANY rubbish inside. Return the same washed originals; no second rubbish charge. Return timing remains O5.Waste categoriesGeneral household wasteGarden wasteBulky itemsHazardous materials · UnsupportedRubber/plastic · UnresolvedFood remains · UnresolvedMetals · UnresolvedWood · UnresolvedLiquid waste · UnresolvedVehicle categoryIncluded transport · binned fixtureOpen-bed truck · synthetic compatibility requiredBox truck · synthetic compatibility requiredCalculated priceCalculated sample · SAMPLE-PRICE-01Collection · Medium1 × GH₵20.00GH₵20.00Special date1 × GH₵15.00GH₵15.00Illustrative totalGH₵35.00Synthetic development calculation only. No booking, payment, reservation or entitlement is created.Open pricing configuration",
+  "buttons": [
+    {
+      "text": "No washing",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "All bins",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "text": "Price preview",
+      "href": "/price-preview"
+    },
+    {
+      "text": "Inspect calendar",
+      "href": "/calendar?area=SUB-BA01&date=2027-02-16"
+    },
+    {
+      "text": "Open pricing configuration",
+      "href": "/pricing/SAMPLE-PRICE-01"
+    }
+  ],
+  "inputs": 24,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

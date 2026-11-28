@@ -1,0 +1,79 @@
+{
+  "id": "A35",
+  "route": "/payments/PAY-B01-03",
+  "heading": "Payment details and receipt",
+  "text": "Payment details and receipt16 Feb · Spintex / Baatsona · Updated 10:40PaymentsRefundsReconciliationOpen business cashbookBack to paymentsMock receipt previewRequest refundPAY-B01-03 · Adjoa AsareOpen related cashbook sourcesOpen customerOpen booking COL-B01-03Customer paymentVerificationVerified / paidAccepted amountGH₵42.00Confirmed refundedGH₵0.00Net retainedGH₵42.00CurrencyGHSCommercial identityCOMMERCIAL-PAY-B01-03Date / time2027-02-15T08:30:00ZProvider and sourceProviderPaystack · syntheticProvider referencePS-DEMO-03MethodMoMo · syntheticSourceOperational sourceAccepted pricing referenceSAMPLE-PRICE-01Open settlement SET-DEMO-01 · Gross GH₵42.00 · Fee GH₵1.00Accepted purchased servicesCollectionGH₵20.00Special dateGH₵15.00WashingGH₵7.00Verification evidencePayment evidenceSelect evidenceEV-DUPLICATE-03AEV-DUPLICATE-03BEV-DUPLICATE-03A · Verified samplePS-DEMO-03 · GH₵42.00 · GHSSynthetic verification fixture · 2027-02-16T09:10:00ZEV-DUPLICATE-03B · Verified samplePS-DEMO-03 · GH₵42.00 · GHSSynthetic verification fixture · 2027-02-16T09:10:00ZPayment review noteRecord evidence observationReview synthetic verificationRefund historyRF-DEMO-01 · requested · Requested GH₵7.00 · Confirmed GH₵0.00Investigation / proposed correctionFinancial investigation noteReview financial investigationFinancial event historyImported verification2027-02-15T08:30:00Z · Accepted source importPreserved existing accepted payment/coverage evidence; no new money or historical timestamp inferred.GH₵42.00",
+  "buttons": [
+    {
+      "text": "Mock receipt preview",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record evidence observation",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review synthetic verification",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review financial investigation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "Open business cashbook",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Back to payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Request refund",
+      "href": "/refunds/new?payment=PAY-B01-03"
+    },
+    {
+      "text": "Open related cashbook sources",
+      "href": "/money-accounts?source=PAY-B01-03"
+    },
+    {
+      "text": "Open customer",
+      "href": "/customers/CUS-B01-3?tab=Payments"
+    },
+    {
+      "text": "Open booking COL-B01-03",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Open settlement SET-DEMO-01",
+      "href": "/settlements/SET-DEMO-01"
+    },
+    {
+      "text": "RF-DEMO-01",
+      "href": "/refunds/RF-DEMO-01"
+    }
+  ],
+  "inputs": 3,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

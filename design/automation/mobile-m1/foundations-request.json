@@ -1,0 +1,3131 @@
+{
+  "name": "batch",
+  "arguments": {
+    "label": "M1 mobile foundations and reusable components",
+    "document": 2,
+    "commands": [
+      {
+        "command": "page.add",
+        "params": {
+          "name": "M1 · Components · reference-led system"
+        }
+      },
+      {
+        "command": "page.setBackground",
+        "params": {
+          "color": "#303030"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Library title",
+          "x": 0,
+          "y": -120,
+          "width": 1160,
+          "height": 42,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Bold",
+            "fontSize": 32,
+            "lineHeight": 42,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "DumpIt / mobile foundations"
+        },
+        "as": "m0"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Library note",
+          "x": 0,
+          "y": -62,
+          "width": 1200,
+          "height": 24,
+          "props": {
+            "fill": "#B9B9B9",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Proposed for review · 01–06 only · Poppins · 4/8 spacing · native controls · monochrome + success green"
+        },
+        "as": "m1"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Canvas",
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#070707",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m2"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Canvas",
+          "x": 0,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Canvas"
+        },
+        "as": "m3"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Canvas",
+          "from": {
+            "$ref": "m2"
+          }
+        },
+        "as": "paint_Canvas"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Surface",
+          "x": 134,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m4"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Surface",
+          "x": 134,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Surface"
+        },
+        "as": "m5"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Surface",
+          "from": {
+            "$ref": "m4"
+          }
+        },
+        "as": "paint_Surface"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Raised",
+          "x": 268,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#242424",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m6"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Raised",
+          "x": 268,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Raised"
+        },
+        "as": "m7"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Raised",
+          "from": {
+            "$ref": "m6"
+          }
+        },
+        "as": "paint_Raised"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Text",
+          "x": 402,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m8"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Text",
+          "x": 402,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Text"
+        },
+        "as": "m9"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Text",
+          "from": {
+            "$ref": "m8"
+          }
+        },
+        "as": "paint_Text"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Supporting",
+          "x": 536,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#B9B9B9",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m10"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Supporting",
+          "x": 536,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Supporting"
+        },
+        "as": "m11"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Supporting",
+          "from": {
+            "$ref": "m10"
+          }
+        },
+        "as": "paint_Supporting"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Placeholder",
+          "x": 670,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#A3A3A3",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m12"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Placeholder",
+          "x": 670,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Placeholder"
+        },
+        "as": "m13"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Placeholder",
+          "from": {
+            "$ref": "m12"
+          }
+        },
+        "as": "paint_Placeholder"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/ControlOutline",
+          "x": 804,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#6F6F6F",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m14"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/ControlOutline",
+          "x": 804,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "ControlOutline"
+        },
+        "as": "m15"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/ControlOutline",
+          "from": {
+            "$ref": "m14"
+          }
+        },
+        "as": "paint_ControlOutline"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Divider",
+          "x": 938,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#424242",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m16"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Divider",
+          "x": 938,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Divider"
+        },
+        "as": "m17"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Divider",
+          "from": {
+            "$ref": "m16"
+          }
+        },
+        "as": "paint_Divider"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "M1/Swatch/Success",
+          "x": 1072,
+          "y": 0,
+          "width": 112,
+          "height": 56,
+          "props": {
+            "fill": "#67D578",
+            "cornerRadius": 12
+          },
+          "select": false
+        },
+        "as": "m18"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Swatch name/Success",
+          "x": 1072,
+          "y": 68,
+          "width": 126,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Success"
+        },
+        "as": "m19"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "paint",
+          "name": "M1/Success",
+          "from": {
+            "$ref": "m18"
+          }
+        },
+        "as": "paint_Success"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Brand",
+          "x": 0,
+          "y": 160,
+          "width": 320,
+          "height": 40,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Bold",
+            "fontSize": 30,
+            "lineHeight": 40,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Brand"
+        },
+        "as": "m20"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Brand",
+          "from": {
+            "$ref": "m20"
+          }
+        },
+        "as": "type_Brand"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Heading",
+          "x": 0,
+          "y": 214,
+          "width": 320,
+          "height": 36,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Bold",
+            "fontSize": 28,
+            "lineHeight": 36,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Heading"
+        },
+        "as": "m21"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Heading",
+          "from": {
+            "$ref": "m21"
+          }
+        },
+        "as": "type_Heading"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Section",
+          "x": 0,
+          "y": 268,
+          "width": 320,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Section"
+        },
+        "as": "m22"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Section",
+          "from": {
+            "$ref": "m22"
+          }
+        },
+        "as": "type_Section"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Body",
+          "x": 0,
+          "y": 322,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Body"
+        },
+        "as": "m23"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Body",
+          "from": {
+            "$ref": "m23"
+          }
+        },
+        "as": "type_Body"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Action",
+          "x": 0,
+          "y": 376,
+          "width": 320,
+          "height": 24,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Action"
+        },
+        "as": "m24"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Action",
+          "from": {
+            "$ref": "m24"
+          }
+        },
+        "as": "type_Action"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Label",
+          "x": 0,
+          "y": 430,
+          "width": 320,
+          "height": 20,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Label"
+        },
+        "as": "m25"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Label",
+          "from": {
+            "$ref": "m25"
+          }
+        },
+        "as": "type_Label"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Supporting",
+          "x": 0,
+          "y": 484,
+          "width": 320,
+          "height": 20,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Supporting"
+        },
+        "as": "m26"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Supporting",
+          "from": {
+            "$ref": "m26"
+          }
+        },
+        "as": "type_Supporting"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Type/Tab",
+          "x": 0,
+          "y": 538,
+          "width": 320,
+          "height": 18,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Tab"
+        },
+        "as": "m27"
+      },
+      {
+        "command": "style.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Tab",
+          "from": {
+            "$ref": "m27"
+          }
+        },
+        "as": "type_Tab"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/home",
+          "x": 380,
+          "y": 620,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m28"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/home/0",
+          "parent": {
+            "$ref": "m28"
+          },
+          "path": "M5 12l-2 0l9 -9l9 9l-2 0",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/home/1",
+          "parent": {
+            "$ref": "m28"
+          },
+          "path": "M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/home/2",
+          "parent": {
+            "$ref": "m28"
+          },
+          "path": "M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/calendar",
+          "x": 472,
+          "y": 620,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m29"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/calendar/0",
+          "parent": {
+            "$ref": "m29"
+          },
+          "path": "M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/calendar/1",
+          "parent": {
+            "$ref": "m29"
+          },
+          "path": "M16 3v4",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/calendar/2",
+          "parent": {
+            "$ref": "m29"
+          },
+          "path": "M8 3v4",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/calendar/3",
+          "parent": {
+            "$ref": "m29"
+          },
+          "path": "M4 11h16",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/stack-2",
+          "x": 564,
+          "y": 620,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m30"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/stack-2/0",
+          "parent": {
+            "$ref": "m30"
+          },
+          "path": "M12 4l-8 4l8 4l8 -4l-8 -4",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/stack-2/1",
+          "parent": {
+            "$ref": "m30"
+          },
+          "path": "M4 12l8 4l8 -4",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/stack-2/2",
+          "parent": {
+            "$ref": "m30"
+          },
+          "path": "M4 16l8 4l8 -4",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/user",
+          "x": 656,
+          "y": 620,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m31"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/user/0",
+          "parent": {
+            "$ref": "m31"
+          },
+          "path": "M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/user/1",
+          "parent": {
+            "$ref": "m31"
+          },
+          "path": "M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/bell",
+          "x": 748,
+          "y": 620,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m32"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/bell/0",
+          "parent": {
+            "$ref": "m32"
+          },
+          "path": "M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/bell/1",
+          "parent": {
+            "$ref": "m32"
+          },
+          "path": "M9 17v1a3 3 0 0 0 6 0v-1",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/arrow-left",
+          "x": 840,
+          "y": 620,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m33"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/arrow-left/0",
+          "parent": {
+            "$ref": "m33"
+          },
+          "path": "M5 12l14 0",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/arrow-left/1",
+          "parent": {
+            "$ref": "m33"
+          },
+          "path": "M5 12l6 6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/arrow-left/2",
+          "parent": {
+            "$ref": "m33"
+          },
+          "path": "M5 12l6 -6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/arrow-right",
+          "x": 380,
+          "y": 720,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m34"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/arrow-right/0",
+          "parent": {
+            "$ref": "m34"
+          },
+          "path": "M5 12l14 0",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/arrow-right/1",
+          "parent": {
+            "$ref": "m34"
+          },
+          "path": "M13 18l6 -6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/arrow-right/2",
+          "parent": {
+            "$ref": "m34"
+          },
+          "path": "M13 6l6 6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/shield-lock",
+          "x": 472,
+          "y": 720,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m35"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/shield-lock/0",
+          "parent": {
+            "$ref": "m35"
+          },
+          "path": "M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/shield-lock/1",
+          "parent": {
+            "$ref": "m35"
+          },
+          "path": "M11 11a1 1 0 1 0 2 0a1 1 0 1 0 -2 0",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/shield-lock/2",
+          "parent": {
+            "$ref": "m35"
+          },
+          "path": "M12 12l0 2.5",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/check",
+          "x": 564,
+          "y": 720,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m36"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/check/0",
+          "parent": {
+            "$ref": "m36"
+          },
+          "path": "M5 12l5 5l10 -10",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/exclamation-circle",
+          "x": 656,
+          "y": 720,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m37"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/exclamation-circle/0",
+          "parent": {
+            "$ref": "m37"
+          },
+          "path": "M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/exclamation-circle/1",
+          "parent": {
+            "$ref": "m37"
+          },
+          "path": "M12 9v4",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/exclamation-circle/2",
+          "parent": {
+            "$ref": "m37"
+          },
+          "path": "M12 16v.01",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/x",
+          "x": 748,
+          "y": 720,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m38"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/x/0",
+          "parent": {
+            "$ref": "m38"
+          },
+          "path": "M18 6l-12 12",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/x/1",
+          "parent": {
+            "$ref": "m38"
+          },
+          "path": "M6 6l12 12",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Icon/mail",
+          "x": 840,
+          "y": 720,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m39"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/mail/0",
+          "parent": {
+            "$ref": "m39"
+          },
+          "path": "M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Tabler/mail/1",
+          "parent": {
+            "$ref": "m39"
+          },
+          "path": "M3 7l9 6l9 -6",
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Primary",
+          "x": 380,
+          "y": 150,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 16,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              20,
+              16,
+              20
+            ],
+            "gap": 8,
+            "mainAlign": "center",
+            "crossAlign": "center"
+          },
+          "select": false
+        },
+        "as": "m40"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Button/Primary/Label",
+          "parent": {
+            "$ref": "m40"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 260,
+          "height": 24,
+          "props": {
+            "fill": "#070707",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Continue"
+        },
+        "as": "m41"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m41"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m40"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "m41"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m40"
+            }
+          ],
+          "props": {
+            "description": "Shared primary action. 56-point control; stable bounds. State is conveyed with appearance and action semantics, not colour alone."
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Pressed",
+          "x": 380,
+          "y": 228,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#DADADA",
+            "cornerRadius": 16,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              20,
+              16,
+              20
+            ],
+            "gap": 8,
+            "mainAlign": "center",
+            "crossAlign": "center"
+          },
+          "select": false
+        },
+        "as": "m42"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Button/Pressed/Label",
+          "parent": {
+            "$ref": "m42"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 260,
+          "height": 24,
+          "props": {
+            "fill": "#070707",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Continue"
+        },
+        "as": "m43"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m43"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m42"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "m43"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m42"
+            }
+          ],
+          "props": {
+            "description": "Shared pressed action. 56-point control; stable bounds. State is conveyed with appearance and action semantics, not colour alone."
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Loading",
+          "x": 380,
+          "y": 306,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#3A3A3A",
+            "cornerRadius": 16,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              20,
+              16,
+              20
+            ],
+            "gap": 8,
+            "mainAlign": "center",
+            "crossAlign": "center"
+          },
+          "select": false
+        },
+        "as": "m44"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Button/Loading/Label",
+          "parent": {
+            "$ref": "m44"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 260,
+          "height": 24,
+          "props": {
+            "fill": "#B9B9B9",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Please wait…"
+        },
+        "as": "m45"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m45"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m44"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "m45"
+          },
+          "default": "Please wait…"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m44"
+            }
+          ],
+          "props": {
+            "description": "Shared loading action. 56-point control; stable bounds. State is conveyed with appearance and action semantics, not colour alone."
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Disabled",
+          "x": 380,
+          "y": 384,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#242424",
+            "cornerRadius": 16,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              20,
+              16,
+              20
+            ],
+            "gap": 8,
+            "mainAlign": "center",
+            "crossAlign": "center",
+            "stroke": "#424242",
+            "strokeWeight": 1
+          },
+          "select": false
+        },
+        "as": "m46"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Button/Disabled/Label",
+          "parent": {
+            "$ref": "m46"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 260,
+          "height": 24,
+          "props": {
+            "fill": "#A3A3A3",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Continue"
+        },
+        "as": "m47"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m47"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m46"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "m47"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m46"
+            }
+          ],
+          "props": {
+            "description": "Shared disabled action. 56-point control; stable bounds. State is conveyed with appearance and action semantics, not colour alone."
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Secondary",
+          "x": 380,
+          "y": 462,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 16,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              20,
+              16,
+              20
+            ],
+            "gap": 8,
+            "mainAlign": "center",
+            "crossAlign": "center",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1
+          },
+          "select": false
+        },
+        "as": "m48"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Button/Secondary/Label",
+          "parent": {
+            "$ref": "m48"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 260,
+          "height": 24,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Continue"
+        },
+        "as": "m49"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m49"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m48"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "m49"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m48"
+            }
+          ],
+          "props": {
+            "description": "Shared secondary action. 56-point control; stable bounds. State is conveyed with appearance and action semantics, not colour alone."
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Text",
+          "x": 760,
+          "y": 150,
+          "width": 180,
+          "height": 48,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "padding": [
+              12,
+              8,
+              12,
+              8
+            ],
+            "mainAlign": "center",
+            "crossAlign": "center"
+          },
+          "select": false
+        },
+        "as": "m50"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Button/Text/Label",
+          "parent": {
+            "$ref": "m50"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 160,
+          "height": 20,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Text action"
+        },
+        "as": "m51"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m51"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m50"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "m51"
+          },
+          "default": "Text action"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Button/Back",
+          "x": 760,
+          "y": 228,
+          "width": 48,
+          "height": 48,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 14
+          },
+          "select": false
+        },
+        "as": "m52"
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": {
+            "$ref": "m33"
+          },
+          "parent": {
+            "$ref": "m52"
+          },
+          "x": 12,
+          "y": 12
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Field/Email/Default",
+          "x": 760,
+          "y": 310,
+          "width": 342,
+          "height": 84,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0,
+            "layout": "vertical",
+            "gap": 8,
+            "crossAlign": "min"
+          },
+          "select": false
+        },
+        "as": "m53"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Field/Default/Label",
+          "parent": {
+            "$ref": "m53"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 20,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Email address"
+        },
+        "as": "m54"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Field/Default/Input",
+          "parent": {
+            "$ref": "m53"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 14,
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              16,
+              16,
+              16
+            ],
+            "crossAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m55"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Field/Default/Value",
+          "parent": {
+            "$ref": "m55"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 310,
+          "height": 24,
+          "props": {
+            "fill": "#A3A3A3",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "name@example.com"
+        },
+        "as": "m56"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m56"
+            }
+          ],
+          "props": {
+            "sizingH": "fill"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m53"
+          },
+          "name": "Value",
+          "type": "text",
+          "layer": {
+            "$ref": "m56"
+          },
+          "default": "name@example.com"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Field/Email/Focused",
+          "x": 760,
+          "y": 428,
+          "width": 342,
+          "height": 84,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0,
+            "layout": "vertical",
+            "gap": 8,
+            "crossAlign": "min"
+          },
+          "select": false
+        },
+        "as": "m57"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Field/Focused/Label",
+          "parent": {
+            "$ref": "m57"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 20,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Email address"
+        },
+        "as": "m58"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Field/Focused/Input",
+          "parent": {
+            "$ref": "m57"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 14,
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              16,
+              16,
+              16
+            ],
+            "crossAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m59"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Field/Focused/Value",
+          "parent": {
+            "$ref": "m59"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 310,
+          "height": 24,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "name@example.com"
+        },
+        "as": "m60"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m60"
+            }
+          ],
+          "props": {
+            "sizingH": "fill"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m57"
+          },
+          "name": "Value",
+          "type": "text",
+          "layer": {
+            "$ref": "m60"
+          },
+          "default": "name@example.com"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Field/Email/Error",
+          "x": 760,
+          "y": 546,
+          "width": 342,
+          "height": 84,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0,
+            "layout": "vertical",
+            "gap": 8,
+            "crossAlign": "min"
+          },
+          "select": false
+        },
+        "as": "m61"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Field/Error/Label",
+          "parent": {
+            "$ref": "m61"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 20,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 14,
+            "lineHeight": 20,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "Email address"
+        },
+        "as": "m62"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Field/Error/Input",
+          "parent": {
+            "$ref": "m61"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 14,
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "layout": "horizontal",
+            "padding": [
+              16,
+              16,
+              16,
+              16
+            ],
+            "crossAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m63"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Field/Error/Value",
+          "parent": {
+            "$ref": "m63"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 310,
+          "height": 24,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "name@example.com"
+        },
+        "as": "m64"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m64"
+            }
+          ],
+          "props": {
+            "sizingH": "fill"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m61"
+          },
+          "name": "Value",
+          "type": "text",
+          "layer": {
+            "$ref": "m64"
+          },
+          "default": "name@example.com"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Field/VerificationCode",
+          "x": 0,
+          "y": 730,
+          "width": 342,
+          "height": 56,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0,
+            "layout": "horizontal",
+            "gap": 8
+          },
+          "select": false
+        },
+        "as": "m65"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Code/Cell 0",
+          "parent": {
+            "$ref": "m65"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 50.33,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "crossAlign": "center",
+            "mainAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m66"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Code/Digit 0",
+          "parent": {
+            "$ref": "m66"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "–"
+        },
+        "as": "m67"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m67"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m65"
+          },
+          "name": "Digit1",
+          "type": "text",
+          "layer": {
+            "$ref": "m67"
+          },
+          "default": "–"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Code/Cell 1",
+          "parent": {
+            "$ref": "m65"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 50.33,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "crossAlign": "center",
+            "mainAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m68"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Code/Digit 1",
+          "parent": {
+            "$ref": "m68"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "–"
+        },
+        "as": "m69"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m69"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m65"
+          },
+          "name": "Digit2",
+          "type": "text",
+          "layer": {
+            "$ref": "m69"
+          },
+          "default": "–"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Code/Cell 2",
+          "parent": {
+            "$ref": "m65"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 50.33,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "crossAlign": "center",
+            "mainAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m70"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Code/Digit 2",
+          "parent": {
+            "$ref": "m70"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "–"
+        },
+        "as": "m71"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m71"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m65"
+          },
+          "name": "Digit3",
+          "type": "text",
+          "layer": {
+            "$ref": "m71"
+          },
+          "default": "–"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Code/Cell 3",
+          "parent": {
+            "$ref": "m65"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 50.33,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "crossAlign": "center",
+            "mainAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m72"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Code/Digit 3",
+          "parent": {
+            "$ref": "m72"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "–"
+        },
+        "as": "m73"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m73"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m65"
+          },
+          "name": "Digit4",
+          "type": "text",
+          "layer": {
+            "$ref": "m73"
+          },
+          "default": "–"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Code/Cell 4",
+          "parent": {
+            "$ref": "m65"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 50.33,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "crossAlign": "center",
+            "mainAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m74"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Code/Digit 4",
+          "parent": {
+            "$ref": "m74"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "–"
+        },
+        "as": "m75"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m75"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m65"
+          },
+          "name": "Digit5",
+          "type": "text",
+          "layer": {
+            "$ref": "m75"
+          },
+          "default": "–"
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "frame",
+          "name": "M1/Code/Cell 5",
+          "parent": {
+            "$ref": "m65"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 50.33,
+          "height": 56,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": "horizontal",
+            "crossAlign": "center",
+            "mainAlign": "center",
+            "sizingH": "fill"
+          },
+          "select": false
+        },
+        "as": "m76"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "M1/Code/Digit 5",
+          "parent": {
+            "$ref": "m76"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 30,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height"
+          },
+          "select": false,
+          "text": "–"
+        },
+        "as": "m77"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m77"
+            }
+          ],
+          "props": {
+            "sizingH": "hug",
+            "textAutoResize": "widthAndHeight"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "m65"
+          },
+          "name": "Digit6",
+          "type": "text",
+          "layer": {
+            "$ref": "m77"
+          },
+          "default": "–"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "m65"
+            }
+          ],
+          "props": {
+            "description": "One native verification-code input, visually segmented. Allow full-code paste, OS one-time-code autofill, numeric keyboard and a descriptive accessible label. Cells are not separate focus stops."
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Illustration/Verification character",
+          "x": 1180,
+          "y": 150,
+          "width": 342,
+          "height": 342,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m78"
+      },
+      {
+        "command": "image.place",
+        "params": {
+          "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/dumpit-verification-character-v2.png",
+          "parent": {
+            "$ref": "m78"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 342,
+          "name": "Approved-direction illustration",
+          "mode": "fit"
+        },
+        "as": "artImage"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "artImage"
+            }
+          ],
+          "props": {
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "scale"
+            }
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "component",
+          "name": "M1/Illustration/Rubbish bag",
+          "x": 1180,
+          "y": 560,
+          "width": 28,
+          "height": 34,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 0
+          },
+          "select": false
+        },
+        "as": "m79"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "parent": {
+            "$ref": "m79"
+          },
+          "name": "Bag",
+          "path": "M10 9 L8 3 L13 5 L19 1 L17 10 C21 14 28 23 26 30 C25 33 3 33 2 30 C0 23 6 15 10 9 Z",
+          "props": {
+            "fills": [
+              {
+                "type": "linearGradient",
+                "stops": [
+                  "#D5D5D5",
+                  "#777777"
+                ]
+              }
+            ],
+            "stroke": "#C3C3C3",
+            "strokeWeight": 1
+          },
+          "select": false
+        }
+      }
+    ]
+  }
+}

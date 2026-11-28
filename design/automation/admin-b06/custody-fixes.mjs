@@ -1,0 +1,18 @@
+import fs from'node:fs';import{cs,V,run,a,when}from'../admin-b01/core.mjs';
+const d='design/automation/admin-b06/',m=JSON.parse(fs.readFileSync(d+'model.json')),j=JSON.parse(fs.readFileSync(d+'polish-job.json')).arguments.commands,r=JSON.parse(JSON.parse(fs.readFileSync(d+'polish-result.json')).content[0].text),map={},trees=JSON.parse(fs.readFileSync(d+'native-trees.json'));Object.assign(V,m.V);j.forEach((c,i)=>{if(c.as)map[c.as]=r[i]?.id??r[i]});
+const resolve=x=>Array.isArray(x)?x.map(resolve):x&&typeof x==='object'?x.$ref?map[x.$ref]:Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)])):x;
+const walk=n=>[n,...(n.children||[]).flatMap(walk)],kofiIDs=m.screens.filter(s=>s.num===32).map(s=>walk(trees['32-'+s.w]).find(n=>n.name==='Row RET-DEMO-KOFI').id);
+const swaps=[
+ ['!b6DepotReleased && !b6OriginalReturned && b6Wash0 == 5','!b6DepotReleased && !b6OriginalReturned && b6Wash0 == 5 && b6OriginalCustody == "Office wash depot"'],
+ ['b6DepotReleased && !b6OriginalReturned && b6Wash0 == 5','b6DepotReleased && !b6OriginalReturned && b6Wash0 == 5 && b6OriginalCustody == "With Yaw · Return transit"'],
+ ['!b6TempRetrieved && !b6NoTemp','!b6TempRetrieved && !b6NoTemp && b6TempCustody == "With Ama · Customer premises"'],
+ ['b6TempRetrieved && !b6TempAtDepot','b6TempRetrieved && !b6TempAtDepot && b6TempCustody == "With Yaw · Retrieved, depot intake owed"'],
+ ['(b6Bin == 2 || b6Bin == 3) && b6CurrentWash == 1','(b6Bin == 2 || b6Bin == 3) && b6CurrentWash == 1 && b6Custody == "With Yaw · Taken for washing"'],
+ ['b6Multi && b6Wash3 == 5 && !b6Depot4Released && !b6Original4Returned','b6Multi && b6Wash3 == 5 && !b6Depot4Released && !b6Original4Returned && b6Original4Custody == "Office wash depot"'],
+ ['b6Multi && b6Depot4Released && !b6Original4Returned && b6Wash3 == 5','b6Multi && b6Depot4Released && !b6Original4Returned && b6Wash3 == 5 && b6Original4Custody == "With Yaw · Return transit"'],
+ ['b6HasWash && b6CurrentWash >= 2 && b6CurrentWash < 5 && b6WashPhysical && !b6Conflict','b6HasWash && b6CurrentWash >= 2 && b6CurrentWash < 5 && b6WashPhysical && !b6Conflict && b6Custody == "Office wash depot"'],
+ ['!b6Conflict && (','b6Read && (b6Write || (b6Kind == 6 && b6WashWrite)) && !b6Conflict && (']
+];
+function patch(x){if(Array.isArray(x))return x.map(patch);if(x&&typeof x==='object'){const z={};for(const[k,v]of Object.entries(x)){if(k==='expression'&&typeof v==='string'){let q=v;swaps.forEach(([a],i)=>q=q.replaceAll(a,'__B06_RULE_'+i+'__'));swaps.forEach(([,b],i)=>q=q.replaceAll('__B06_RULE_'+i+'__',b));z[k]=q;}else z[k]=patch(v);}if(z.type==='conditional'&&z.blocks[0]?.expression?.startsWith('b6Scan == b6Expected'))z.blocks[1].actions.push(when('(b6Kind == 0 && b6DepotReleased) || (b6Kind == 1 && b6OriginalReturned) || (b6Kind == 2 && b6TempRetrieved) || (b6Kind == 3 && b6Rubbish) || (b6Kind == 4 && b6Original4Returned) || (b6Kind == 5 && b6TempAtDepot)',[a('b6ErrorText','This outcome is already accepted. Inspect its recorded event; no duplicate movement was created.')]));return z;}return x;}
+for(const c of j.filter(c=>c.command==='proto.interaction.add')){const p=resolve(c.params),q=patch(p);if(kofiIDs.includes(p.id))q.actions[0].blocks[0].actions.unshift(a('b6NoTemp',true));if(JSON.stringify(p)!==JSON.stringify(q))run('proto.interaction.set',{id:p.id,index:0,trigger:q.trigger,actions:q.actions});}
+fs.writeFileSync(d+'custody-fixes-job.json',JSON.stringify({name:'batch',arguments:{document:m.document,label:'B06 · Explicit custody prerequisites and retained no-temp path',onError:'abort',commands:cs},out:d+'custody-fixes-result.json'}));console.log(JSON.stringify({changedInteractions:cs.length}));

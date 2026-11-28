@@ -1,0 +1,18 @@
+{
+  "findings": [
+    "F1",
+    "F2"
+  ],
+  "variables": [
+    "overdueFollowup",
+    "recoveryFailedAccess",
+    "recoveryConflict"
+  ],
+  "scenarioButtons": [
+    65913,
+    65915,
+    65917
+  ],
+  "checkpoint": "design/checkpoints/admin-b13/B13-before-finish-coverage.figcraft",
+  "newPrimaries": 0
+}

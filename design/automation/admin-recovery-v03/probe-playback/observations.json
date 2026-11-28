@@ -1,0 +1,22 @@
+[
+  {
+    "at": "2026-11-26T10:54:17.546Z",
+    "label": "A-before",
+    "path": "probe-playback/01-A-before.png"
+  },
+  {
+    "at": "2026-11-26T10:54:17.863Z",
+    "label": "B-after-next",
+    "path": "probe-playback/02-B-after-next.png"
+  },
+  {
+    "at": "2026-11-26T10:54:26.245Z",
+    "label": "A-after-native-Back",
+    "path": "probe-playback/03-A-after-native-Back.png"
+  },
+  {
+    "at": "2026-11-26T10:54:35.567Z",
+    "label": "B-count-two-retained",
+    "path": "probe-playback/04-B-count-two-retained.png"
+  }
+]

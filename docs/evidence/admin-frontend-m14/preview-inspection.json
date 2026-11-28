@@ -1,0 +1,368 @@
+{
+  "totalScreenshots": 45,
+  "independentlyInspected": 20,
+  "checkedAt": "2026-11-27T19:13:01.5782304Z",
+  "images": [
+    {
+      "width": 1024,
+      "name": "A65-1024.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "6a3f1dc6410dcd965ecaea86c59ead46ace61cedf8f6705bde326852e10be819"
+    },
+    {
+      "width": 390,
+      "name": "A65-390-scrolled.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "c8fe4e507c66db304206bd0dc42183a111774c70afc3df0a38c273614a499b61"
+    },
+    {
+      "width": 390,
+      "name": "A65-390.png",
+      "inspected": true,
+      "height": 1152,
+      "matchesInspectedBytes": true,
+      "sha256": "75ab78e1e80f11a41456307172be6be99e9d45e9be872bfaa447207a738695d4"
+    },
+    {
+      "width": 1440,
+      "name": "A65-invalid-case-required-fields.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "360b7f4a07f8bb9ca6ce36b0cccf7cfa3b1dee9b75a28345161a4989137485c8"
+    },
+    {
+      "width": 1024,
+      "name": "A66-1024.png",
+      "inspected": true,
+      "height": 1523,
+      "matchesInspectedBytes": true,
+      "sha256": "42f2cc4c28450a054fd514fabe0c9129ccae08f64792385effdef66ad117c4b3"
+    },
+    {
+      "width": 390,
+      "name": "A66-390-scrolled.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "075448499903db5ea4c55935558a3aff9dfb5ff3818090460ed7d75e489f81ac"
+    },
+    {
+      "width": 390,
+      "name": "A66-390.png",
+      "inspected": true,
+      "height": 1998,
+      "matchesInspectedBytes": true,
+      "sha256": "ff3130b552a8af13e38d17fa94dba79a9a0232539273b6b6d0d01d9fe25ad5c7"
+    },
+    {
+      "width": 1440,
+      "name": "A66-cleanup-failed-no-media-restore.png",
+      "inspected": false,
+      "height": 1822,
+      "matchesInspectedBytes": false,
+      "sha256": "93e4b9c1e631d892bbaea15122b0e02b933904a79b74281abcc73a581eee6599"
+    },
+    {
+      "width": 1440,
+      "name": "A66-concurrent-owner-overwrite-blocked.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "2003e9b48912bf95945cd203692f497dfa54afece87392dc6e93b110e18f1535"
+    },
+    {
+      "width": 1440,
+      "name": "A66-created-case-refresh.png",
+      "inspected": false,
+      "height": 1854,
+      "matchesInspectedBytes": false,
+      "sha256": "3140dd7f0d473bd6b83c5e40e07534e2353abc58678082742a6215f9b9b93a1e"
+    },
+    {
+      "width": 1440,
+      "name": "A66-failed-save-no-partial-case.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "4fd3ac605027fff533acab5dc0f74f39394383f33887ef1a2aa5fa48762042f2"
+    },
+    {
+      "width": 1440,
+      "name": "A66-missing-case-no-unrelated-record.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "82983d873159a40b7b9e113e755252340b8020c29c1bf8b38657d2c1ecea7538"
+    },
+    {
+      "width": 1440,
+      "name": "A66-no-service-customer-no-inherited-records.png",
+      "inspected": false,
+      "height": 1301,
+      "matchesInspectedBytes": false,
+      "sha256": "3637615c6b81b66557b7bcade2a6fe70fcce0e3a7ee66a67d47cac9dede75aaa"
+    },
+    {
+      "width": 1440,
+      "name": "A66-original-returned-temporary-still-owed.png",
+      "inspected": true,
+      "height": 1523,
+      "matchesInspectedBytes": true,
+      "sha256": "b3d1559a7cde350ff56837b65266af65fabb4c25ed3159fc4d94365026c3e3c3"
+    },
+    {
+      "width": 1440,
+      "name": "A66-read-only-private-notes-masked.png",
+      "inspected": false,
+      "height": 1611,
+      "matchesInspectedBytes": false,
+      "sha256": "0a16e9c2fd9c24dc19e0e491848cd5fed801fed61640f7345bcc4cb43a5968ef"
+    },
+    {
+      "width": 1440,
+      "name": "A66-reply-does-not-resolve-owed-handover.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "844809c32f44989634b0839b5c79809f40a133141cdd4fb18f95ecc847e28af0"
+    },
+    {
+      "width": 1440,
+      "name": "A66-resolved-after-actual-source-handovers.png",
+      "inspected": false,
+      "height": 1611,
+      "matchesInspectedBytes": false,
+      "sha256": "465e8acb615da3467771a03142098632135b6497c85d1587bab8feac4acf5cae"
+    },
+    {
+      "width": 1440,
+      "name": "A66-safe-recipient-preview-private-note-excluded.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "26ece966d2b41257b72004ef9f90a7dee3973d19fda3e3c79840ce695bdff0e2"
+    },
+    {
+      "width": 1440,
+      "name": "A66-schema11-to12-retained-records.png",
+      "inspected": false,
+      "height": 1699,
+      "matchesInspectedBytes": false,
+      "sha256": "903fb272a787ef603f47b0054c6341688c7fe1c755dc500c70db2fefb0d9769d"
+    },
+    {
+      "width": 1440,
+      "name": "A66-support-role-cannot-handover.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "eab2611af9e0d4b19f5579866b62ed8463633b118bdd29825d7ce48c99c70f62"
+    },
+    {
+      "width": 1024,
+      "name": "A67-1024.png",
+      "inspected": true,
+      "height": 993,
+      "matchesInspectedBytes": true,
+      "sha256": "63b92de42fbf1888b9b5e10b0b11985ed938dbf15d1baec1f3d013d8bc4499fa"
+    },
+    {
+      "width": 390,
+      "name": "A67-390-scrolled.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "24fe78712f7de3c41450792b938c95e7b4a9d4f0f0df89b6557eaf42863aa286"
+    },
+    {
+      "width": 390,
+      "name": "A67-390.png",
+      "inspected": true,
+      "height": 1122,
+      "matchesInspectedBytes": true,
+      "sha256": "da98fc4e4c26e500089949a3147e553c1a9c47592df4f9d58fd81ad1d2b6225d"
+    },
+    {
+      "width": 1440,
+      "name": "A67-Friday-proposal-unbooked-no-duplicate-charge.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "409d31a27b93e466a5a6d7f03ccf13ff767d3ceb0efc7677be37afb5aaccee5c"
+    },
+    {
+      "width": 1440,
+      "name": "A67-original-fulfilled-temporary-owed.png",
+      "inspected": false,
+      "height": 993,
+      "matchesInspectedBytes": false,
+      "sha256": "b1f1109d3f941e87cc0a4c3e952c8b21287de8f40a7ab7d0f7f7fbad89a6b4dc"
+    },
+    {
+      "width": 1440,
+      "name": "A67-unconfigured-Monday-proposal-blocked.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "fe32c23c0b79531becca19b1528dba62d117ec8f74bf91f1c570aab3d773d305"
+    },
+    {
+      "width": 1024,
+      "name": "A68-1024.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "32675ace133bc1ff12865b1e3336f1061c79e048d82a0a4929b4c448c51c2444"
+    },
+    {
+      "width": 390,
+      "name": "A68-390-scrolled.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "35f73833e2ba0f22453f2e0b88867c4726cc7f4ffabc849c09e7b286d9242763"
+    },
+    {
+      "width": 390,
+      "name": "A68-390.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "374ad93c3633a60f23df9700834f32f5ee4c981d8077895d0d11b941456a03a8"
+    },
+    {
+      "width": 1440,
+      "name": "A68-cancelled-queued-draft-no-business-effect.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "140c3f213010a7b76d8d08c36c6f0978c7d609c27c1201a969b07ac1aaa6b65d"
+    },
+    {
+      "width": 1440,
+      "name": "A68-correlated-retry-pending-original-failed.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "2c8618e3e156b411794d23adc5dd4bece83cf5d0e067aa3b0d1d1e665f39b56a"
+    },
+    {
+      "width": 1440,
+      "name": "A68-draft-recipient-preview.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "160d3a8316e8544a59b48b81fc81c7e272fbef1ba13321530979f764479a1738"
+    },
+    {
+      "width": 1440,
+      "name": "A68-duplicate-outcome-blocked.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "e049ddc6ad1bb13959c1421d9a29ab11871d4ca5d9280eb8cfce6b2d3bc55706"
+    },
+    {
+      "width": 1440,
+      "name": "A68-explicit-synthetic-delivery-only.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "df4591401df431cee880d9f851772555a5eb404b2b46531193655806387f55bc"
+    },
+    {
+      "width": 1440,
+      "name": "A68-historical-v1-message-unchanged.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "957af6202a30f6a4880724d3632a0f065a86cb162559b69a96ada41f6959cf10"
+    },
+    {
+      "width": 1440,
+      "name": "A68-private-template-variables-rejected.png",
+      "inspected": false,
+      "height": 900,
+      "matchesInspectedBytes": false,
+      "sha256": "f39d7ae769580985c3d648a7129ddf0f9c61842c2d495d00d37f8b2a9f6572c1"
+    },
+    {
+      "width": 1440,
+      "name": "A68-sent-is-delivery-unknown.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "c6a878365642faae797698b00f02ee30fc19ba5ccdc6bab540e72b5ad8ae4ccd"
+    },
+    {
+      "width": 1440,
+      "name": "A68-version-history-publication-proposal.png",
+      "inspected": false,
+      "height": 2391,
+      "matchesInspectedBytes": false,
+      "sha256": "775a1ff1c7a8f7614acd4e159af61cfd63df538b97426a2ee583f1670505a17f"
+    },
+    {
+      "width": 1024,
+      "name": "A69-1024.png",
+      "inspected": true,
+      "height": 2072,
+      "matchesInspectedBytes": true,
+      "sha256": "826475dd145dc6f32fb8a5b9a15a8029603b62fb1d2ee862c868bb3476319773"
+    },
+    {
+      "width": 390,
+      "name": "A69-390-scrolled.png",
+      "inspected": true,
+      "height": 900,
+      "matchesInspectedBytes": true,
+      "sha256": "a1c37db8cdb80f5efae58664ed274a6ed9787436b9cd8b273a14d497970a8f08"
+    },
+    {
+      "width": 390,
+      "name": "A69-390.png",
+      "inspected": true,
+      "height": 2903,
+      "matchesInspectedBytes": true,
+      "sha256": "c42cb9daaaf82caee4af6d7360dba3afba292107eb1ba89d027cccadbba3ea6a"
+    },
+    {
+      "width": 1440,
+      "name": "A69-physical-outcomes-shared-custody-retained.png",
+      "inspected": false,
+      "height": 1980,
+      "matchesInspectedBytes": false,
+      "sha256": "75b875a87e514dae7beb533864e3416b40c277c7a5d9caa60aca35c644018719"
+    },
+    {
+      "width": 1440,
+      "name": "A69-request-received-with-active-services.png",
+      "inspected": false,
+      "height": 2164,
+      "matchesInspectedBytes": false,
+      "sha256": "85c19b2e1eb56978637fbf59fd868e2d9dfd1cf22e64309cc31225834c61685f"
+    },
+    {
+      "width": 1440,
+      "name": "A69-service-identity-coordination-no-deletion.png",
+      "inspected": true,
+      "height": 2382,
+      "matchesInspectedBytes": true,
+      "sha256": "af2d0d335ae82112c7413b0f0dc8ef08e7f361003bc29f37090f7edd22021149"
+    },
+    {
+      "width": 1440,
+      "name": "A69-support-role-no-administrative-deletion.png",
+      "inspected": false,
+      "height": 1952,
+      "matchesInspectedBytes": false,
+      "sha256": "7c1db5695297fd2dbd358e9a96f4351cfdb0678756950b02812836a1699953ae"
+    }
+  ],
+  "scope": "20 actual previews opened: 10 main views, 5 compact scrolled views and 5 state proofs. Table clipping at horizontal scroll boundaries is intentional; final columns were reached by browser tests. Fixture-clock spacing corrected, readable wrapped headings/actions retained. No OS-keyboard, screen-reader, native runtime or FigCraft playback test claimed."
+}

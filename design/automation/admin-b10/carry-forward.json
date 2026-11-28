@@ -1,0 +1,21 @@
+{
+  "scope": "Focused B09 source/state review only; no repeated full audit",
+  "source": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft",
+  "sourceSHA256": "5fb294f1112e612fc5c9ebde7bdbf110b01047f45239b9e9d4fdcfc64bdf6f05",
+  "statesInspected": [
+    "A47-recorded-salary-payment.png",
+    "A48-partial-recovery.png",
+    "A48-partial-float-settlement.png",
+    "A49-original-transfer-after-duplicate.png"
+  ],
+  "findings": [
+    "Salary payment500 settles the1650 obligation once;1150 remains.",
+    "Advance recovery100 leaves200 separately from wages.",
+    "Float200 is accountable custody:120 supported+50 returned leaves30; no mandatory fuel process.",
+    "Internal500 transfer preserves company money and is not revenue/expense.",
+    "A49 source identifies recorded balances, unconfigured opening basis and physical cash not verified."
+  ],
+  "contradictionFound": false,
+  "priorDesignChanged": false,
+  "officeFuelBoundary": "Office-purchased/stored fuel, measured litre issues to vehicles; issue is not consumption. B11 held."
+}

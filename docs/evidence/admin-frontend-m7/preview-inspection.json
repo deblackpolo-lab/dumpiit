@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-27",
+  "type": "Static inspection of actual React/Chrome captures",
+  "files": [
+    {
+      "name": "A28-1024.png",
+      "sha256": "51ef2b2ed19208e4a9624f8efdb50e42a4401fc7ce4a5254d1ff69d5eb82858b",
+      "bytes": 109525
+    },
+    {
+      "name": "A29-1024.png",
+      "sha256": "273b8b019fed7069f048b639602c633d36434ac86a263c657aff77ef28226c0d",
+      "bytes": 89664
+    },
+    {
+      "name": "A30-1024.png",
+      "sha256": "53919461825a7b31933ea094c109886be15e8e454867a786eaf5480c7d453788",
+      "bytes": 56705
+    },
+    {
+      "name": "A31-1024.png",
+      "sha256": "70ac301bb7a567420097a8864d4a65f4c41557aa340c4b24396fb828a30f00c8",
+      "bytes": 89977
+    },
+    {
+      "name": "A32-1024.png",
+      "sha256": "6be3a794debde723ca7894586253d8b2886c68eead278e36d67a4883d515c34d",
+      "bytes": 64284
+    },
+    {
+      "name": "A33-1024.png",
+      "sha256": "1d8e6df1272696222d1f9b2b9e3a4bfd806fd51a46f7d367ee02d84eff68b00d",
+      "bytes": 136841
+    },
+    {
+      "name": "A28-390.png",
+      "sha256": "5fb1b21fab2cdaac9bac24a65ebbefcc0f93f8e63568863e6ce062069cf9dd5a",
+      "bytes": 64229
+    },
+    {
+      "name": "A29-390.png",
+      "sha256": "b9c3434cd912ae64e7fc62184163e3ef4336c2640140989348b7bed8f77f62a1",
+      "bytes": 78950
+    },
+    {
+      "name": "A30-390.png",
+      "sha256": "13a16ded56dc9a711b87e9edc4214c0f338dfdb3f860308c62d0e35eb32ca22b",
+      "bytes": 34844
+    },
+    {
+      "name": "A31-390.png",
+      "sha256": "c030e1417751f00222e1b4b998ac8529aea502882f24e3ee8b97e33f9ea9e59d",
+      "bytes": 82112
+    },
+    {
+      "name": "A32-390.png",
+      "sha256": "f83ec9a13a1c7ae0f9045f6d544048d35f8c86256bd3fca8390b18fdb8918a4c",
+      "bytes": 38959
+    },
+    {
+      "name": "A33-390.png",
+      "sha256": "b3091a110982e4f2a0eb76ac40660d01568d554f7404dcb54bd1c76c815a0a9c",
+      "bytes": 122877
+    },
+    {
+      "name": "A28-390-scrolled.png",
+      "sha256": "68693ec702660cd01cc31a3e66b057d70d7d1d6e69cb1a5f81274aea7ac00af7",
+      "bytes": 56289
+    },
+    {
+      "name": "A30-390-scrolled.png",
+      "sha256": "8ef2caa37c75f23c82e1b17f3bedd1e8d62998972e0515967162a8cfc94146b5",
+      "bytes": 33099
+    },
+    {
+      "name": "A32-390-scrolled.png",
+      "sha256": "abf027e148822d988a4522fb4202050c430a22f6c096b1f08eafa5dbf93f1d21",
+      "bytes": 36246
+    },
+    {
+      "name": "A31-DMP-M04-ready-not-returned.png",
+      "sha256": "a36e45b1fae7dc615282f46ba1e3d30637b67807d5ac72a2c14e160607e26060",
+      "bytes": 159089
+    },
+    {
+      "name": "A33-Ama-depot-release-only.png",
+      "sha256": "4b7b673bf22412093015d981ba5adebbf4cf52cc9b7236ae6795d3fa172a49e6",
+      "bytes": 170174
+    },
+    {
+      "name": "A33-Ama-independent-exchange-complete.png",
+      "sha256": "0315e5273f9c324c9d78f33045ab917913566c3ec7fb0436ab19fdaeaf7ead5a",
+      "bytes": 204280
+    },
+    {
+      "name": "A33-wrong-original-rejected.png",
+      "sha256": "9b0c5fe7f1f9442db511f43a9135c0e5d053ab076ef8044a6bff9ea0d89efd3c",
+      "bytes": 101108
+    }
+  ],
+  "findings": [
+    "Main labels and actions readable at1024px; compact forms wrap without page overflow.",
+    "Compact tables intentionally scroll within their container and retain the action column.",
+    "Original release and customer handover remain separate; temporary/rubbish/depot-intake events are separately visible.",
+    "Wrong-bin review presents a clear error and disables acceptance.",
+    "Normalised screenshot scroll/focus to avoid displaced fixed-navigation capture artifacts; modal evidence uses the actual viewport."
+  ],
+  "notClaimed": [
+    "Formal WCAG audit",
+    "Screen-reader testing",
+    "Native mobile or OS-keyboard testing",
+    "Physical-device scans"
+  ]
+}

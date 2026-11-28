@@ -1,0 +1,84 @@
+{
+  "id": "A10",
+  "route": "/areas/SUB-BA01",
+  "heading": "Area detail and coverage",
+  "text": "Area detail and coverageMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CommunitiesCoverageCalendarSpintex / BaatsonaSUB-BA01 · COM-SP01 · Configured sampleEdit coverageEffective configurationCoverageActiveEffective from2027-01-01Regular daysFridayWindow09:00–12:00RestrictionsGeneral waste example only; other eligibility unresolved (O4).Saved address context only. No geographic boundary or live map is configured; accepted addresses are retained.Open collection calendarPlanned changesNo future configuration changes.1 retained configuration versionsOutstanding physical work2 originals still owed · 1 temporary retrievalsInspect bin workCompany resources3 of 5 accepted collection reservations assigned. Assignments do not reserve these bookings twice.Yaw OwusuAvailable fixtureKwame AduCommitted to active workGA-2418-24Available fixtureGA-3260-24Unavailable for new workGA-DEMO-10Unavailable for new workGA-DEMO-11Unavailable for new work2 related assignment records. Compatibility requires the existing explicit job/vehicle fixture; availability alone grants no capacity.Open dispatchRelated bookingsRelated bookingsBooking / customerAccepted date / windowService / collectionActionCOL-M5-01Kofi Owusu2027-02-1509:00–12:00ConfirmedCompletedOpen booking COL-M5-01COL-M5-04Baatsona Clinic2027-02-15Completed 08:10ConfirmedCompletedOpen booking COL-M5-04COL-B01-03Adjoa Asare2027-02-1509:00–12:00ConfirmedNot startedOpen booking COL-B01-03COL-B01-04Kwesi Appiah2027-02-1509:00–12:00ConfirmedIn progressOpen booking COL-B01-04COL-B01-05Abena Addo2027-02-1509:00–12:00ConfirmedNot startedOpen booking COL-B01-05PAY-B01-06Kojo Addy2027-02-15Requested 11:00Needs resolutionNot confirmedOpen booking PAY-B01-06COL-SUB-AMA01Ama Mensah2027-02-0509:00–12:00ConfirmedCompletedOpen booking COL-SUB-AMA01COL-SUB-AMA02Ama Mensah2027-02-1209:00–12:00ConfirmedCompletedOpen booking COL-SUB-AMA02COL-SUB-AMA03Ama Mensah2027-02-1909:00–12:00ConfirmedNot startedOpen booking COL-SUB-AMA03Open filtered bookings",
+  "buttons": [
+    {
+      "text": "Edit coverage",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Communities",
+      "href": "/areas"
+    },
+    {
+      "text": "Coverage",
+      "href": "/areas/SUB-BA01"
+    },
+    {
+      "text": "Calendar",
+      "href": "/calendar?area=SUB-BA01"
+    },
+    {
+      "text": "Open collection calendar",
+      "href": "/calendar?area=SUB-BA01"
+    },
+    {
+      "text": "Inspect bin work",
+      "href": "/routes?view=bins"
+    },
+    {
+      "text": "Open dispatch",
+      "href": "/dispatch"
+    },
+    {
+      "text": "Open booking COL-M5-01",
+      "href": "/bookings/COL-M5-01"
+    },
+    {
+      "text": "Open booking COL-M5-04",
+      "href": "/bookings/COL-M5-04"
+    },
+    {
+      "text": "Open booking COL-B01-03",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Open booking COL-B01-04",
+      "href": "/bookings/COL-B01-04"
+    },
+    {
+      "text": "Open booking COL-B01-05",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "Open booking PAY-B01-06",
+      "href": "/bookings/PAY-B01-06"
+    },
+    {
+      "text": "Open booking COL-SUB-AMA01",
+      "href": "/bookings/COL-SUB-AMA01"
+    },
+    {
+      "text": "Open booking COL-SUB-AMA02",
+      "href": "/bookings/COL-SUB-AMA02"
+    },
+    {
+      "text": "Open booking COL-SUB-AMA03",
+      "href": "/bookings/COL-SUB-AMA03"
+    },
+    {
+      "text": "Open filtered bookings",
+      "href": "/bookings?area=SUB-BA01"
+    }
+  ],
+  "inputs": 0,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

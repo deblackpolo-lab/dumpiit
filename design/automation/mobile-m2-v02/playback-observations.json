@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-17T00:04:00.591Z",
+  "surface": "Existing Windows FigCraft native prototype presenter",
+  "method": "Sky window screenshots and single-click actions",
+  "observed": [
+    {
+      "path": "10 Home/Shop → Shop edit → Manual address → Map pin → Manual address",
+      "result": "Shop retains 8 Market Lane; map remains Market Ln; selected hierarchy is Spintex / Baatsona."
+    },
+    {
+      "path": "Shop manual Back → Shop selected → Use this location → 12 Shop",
+      "result": "Shop, 8 Market Lane, Mensah Stores and Spintex / Baatsona retained. Pay-as-you-go is a summary with no price sentence."
+    },
+    {
+      "path": "12 Shop Change → Home → 12 Home",
+      "result": "Home and 22 Baatsona Road retained with Spintex / Baatsona."
+    },
+    {
+      "path": "12 Home Choose bins",
+      "result": "Opens wide REVIEW ONLY 13 / BK-02 boundary; no bin-selection app screen, booking or payment."
+    },
+    {
+      "path": "10 Home edit → Manual address → Map pin → Manual address",
+      "result": "22 Baatsona Road survives switching; corrected hierarchy retained."
+    },
+    {
+      "path": "08 recovery → Send verification code → preset Paste code → Verify email → 12 restored",
+      "result": "Eligible Home pay-as-you-go draft restored with 22 Baatsona Road and Spintex / Baatsona, without new-registration celebration."
+    }
+  ],
+  "staticOnly": [
+    "Coverage mismatch/outside variants and retained blocked manual derivatives were inspected as PNGs and stored native interactions; their full paths were not click-replayed.",
+    "One attempted additional blocked-state playback was interrupted by user window input; no outcome is claimed."
+  ],
+  "notRun": [
+    "React Native or any app frontend runtime",
+    "Real OS keyboard, clipboard/autofill or Dynamic Type",
+    "Real OS permissions/location services",
+    "Screen reader/accessibility tree",
+    "Real authentication, email, booking, payment, providers or backend"
+  ]
+}

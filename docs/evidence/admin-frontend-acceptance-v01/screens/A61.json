@@ -1,0 +1,116 @@
+{
+  "id": "A61",
+  "route": "/income-ledger",
+  "heading": "Income and earned-revenue ledger",
+  "text": "Income and earned-revenue ledger28 Feb · Spintex / Baatsona · Updated 10:40OverviewIncomeAdjustmentsProfit & lossReportsSynthetic sources · 2027-02-01 to 2027-02-28 · Recorded/provisional basis · O7 unresolvedReporting periodReporting period presetCustomTodayThis weekThis monthThis yearSelected fixture dayFixture dayReport start dateReport end dateInclude undated source snapshots separatelyToday/week/month/year use the current clock. Future 2027 fixtures retain their actual dates. Undated snapshots are not attributed to a transaction period.Income source cohortAll separately labelled cohortsOperational sourceB07 financial studyIncome customerAll customersKofi OwusuBaatsona ClinicAdjoa AsareKwesi AppiahAbena AddoKojo AddyAma MensahMensah StoresEsi AddoReceipt and recognition statusRows use their accepted receipt/initiation dates. Retained receipt snapshots and subscription coverage do not establish earned revenue. Missing amounts and dates remain explicit.Operational source · Customer cash receipt · Verified / paidGH₵82.00 known subtotal · 3 source recordsB07 financial study · Customer cash receipt · Verified / paidGH₵100.00 known subtotal · 1 source recordsB07 financial study · Customer cash receipt · Pending verificationNot calculated · 2 amounts unavailable · 2 source recordsB07 financial study · Customer cash receipt · InitiatedNot calculated · 1 amounts unavailable · 1 source recordsB07 financial study · Customer cash receipt · FailedNot calculated · 1 amounts unavailable · 1 source recordsB07 financial study · Customer cash receipt · Verification unresolvedNot calculated · 1 amounts unavailable · 1 source recordsScroll horizontally for more columns.Source / cohortDate / basisCategory / statusRecorded amount / unitSource evidencePAY-B01-03Operational sourceCUS-B01-32027-02-15Accepted verification source timeCustomer cash receiptVerified / paidGH₵42.00ConfirmedSource detailsCOMMERCIAL-PAY-B01-03; booking COL-B01-03; period none. Recognition unresolved under O1/O7. SAMPLE-PRICE-01FIN-IMPORT-PAY-B01-03SUB-BA01Inspect PAY-B01-03PAY-B01-04Operational sourceCUS-B01-42027-02-15Accepted verification source timeCustomer cash receiptVerified / paidGH₵20.00ConfirmedSource detailsCOMMERCIAL-PAY-B01-04; booking COL-B01-04; period none. Recognition unresolved under O1/O7. FIN-IMPORT-PAY-B01-04SUB-BA01Inspect PAY-B01-04PAY-B01-06Operational sourceCUS-B01-62027-02-15Accepted verification source timeCustomer cash receiptVerified / paidGH₵20.00ConfirmedSource detailsCOMMERCIAL-PAY-B01-06; booking PAY-B01-06; period none. Recognition unresolved under O1/O7. FIN-IMPORT-PAY-B01-06SUB-BA01Inspect PAY-B01-06PAY-DEMO-FULL-07B07 financial studyCUS-MENSAH2027-02-15Accepted verification source timeCustomer cash receiptVerified / paidGH₵100.00ConfirmedSource detailsCOMMERCIAL-PAY-DEMO-FULL-07; booking none; period none. Recognition unresolved under O1/O7. B07 isolated financial study; no new business rate or bookingFIN-IMPORT-FULL-07SUB-BA01Inspect PAY-DEMO-FULL-07PAY-PEND-07B07 financial studyCUS-B01-32027-02-16Payment initiation time; not confirmed receiptCustomer cash receiptPending verificationPending / unconfirmedSource detailsCOMMERCIAL-PAY-PEND-07; booking none; period none. Recognition unresolved under O1/O7. B07 isolated financial study; no new business rate or bookingNo accepted verificationSUB-BA01Inspect PAY-PEND-07PAY-INIT-07B07 financial studyCUS-B01-32027-02-16Payment initiation time; not confirmed receiptCustomer cash receiptInitiatedPending / unconfirmedSource detailsCOMMERCIAL-PAY-INIT-07; booking none; period none. Recognition unresolved under O1/O7. B07 isolated financial study; no new business rate or bookingNo accepted verificationSUB-BA01Inspect PAY-INIT-07PAY-FAIL-07B07 financial studyCUS-B01-32027-02-16Payment initiation time; not confirmed receiptCustomer cash receiptFailedPending / unconfirmedSource detailsCOMMERCIAL-PAY-FAIL-07; booking none; period none. Recognition unresolved under O1/O7. B07 isolated financial study; no new business rate or bookingNo accepted verificationSUB-BA01Inspect PAY-FAIL-07PAY-VERIFY-07B07 financial studyCUS-B01-32027-02-16Payment initiation time; not confirmed receiptCustomer cash receiptPending verificationPending / unconfirmedSource detailsCOMMERCIAL-PAY-VERIFY-07; booking none; period none. Recognition unresolved under O1/O7. B07 isolated financial study; no new business rate or bookingNo accepted verificationSUB-BA01Inspect PAY-VERIFY-07PAY-UNRESOLVED-07B07 financial studyCUS-B01-32027-02-16Payment initiation time; not confirmed receiptCustomer cash receiptVerification unresolvedPending / unconfirmedSource detailsCOMMERCIAL-PAY-UNRESOLVED-07; booking none; period none. Recognition unresolved under O1/O7. B07 isolated financial study; no new business rate or bookingNo accepted verificationSUB-BA01Inspect PAY-UNRESOLVED-07",
+  "buttons": [
+    {
+      "text": "Inspect PAY-B01-03",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-B01-04",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-B01-06",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-DEMO-FULL-07",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-PEND-07",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-INIT-07",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-FAIL-07",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-VERIFY-07",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect PAY-UNRESOLVED-07",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Overview",
+      "href": "/financial-overview"
+    },
+    {
+      "text": "Income",
+      "href": "/income-ledger"
+    },
+    {
+      "text": "Adjustments",
+      "href": "/financial-adjustments"
+    },
+    {
+      "text": "Profit & loss",
+      "href": "/profit-loss"
+    },
+    {
+      "text": "Reports",
+      "href": "/reports"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "PAY-B01-04",
+      "href": "/payments/PAY-B01-04"
+    },
+    {
+      "text": "PAY-B01-06",
+      "href": "/payments/PAY-B01-06"
+    },
+    {
+      "text": "PAY-DEMO-FULL-07",
+      "href": "/payments/PAY-DEMO-FULL-07"
+    },
+    {
+      "text": "PAY-PEND-07",
+      "href": "/payments/PAY-PEND-07"
+    },
+    {
+      "text": "PAY-INIT-07",
+      "href": "/payments/PAY-INIT-07"
+    },
+    {
+      "text": "PAY-FAIL-07",
+      "href": "/payments/PAY-FAIL-07"
+    },
+    {
+      "text": "PAY-VERIFY-07",
+      "href": "/payments/PAY-VERIFY-07"
+    },
+    {
+      "text": "PAY-UNRESOLVED-07",
+      "href": "/payments/PAY-UNRESOLVED-07"
+    }
+  ],
+  "inputs": 7,
+  "rows": 9,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

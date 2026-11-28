@@ -1,0 +1,298 @@
+{
+  "date": "2026-11-27",
+  "milestone": "Admin A56–A59",
+  "captured": 35,
+  "selectedOpenedAndInspected": 21,
+  "scope": "Eight main1024/390 views, four compact horizontally scrolled tables and nine selected source/error/count/return states opened with the local image viewer. Other14 images have browser assertions but were not independently visually inspected.",
+  "timing": "Inspection spans the27-case fuel/workforce run, final full suite and final3-case presentation correction recaptures. Some repeated captures replace generated IDs/time text; this is visual inspection of the final interface, not a byte-for-byte review of every repeated capture. Corrected count and return source labels were reopened after their final recapture.",
+  "observedAndCorrected": [
+    "Reused existing toolbar and paired-form layout instead of unstyled stacked filter/form containers.",
+    "Removed inapplicable outcome actions from completed request rows to reduce excessive compact table height.",
+    "Replaced raw internal transition names with readable statuses.",
+    "Kept tables in the incumbent focusable horizontal scroll containers, with last-column bounds and ArrowRight keyboard checks.",
+    "Replaced the generic Vehicle destination fallback for count corrections with an explicit quantity-correction label and signed litres; usable returns identify Vehicle as their source."
+  ],
+  "remaining": "Long tables/forms intentionally scroll; general visual polishing is deferred. Selected previews show readable purpose headings, labels, blocked/error states and quantity summaries without page overflow. No native, OS-keyboard or screen-reader certification is claimed.",
+  "previews": [
+    {
+      "file": "A56-1024.png",
+      "bytes": 137261,
+      "width": 1024,
+      "height": 1978,
+      "sha256": "2031413f55e857518f2fcf41447f9be26c5e70de9f45379deefaf5b3946966e5",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A56-390-scrolled.png",
+      "bytes": 38261,
+      "width": 390,
+      "height": 900,
+      "sha256": "32d411742c4146dd915604d59b0f32e29435595bb009924cdd437703ad761649",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A56-390.png",
+      "bytes": 105970,
+      "width": 390,
+      "height": 2438,
+      "sha256": "39dddae5a8792010e50c21e540f398a435bd3cbd0d8430efa9cd686c7da7a3e1",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A56-office40-consumption-unmeasured.png",
+      "bytes": 174514,
+      "width": 1440,
+      "height": 1866,
+      "sha256": "4d8f0237f8c6f044af6605635cefba46dbfd2d859d04a556fa3f7f71300dc8df",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A56-transfer34-875-plus5-125.png",
+      "bytes": 187436,
+      "width": 1440,
+      "height": 2066,
+      "sha256": "a6dd2876b982cad110be43b711f10a5faa9b4aa146bac06b1920acbc470004ff",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A57-1024.png",
+      "bytes": 136650,
+      "width": 1024,
+      "height": 1975,
+      "sha256": "1dacd339c13d1a27db940eb2fe07fc7a97dd648db927638d11ef49288995173e",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A57-390-scrolled.png",
+      "bytes": 40996,
+      "width": 390,
+      "height": 900,
+      "sha256": "f599aef6370cee555fc3b14f4a093d6e990c7a4ebbc446e5a3fb6abbebd974bb",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A57-390.png",
+      "bytes": 82743,
+      "width": 390,
+      "height": 2196,
+      "sha256": "0622eb70fdf372dcf40f260e05dcacb6334fcc318b8fa5a3df90a678c4379b38",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A57-accepted60-one-source.png",
+      "bytes": 162474,
+      "width": 1440,
+      "height": 1759,
+      "sha256": "75f9288658c09989909d19e35a73d0784bc4a9a2a8a27501f6896986b5b70df9",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A57-associated-A45-same60.png",
+      "bytes": 165212,
+      "width": 1440,
+      "height": 1779,
+      "sha256": "0e47ea81470ed9b7e06eb713c9a93a327dc17b4abb317f4b88defa74d58d7af8",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A57-duplicate-receipt-blocked.png",
+      "bytes": 127610,
+      "width": 1440,
+      "height": 900,
+      "sha256": "4d6110c400102283216c47865d41c2182c6053d684a693714d421660c8f55a9b",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A57-linked-existing300-cashbook.png",
+      "bytes": 264351,
+      "width": 1440,
+      "height": 3527,
+      "sha256": "77410afdd10cb4e3c9c102cc1406ac0f6f1e8f391beaceecc2207524bf038df8",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A57-paid300-no-physical-receipt.png",
+      "bytes": 136035,
+      "width": 1440,
+      "height": 1579,
+      "sha256": "d02103b86cc59128de930645cc2581fede961f05269fc4a0a10f521ebd12abb5",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A57-partial30-125-rejected0-125.png",
+      "bytes": 165124,
+      "width": 1440,
+      "height": 1759,
+      "sha256": "3a034c73beba64f741444b0671c0210be4133dca953606504831099fab88cf94",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-1024.png",
+      "bytes": 113465,
+      "width": 1024,
+      "height": 1870,
+      "sha256": "800b9377c09b55b0f72b0ff55687af34a9d7240b8384507dc38624fb128fec6a",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A58-390-scrolled.png",
+      "bytes": 42566,
+      "width": 390,
+      "height": 900,
+      "sha256": "718759d7ea9ef2e4ff994d9c2842b53dbd00e1e572a8cd7c703430f6cced4402",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A58-390.png",
+      "bytes": 81737,
+      "width": 390,
+      "height": 2111,
+      "sha256": "62fd333c7b5e21fef6e8b8058bb007319243d6ab817bfc8fa851f8d133fd2d48",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A58-duplicate-issue-blocked.png",
+      "bytes": 122556,
+      "width": 1440,
+      "height": 900,
+      "sha256": "bccb53bcdbb7b0ca8e74e27d6d28589d6614732222d604511bf84e5531457f0b",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-failed-save-keeps60.png",
+      "bytes": 109167,
+      "width": 1440,
+      "height": 900,
+      "sha256": "b4d76bc39ea3010bddd53e9b6f058c54ab6dfd48b2602bf4ed6d5854ed03f86d",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-first-vehicle-history12.png",
+      "bytes": 126354,
+      "width": 1440,
+      "height": 1243,
+      "sha256": "704bffcc890fb9813401309ad9d9a2e0ad2d885edac1594da6417274da660aa4",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-independent12-and8.png",
+      "bytes": 161424,
+      "width": 1440,
+      "height": 1810,
+      "sha256": "9eac14f00c9974797522d050b1f168c73340035c4d7c9a6a1eabec2ea4f1bc39",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-insufficient41-available40.png",
+      "bytes": 116324,
+      "width": 1440,
+      "height": 900,
+      "sha256": "cbb98507df1b444e7aa2d673f741c476ab7e456a61e487a9ea69d4fb4ae09d05",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A58-pending12-keeps60.png",
+      "bytes": 140145,
+      "width": 1440,
+      "height": 1702,
+      "sha256": "8cf8cfcd83c2f833dee5c93dc7900718651cc284a1418fa7ed7e60da6ea5f7b4",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-read-only-confirm-denied.png",
+      "bytes": 54051,
+      "width": 1440,
+      "height": 900,
+      "sha256": "16c666df91cfde4badc7b0ffb984fe4694ee134ddc619506884534a905edd06a",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A58-uncertain-no-blind-retry.png",
+      "bytes": 121142,
+      "width": 1440,
+      "height": 900,
+      "sha256": "48e11300cca6e722f1092cf23bcce7c8c7b8d26dc07f25e9e75f2f8400c339af",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A58-unknown-real-eligibility-blocked.png",
+      "bytes": 111460,
+      "width": 1440,
+      "height": 900,
+      "sha256": "d6f7040ae99aaf4594a1361d92d3f7f1f5349c279ce0770d8ef6e4f522fe6c07",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A58-usable-return2.png",
+      "bytes": 208991,
+      "width": 1440,
+      "height": 2302,
+      "sha256": "f9adc6b057dd4931ee080e1b834343d5ff654316435f41c93b9130d48aad31a3",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A59-1024.png",
+      "bytes": 159158,
+      "width": 1024,
+      "height": 2435,
+      "sha256": "3fb0167414d322dffe2dbea76b74596ff00ee7244e6bf3573251c291c953377c",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A59-390-scrolled.png",
+      "bytes": 36136,
+      "width": 390,
+      "height": 900,
+      "sha256": "e9c603ca5ecf8e7e1f17711c801d5b59ef6f589b9a7d0d67f08c9cba9f5f5987",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A59-390.png",
+      "bytes": 134008,
+      "width": 390,
+      "height": 2970,
+      "sha256": "707b58a5028edebd0ceaef95531aa22909673a97b8cb90787c9749db6f8c5014",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A59-authorised-correction38.png",
+      "bytes": 208647,
+      "width": 1440,
+      "height": 2560,
+      "sha256": "84fe1142d5e83cf8d0bc371f039863595153f718d513228222cc2e3ad032497e",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A59-count40-measured38-ledger40.png",
+      "bytes": 190846,
+      "width": 1440,
+      "height": 2395,
+      "sha256": "4d54791a2468ddd2adb5c3574f988854dd3976028b3778c5f209e7d350aff6d3",
+      "selectedForVisualInspection": true
+    },
+    {
+      "file": "A59-duplicate-correction-rejected.png",
+      "bytes": 113998,
+      "width": 1440,
+      "height": 900,
+      "sha256": "093e0db7e295b6f701919bd769882334c3f08e698e396c72e6b3f28ef7e54097",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A59-handover-retains-open-variance.png",
+      "bytes": 155996,
+      "width": 1440,
+      "height": 1561,
+      "sha256": "e887a39d65209406c1770f87b2341d4f5624c01b64c19fef259d376558c81396",
+      "selectedForVisualInspection": false
+    },
+    {
+      "file": "A59-stale-count-keeps39.png",
+      "bytes": 111511,
+      "width": 1440,
+      "height": 900,
+      "sha256": "19845768a74af2924af5b56e60ae15b31b391d326d44e8b27f0e85aea54ff9de",
+      "selectedForVisualInspection": true
+    }
+  ]
+}

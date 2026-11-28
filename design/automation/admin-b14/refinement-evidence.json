@@ -1,0 +1,20 @@
+{
+  "changedCallbacks": 181,
+  "newAuditRows": 12,
+  "originalAuditRowsRetained": 18,
+  "newMasters": 0,
+  "immutableEvents": [
+    "AUD-B14-ACCESS-CANCEL-01",
+    "AUD-B14-ACCESS-REVOKE-01",
+    "AUD-B14-CONTACT-V2-01",
+    "AUD-B14-SCHED-RETRY-01"
+  ],
+  "snapshots": [
+    "cancelledPermissionReason",
+    "revokedPermissionReason",
+    "publishedContactValue",
+    "recordedJobReason"
+  ],
+  "importConfirmationBound": 70649,
+  "disabledInstance": 71300
+}

@@ -1,0 +1,56 @@
+{
+  "observedAt": "2026-11-25T09:02:01.2836865Z",
+  "processes": [
+    {
+      "Id": 16332,
+      "ProcessName": "figcraft",
+      "Responding": true,
+      "CPU": 1250.765625,
+      "WorkingSet64": 1602899968,
+      "PrivateMemorySize64": 2861121536,
+      "StartTime": "2026-11-23T13:48:33.0730495+00:00",
+      "MainWindowTitle": ""
+    },
+    {
+      "Id": 19656,
+      "ProcessName": "figcraft-cli",
+      "Responding": true,
+      "CPU": 0.03125,
+      "WorkingSet64": 24195072,
+      "PrivateMemorySize64": 1572864,
+      "StartTime": "2026-11-25T08:29:01.7607476+00:00",
+      "MainWindowTitle": ""
+    },
+    {
+      "Id": 25012,
+      "ProcessName": "figcraft-cli",
+      "Responding": true,
+      "CPU": 0.359375,
+      "WorkingSet64": 22192128,
+      "PrivateMemorySize64": 2461696,
+      "StartTime": "2026-11-24T20:37:44.3932464+00:00",
+      "MainWindowTitle": ""
+    }
+  ],
+  "commandLines": [
+    {
+      "ProcessId": 16332,
+      "CommandLine": "\"C:\\Users\\Nana Kwadwo\\AppData\\Local\\Programs\\ArtCraft\\FigCraft\\figcraft.exe\" "
+    }
+  ],
+  "memory": [
+    {
+      "TotalVisibleMemorySize": 16585300,
+      "FreePhysicalMemory": 5037128
+    }
+  ],
+  "listener": [],
+  "crashes": [
+    {
+      "TimeCreated": "2026-11-25T08:47:53.6389106+00:00",
+      "Id": 1001,
+      "ProviderName": "Windows Error Reporting",
+      "Message": "Fault bucket 2259086946052923420, type 5\r\nEvent Name: AppHangB1\r\nResponse: Not available\r\nCab Id: 0\r\n\r\nProblem signature:\r\nP1: figcraft.exe\r\nP2: 0.18.1.0\r\nP3: 6af50e57\r\nP4: cc43\r\nP5: 134217728\r\nP6: \r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\nAttached files:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.3b502e6c-18d8-4d10-9a50-5a4c04dd1252.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.dda47b5e-3123-43fc-aba0-a2ef303ef626.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.c160e6e9-b6af-46c6-a45d-3fae80ef6cdb.tmp.txt\r\n\\\\?\\C:\\Users\\Nana Kwadwo\\AppData\\Local\\Temp\\WER.881e4ce7-7f10-42ff-bd2e-8fdf0ee604f3.tmp.appcompat.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.9b5cc7a3-d763-4216-8699-39001e7c2164.tmp.xml\r\n\r\nThese files may be available here:\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\ReportArchive\\AppHang_figcraft.exe_e6c09173c14bd8241ac16575eef89ed5ca198ea6_a160d729_85dcfe94-744b-4420-8010-a83d5ceb149d\r\n\r\nAnalysis symbol: \r\nRechecking for solution: 0\r\nReport Id: 7a44bf33-1bf3-40ee-a893-45d6646e5a1f\r\nReport Status: 268435456\r\nHashed bucket: c8bd384d72353b441f59e39bb834e01c\r\nCab Guid: 0"
+    }
+  ]
+}

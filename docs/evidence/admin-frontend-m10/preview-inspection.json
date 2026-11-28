@@ -1,0 +1,278 @@
+{
+  "source": "Installed Chrome; actual coded React frontend, not FigCraft or native mobile",
+  "scope": "28 captures opened and inspected during milestone; final focused run regenerated them. Reopened affected final table and pending-list captures.",
+  "checks": [
+    "Readable purpose headings/labels and wrapped controls",
+    "Contained horizontal table scroll; last financial columns reachable and no sticky data overlap",
+    "Current obligations, paid/unpaid and exact source evidence",
+    "Advance/float arithmetic and distinct spending/return states",
+    "Confirmed funding removed from pending; unsettled float30 retained",
+    "Unknown opening balance leaves aggregate unresolved",
+    "No page-width overflow in tested1024/390 defaults; main A01–A03 also checked1440/1366"
+  ],
+  "remaining": [
+    "Wide data tables require horizontal scrolling",
+    "Long functional source/history views use vertical scrolling",
+    "Broad visual polish deferred by owner"
+  ],
+  "notClaimed": [
+    "Formal WCAG certification",
+    "Screen-reader testing",
+    "Native mobile/runtime or OS-keyboard testing",
+    "FigCraft playback"
+  ],
+  "captures": [
+    {
+      "file": "A46-1024.png",
+      "width": 1024,
+      "height": 900,
+      "bytes": 53629,
+      "sha256": "d5aea3df832f8140daa0fd8ed6cc81eb5c7ea8b41ccfa34275f8223ce244068f",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A46-390-scrolled.png",
+      "width": 390,
+      "height": 900,
+      "bytes": 31219,
+      "sha256": "12af584ba021480efb46aed91511a40cb4909febbd3e797c092c749b45d96ca2",
+      "inspected": true,
+      "kind": "Contained compact table at last columns"
+    },
+    {
+      "file": "A46-390.png",
+      "width": 390,
+      "height": 900,
+      "bytes": 35930,
+      "sha256": "a76ea8f833413c88f39c40e14cdf6213b1822ae427df3fb1f539ca2cd9766ac4",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A47-1024.png",
+      "width": 1024,
+      "height": 2609,
+      "bytes": 183320,
+      "sha256": "59725132102a352c3c2e58edae4e19297cb72306feaa6c67f1f8d1e69dfddc92",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A47-390.png",
+      "width": 390,
+      "height": 3524,
+      "bytes": 172110,
+      "sha256": "3bf32c6e8da27826d7de578a9e159d2cf9b926930d2c75a18fc485c5a872ba21",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A47-duplicate500-rejected.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 125688,
+      "sha256": "08339deb148c852f1b2321d198bb3e88c39c7671c742576de1e1d60527bd8adc",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A47-failed-save-no-salary-payment.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 127582,
+      "sha256": "b4a7520100a74bd04e629f8d27c621939c085de4ec07e3efabe347a997763d1a",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A47-future-draft-no-salary.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 83565,
+      "sha256": "2bb7359fa5a88b09d83e5e7862ff89f93a94fa9155da3707409d94138edc2eae",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A47-original-correction-retained.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 115716,
+      "sha256": "b59dc7968b4d37fbf775f56144099c68e2f90fe172ab474d9042e1b0a6ac49dc",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A47-salary500-unpaid1150.png",
+      "width": 1440,
+      "height": 2965,
+      "bytes": 237045,
+      "sha256": "de32dff4871ee2c9f9659da51d62bdd51b4e4b2fd7c9994fd3d184a602d44809",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A48-1024.png",
+      "width": 1024,
+      "height": 2917,
+      "bytes": 209841,
+      "sha256": "207492deb654c3ab0fe7beb84168bc0dc071b9ed5cbc9291a7f213fffb13e234",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A48-390.png",
+      "width": 390,
+      "height": 4268,
+      "bytes": 206167,
+      "sha256": "c6baf2666e55a78fb6d2d48f1d27af3d7eaee80937b1a827b2e8851e1678c4ed",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A48-advance300-recovery100-outstanding200.png",
+      "width": 1440,
+      "height": 2162,
+      "bytes": 176845,
+      "sha256": "6f6587fc4fe143c79e24c258f9261e3cda982487fc9c64b28325737ded5d5354",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A48-float200-spent120-return50-unsettled30.png",
+      "width": 1440,
+      "height": 2754,
+      "bytes": 208885,
+      "sha256": "1194eada94dc6643b9da2378a936f2feb7f454922d9e84b5f89b6893ec74f3c9",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A48-uncertain-float-no-settlement.png",
+      "width": 1440,
+      "height": 2283,
+      "bytes": 184802,
+      "sha256": "2c081afb85e6cad2a71915123d2f0e1c7e2deadad4088e0fd89aada7b9c939fc",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-1024.png",
+      "width": 1024,
+      "height": 3378,
+      "bytes": 220675,
+      "sha256": "8d75697d4ecb8ec1be56b1e7ffafee11f4e73f640ece13e94ec4b4a508d0a17d",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A49-390-scrolled.png",
+      "width": 390,
+      "height": 900,
+      "bytes": 29414,
+      "sha256": "46c99bd9cc5ac3d1eca1bb595fc55ed4cda96a31981e429223647c6c351022c9",
+      "inspected": true,
+      "kind": "Contained compact table at last columns"
+    },
+    {
+      "file": "A49-390.png",
+      "width": 390,
+      "height": 4054,
+      "bytes": 199703,
+      "sha256": "0f5eaf506f8ae3a1c53c3953d8b9842f811503a1fdf51b1ce7c06580abd3ffbb",
+      "inspected": true,
+      "kind": "Main coded screen"
+    },
+    {
+      "file": "A49-account-only-masked-staff.png",
+      "width": 1440,
+      "height": 3393,
+      "bytes": 255534,
+      "sha256": "34094eb1b2e74f89e79531f4987361d29082f3a46e25e13af69abe05370a5856",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-duplicate-transfer-rejected.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 113751,
+      "sha256": "d3bddc7b5a35afe8b8329f7938a86660daeb432ddb9822a7ff9c23f99699cfc5",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-existing-supplier2000-source.png",
+      "width": 1440,
+      "height": 2356,
+      "bytes": 195212,
+      "sha256": "08cb8c88a637cb5fab34ed8d998fd13ca94a34406f83aab0a8a0ac22d51611c1",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-failed-transfer-no-movement.png",
+      "width": 1440,
+      "height": 3725,
+      "bytes": 275601,
+      "sha256": "bc09b15e38a565301215f38ec96804981d4886e7aaccc08cabc8a03637c82d4d",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-linked-existing-payment180.png",
+      "width": 1440,
+      "height": 2356,
+      "bytes": 195009,
+      "sha256": "e100905c9bb88a9319638f53e549e773aa957146c2f28a43aa9e4a8f837a3257",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-net139-no-extra-sale.png",
+      "width": 1440,
+      "height": 2356,
+      "bytes": 194972,
+      "sha256": "97e025298e3fd7ac364c98dd64eb68b02bc872fa76f1f7eedb6d1d0b40e3b6e3",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-opening-unconfigured-total-unresolved.png",
+      "width": 1440,
+      "height": 3871,
+      "bytes": 283545,
+      "sha256": "ee74179516e83f4e29fc8ad607164b49dfdbe16700744c47e69c930f7a5ad27d",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-owner-funding100-not-revenue.png",
+      "width": 1440,
+      "height": 4286,
+      "bytes": 299777,
+      "sha256": "bebba267a5d88743a0e1daa3bdcf3fb6dca1babe5a65d3ff8db3de48186f258d",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-transfer500-conserved.png",
+      "width": 1440,
+      "height": 3920,
+      "bytes": 289250,
+      "sha256": "6c5e5dc85e9ecb696ba92b7845e73fdb223267f20869d540531ba5725f75d0b7",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    },
+    {
+      "file": "A49-unsettled-float30.png",
+      "width": 1440,
+      "height": 3860,
+      "bytes": 287371,
+      "sha256": "a25a3c25531a9f8906710bcd84906e7c2c064230ece9c46dfe3129ab84cadfa1",
+      "inspected": true,
+      "kind": "Functional source/action/state proof"
+    }
+  ]
+}

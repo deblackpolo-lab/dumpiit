@@ -1,0 +1,118 @@
+{
+  "restored": 16,
+  "passed": 16,
+  "bindings": [
+    {
+      "id": 42231,
+      "name": "b8historyOutcome",
+      "expected": "VariableID:1459",
+      "actual": "VariableID:1459",
+      "pass": true
+    },
+    {
+      "id": 37810,
+      "name": "b8repairPaymentLine",
+      "expected": "VariableID:1497",
+      "actual": "VariableID:1497",
+      "pass": true
+    },
+    {
+      "id": 38034,
+      "name": "b8expDate",
+      "expected": "VariableID:1474",
+      "actual": "VariableID:1474",
+      "pass": true
+    },
+    {
+      "id": 38743,
+      "name": "b8baseDeliveryText",
+      "expected": "VariableID:1507",
+      "actual": "VariableID:1507",
+      "pass": true
+    },
+    {
+      "id": 38759,
+      "name": "b8newDeliveryText",
+      "expected": "VariableID:1508",
+      "actual": "VariableID:1508",
+      "pass": true
+    },
+    {
+      "id": 38775,
+      "name": "b8fuelDeliveryText",
+      "expected": "VariableID:1509",
+      "actual": "VariableID:1509",
+      "pass": true
+    },
+    {
+      "id": 39209,
+      "name": "b8repairPaymentLine",
+      "expected": "VariableID:1497",
+      "actual": "VariableID:1497",
+      "pass": true
+    },
+    {
+      "id": 39433,
+      "name": "b8expDate",
+      "expected": "VariableID:1474",
+      "actual": "VariableID:1474",
+      "pass": true
+    },
+    {
+      "id": 40142,
+      "name": "b8baseDeliveryText",
+      "expected": "VariableID:1507",
+      "actual": "VariableID:1507",
+      "pass": true
+    },
+    {
+      "id": 40158,
+      "name": "b8newDeliveryText",
+      "expected": "VariableID:1508",
+      "actual": "VariableID:1508",
+      "pass": true
+    },
+    {
+      "id": 40174,
+      "name": "b8fuelDeliveryText",
+      "expected": "VariableID:1509",
+      "actual": "VariableID:1509",
+      "pass": true
+    },
+    {
+      "id": 40577,
+      "name": "b8repairPaymentLine",
+      "expected": "VariableID:1497",
+      "actual": "VariableID:1497",
+      "pass": true
+    },
+    {
+      "id": 40765,
+      "name": "b8expDate",
+      "expected": "VariableID:1474",
+      "actual": "VariableID:1474",
+      "pass": true
+    },
+    {
+      "id": 41383,
+      "name": "b8baseDeliveryText",
+      "expected": "VariableID:1507",
+      "actual": "VariableID:1507",
+      "pass": true
+    },
+    {
+      "id": 41399,
+      "name": "b8newDeliveryText",
+      "expected": "VariableID:1508",
+      "actual": "VariableID:1508",
+      "pass": true
+    },
+    {
+      "id": 41415,
+      "name": "b8fuelDeliveryText",
+      "expected": "VariableID:1509",
+      "actual": "VariableID:1509",
+      "pass": true
+    }
+  ]
+}

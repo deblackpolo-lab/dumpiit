@@ -1,0 +1,1598 @@
+{
+  "previousPath": "design/automation/mobile-m4-37-42-v02/screen-ids.json",
+  "C": {
+    "Canvas": "#070707",
+    "Surface": "#191919",
+    "Raised": "#242424",
+    "Text": "#F6F6F6",
+    "Supporting": "#B9B9B9",
+    "Placeholder": "#A3A3A3",
+    "ControlOutline": "#6F6F6F",
+    "Divider": "#424242",
+    "Success": "#67D578"
+  },
+  "lib": {
+    "icons": {
+      "home": 351,
+      "calendar": 355,
+      "stack-2": 360,
+      "user": 364,
+      "bell": 367,
+      "arrow-left": 370,
+      "arrow-right": 374,
+      "shield-lock": 378,
+      "check": 382,
+      "exclamation-circle": 384,
+      "x": 388,
+      "mail": 391
+    },
+    "buttons": {
+      "Primary": 394,
+      "Pressed": 396,
+      "Loading": 398,
+      "Disabled": 400,
+      "Secondary": 402,
+      "Text": 404,
+      "Back": 406
+    },
+    "fields": {
+      "Default": 411,
+      "Focused": 415,
+      "Error": 419
+    },
+    "code": 423,
+    "art": 436,
+    "bag": 438,
+    "palette": {
+      "Canvas": "#070707",
+      "Surface": "#191919",
+      "Raised": "#242424",
+      "Text": "#F6F6F6",
+      "Supporting": "#B9B9B9",
+      "Placeholder": "#A3A3A3",
+      "ControlOutline": "#6F6F6F",
+      "Divider": "#424242",
+      "Success": "#67D578"
+    },
+    "roles": {
+      "Brand": [
+        30,
+        "Bold",
+        40
+      ],
+      "Heading": [
+        28,
+        "Bold",
+        36
+      ],
+      "Section": [
+        22,
+        "SemiBold",
+        30
+      ],
+      "Body": [
+        16,
+        "Regular",
+        24
+      ],
+      "Action": [
+        16,
+        "SemiBold",
+        24
+      ],
+      "Label": [
+        14,
+        "Medium",
+        20
+      ],
+      "Supporting": [
+        14,
+        "Regular",
+        20
+      ],
+      "Tab": [
+        12,
+        "Medium",
+        18
+      ]
+    },
+    "officialLogo": {
+      "component": 1489,
+      "image": 1490,
+      "instances": {
+        "mainSplash": 1491,
+        "sessionUnavailable": 1493,
+        "compactSplash": 1495
+      },
+      "source": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/dumpiit-official-logo-source.png",
+      "approval": "Logo direction approved; M1 visual approval pending"
+    }
+  },
+  "pages": {
+    "main": "m11Pagemain",
+    "states": "m11Pagestates",
+    "readers": "m11Pagereaders",
+    "sheets": "m11Pagesheets",
+    "studies": "m11Pagestudies",
+    "overview": "m11Pageoverview",
+    "review": "m11Pagereview"
+  },
+  "vars": {
+    "RequestSubmitted": "m11vRequestSubmitted",
+    "IdentityVerified": "m11vIdentityVerified",
+    "Code": "m11vCode",
+    "CodeError": "m11vCodeError",
+    "FailSubmit": "m11vFailSubmit",
+    "FailIdentity": "m11vFailIdentity",
+    "SheetFrom": "m11vSheetFrom",
+    "RequestRef": "m11vRequestRef",
+    "RequestDate": "m11vRequestDate"
+  },
+  "defaults": {
+    "RequestSubmitted": false,
+    "IdentityVerified": false,
+    "Code": "",
+    "CodeError": "",
+    "FailSubmit": false,
+    "FailIdentity": false,
+    "SheetFrom": 0,
+    "RequestRef": "DEL-027",
+    "RequestDate": "15 Feb 2027 · 12:40"
+  },
+  "screens": [
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "main",
+      "variant": "",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagemain",
+      "actions": {
+        "back": "m11n10",
+        "privacy": "m11n16",
+        "collection": "m11n20",
+        "subscription": "m11n24",
+        "washing": "m11n28",
+        "bins": "m11n32",
+        "data": "m11n36",
+        "app": "m11n40",
+        "support": "m11n44"
+      },
+      "live": true,
+      "root": "m11n0",
+      "heading": "m11n11",
+      "viewport": "m11n12",
+      "body": "m11n13"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "main",
+      "variant": "",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagemain",
+      "actions": {
+        "back": "m11n57",
+        "next": "m11n62",
+        "support": "m11n86",
+        "cancel": "m11n87"
+      },
+      "live": true,
+      "root": "m11n47",
+      "heading": "m11n58",
+      "viewport": "m11n59",
+      "body": "m11n60",
+      "scenario": "outstanding"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "main",
+      "variant": "",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagemain",
+      "actions": {
+        "back": "m11n98",
+        "next": "m11n103",
+        "obligations": "m11n119",
+        "support": "m11n120",
+        "account": "m11n121"
+      },
+      "live": true,
+      "root": "m11n88",
+      "heading": "m11n99",
+      "viewport": "m11n100",
+      "body": "m11n101",
+      "status": "received"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Privacy information",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n132",
+        "support": "m11n153"
+      },
+      "live": false,
+      "root": "m11n122",
+      "heading": "m11n133",
+      "viewport": "m11n134",
+      "body": "m11n135",
+      "reader": "privacy"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Collection service",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n164",
+        "support": "m11n181"
+      },
+      "live": false,
+      "root": "m11n154",
+      "heading": "m11n165",
+      "viewport": "m11n166",
+      "body": "m11n167",
+      "reader": "collection"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Subscriptions & payments",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n192",
+        "support": "m11n213"
+      },
+      "live": false,
+      "root": "m11n182",
+      "heading": "m11n193",
+      "viewport": "m11n194",
+      "body": "m11n195",
+      "reader": "subscription"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Washing & returns",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n224",
+        "support": "m11n245"
+      },
+      "live": false,
+      "root": "m11n214",
+      "heading": "m11n225",
+      "viewport": "m11n226",
+      "body": "m11n227",
+      "reader": "washing"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Company-owned bins",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n256",
+        "support": "m11n277"
+      },
+      "live": false,
+      "root": "m11n246",
+      "heading": "m11n257",
+      "viewport": "m11n258",
+      "body": "m11n259",
+      "reader": "bins"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Account & data",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n288",
+        "support": "m11n309"
+      },
+      "live": false,
+      "root": "m11n278",
+      "heading": "m11n289",
+      "viewport": "m11n290",
+      "body": "m11n291",
+      "reader": "data"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "App & company information",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n320",
+        "support": "m11n337"
+      },
+      "live": false,
+      "root": "m11n310",
+      "heading": "m11n321",
+      "viewport": "m11n322",
+      "body": "m11n323",
+      "reader": "app"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "state",
+      "variant": "none",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n348",
+        "next": "m11n353",
+        "cancel": "m11n363"
+      },
+      "live": false,
+      "root": "m11n338",
+      "heading": "m11n349",
+      "viewport": "m11n350",
+      "body": "m11n351",
+      "scenario": "none"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "state",
+      "variant": "subscription",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n374",
+        "next": "m11n379",
+        "support": "m11n392",
+        "cancel": "m11n393"
+      },
+      "live": false,
+      "root": "m11n364",
+      "heading": "m11n375",
+      "viewport": "m11n376",
+      "body": "m11n377",
+      "scenario": "subscription"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "state",
+      "variant": "assigned",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n404",
+        "next": "m11n409",
+        "support": "m11n422",
+        "cancel": "m11n423"
+      },
+      "live": false,
+      "root": "m11n394",
+      "heading": "m11n405",
+      "viewport": "m11n406",
+      "body": "m11n407",
+      "scenario": "assigned"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "state",
+      "variant": "return",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n434",
+        "next": "m11n439",
+        "support": "m11n457",
+        "cancel": "m11n458"
+      },
+      "live": false,
+      "root": "m11n424",
+      "heading": "m11n435",
+      "viewport": "m11n436",
+      "body": "m11n437",
+      "scenario": "return"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "state",
+      "variant": "dual",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n469",
+        "next": "m11n474",
+        "support": "m11n487",
+        "cancel": "m11n488"
+      },
+      "live": false,
+      "root": "m11n459",
+      "heading": "m11n470",
+      "viewport": "m11n471",
+      "body": "m11n472",
+      "scenario": "dual"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "identity",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n499",
+        "verify": "m11n512",
+        "support": "m11n513",
+        "account": "m11n514"
+      },
+      "live": false,
+      "root": "m11n489",
+      "heading": "m11n500",
+      "viewport": "m11n501",
+      "body": "m11n502",
+      "status": "identity"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "processing",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n525",
+        "obligations": "m11n544",
+        "support": "m11n545",
+        "account": "m11n546"
+      },
+      "live": false,
+      "root": "m11n515",
+      "heading": "m11n526",
+      "viewport": "m11n527",
+      "body": "m11n528",
+      "status": "processing"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "action",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n557",
+        "support": "m11n579",
+        "account": "m11n580"
+      },
+      "live": false,
+      "root": "m11n547",
+      "heading": "m11n558",
+      "viewport": "m11n559",
+      "body": "m11n560",
+      "status": "action"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "completed",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n591",
+        "support": "m11n609",
+        "account": "m11n610"
+      },
+      "live": false,
+      "root": "m11n581",
+      "heading": "m11n592",
+      "viewport": "m11n593",
+      "body": "m11n594",
+      "status": "completed"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "failed",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n621",
+        "retry": "m11n634",
+        "support": "m11n635",
+        "account": "m11n636"
+      },
+      "live": false,
+      "root": "m11n611",
+      "heading": "m11n622",
+      "viewport": "m11n623",
+      "body": "m11n624",
+      "status": "failed"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "submission",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n647",
+        "retrySubmit": "m11n654",
+        "support": "m11n655",
+        "account": "m11n656"
+      },
+      "live": false,
+      "root": "m11n637",
+      "heading": "m11n648",
+      "viewport": "m11n649",
+      "body": "m11n650",
+      "status": "submission"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "state",
+      "variant": "already",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestates",
+      "actions": {
+        "back": "m11n667",
+        "obligations": "m11n686",
+        "support": "m11n687",
+        "account": "m11n688"
+      },
+      "live": false,
+      "root": "m11n657",
+      "heading": "m11n668",
+      "viewport": "m11n669",
+      "body": "m11n670",
+      "status": "already"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "compact",
+      "variant": "",
+      "large": false,
+      "compact": true,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n699",
+        "privacy": "m11n705",
+        "collection": "m11n709",
+        "subscription": "m11n713",
+        "washing": "m11n717",
+        "bins": "m11n721",
+        "data": "m11n725",
+        "app": "m11n729",
+        "support": "m11n733"
+      },
+      "live": false,
+      "root": "m11n689",
+      "heading": "m11n700",
+      "viewport": "m11n701",
+      "body": "m11n702"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "compact",
+      "variant": "Outstanding services",
+      "large": false,
+      "compact": true,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n746",
+        "next": "m11n751",
+        "support": "m11n775",
+        "cancel": "m11n776"
+      },
+      "live": false,
+      "root": "m11n736",
+      "heading": "m11n747",
+      "viewport": "m11n748",
+      "body": "m11n749",
+      "scenario": "outstanding"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "compact",
+      "variant": "Request received",
+      "large": false,
+      "compact": true,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n787",
+        "next": "m11n792",
+        "obligations": "m11n808",
+        "support": "m11n809",
+        "account": "m11n810"
+      },
+      "live": false,
+      "root": "m11n777",
+      "heading": "m11n788",
+      "viewport": "m11n789",
+      "body": "m11n790",
+      "status": "received"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "compact",
+      "variant": "Privacy reader",
+      "large": false,
+      "compact": true,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n821",
+        "support": "m11n842"
+      },
+      "live": false,
+      "root": "m11n811",
+      "heading": "m11n822",
+      "viewport": "m11n823",
+      "body": "m11n824",
+      "reader": "privacy"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "compact",
+      "variant": "Service action needed",
+      "large": false,
+      "compact": true,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n853",
+        "support": "m11n875",
+        "account": "m11n876"
+      },
+      "live": false,
+      "root": "m11n843",
+      "heading": "m11n854",
+      "viewport": "m11n855",
+      "body": "m11n856",
+      "status": "action"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "large",
+      "variant": "",
+      "large": true,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n887",
+        "privacy": "m11n893",
+        "collection": "m11n897",
+        "subscription": "m11n901",
+        "washing": "m11n905",
+        "bins": "m11n909",
+        "data": "m11n913",
+        "app": "m11n917",
+        "support": "m11n921"
+      },
+      "live": false,
+      "root": "m11n877",
+      "heading": "m11n888",
+      "viewport": "m11n889",
+      "body": "m11n890"
+    },
+    {
+      "number": 44,
+      "id": "AC-08",
+      "group": "large",
+      "variant": "Outstanding services",
+      "large": true,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n934",
+        "next": "m11n939",
+        "support": "m11n963",
+        "cancel": "m11n964"
+      },
+      "live": false,
+      "root": "m11n924",
+      "heading": "m11n935",
+      "viewport": "m11n936",
+      "body": "m11n937",
+      "scenario": "outstanding"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "large",
+      "variant": "Request received",
+      "large": true,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n975",
+        "next": "m11n980",
+        "obligations": "m11n996",
+        "support": "m11n997",
+        "account": "m11n998"
+      },
+      "live": false,
+      "root": "m11n965",
+      "heading": "m11n976",
+      "viewport": "m11n977",
+      "body": "m11n978",
+      "status": "received"
+    },
+    {
+      "number": 43,
+      "id": "AC-07",
+      "group": "large",
+      "variant": "Privacy reader",
+      "large": true,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n1009",
+        "support": "m11n1030"
+      },
+      "live": false,
+      "root": "m11n999",
+      "heading": "m11n1010",
+      "viewport": "m11n1011",
+      "body": "m11n1012",
+      "reader": "privacy"
+    },
+    {
+      "number": 45,
+      "id": "AC-10",
+      "group": "large",
+      "variant": "Service action needed",
+      "large": true,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagestudies",
+      "actions": {
+        "back": "m11n1041",
+        "support": "m11n1063",
+        "account": "m11n1064"
+      },
+      "live": false,
+      "root": "m11n1031",
+      "heading": "m11n1042",
+      "viewport": "m11n1043",
+      "body": "m11n1044",
+      "status": "action"
+    }
+  ],
+  "main": {
+    "43": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "main",
+      "variant": "",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagemain",
+      "actions": {
+        "back": "m11n10",
+        "privacy": "m11n16",
+        "collection": "m11n20",
+        "subscription": "m11n24",
+        "washing": "m11n28",
+        "bins": "m11n32",
+        "data": "m11n36",
+        "app": "m11n40",
+        "support": "m11n44"
+      },
+      "live": true,
+      "root": "m11n0",
+      "heading": "m11n11",
+      "viewport": "m11n12",
+      "body": "m11n13"
+    },
+    "44": {
+      "number": 44,
+      "id": "AC-08",
+      "group": "main",
+      "variant": "",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagemain",
+      "actions": {
+        "back": "m11n57",
+        "next": "m11n62",
+        "support": "m11n86",
+        "cancel": "m11n87"
+      },
+      "live": true,
+      "root": "m11n47",
+      "heading": "m11n58",
+      "viewport": "m11n59",
+      "body": "m11n60",
+      "scenario": "outstanding"
+    },
+    "45": {
+      "number": 45,
+      "id": "AC-10",
+      "group": "main",
+      "variant": "",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagemain",
+      "actions": {
+        "back": "m11n98",
+        "next": "m11n103",
+        "obligations": "m11n119",
+        "support": "m11n120",
+        "account": "m11n121"
+      },
+      "live": true,
+      "root": "m11n88",
+      "heading": "m11n99",
+      "viewport": "m11n100",
+      "body": "m11n101",
+      "status": "received"
+    }
+  },
+  "sheets": [
+    {
+      "kind": "confirm",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1074",
+        "submit": "m11n1075"
+      },
+      "root": "m11n1065",
+      "viewport": "m11n1068",
+      "body": "m11n1069"
+    },
+    {
+      "kind": "code",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "code": "m11n1084",
+        "resend": "m11n1086",
+        "cancel": "m11n1088",
+        "submit": "m11n1089"
+      },
+      "root": "m11n1076",
+      "viewport": "m11n1079",
+      "body": "m11n1080"
+    },
+    {
+      "kind": "verified",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1100",
+        "submit": "m11n1101"
+      },
+      "root": "m11n1090",
+      "viewport": "m11n1093",
+      "body": "m11n1094"
+    },
+    {
+      "kind": "pending",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1110",
+        "submit": "m11n1111"
+      },
+      "root": "m11n1102",
+      "viewport": "m11n1105",
+      "body": "m11n1106"
+    },
+    {
+      "kind": "failure",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1120",
+        "submit": "m11n1121"
+      },
+      "root": "m11n1112",
+      "viewport": "m11n1115",
+      "body": "m11n1116"
+    },
+    {
+      "kind": "wrong",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "code": "m11n1130",
+        "resend": "m11n1133",
+        "cancel": "m11n1135",
+        "submit": "m11n1136"
+      },
+      "root": "m11n1122",
+      "viewport": "m11n1125",
+      "body": "m11n1126"
+    },
+    {
+      "kind": "expired",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "code": "m11n1145",
+        "resend": "m11n1148",
+        "cancel": "m11n1150",
+        "submit": "m11n1151"
+      },
+      "root": "m11n1137",
+      "viewport": "m11n1140",
+      "body": "m11n1141"
+    },
+    {
+      "kind": "identityFailed",
+      "group": "normal",
+      "w": 390,
+      "h": 620,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "actions": {
+        "code": "m11n1160",
+        "resend": "m11n1163",
+        "cancel": "m11n1165",
+        "submit": "m11n1166"
+      },
+      "root": "m11n1152",
+      "viewport": "m11n1155",
+      "body": "m11n1156"
+    },
+    {
+      "kind": "confirm",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "cancel": "m11n1176",
+        "submit": "m11n1177"
+      },
+      "root": "m11n1167",
+      "viewport": "m11n1170",
+      "body": "m11n1171"
+    },
+    {
+      "kind": "code",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "code": "m11n1186",
+        "resend": "m11n1188",
+        "cancel": "m11n1190",
+        "submit": "m11n1191"
+      },
+      "root": "m11n1178",
+      "viewport": "m11n1181",
+      "body": "m11n1182"
+    },
+    {
+      "kind": "verified",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "cancel": "m11n1202",
+        "submit": "m11n1203"
+      },
+      "root": "m11n1192",
+      "viewport": "m11n1195",
+      "body": "m11n1196"
+    },
+    {
+      "kind": "pending",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "cancel": "m11n1212",
+        "submit": "m11n1213"
+      },
+      "root": "m11n1204",
+      "viewport": "m11n1207",
+      "body": "m11n1208"
+    },
+    {
+      "kind": "failure",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "cancel": "m11n1222",
+        "submit": "m11n1223"
+      },
+      "root": "m11n1214",
+      "viewport": "m11n1217",
+      "body": "m11n1218"
+    },
+    {
+      "kind": "wrong",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "code": "m11n1232",
+        "resend": "m11n1235",
+        "cancel": "m11n1237",
+        "submit": "m11n1238"
+      },
+      "root": "m11n1224",
+      "viewport": "m11n1227",
+      "body": "m11n1228"
+    },
+    {
+      "kind": "expired",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "code": "m11n1247",
+        "resend": "m11n1250",
+        "cancel": "m11n1252",
+        "submit": "m11n1253"
+      },
+      "root": "m11n1239",
+      "viewport": "m11n1242",
+      "body": "m11n1243"
+    },
+    {
+      "kind": "identityFailed",
+      "group": "compact",
+      "w": 375,
+      "h": 592,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "actions": {
+        "code": "m11n1262",
+        "resend": "m11n1265",
+        "cancel": "m11n1267",
+        "submit": "m11n1268"
+      },
+      "root": "m11n1254",
+      "viewport": "m11n1257",
+      "body": "m11n1258"
+    },
+    {
+      "kind": "confirm",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1278",
+        "submit": "m11n1279"
+      },
+      "root": "m11n1269",
+      "viewport": "m11n1272",
+      "body": "m11n1273"
+    },
+    {
+      "kind": "code",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "code": "m11n1288",
+        "resend": "m11n1290",
+        "cancel": "m11n1292",
+        "submit": "m11n1293"
+      },
+      "root": "m11n1280",
+      "viewport": "m11n1283",
+      "body": "m11n1284"
+    },
+    {
+      "kind": "verified",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1304",
+        "submit": "m11n1305"
+      },
+      "root": "m11n1294",
+      "viewport": "m11n1297",
+      "body": "m11n1298"
+    },
+    {
+      "kind": "pending",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1314",
+        "submit": "m11n1315"
+      },
+      "root": "m11n1306",
+      "viewport": "m11n1309",
+      "body": "m11n1310"
+    },
+    {
+      "kind": "failure",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "cancel": "m11n1324",
+        "submit": "m11n1325"
+      },
+      "root": "m11n1316",
+      "viewport": "m11n1319",
+      "body": "m11n1320"
+    },
+    {
+      "kind": "wrong",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "code": "m11n1334",
+        "resend": "m11n1337",
+        "cancel": "m11n1339",
+        "submit": "m11n1340"
+      },
+      "root": "m11n1326",
+      "viewport": "m11n1329",
+      "body": "m11n1330"
+    },
+    {
+      "kind": "expired",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "code": "m11n1349",
+        "resend": "m11n1352",
+        "cancel": "m11n1354",
+        "submit": "m11n1355"
+      },
+      "root": "m11n1341",
+      "viewport": "m11n1344",
+      "body": "m11n1345"
+    },
+    {
+      "kind": "identityFailed",
+      "group": "large",
+      "w": 390,
+      "h": 752,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "actions": {
+        "code": "m11n1364",
+        "resend": "m11n1367",
+        "cancel": "m11n1369",
+        "submit": "m11n1370"
+      },
+      "root": "m11n1356",
+      "viewport": "m11n1359",
+      "body": "m11n1360"
+    }
+  ],
+  "readers": {
+    "privacy": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Privacy information",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n132",
+        "support": "m11n153"
+      },
+      "live": false,
+      "root": "m11n122",
+      "heading": "m11n133",
+      "viewport": "m11n134",
+      "body": "m11n135",
+      "reader": "privacy"
+    },
+    "collection": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Collection service",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n164",
+        "support": "m11n181"
+      },
+      "live": false,
+      "root": "m11n154",
+      "heading": "m11n165",
+      "viewport": "m11n166",
+      "body": "m11n167",
+      "reader": "collection"
+    },
+    "subscription": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Subscriptions & payments",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n192",
+        "support": "m11n213"
+      },
+      "live": false,
+      "root": "m11n182",
+      "heading": "m11n193",
+      "viewport": "m11n194",
+      "body": "m11n195",
+      "reader": "subscription"
+    },
+    "washing": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Washing & returns",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n224",
+        "support": "m11n245"
+      },
+      "live": false,
+      "root": "m11n214",
+      "heading": "m11n225",
+      "viewport": "m11n226",
+      "body": "m11n227",
+      "reader": "washing"
+    },
+    "bins": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Company-owned bins",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n256",
+        "support": "m11n277"
+      },
+      "live": false,
+      "root": "m11n246",
+      "heading": "m11n257",
+      "viewport": "m11n258",
+      "body": "m11n259",
+      "reader": "bins"
+    },
+    "data": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "Account & data",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n288",
+        "support": "m11n309"
+      },
+      "live": false,
+      "root": "m11n278",
+      "heading": "m11n289",
+      "viewport": "m11n290",
+      "body": "m11n291",
+      "reader": "data"
+    },
+    "app": {
+      "number": 43,
+      "id": "AC-07",
+      "group": "reader",
+      "variant": "App & company information",
+      "large": false,
+      "compact": false,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "page": "m11Pagereaders",
+      "actions": {
+        "back": "m11n320",
+        "support": "m11n337"
+      },
+      "live": false,
+      "root": "m11n310",
+      "heading": "m11n321",
+      "viewport": "m11n322",
+      "body": "m11n323",
+      "reader": "app"
+    }
+  },
+  "support": {
+    "root": "m11n1371",
+    "actions": {
+      "close": "m11n1374"
+    }
+  },
+  "launcher": "m11n1375"
+}

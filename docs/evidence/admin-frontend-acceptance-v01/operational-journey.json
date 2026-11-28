@@ -1,0 +1,55 @@
+{
+  "booking": "COL-B01-03",
+  "assignment": [
+    {
+      "id": "8f3d9b36-3412-4f17-a1e4-61fd89690957",
+      "bookingIds": [
+        "COL-B01-03"
+      ],
+      "driverId": "DRV-007",
+      "vehicleId": "GA-2418-24",
+      "date": "2027-02-15",
+      "start": 540,
+      "end": 720,
+      "routeId": "SPF-01"
+    }
+  ],
+  "progress": [
+    {
+      "bookingId": "COL-B01-03",
+      "state": "Completed",
+      "phase": "Completed",
+      "note": ""
+    }
+  ],
+  "bin": {
+    "place": "Driver",
+    "holderId": "DRV-007",
+    "customerId": "CUS-B01-3",
+    "obligationId": "WASH-ADJOA",
+    "stage": "Taken",
+    "condition": "Serviceable",
+    "rubbishHandled": false,
+    "carrierVehicleId": "GA-2418-24"
+  },
+  "handover": [
+    {
+      "id": "3194e2eb-0c96-4052-9fe7-587b67d6d794",
+      "date": "2027-02-15",
+      "note": "Consolidated audit: collection complete; all original and temporary obligations retained.",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:05.000Z",
+      "snapshot": {
+        "scheduled": 5,
+        "completed": 3,
+        "unfinished": 2,
+        "inProgress": 1,
+        "unassigned": 1,
+        "returns": 3,
+        "temporary": 1,
+        "issues": 2,
+        "pendingSync": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import fs from'node:fs';const d='design/automation/admin-b04/',jobs=JSON.parse(fs.readFileSync(d+'capture-jobs.json')),ix=jobs.findIndex(j=>j.arguments.path?.endsWith('A19-expired-return-still-owed.png'));fs.writeFileSync(d+'recapture-expiry-job.json',JSON.stringify([jobs[ix-1],jobs[ix],jobs.at(-2),jobs.at(-1)]));

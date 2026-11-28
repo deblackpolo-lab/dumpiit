@@ -1,0 +1,8 @@
+{
+  "reason": "Actual rendered audit revealed treasury activity used the command ID instead of the canonical payroll source. Run stopped to correct future source binding and historical-source navigation, then restarted from the beginning.",
+  "kind": "Observed console summary of intentionally interrupted complete Chrome run",
+  "selected": 206,
+  "passedObserved": 70,
+  "notClaimed": "Remaining cases and final suite outcome were not observed; no complete reporter JSON was produced on interruption",
+  "completeSingleRun": false
+}

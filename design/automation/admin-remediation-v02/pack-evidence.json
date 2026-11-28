@@ -1,0 +1,13 @@
+{
+  "native": "design/automation/admin-remediation-v02/scoped-import.figcraft",
+  "bytes": 23089487,
+  "jsonBytes": 326032533,
+  "pages": 58,
+  "layers": 70786,
+  "components": 38,
+  "variables": 3011,
+  "usedImages": 5,
+  "primaryFrames": 75,
+  "sha256": "c3670a0c9f3e30852c044c755a27422c4e6cd38bea886d7ce01829eabdf0a9a5",
+  "note": "Existing editable native frames/variants/components only; historical overview rasters and redundant inherited screen copies excluded. UI and state corrections are applied through FigCraft MCP after import."
+}

@@ -1,0 +1,1 @@
+{"name":"batch","arguments":{"document":15,"label":"B12 remove unrelated correction-history link from source summaries","commands":[{"command":"node.set","params":{"ids":[60964],"props":{"visible":false}}}],"onError":"abort"}}

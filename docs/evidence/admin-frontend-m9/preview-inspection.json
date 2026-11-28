@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-27",
+  "milestone": "Admin A40-A45",
+  "medium": "Actual React frontend in installed Chrome",
+  "count": 30,
+  "checks": [
+    "Six primary pages at1024 and390; purpose headings, readable labels, amounts, forms, wrapping and no page overflow",
+    "Four compact table-end captures: last columns scroll normally without sticky data overlay",
+    "Expense draft/source/correction and permission denial",
+    "Inactive supplier retains payable; duplicate payment rejected; uncertainty and separate accepted confirmation agree with payable/evidence/history",
+    "Partial, duplicate, failed, unverified-invoice and measured-fuel receiving states"
+  ],
+  "corrections": [
+    "Explicit select labels exclude option text from control names",
+    "Purchasing data-table last columns are static; earlier action-column styling is preserved elsewhere",
+    "Supplier payment review includes invoice, amount, paid and outstanding balance",
+    "History shows retained original B08 sources",
+    "Confirmed payment proof comes from the accepted confirmation event",
+    "Vehicle and employee source links are separated with the existing action layout",
+    "Zero-rejection receipt says no rejected units; positive rejection keeps independent follow-up",
+    "Scrolled table proofs use viewport captures to avoid full-page fixed-header artifacts"
+  ],
+  "limits": [
+    "Functionality-first inspection, not broad visual polish or formal WCAG certification",
+    "Narrow data tables require contained horizontal scrolling",
+    "No native runtime, OS-keyboard or screen-reader check",
+    "No real stock receipt, accounting, banking or supplier payment verification"
+  ],
+  "captures": [
+    {
+      "name": "A40-1024.png",
+      "bytes": 67522,
+      "sha256": "44dcf7a23f26c69ac929b11dcc38693910b81eaf9e9384cc465a7579fb52019b",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A40-390-scrolled.png",
+      "bytes": 36435,
+      "sha256": "454f4aab4ea42064842d716fccfa644a899463a4459a20d404ebb08b3d9fca3b",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A40-390.png",
+      "bytes": 39575,
+      "sha256": "bfe2442dc9610b51a814f332219000d4c7152bbca6f081cf6c85721281bfe77d",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A41-1024.png",
+      "bytes": 111611,
+      "sha256": "ad4fcca19626d8b754c7fa33f9aa62f626b53eed454402dfc7bcc12a6849410e",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A41-390.png",
+      "bytes": 97120,
+      "sha256": "7884e5f5a9f294f53780abde22b53f0a6a129f989180dfabd9a5009ee7a0059c",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A41-correction-original450-current430.png",
+      "bytes": 146405,
+      "sha256": "e6a2b367fdbdd0659a11347b6151c6acd8a6696b4f02a3ed6db02e5580851be2",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A41-created-draft.png",
+      "bytes": 138762,
+      "sha256": "787dbd754bdbf5fc47a36eff391d8e9d4529ee9c88ea7a213c0ef9b443242777",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A41-permission-denied.png",
+      "bytes": 104789,
+      "sha256": "a1c318978260346b1be144dbb68714e511ab461722ed47ae58c1ad8b02fe9f31",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A41-supporting-source.png",
+      "bytes": 98453,
+      "sha256": "1dc2af37cd364c83d0fff928e5aea1adfb078d352ce192f1551128883e9f32f6",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A42-1024.png",
+      "bytes": 56631,
+      "sha256": "a1b116b6402df2d14a7176ccd20ed33bf79c432a56f0be8506c52ec7157d8105",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A42-390-scrolled.png",
+      "bytes": 26761,
+      "sha256": "abc3e61f6a69aad6df81b19c23d637b17c857284e966719f40acb088100ff045",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A42-390.png",
+      "bytes": 36912,
+      "sha256": "cb69e1d959a3b40327dd1b4703fcb39b1ce1b66ebe36dab8a01c82ef3bfb9061",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A43-1024.png",
+      "bytes": 210570,
+      "sha256": "448e35af5792602347bba7e010231a0fc2d59393cd557d57b37be61316f1bdc6",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A43-390.png",
+      "bytes": 195999,
+      "sha256": "a4db0a61fde8afec9c8f9bc8ee50ed69d980778265eb8b590503b7d9ac126ced",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A43-confirmed3000-outstanding4200.png",
+      "bytes": 277941,
+      "sha256": "8349d5b2c2571fd22ac556e42fad69279784ac2db3ceade0f88c7fcc5a6a5939",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A43-duplicate2000-payment-rejected.png",
+      "bytes": 119289,
+      "sha256": "e0930898f2ee84d2852ab1ccae2b0facbd6a5dc16178b38a49fb0ad8d8e8114b",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A43-inactive-obligation-retained.png",
+      "bytes": 277486,
+      "sha256": "52504e028c3c7582d86dbc3a6b78bd487d44a2212336010f590b43f82b91b85b",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A43-uncertain-no-blind-retry.png",
+      "bytes": 120635,
+      "sha256": "10f06ee4fb5406596c6cebe0b29ae798ba0d782aec6222c9eb4b2f588ddc9789",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A44-1024.png",
+      "bytes": 61782,
+      "sha256": "0d5585758c0e089fb12d284832c4bbe3537957e68dbc71808abf02a4889204e7",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A44-390-scrolled.png",
+      "bytes": 35715,
+      "sha256": "befcdb41210b8438d8439a800a243696c7275f609d59bf70d70118d9dbaf8730",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A44-390.png",
+      "bytes": 36188,
+      "sha256": "46eb11fc76ad1c81e7942b2183661d8c089d05e037d5eb3416db0842e985c2b0",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-1024.png",
+      "bytes": 109472,
+      "sha256": "db4e83056a529d8bd30322ae4538263a60ceb7f71ef5d286cf1c2c80cfc98656",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-390-scrolled.png",
+      "bytes": 36524,
+      "sha256": "7bc175bb3fb5e7c493a7219c45943bbac1bd2ed51fa70cfe745ec013a11fa169",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-390.png",
+      "bytes": 92816,
+      "sha256": "89d03334f2b51617bebae64f4338a1bd4bcf34fdd8df940e76b412f2f9f02a12",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-duplicate-receipt-rejected.png",
+      "bytes": 114577,
+      "sha256": "136279e5c349fe6f024f471a8a6caa05e5503dfa38ea27699b9f0df7e8fdbf94",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-failed-receipt-no-effect.png",
+      "bytes": 109176,
+      "sha256": "402c0fb75d98f3ecfc89d7b7d39953820e40b6c4fb6ffcafba8e171a1738c2b7",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-fuel40L-receipt-only.png",
+      "bytes": 211757,
+      "sha256": "bf3d2a9d610ad182f4d3df744fba70df431daa8f89ccf0cf3ff868756d49d892",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-multiline-submitted.png",
+      "bytes": 144734,
+      "sha256": "87f956053421e1707f8d20a1949c14ca195d00fe5a007d0850cf50488b668408",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-partial60-rejected5-accepted55.png",
+      "bytes": 215466,
+      "sha256": "1939a68006f6a32ca36ca43275bbf5bbe99aa97fed6affb63202d85a8c2b440c",
+      "inspection": "Opened and visually inspected"
+    },
+    {
+      "name": "A45-unverified-invoice-no-payment.png",
+      "bytes": 185047,
+      "sha256": "8e899ad18d624d5226b92589485f44ba5b0d6197b1af3fc500ef1ed11114ae02",
+      "inspection": "Opened and visually inspected"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "A13",
+  "route": "/plans",
+  "heading": "Plan definitions",
+  "text": "Plan definitionsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CataloguePlansPricingPrice previewCreate plan draftPlan / referenceType / statusIncluded collectionsPricing / effective dateUsage / actionPay as you goPLAN-PAYG-01Pay as you goConfigured samplePer selected loadStandard waste collectionSAMPLE-PRICE-01No activation/billing date configured4 source bookings Open Pay as you goMonthly · four collectionsPLAN-MONTHLY-01MonthlyPolicy incompleteExactly 4Standard waste collectionSAMPLE-PRICE-01No activation/billing date configured5 source bookings Open Monthly · four collectionsWeekly planPLAN-WEEKLY-01WeeklyPolicy incompleteUnresolved · O1Standard waste collectionSAMPLE-PRICE-01No activation/billing date configured0 source bookings Open Weekly planWeekly remains in launch scope without an invented quota. Monthly includes exactly four collections. Package sale/renewal pricing and O1/O6 policies remain unresolved.",
+  "buttons": [],
+  "links": [
+    {
+      "text": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "text": "Price preview",
+      "href": "/price-preview"
+    },
+    {
+      "text": "Create plan draft",
+      "href": "/plans/new"
+    },
+    {
+      "text": "Open Pay as you go",
+      "href": "/plans/PLAN-PAYG-01"
+    },
+    {
+      "text": "Open Monthly · four collections",
+      "href": "/plans/PLAN-MONTHLY-01"
+    },
+    {
+      "text": "Open Weekly plan",
+      "href": "/plans/PLAN-WEEKLY-01"
+    }
+  ],
+  "inputs": 0,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

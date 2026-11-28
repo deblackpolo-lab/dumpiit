@@ -1,0 +1,64 @@
+{
+  "status": "Synthetic prototype configuration; not approved commercial terms. O1–O8 remain unresolved.",
+  "area": {
+    "community": "Spintex",
+    "subarea": "Baatsona"
+  },
+  "currency": "GHS",
+  "collectionPerBin": {
+    "Small": 12,
+    "Medium": 20,
+    "Large": 32
+  },
+  "washingPerBin": {
+    "Small": 4,
+    "Medium": 7,
+    "Large": 10
+  },
+  "temporaryPerBin": {
+    "Small": 5,
+    "Medium": 8,
+    "Large": 12
+  },
+  "loosePerItem": 10,
+  "looseLongItemThresholdCm": 120,
+  "looseLongLoadExtra": 20,
+  "gardenLoadExtra": 10,
+  "bulkyLoadExtra": 30,
+  "boxVehicleUpgrade": 24,
+  "customDateExtra": 15,
+  "proposedLimits": {
+    "eachBinSize": 2,
+    "looseItems": 12,
+    "looseLargestDimensionCm": 180
+  },
+  "compatibility": "Proposed score: small + 2*medium + 3*large + loose item count + 4 if a loose load has longest item >120cm + 4 if bulky. Open-bed truck <=8; Box truck <=16. Not physical capacity limits. Ordinary binned loads skip vehicle choice. The editable prototype input toggles between example measurements 60cm moving boxes and 180cm sofa; it is not a native keyboard measurement input.",
+  "dates": {
+    "regular": [
+      "2026-11-20",
+      "2026-11-27"
+    ],
+    "customAvailable": "2026-11-24",
+    "customUnavailable": "2026-11-21",
+    "regularScoreLimits": [
+      12,
+      16
+    ],
+    "customScoreLimit": 10
+  },
+  "returns": {
+    "options": [
+      "2026-11-30 09:00–12:00",
+      "2026-12-02 13:00–16:00"
+    ],
+    "rule": "Demonstration availability only. Both follow every offered collection date. Dec 2 becomes unavailable for Nov 27 collection; preserve Nov 30 if already valid. No guaranteed turnaround or following-week promise."
+  },
+  "materials": "General and garden may combine, with one garden surcharge for the shared load, never two full-bin collection charges. Bulky requires a loose load in this example. Garden+bulky is incompatible. Hazardous is not available. All acceptance/compatibility remains O4.",
+  "funding": "Included fixture covers bin collection base only; paid extras remain separate. Included-plan custom date is held for O1/O3 review rather than deciding credit/move/additional treatment. Additional-service context remains the M2 O3 proposal. No entitlement is consumed, moved or cancelled.",
+  "confirmed": "Supplied bins remain company property. Return the same originals. Temporary fee includes all new rubbish at retrieval; no second rubbish charge and no new paid pickup required for return.",
+  "vehicleDisplayNames": {
+    "included": "Open-bed truck",
+    "upgrade": "Box truck",
+    "note": "Names match existing catalogue artwork; no new fleet or payload policy approved."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "vars": {
+    "periodApprovalStatus": "Approved",
+    "periodPaymentStatus": "Partially paid",
+    "transferEvidenceText": "Attach matching transfer evidence",
+    "transferConfirmText": "Confirm source and destination legs",
+    "advanceEvidenceText": "Attach advance handover evidence",
+    "recoveryEvidenceText": "Attach repayment receipt",
+    "recoveryConfirmText": "Confirm cash received",
+    "floatEvidenceText": "Link existing approved spend",
+    "floatReturnText": "Confirm returned cash evidence",
+    "movementEvidenceText": "Attach cash source receipt",
+    "movementConfirmText": "Confirm actual cash received"
+  },
+  "binding": [
+    {
+      "id": 42938,
+      "name": "periodApprovalStatus",
+      "field": "characters"
+    },
+    {
+      "id": 42947,
+      "name": "periodPaymentStatus",
+      "field": "characters"
+    },
+    {
+      "id": 44032,
+      "name": "periodApprovalStatus",
+      "field": "characters"
+    },
+    {
+      "id": 44041,
+      "name": "periodPaymentStatus",
+      "field": "characters"
+    },
+    {
+      "id": 45093,
+      "name": "periodApprovalStatus",
+      "field": "characters"
+    },
+    {
+      "id": 45102,
+      "name": "periodPaymentStatus",
+      "field": "characters"
+    },
+    {
+      "id": 46476,
+      "name": "transferEvidenceText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46481,
+      "name": "transferConfirmText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46268,
+      "name": "advanceEvidenceText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46324,
+      "name": "recoveryEvidenceText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46329,
+      "name": "recoveryConfirmText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46410,
+      "name": "floatEvidenceText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46415,
+      "name": "floatReturnText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46629,
+      "name": "movementEvidenceText",
+      "field": "componentProperties/Label"
+    },
+    {
+      "id": 46634,
+      "name": "movementConfirmText",
+      "field": "componentProperties/Label"
+    }
+  ],
+  "handlers": 59
+}

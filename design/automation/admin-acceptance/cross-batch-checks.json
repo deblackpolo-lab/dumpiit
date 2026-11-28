@@ -1,0 +1,414 @@
+[
+  {
+    "id": "MAJ-01",
+    "method": "saved native actions plus visible CUA representative checks",
+    "pass": false,
+    "examples": [
+      {
+        "source": 66114,
+        "sourceName": "Dashboard",
+        "action": "navigate",
+        "dest": 161,
+        "exists": false,
+        "destPrimary": null,
+        "context": "A70",
+        "classification": "current primary"
+      },
+      {
+        "source": 66114,
+        "sourceName": "Dashboard",
+        "action": "navigate",
+        "dest": 171,
+        "exists": false,
+        "destPrimary": null,
+        "context": "A70",
+        "classification": "current primary"
+      },
+      {
+        "source": 66124,
+        "sourceName": "Bookings",
+        "action": "navigate",
+        "dest": 163,
+        "exists": false,
+        "destPrimary": null,
+        "context": "A70",
+        "classification": "current primary"
+      },
+      {
+        "source": 66124,
+        "sourceName": "Bookings",
+        "action": "navigate",
+        "dest": 171,
+        "exists": false,
+        "destPrimary": null,
+        "context": "A70",
+        "classification": "current primary"
+      }
+    ]
+  },
+  {
+    "id": "MAJ-02",
+    "method": "primary reachability and explicit source boundaries; optimistic graph ignores conditions, so inability even here is conclusive",
+    "pass": false,
+    "documentPrimarySets": [
+      {
+        "batch": "B01",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "batch": "B02",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "batch": "B03",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "batch": "B04",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "batch": "B05",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "batch": "B06",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "batch": "B07",
+        "primaries": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "batch": "B08",
+        "primaries": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "batch": "B09",
+        "primaries": [
+          46,
+          47,
+          48,
+          49
+        ]
+      },
+      {
+        "batch": "B10",
+        "primaries": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "batch": "B11",
+        "primaries": [
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "batch": "B12",
+        "primaries": [
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "batch": "B13",
+        "primaries": [
+          65,
+          66,
+          67,
+          68,
+          69
+        ]
+      },
+      {
+        "batch": "B14",
+        "primaries": [
+          70,
+          71,
+          72,
+          73,
+          74,
+          75
+        ]
+      }
+    ],
+    "crossDocumentActions": [],
+    "examples": [
+      {
+        "from": "B07 A39",
+        "required": "A49 business accounts",
+        "present": false
+      },
+      {
+        "from": "B09 A49",
+        "required": "A60 financial overview",
+        "present": false
+      },
+      {
+        "from": "B13 A66",
+        "required": "A33 physical return task",
+        "present": false
+      },
+      {
+        "from": "B14 A70",
+        "required": "A23 driver profile",
+        "present": false
+      }
+    ]
+  },
+  {
+    "id": "MAJ-03",
+    "source": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft",
+    "method": "New deterministic replay of actual native archive actions, no manual/native-runtime claim",
+    "flow": [
+      {
+        "click": 29392,
+        "name": "Prepare depot release"
+      },
+      {
+        "click": 31833,
+        "name": "Field/Identify bin"
+      },
+      {
+        "click": 31844,
+        "name": "Confirm physical action"
+      },
+      {
+        "click": 31851,
+        "name": "Submit handover for confirmation"
+      },
+      {
+        "click": 31869,
+        "name": "Back to source record"
+      },
+      {
+        "click": 29403,
+        "name": "Confirm original return"
+      },
+      {
+        "click": 31833,
+        "name": "Field/Identify bin"
+      },
+      {
+        "click": 31844,
+        "name": "Confirm physical action"
+      },
+      {
+        "click": 31851,
+        "name": "Submit handover for confirmation"
+      },
+      {
+        "click": 31869,
+        "name": "Back to source record"
+      },
+      {
+        "click": 29283,
+        "name": "Customers"
+      },
+      {
+        "click": 19963,
+        "name": "Row Ama Mensah"
+      }
+    ],
+    "acceptedAtA33": {
+      "originalReturned": true,
+      "originalCustody": "With Ama · Customer premises",
+      "temporaryRetrieved": false,
+      "taskComplete": false
+    },
+    "destination": {
+      "root": 19192,
+      "screen": "A21",
+      "conflictingValue": {
+        "id": 20222,
+        "text": "DMP-M01 · Ready at depot · Owed"
+      }
+    },
+    "pass": false,
+    "classification": "Major: inconsistent critical records; source handback remains recorded, but customer projection is stale",
+    "finding": "MAJ-03",
+    "noPhysicalDataErased": true
+  }
+]

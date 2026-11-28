@@ -1,0 +1,81 @@
+{
+  "id": "A37",
+  "route": "/refunds/RF-DEMO-01",
+  "heading": "Refund details",
+  "text": "Refund details16 Feb · Spintex / Baatsona · Updated 10:40PaymentsRefundsReconciliationOpen business cashbookBack to refundsOriginal payment PAY-B01-03Open related cashbook sourcesOpen customerOpen booking COL-B01-03RF-DEMO-01 · requestedRefund reviewCustomerAdjoa AsareOriginal paidGH₵42.00All previously confirmed refundsGH₵0.00Remaining retainedGH₵42.00Other active refund reservationsGH₵0.00RequestedGH₵7.00ApprovedNot approvedThis refund confirmedGH₵0.00Service lineBin washingReasonB07 later partial-service study: GH₵7 washing refund; operational events remain independent.Case authority / processingNo accepted approvalO3/O6 real eligibility and staff thresholds remain unresolved. Test-only case authority is not permanent policy.Test case authorisationSelect test-only caseAPR-DEMO-07Approval amount GH₵Synthetic refund confirmationSelect confirmationCONFIRM-RF-DEMO-01Refund review noteReview test-only approvalSimulate refund processingRecord processing failureRecord uncertain resultConfirm simulated refundCollection, washing, original return and temporary retrieval are unchanged by financial actions.Investigation / proposed correctionFinancial investigation noteReview financial investigationFinancial event historyRefund requested2027-02-16T09:15:00Z · B07 synthetic sourceB07 later partial-service study: GH₵7 washing refund; operational events remain independent.GH₵7.00",
+  "buttons": [
+    {
+      "text": "Review test-only approval",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate refund processing",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record processing failure",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record uncertain result",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Confirm simulated refund",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review financial investigation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "Open business cashbook",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Back to refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Original payment PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "Open related cashbook sources",
+      "href": "/money-accounts?source=PAY-B01-03"
+    },
+    {
+      "text": "Open customer",
+      "href": "/customers/CUS-B01-3?tab=Payments"
+    },
+    {
+      "text": "Open booking COL-B01-03",
+      "href": "/bookings/COL-B01-03"
+    }
+  ],
+  "inputs": 5,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

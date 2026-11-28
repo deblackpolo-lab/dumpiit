@@ -1,0 +1,56 @@
+{
+  "id": "A36",
+  "route": "/refunds",
+  "heading": "Refunds",
+  "text": "Refunds16 Feb · Spintex / Baatsona · Updated 10:40PaymentsRefundsReconciliationOpen business cashbookSearch refund, customer or paymentStatusAll statesrequestedapprovedprocessingfaileduncertainconfirmedDateClearNew refund requestRefund / customerOriginal payment / serviceRequestedConfirmed returnedState / authorityActionRF-DEMO-01Adjoa AsarePAY-B01-03Bin washingGH₵7.00GH₵0.00requestedNo accepted approval · O3/O6 unresolvedOpen refund RF-DEMO-01RF-DEMO-02Mensah StoresPAY-DEMO-FULL-07Pre-service financial studyGH₵100.00GH₵0.00requestedNo accepted approval · O3/O6 unresolvedOpen refund RF-DEMO-02",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "Open business cashbook",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "New refund request",
+      "href": "/refunds/new"
+    },
+    {
+      "text": "PAY-B01-03",
+      "href": "/payments/PAY-B01-03"
+    },
+    {
+      "text": "Open refund RF-DEMO-01",
+      "href": "/refunds/RF-DEMO-01"
+    },
+    {
+      "text": "PAY-DEMO-FULL-07",
+      "href": "/payments/PAY-DEMO-FULL-07"
+    },
+    {
+      "text": "Open refund RF-DEMO-02",
+      "href": "/refunds/RF-DEMO-02"
+    }
+  ],
+  "inputs": 3,
+  "rows": 2,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

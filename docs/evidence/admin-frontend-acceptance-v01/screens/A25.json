@@ -1,0 +1,91 @@
+{
+  "id": "A25",
+  "route": "/employees/EMP-007",
+  "heading": "Employee profile and pay history",
+  "text": "Employee profile and pay historyMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40EmployeesVehiclesDriversBack to employeesEdit employee / statusOpen linked Driver DRV-007Yaw Owusu · EMP-007Active sample · PERSON-007EmploymentPay historyHistoryEmployee informationyaw.owusu@example.testPhone not configuredDriver · OperationsStart date: 2027-01-06Synthetic employment reference; contract/pay terms not configured.Work and application accessSpintex / BaatsonaDRV-007 · AuthorisedEmployment does not create application permissions.Review Driver accessRelated operational workASG-M5-COMPLETED · 2027-02-15Vehicle GA-2418-24COL-M5-01, COL-M5-04DMP-M01 · original/temporary obligations retainedDEL-M5-01 · PlannedRelated expense sourcesEXP-FLOAT-120 · B09 supported driver operational spendingGH₵120.00 · Accepted provisionalOpen expensesExpense records do not complete maintenance or change salaries.Payroll and staff funding sourcesSAL-YAW-FEBGH₵1,650.00 obligation · GH₵0.00 confirmed paid · GH₵1,650.00 unpaidSAL-YAW-JANGH₵1,500.00 obligation · GH₵1,500.00 confirmed paid · GH₵0.00 unpaidADV-EMP007-DEMO-01 · AdvanceGH₵0.00 outstandingFLT-DRV007-DEMO-01 · Driver floatGH₵0.00 outstanding",
+  "buttons": [
+    {
+      "text": "Edit employee / status",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Employment",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Pay history",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "History",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Employees",
+      "href": "/employees"
+    },
+    {
+      "text": "Vehicles",
+      "href": "/vehicles"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Back to employees",
+      "href": "/employees"
+    },
+    {
+      "text": "Open linked Driver DRV-007",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "Review Driver access",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "ASG-M5-COMPLETED · 2027-02-15",
+      "href": "/routes?assignment=ASG-M5-COMPLETED"
+    },
+    {
+      "text": "Vehicle GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "EXP-FLOAT-120 · B09 supported driver operational spending",
+      "href": "/expenses/EXP-FLOAT-120"
+    },
+    {
+      "text": "Open expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "SAL-YAW-FEB",
+      "href": "/salary-periods/SAL-FEB-DEMO-01"
+    },
+    {
+      "text": "SAL-YAW-JAN",
+      "href": "/salary-periods/SAL-JAN-DEMO-01"
+    },
+    {
+      "text": "ADV-EMP007-DEMO-01 · Advance",
+      "href": "/staff-funds?fund=ADV-EMP007-DEMO-01"
+    },
+    {
+      "text": "FLT-DRV007-DEMO-01 · Driver float",
+      "href": "/staff-funds?fund=FLT-DRV007-DEMO-01"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

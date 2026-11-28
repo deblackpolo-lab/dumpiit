@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-18",
+  "observations": 26,
+  "revision": "M3 25–30 v0.2",
+  "payment": {
+    "failed": "Original one Medium/42 and proposed two Medium/62 retained",
+    "cancelled": "Payment cancelled/selections saved; same additional20 on retry",
+    "pending": "Remained awaiting confirmation; original one Medium/42 unchanged",
+    "success": "Provider return first awaits confirmation; Check payment verifies; View result then accepts two Medium/62",
+    "back": "Corrected Back preserves proposed status and values; explicit cancellation remains separate",
+    "limit": "Native prototype guards only; no live charge or backend idempotency test"
+  },
+  "configuration": {
+    "smallPlus":128,
+    "mediumTwo":160,
+    "largePlus":208,
+    "restored":80,
+    "firstWash":87,
+    "temporaryDefault":false,
+    "fourDates":["2027-02-05","2027-02-12","2027-02-19","2027-02-26"],
+    "firstWashReturn":"2027-02-08",
+    "backRetains":"One Medium and87",
+    "scroll":"Main controls all operated; compact/enlarged frozen studies scrolled to complete Medium/Large clear of footer"
+  },
+  "notTested":["Android/iOS runtime","OS keyboard","OS Back/swipe","real safe-area/share/permission integration","screen reader","live Paystack","real entitlement/custody/deletion"],
+  "status":"Final owner visual approval pending;31+ and later roles/stages held"
+}

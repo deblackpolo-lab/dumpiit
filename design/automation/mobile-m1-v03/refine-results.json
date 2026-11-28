@@ -1,0 +1,55 @@
+[
+  {
+    "content": [
+      {
+        "text": "[\n  {\n    \"ok\": true\n  }\n]",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "Rendered image saved at design/automation/mobile-m1-v03/refine-results.json.image-1-0.png"
+      },
+      {
+        "text": "{\"height\":844,\"ids\":[728,759,786,828],\"scale\":1.0,\"source\":\"layers\",\"width\":1752}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "type": "text",
+        "text": "Rendered image saved at design/automation/mobile-m1-v03/refine-results.json.image-2-0.png"
+      },
+      {
+        "text": "{\"height\":844,\"ids\":[1050,1092,1110,1128],\"scale\":1.0,\"source\":\"layers\",\"width\":1752}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "{\n  \"bytes\": 77534,\n  \"format\": \"png\",\n  \"path\": \"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/states/02-sh-07-authorised-staff-entry.png\"\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "{\n  \"bytes\": 1965930,\n  \"path\": \"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M1-v0.3.figcraft\"\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+]

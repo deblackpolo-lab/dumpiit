@@ -1,0 +1,99 @@
+{
+  "id": "A27",
+  "route": "/vehicles/GA-2418-24",
+  "heading": "Vehicle details, maintenance and fuel history",
+  "text": "Vehicle details, maintenance and fuel historyMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40EmployeesVehiclesDriversBack to vehiclesEdit vehicleRecord maintenance issuePropose unavailabilityGA-2418-24 · Open-bed truckGA-2418-24 · Open-bed truckOverviewMaintenanceAssignmentsFuel issuedHistoryVehicle readinessBase state: AvailableReadiness: AvailableOdometer: Not configuredPhysical capacity unconfigured / O4. Existing B01 compatibility permits only the explicit synthetic booking/vehicle pair.Driver and current workYaw Owusu · DRV-0070 active collection assignments · 2 outstanding physical tasksRET-FEB-02 · DMP-M01 / TMP-M01DEL-M5-01 · PlannedInspect vehicle routesRecorded physical bin transportRelated expense sourcesOpen expensesExpense records do not complete maintenance or change salaries.Assignment historyASG-M5-COMPLETED · Current membership: COL-M5-01, COL-M5-04Yaw Owusu · GA-2418-24 · 2027-02-15COL-M5-01, COL-M5-04Original accepted source; actor/time not recorded in this retained assignment.Open current route ASG-M5-COMPLETEDAccepted measured fuel issues and returnsNo accepted measured fuel issue in this milestone.Office fuel issuesRelated inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody. ",
+  "buttons": [
+    {
+      "text": "Edit vehicle",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record maintenance issue",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Propose unavailability",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Overview",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Maintenance",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Assignments",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Fuel issued",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "History",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Employees",
+      "href": "/employees"
+    },
+    {
+      "text": "Vehicles",
+      "href": "/vehicles"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Back to vehicles",
+      "href": "/vehicles"
+    },
+    {
+      "text": "Yaw Owusu · DRV-007",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "RET-FEB-02 · DMP-M01 / TMP-M01",
+      "href": "/customers/CUS-AMA?tab=Bins"
+    },
+    {
+      "text": "Inspect vehicle routes",
+      "href": "/routes?vehicle=GA-2418-24"
+    },
+    {
+      "text": "Open expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Open current route ASG-M5-COMPLETED",
+      "href": "/routes?route=SPF-01%7C2027-02-15%7CDRV-007%7CGA-2418-24"
+    },
+    {
+      "text": "Office fuel issues",
+      "href": "/fuel-issues"
+    },
+    {
+      "text": "Open canonical asset projection",
+      "href": "/assets?q=GA-2418-24"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

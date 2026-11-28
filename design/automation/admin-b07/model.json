@@ -1,0 +1,1557 @@
+{
+  "pages": {
+    "main": 32230,
+    "layouts": 32231,
+    "dialogs": 32232,
+    "review": 32233
+  },
+  "main": {
+    "34": {
+      "num": 34,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32234,
+      "sidebar": 32332,
+      "view": 32415,
+      "body": 32416,
+      "content": 32468,
+      "table": {
+        "root": 32487,
+        "inner": 32488,
+        "rows": [
+          32502,
+          32521,
+          32540,
+          32559,
+          32578,
+          32597,
+          32616,
+          32635,
+          32654
+        ]
+      }
+    },
+    "35": {
+      "num": 35,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32235,
+      "sidebar": 32674,
+      "view": 32757,
+      "body": 32758,
+      "content": 32810
+    },
+    "36": {
+      "num": 36,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32236,
+      "sidebar": 32894,
+      "view": 32977,
+      "body": 32978,
+      "content": 33030,
+      "table": {
+        "root": 33044,
+        "inner": 33045,
+        "rows": [
+          33057,
+          33073
+        ]
+      }
+    },
+    "37": {
+      "num": 37,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32237,
+      "sidebar": 33090,
+      "view": 33173,
+      "body": 33174,
+      "content": 33226
+    },
+    "38": {
+      "num": 38,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32238,
+      "sidebar": 33363,
+      "view": 33446,
+      "body": 33447,
+      "content": 33499,
+      "table": {
+        "root": 33520,
+        "inner": 33521,
+        "rows": [
+          33533,
+          33549,
+          33565,
+          33581,
+          33597,
+          33613,
+          33629,
+          33645
+        ]
+      }
+    },
+    "39": {
+      "num": 39,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32239,
+      "sidebar": 33662,
+      "view": 33745,
+      "body": 33746,
+      "content": 33798
+    }
+  },
+  "layouts": {
+    "34-1366": {
+      "num": 34,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32240,
+      "sidebar": 33945,
+      "view": 34028,
+      "body": 34029,
+      "content": 34081,
+      "table": {
+        "root": 34100,
+        "inner": 34101,
+        "rows": [
+          34115,
+          34134,
+          34153,
+          34172,
+          34191,
+          34210,
+          34229,
+          34248,
+          34267
+        ]
+      }
+    },
+    "35-1366": {
+      "num": 35,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32241,
+      "sidebar": 34287,
+      "view": 34370,
+      "body": 34371,
+      "content": 34423
+    },
+    "36-1366": {
+      "num": 36,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32242,
+      "sidebar": 34507,
+      "view": 34590,
+      "body": 34591,
+      "content": 34643,
+      "table": {
+        "root": 34657,
+        "inner": 34658,
+        "rows": [
+          34670,
+          34686
+        ]
+      }
+    },
+    "37-1366": {
+      "num": 37,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32243,
+      "sidebar": 34703,
+      "view": 34786,
+      "body": 34787,
+      "content": 34839
+    },
+    "38-1366": {
+      "num": 38,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32244,
+      "sidebar": 34976,
+      "view": 35059,
+      "body": 35060,
+      "content": 35112,
+      "table": {
+        "root": 35133,
+        "inner": 35134,
+        "rows": [
+          35146,
+          35162,
+          35178,
+          35194,
+          35210,
+          35226,
+          35242,
+          35258
+        ]
+      }
+    },
+    "39-1366": {
+      "num": 39,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32245,
+      "sidebar": 35275,
+      "view": 35358,
+      "body": 35359,
+      "content": 35411
+    },
+    "34-1024": {
+      "num": 34,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32246,
+      "sidebar": 35558,
+      "view": 35602,
+      "body": 35603,
+      "content": 35655,
+      "table": {
+        "root": 35680,
+        "inner": 35681,
+        "rows": [
+          35695,
+          35714,
+          35733,
+          35752,
+          35771,
+          35790,
+          35809,
+          35828,
+          35847
+        ]
+      }
+    },
+    "35-1024": {
+      "num": 35,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32247,
+      "sidebar": 35868,
+      "view": 35912,
+      "body": 35913,
+      "content": 35965
+    },
+    "36-1024": {
+      "num": 36,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32248,
+      "sidebar": 36049,
+      "view": 36093,
+      "body": 36094,
+      "content": 36146,
+      "table": {
+        "root": 36166,
+        "inner": 36167,
+        "rows": [
+          36179,
+          36195
+        ]
+      }
+    },
+    "37-1024": {
+      "num": 37,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32249,
+      "sidebar": 36213,
+      "view": 36257,
+      "body": 36258,
+      "content": 36310
+    },
+    "38-1024": {
+      "num": 38,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32250,
+      "sidebar": 36447,
+      "view": 36491,
+      "body": 36492,
+      "content": 36544,
+      "table": {
+        "root": 36571,
+        "inner": 36572,
+        "rows": [
+          36584,
+          36600,
+          36616,
+          36632,
+          36648,
+          36664,
+          36680,
+          36696
+        ]
+      }
+    },
+    "39-1024": {
+      "num": 39,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32251,
+      "sidebar": 36714,
+      "view": 36758,
+      "body": 36759,
+      "content": 36811
+    }
+  },
+  "screens": [
+    {
+      "num": 34,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32234,
+      "sidebar": 32332,
+      "view": 32415,
+      "body": 32416,
+      "content": 32468,
+      "table": {
+        "root": 32487,
+        "inner": 32488,
+        "rows": [
+          32502,
+          32521,
+          32540,
+          32559,
+          32578,
+          32597,
+          32616,
+          32635,
+          32654
+        ]
+      }
+    },
+    {
+      "num": 35,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32235,
+      "sidebar": 32674,
+      "view": 32757,
+      "body": 32758,
+      "content": 32810
+    },
+    {
+      "num": 36,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32236,
+      "sidebar": 32894,
+      "view": 32977,
+      "body": 32978,
+      "content": 33030,
+      "table": {
+        "root": 33044,
+        "inner": 33045,
+        "rows": [
+          33057,
+          33073
+        ]
+      }
+    },
+    {
+      "num": 37,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32237,
+      "sidebar": 33090,
+      "view": 33173,
+      "body": 33174,
+      "content": 33226
+    },
+    {
+      "num": 38,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32238,
+      "sidebar": 33363,
+      "view": 33446,
+      "body": 33447,
+      "content": 33499,
+      "table": {
+        "root": 33520,
+        "inner": 33521,
+        "rows": [
+          33533,
+          33549,
+          33565,
+          33581,
+          33597,
+          33613,
+          33629,
+          33645
+        ]
+      }
+    },
+    {
+      "num": 39,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 32239,
+      "sidebar": 33662,
+      "view": 33745,
+      "body": 33746,
+      "content": 33798
+    },
+    {
+      "num": 34,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32240,
+      "sidebar": 33945,
+      "view": 34028,
+      "body": 34029,
+      "content": 34081,
+      "table": {
+        "root": 34100,
+        "inner": 34101,
+        "rows": [
+          34115,
+          34134,
+          34153,
+          34172,
+          34191,
+          34210,
+          34229,
+          34248,
+          34267
+        ]
+      }
+    },
+    {
+      "num": 35,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32241,
+      "sidebar": 34287,
+      "view": 34370,
+      "body": 34371,
+      "content": 34423
+    },
+    {
+      "num": 36,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32242,
+      "sidebar": 34507,
+      "view": 34590,
+      "body": 34591,
+      "content": 34643,
+      "table": {
+        "root": 34657,
+        "inner": 34658,
+        "rows": [
+          34670,
+          34686
+        ]
+      }
+    },
+    {
+      "num": 37,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32243,
+      "sidebar": 34703,
+      "view": 34786,
+      "body": 34787,
+      "content": 34839
+    },
+    {
+      "num": 38,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32244,
+      "sidebar": 34976,
+      "view": 35059,
+      "body": 35060,
+      "content": 35112,
+      "table": {
+        "root": 35133,
+        "inner": 35134,
+        "rows": [
+          35146,
+          35162,
+          35178,
+          35194,
+          35210,
+          35226,
+          35242,
+          35258
+        ]
+      }
+    },
+    {
+      "num": 39,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 32245,
+      "sidebar": 35275,
+      "view": 35358,
+      "body": 35359,
+      "content": 35411
+    },
+    {
+      "num": 34,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32246,
+      "sidebar": 35558,
+      "view": 35602,
+      "body": 35603,
+      "content": 35655,
+      "table": {
+        "root": 35680,
+        "inner": 35681,
+        "rows": [
+          35695,
+          35714,
+          35733,
+          35752,
+          35771,
+          35790,
+          35809,
+          35828,
+          35847
+        ]
+      }
+    },
+    {
+      "num": 35,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32247,
+      "sidebar": 35868,
+      "view": 35912,
+      "body": 35913,
+      "content": 35965
+    },
+    {
+      "num": 36,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32248,
+      "sidebar": 36049,
+      "view": 36093,
+      "body": 36094,
+      "content": 36146,
+      "table": {
+        "root": 36166,
+        "inner": 36167,
+        "rows": [
+          36179,
+          36195
+        ]
+      }
+    },
+    {
+      "num": 37,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32249,
+      "sidebar": 36213,
+      "view": 36257,
+      "body": 36258,
+      "content": 36310
+    },
+    {
+      "num": 38,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32250,
+      "sidebar": 36447,
+      "view": 36491,
+      "body": 36492,
+      "content": 36544,
+      "table": {
+        "root": 36571,
+        "inner": 36572,
+        "rows": [
+          36584,
+          36600,
+          36616,
+          36632,
+          36648,
+          36664,
+          36680,
+          36696
+        ]
+      }
+    },
+    {
+      "num": 39,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 32251,
+      "sidebar": 36714,
+      "view": 36758,
+      "body": 36759,
+      "content": 36811
+    }
+  ],
+  "dialogs": {
+    "Payment filters": {
+      "root": 32252,
+      "w": 472,
+      "title": 32254,
+      "close": 32255
+    },
+    "Provider events": {
+      "root": 32257,
+      "w": 632,
+      "title": 32259,
+      "close": 32260
+    },
+    "Receipt preview": {
+      "root": 32262,
+      "w": 632,
+      "title": 32264,
+      "close": 32265
+    },
+    "Source service": {
+      "root": 32267,
+      "w": 672,
+      "title": 32269,
+      "close": 32270
+    },
+    "Investigation": {
+      "root": 32272,
+      "w": 632,
+      "title": 32274,
+      "close": 32275
+    },
+    "Refund authorisation": {
+      "root": 32277,
+      "w": 632,
+      "title": 32279,
+      "close": 32280
+    },
+    "Refund confirmation": {
+      "root": 32282,
+      "w": 672,
+      "title": 32284,
+      "close": 32285
+    },
+    "Statement sources": {
+      "root": 32287,
+      "w": 632,
+      "title": 32289,
+      "close": 32290
+    },
+    "Match review": {
+      "root": 32292,
+      "w": 692,
+      "title": 32294,
+      "close": 32295
+    },
+    "Split allocation": {
+      "root": 32297,
+      "w": 632,
+      "title": 32299,
+      "close": 32300
+    },
+    "Correction review": {
+      "root": 32302,
+      "w": 632,
+      "title": 32304,
+      "close": 32305
+    },
+    "Access unavailable": {
+      "root": 32307,
+      "w": 512,
+      "title": 32309,
+      "close": 32310
+    },
+    "Discard draft?": {
+      "root": 32312,
+      "w": 432,
+      "title": 32314,
+      "close": 32315
+    },
+    "B07 scenarios": {
+      "root": 32317,
+      "w": 712,
+      "title": 32319,
+      "close": 32320
+    },
+    "Included funding": {
+      "root": 32322,
+      "w": 632,
+      "title": 32324,
+      "close": 32325
+    },
+    "Financial history": {
+      "root": 32327,
+      "w": 632,
+      "title": 32329,
+      "close": 32330
+    }
+  },
+  "V": {
+    "b7Read": "VariableID:1050",
+    "b7PayRead": "VariableID:1051",
+    "b7RefundRead": "VariableID:1052",
+    "b7RefundWrite": "VariableID:1053",
+    "b7ReconcileRead": "VariableID:1054",
+    "b7ReconcileWrite": "VariableID:1055",
+    "b7Correction": "VariableID:1056",
+    "b7Screen": "VariableID:1057",
+    "b7Load": "VariableID:1058",
+    "b7Ready": "VariableID:1059",
+    "b7Loading": "VariableID:1060",
+    "b7Empty": "VariableID:1061",
+    "b7Failure": "VariableID:1062",
+    "b7Denied": "VariableID:1063",
+    "b7Stale": "VariableID:1064",
+    "b7NoResults": "VariableID:1065",
+    "b7Info": "VariableID:1066",
+    "b7InfoShow": "VariableID:1067",
+    "b7Auto": "VariableID:1068",
+    "b7P": "VariableID:1069",
+    "b7PaymentRef": "VariableID:1070",
+    "b7Customer": "VariableID:1071",
+    "b7Source": "VariableID:1072",
+    "b7Purpose": "VariableID:1073",
+    "b7Gross": "VariableID:1074",
+    "b7Amount": "VariableID:1075",
+    "b7Received": "VariableID:1076",
+    "b7PaymentStatus": "VariableID:1077",
+    "b7Channel": "VariableID:1078",
+    "b7Provider": "VariableID:1079",
+    "b7Date": "VariableID:1080",
+    "b7Fee": "VariableID:1081",
+    "b7Set": "VariableID:1082",
+    "b7Verified": "VariableID:1083",
+    "b7Receipt": "VariableID:1084",
+    "b7RefundText": "VariableID:1085",
+    "b7Query": "VariableID:1086",
+    "b7QueryText": "VariableID:1087",
+    "b7Filter": "VariableID:1088",
+    "b7FilterText": "VariableID:1089",
+    "b7ReceiptCount": "VariableID:1090",
+    "b7ProviderEvents": "VariableID:1091",
+    "b7Investigated": "VariableID:1092",
+    "b7InvestigationReason": "VariableID:1093",
+    "b7InvestigationOutcome": "VariableID:1094",
+    "b7BookingConfirmed": "VariableID:1095",
+    "b7RfSource": "VariableID:1096",
+    "b7RfRef": "VariableID:1097",
+    "b7RfPaymentRef": "VariableID:1098",
+    "b7RfCustomer": "VariableID:1099",
+    "b7RfSourceLabel": "VariableID:1100",
+    "b7RfAmount": "VariableID:1101",
+    "b7RequestText": "VariableID:1102",
+    "b7RfReason": "VariableID:1103",
+    "b7RfPaid": "VariableID:1104",
+    "b7RfMaxLine": "VariableID:1105",
+    "b7RfPreviously": "VariableID:1106",
+    "b7RfPreviouslyText": "VariableID:1107",
+    "b7RfBalance": "VariableID:1108",
+    "b7RfBalanceText": "VariableID:1109",
+    "b7RfStage0": "VariableID:1110",
+    "b7RfStage1": "VariableID:1111",
+    "b7RfStage": "VariableID:1112",
+    "b7RfStatus": "VariableID:1113",
+    "b7RfBooked0": "VariableID:1114",
+    "b7RfBooked1": "VariableID:1115",
+    "b7Refunded0": "VariableID:1116",
+    "b7Refunded1": "VariableID:1117",
+    "b7ApprovalCase": "VariableID:1118",
+    "b7ApprovalRef": "VariableID:1119",
+    "b7RfConfirmed": "VariableID:1120",
+    "b7RfConfirmedText": "VariableID:1121",
+    "b7RfError": "VariableID:1122",
+    "b7RfErrorText": "VariableID:1123",
+    "b7RfPending": "VariableID:1124",
+    "b7RfComplete": "VariableID:1125",
+    "b7RfFailed": "VariableID:1126",
+    "b7RfCanReview": "VariableID:1127",
+    "b7RfFail": "VariableID:1128",
+    "b7RefundEventCount": "VariableID:1129",
+    "b7RfAction": "VariableID:1130",
+    "b7Dirty": "VariableID:1131",
+    "b7CollectionComplete": "VariableID:1132",
+    "b7OriginalReturnOwed": "VariableID:1133",
+    "b7TemporaryOwed": "VariableID:1134",
+    "b7SetRef": "VariableID:1135",
+    "b7SetDate": "VariableID:1136",
+    "b7Account": "VariableID:1137",
+    "b7SetGross": "VariableID:1138",
+    "b7SetFee": "VariableID:1139",
+    "b7SetRefund": "VariableID:1140",
+    "b7SetNet": "VariableID:1141",
+    "b7SetExpected": "VariableID:1142",
+    "b7SetProvider": "VariableID:1143",
+    "b7Statement": "VariableID:1144",
+    "b7StatementAmount": "VariableID:1145",
+    "b7SetStatus": "VariableID:1146",
+    "b7Matched1": "VariableID:1147",
+    "b7Matched2": "VariableID:1148",
+    "b7MatchError": "VariableID:1149",
+    "b7MatchPending": "VariableID:1150",
+    "b7MatchFail": "VariableID:1151",
+    "b7MatchStage": "VariableID:1152",
+    "b7MatchReason": "VariableID:1153",
+    "b7CandidateAmount": "VariableID:1154",
+    "b7CandidateRef": "VariableID:1155",
+    "b7CandidateAccount": "VariableID:1156",
+    "b7CandidateName": "VariableID:1157",
+    "b7CandidateText": "VariableID:1158",
+    "b7MatchConfirmed": "VariableID:1159",
+    "b7MatchConfirmedText": "VariableID:1160",
+    "b7MatchCount": "VariableID:1161",
+    "b7SplitStudy": "VariableID:1162",
+    "b7SplitA": "VariableID:1163",
+    "b7SplitB": "VariableID:1164",
+    "b7SplitAccepted": "VariableID:1165",
+    "b7SplitError": "VariableID:1166",
+    "b7SplitLocked": "VariableID:1167",
+    "b7CorrectionReason": "VariableID:1168",
+    "b7CorrectionProposal": "VariableID:1169",
+    "b7ImportMode": "VariableID:1170",
+    "b7LateRefund": "VariableID:1171",
+    "b7Focus": "VariableID:1172",
+    "b7ShowP0": "VariableID:1173",
+    "b7ShowP1": "VariableID:1174",
+    "b7ShowP2": "VariableID:1175",
+    "b7ShowP3": "VariableID:1176",
+    "b7ShowP4": "VariableID:1177",
+    "b7ShowP5": "VariableID:1178",
+    "b7ShowP6": "VariableID:1179",
+    "b7ShowP7": "VariableID:1180",
+    "b7ShowP8": "VariableID:1181",
+    "b7ShowR0": "VariableID:1182",
+    "b7ShowR1": "VariableID:1183",
+    "b7ShowR2": "VariableID:1184",
+    "b7ShowR3": "VariableID:1185",
+    "b7ShowR4": "VariableID:1186",
+    "b7ShowR5": "VariableID:1187",
+    "b7ShowR6": "VariableID:1188",
+    "b7ShowR7": "VariableID:1189",
+    "b7RfPartial": "VariableID:1190",
+    "b7RfFull": "VariableID:1191",
+    "b7PayGood": "VariableID:1192",
+    "b7PayUnknown": "VariableID:1193",
+    "b7SetOne": "VariableID:1194",
+    "b7SetTwo": "VariableID:1195",
+    "b7SetThree": "VariableID:1196",
+    "b7ShowRefund0": "VariableID:1197",
+    "b7ShowRefund1": "VariableID:1198",
+    "b7PayContext": "VariableID:1199",
+    "b7RefundContext": "VariableID:1200",
+    "b7ReconcileContext": "VariableID:1201",
+    "b7ReadOnly": "VariableID:1202",
+    "b7SetMatched": "VariableID:1203",
+    "b7ProviderRefUnknown": "VariableID:1204",
+    "b7PAdjoa": "VariableID:1205",
+    "b7POther": "VariableID:1206",
+    "b7RfPaidText": "VariableID:1207",
+    "b7Refund0Text": "VariableID:1208",
+    "b7Refund1Text": "VariableID:1209",
+    "b7Refund0Status": "VariableID:1210",
+    "b7Refund1Status": "VariableID:1211",
+    "b7PayWrite": "VariableID:1212",
+    "b7AccountFilter": "VariableID:1213",
+    "b7PayRow0Refund": "VariableID:1214",
+    "b7PayRow4Refund": "VariableID:1215",
+    "b7PayRow0Status": "VariableID:1216",
+    "b7PayRow4Status": "VariableID:1217",
+    "b7PayRow3Status": "VariableID:1218",
+    "b7MatchFailed": "VariableID:1219",
+    "b7HistRef": "VariableID:1220",
+    "b7HistEvidence": "VariableID:1221",
+    "b7HistOutcome": "VariableID:1222",
+    "b7HistOverride": "VariableID:1223",
+    "b7SplitBText": "VariableID:1224",
+    "b7RfLineHeading": "VariableID:1225",
+    "b7RfLineOutcome": "VariableID:1226",
+    "b7RfSuccessCopy": "VariableID:1227",
+    "b7RfSubmitReady": "VariableID:1228",
+    "b7RfSubmitUnavailable": "VariableID:1229",
+    "b7RfSubmitLabel": "VariableID:1230",
+    "b7MatchReady": "VariableID:1231"
+  },
+  "defaults": {
+    "b7Read": true,
+    "b7PayRead": true,
+    "b7RefundRead": true,
+    "b7RefundWrite": true,
+    "b7ReconcileRead": true,
+    "b7ReconcileWrite": true,
+    "b7Correction": false,
+    "b7Screen": 34,
+    "b7Load": 0,
+    "b7Ready": true,
+    "b7Loading": false,
+    "b7Empty": false,
+    "b7Failure": false,
+    "b7Denied": false,
+    "b7Stale": false,
+    "b7NoResults": false,
+    "b7Info": "",
+    "b7InfoShow": false,
+    "b7Auto": 0,
+    "b7P": 0,
+    "b7PaymentRef": "PAY-B01-03",
+    "b7Customer": "Adjoa Asare",
+    "b7Source": "COL-B01-03",
+    "b7Purpose": "Collection + wash",
+    "b7Gross": 4200,
+    "b7Amount": "42.00",
+    "b7Received": "42.00",
+    "b7PaymentStatus": "Verified",
+    "b7Channel": "MoMo · Synthetic",
+    "b7Provider": "PS-DEMO-03",
+    "b7Date": "15 Feb 2027 · 08:30",
+    "b7Fee": "1.00 · Statement fixture",
+    "b7Set": 0,
+    "b7Verified": true,
+    "b7Receipt": true,
+    "b7RefundText": "0.00",
+    "b7Query": 0,
+    "b7QueryText": "Search payer or reference",
+    "b7Filter": 0,
+    "b7FilterText": "All payment states",
+    "b7ReceiptCount": 4,
+    "b7ProviderEvents": 2,
+    "b7Investigated": false,
+    "b7InvestigationReason": "",
+    "b7InvestigationOutcome": "Provider reference missing",
+    "b7BookingConfirmed": false,
+    "b7RfSource": 0,
+    "b7RfRef": "RF-DEMO-01",
+    "b7RfPaymentRef": "PAY-B01-03",
+    "b7RfCustomer": "Adjoa Asare",
+    "b7RfSourceLabel": "Later partial-service study · 16 Feb 2027",
+    "b7RfAmount": 700,
+    "b7RequestText": "7.00",
+    "b7RfReason": "Washing could not be delivered",
+    "b7RfPaid": 4200,
+    "b7RfMaxLine": 700,
+    "b7RfPreviously": 0,
+    "b7RfPreviouslyText": "0.00",
+    "b7RfBalance": 4200,
+    "b7RfBalanceText": "42.00",
+    "b7RfStage0": 1,
+    "b7RfStage1": 0,
+    "b7RfStage": 1,
+    "b7RfStatus": "Requested · Awaiting approval",
+    "b7RfBooked0": false,
+    "b7RfBooked1": false,
+    "b7Refunded0": 0,
+    "b7Refunded1": 0,
+    "b7ApprovalCase": false,
+    "b7ApprovalRef": "Not configured · O6 review required",
+    "b7RfConfirmed": false,
+    "b7RfConfirmedText": "Confirm reviewed amount and consequences",
+    "b7RfError": false,
+    "b7RfErrorText": "Review the affected line, balance, reason and case authorisation.",
+    "b7RfPending": false,
+    "b7RfComplete": false,
+    "b7RfFailed": false,
+    "b7RfCanReview": true,
+    "b7RfFail": false,
+    "b7RefundEventCount": 0,
+    "b7RfAction": "Review approval",
+    "b7Dirty": false,
+    "b7CollectionComplete": true,
+    "b7OriginalReturnOwed": true,
+    "b7TemporaryOwed": false,
+    "b7SetRef": "SET-DEMO-01",
+    "b7SetDate": "16 Feb 2027 · 10:10",
+    "b7Account": "Business bank A · ••2048",
+    "b7SetGross": "142.00",
+    "b7SetFee": "3.00",
+    "b7SetRefund": "0.00",
+    "b7SetNet": "139.00",
+    "b7SetExpected": 13900,
+    "b7SetProvider": "PS-PAYOUT-DEMO-01",
+    "b7Statement": "BANK-DEMO-01",
+    "b7StatementAmount": "139.00",
+    "b7SetStatus": "Received · Matched",
+    "b7Matched1": true,
+    "b7Matched2": false,
+    "b7MatchError": false,
+    "b7MatchPending": false,
+    "b7MatchFail": false,
+    "b7MatchStage": 0,
+    "b7MatchReason": "",
+    "b7CandidateAmount": 1850,
+    "b7CandidateRef": "PS-PAYOUT-DEMO-02",
+    "b7CandidateAccount": "Business MoMo B · ••4107",
+    "b7CandidateName": "MOMO-DEMO-02A",
+    "b7CandidateText": "18.50",
+    "b7MatchConfirmed": false,
+    "b7MatchConfirmedText": "Confirm source evidence and allocation",
+    "b7MatchCount": 0,
+    "b7SplitStudy": false,
+    "b7SplitA": 8000,
+    "b7SplitB": 5900,
+    "b7SplitAccepted": false,
+    "b7SplitError": false,
+    "b7SplitLocked": false,
+    "b7CorrectionReason": "",
+    "b7CorrectionProposal": false,
+    "b7ImportMode": "Bank + MoMo statement fixtures",
+    "b7LateRefund": "0.00",
+    "b7Focus": false,
+    "b7ShowP0": true,
+    "b7ShowP1": true,
+    "b7ShowP2": true,
+    "b7ShowP3": true,
+    "b7ShowP4": true,
+    "b7ShowP5": true,
+    "b7ShowP6": true,
+    "b7ShowP7": true,
+    "b7ShowP8": true,
+    "b7ShowR0": true,
+    "b7ShowR1": true,
+    "b7ShowR2": true,
+    "b7ShowR3": true,
+    "b7ShowR4": true,
+    "b7ShowR5": true,
+    "b7ShowR6": true,
+    "b7ShowR7": true,
+    "b7RfPartial": true,
+    "b7RfFull": false,
+    "b7PayGood": true,
+    "b7PayUnknown": false,
+    "b7SetOne": true,
+    "b7SetTwo": false,
+    "b7SetThree": false,
+    "b7ShowRefund0": true,
+    "b7ShowRefund1": true,
+    "b7PayContext": true,
+    "b7RefundContext": false,
+    "b7ReconcileContext": false,
+    "b7ReadOnly": false,
+    "b7SetMatched": true,
+    "b7ProviderRefUnknown": false,
+    "b7PAdjoa": true,
+    "b7POther": false,
+    "b7RfPaidText": "42.00",
+    "b7Refund0Text": "0.00",
+    "b7Refund1Text": "0.00",
+    "b7Refund0Status": "Requested · Awaiting approval",
+    "b7Refund1Status": "Draft · Not submitted",
+    "b7PayWrite": true,
+    "b7AccountFilter": 0,
+    "b7PayRow0Refund": "No refund recorded",
+    "b7PayRow4Refund": "No refund recorded",
+    "b7PayRow0Status": "Verified",
+    "b7PayRow4Status": "Verified",
+    "b7PayRow3Status": "Pending verification",
+    "b7MatchFailed": false,
+    "b7HistRef": "PAY-B01-03",
+    "b7HistEvidence": "PS-DEMO-03",
+    "b7HistOutcome": "Verified · Original receipt retained",
+    "b7HistOverride": false,
+    "b7SplitBText": "59.00",
+    "b7RfLineHeading": "Proposed refund GH₵",
+    "b7RfLineOutcome": "Proposed only",
+    "b7RfSuccessCopy": "The accepted refund is recorded once. Original payment, completed collection and owed bin return remain traceable.",
+    "b7RfSubmitReady": false,
+    "b7RfSubmitUnavailable": false,
+    "b7RfSubmitLabel": "Processing · Awaiting confirmation",
+    "b7MatchReady": true
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143,
+    "b07Sidebar": 37306
+  },
+  "launcher": 37289,
+  "names": {
+    "34": "Customer payments",
+    "35": "Payment details and receipt",
+    "36": "Refunds",
+    "37": "Refund details",
+    "38": "Payment reconciliation",
+    "39": "Settlement details"
+  },
+  "regs": {
+    "34": "AW-13.01",
+    "35": "AW-13.02",
+    "36": "AW-13.03",
+    "37": "AW-13.04",
+    "38": "AW-14.01",
+    "39": "AW-14.02"
+  },
+  "payments": [
+    {
+      "ref": "PAY-B01-03",
+      "customer": "Adjoa Asare",
+      "source": "COL-B01-03",
+      "purpose": "Collection + wash",
+      "gross": 4200,
+      "amount": "42.00",
+      "received": "42.00",
+      "status": "Verified",
+      "channel": "MoMo · Synthetic",
+      "provider": "PS-DEMO-03",
+      "date": "15 Feb 2027",
+      "time": "08:30",
+      "fee": "1.00 · Statement fixture",
+      "settlement": 0,
+      "verified": true,
+      "receipt": true
+    },
+    {
+      "ref": "PAY-B01-04",
+      "customer": "Kwesi Appiah",
+      "source": "COL-B01-04",
+      "purpose": "Collection",
+      "gross": 2000,
+      "amount": "20.00",
+      "received": "20.00",
+      "status": "Verified",
+      "channel": "Card · Synthetic",
+      "provider": "PS-DEMO-04",
+      "date": "15 Feb 2027",
+      "time": "08:35",
+      "fee": "Not loaded",
+      "settlement": 2,
+      "verified": true,
+      "receipt": true
+    },
+    {
+      "ref": "PAY-B01-06",
+      "customer": "Kojo Addy",
+      "source": "Service resolution",
+      "purpose": "Late paid · Capacity unresolved",
+      "gross": 2000,
+      "amount": "20.00",
+      "received": "20.00",
+      "status": "Verified · Service resolution",
+      "channel": "MoMo · Synthetic",
+      "provider": "PS-DEMO-06",
+      "date": "15 Feb 2027",
+      "time": "10:10",
+      "fee": "0.50 · Statement fixture",
+      "settlement": 1,
+      "verified": true,
+      "receipt": true
+    },
+    {
+      "ref": "PAY-PEND-07",
+      "customer": "Adjoa Asare",
+      "source": "DRAFT-PEND-07 · Unconfirmed",
+      "purpose": "Collection · Draft",
+      "gross": 4200,
+      "amount": "42.00",
+      "received": "Not verified",
+      "status": "Pending verification",
+      "channel": "MoMo · Synthetic",
+      "provider": "Missing · Investigation required",
+      "date": "16 Feb 2027",
+      "time": "09:05",
+      "fee": "Not available",
+      "settlement": -1,
+      "verified": false,
+      "receipt": false
+    },
+    {
+      "ref": "PAY-DEMO-FULL-07",
+      "customer": "Mensah Stores",
+      "source": "COL-DEMO-FULL-07",
+      "purpose": "Pre-service financial study",
+      "gross": 10000,
+      "amount": "100.00",
+      "received": "100.00",
+      "status": "Verified",
+      "channel": "Card · Synthetic",
+      "provider": "PS-DEMO-FULL-07",
+      "date": "15 Feb 2027",
+      "time": "14:10",
+      "fee": "2.00 · Statement fixture",
+      "settlement": 0,
+      "verified": true,
+      "receipt": true
+    },
+    {
+      "ref": "PAY-FAIL-07",
+      "customer": "Akua Sarpong",
+      "source": "DRAFT-FAIL-07 · Unconfirmed",
+      "purpose": "Collection · Draft",
+      "gross": 2000,
+      "amount": "20.00",
+      "received": "No verified receipt",
+      "status": "Failed",
+      "channel": "Card · Synthetic",
+      "provider": "PS-DEMO-FAIL",
+      "date": "16 Feb 2027",
+      "time": "09:12",
+      "fee": "Not available",
+      "settlement": -1,
+      "verified": false,
+      "receipt": false
+    },
+    {
+      "ref": "PAY-CANCEL-07",
+      "customer": "Akua Sarpong",
+      "source": "DRAFT-CANCEL-07 · Unconfirmed",
+      "purpose": "Collection · Draft",
+      "gross": 2000,
+      "amount": "20.00",
+      "received": "No verified receipt",
+      "status": "Cancelled",
+      "channel": "MoMo · Synthetic",
+      "provider": "PS-DEMO-CANCEL",
+      "date": "16 Feb 2027",
+      "time": "09:14",
+      "fee": "Not available",
+      "settlement": -1,
+      "verified": false,
+      "receipt": false
+    },
+    {
+      "ref": "PAY-INIT-07",
+      "customer": "Akua Sarpong",
+      "source": "DRAFT-INIT-07 · Unconfirmed",
+      "purpose": "Collection · Draft",
+      "gross": 2000,
+      "amount": "20.00",
+      "received": "No verified receipt",
+      "status": "Initiated",
+      "channel": "Method not selected",
+      "provider": "Not supplied",
+      "date": "16 Feb 2027",
+      "time": "09:18",
+      "fee": "Not available",
+      "settlement": -1,
+      "verified": false,
+      "receipt": false
+    },
+    {
+      "ref": "PAY-MISMATCH-07",
+      "customer": "Adom Preparatory School and Community Learning Centre",
+      "source": "DRAFT-MISMATCH-07",
+      "purpose": "Collection · Amount discrepancy",
+      "gross": 10000,
+      "amount": "100.00",
+      "received": "99.00 · Unaccepted evidence",
+      "status": "Under investigation",
+      "channel": "Card · Synthetic",
+      "provider": "PS-DEMO-MISMATCH",
+      "date": "16 Feb 2027",
+      "time": "09:22",
+      "fee": "Not confirmed",
+      "settlement": -1,
+      "verified": false,
+      "receipt": false
+    }
+  ],
+  "settlements": [
+    {
+      "ref": "SET-DEMO-01",
+      "date": "16 Feb 2027 · 10:10",
+      "account": "Business bank A · ••2048",
+      "gross": 14200,
+      "grossText": "142.00",
+      "fees": 300,
+      "feeText": "3.00",
+      "refunds": 0,
+      "refundText": "0.00",
+      "net": 13900,
+      "netText": "139.00",
+      "provider": "PS-PAYOUT-DEMO-01",
+      "statement": "BANK-DEMO-01",
+      "statementText": "139.00",
+      "status": "Received · Matched",
+      "payments": [
+        0,
+        4
+      ]
+    },
+    {
+      "ref": "SET-DEMO-02",
+      "date": "16 Feb 2027 · 10:25",
+      "account": "Business MoMo B · ••4107",
+      "gross": 2000,
+      "grossText": "20.00",
+      "fees": 50,
+      "feeText": "0.50",
+      "refunds": 0,
+      "refundText": "0.00",
+      "net": 1950,
+      "netText": "19.50",
+      "provider": "PS-PAYOUT-DEMO-02",
+      "statement": "MOMO-DEMO-02A",
+      "statementText": "18.50",
+      "status": "Received · Unmatched",
+      "payments": [
+        2
+      ]
+    },
+    {
+      "ref": "SET-DEMO-03",
+      "date": "Not initiated",
+      "account": "Destination not confirmed",
+      "gross": 2000,
+      "grossText": "20.00",
+      "fees": null,
+      "feeText": "Not loaded",
+      "refunds": 0,
+      "refundText": "0.00",
+      "net": null,
+      "netText": "Not calculated",
+      "provider": "Not supplied",
+      "statement": "No statement match",
+      "statementText": "Not available",
+      "status": "Pending settlement",
+      "payments": [
+        1
+      ]
+    }
+  ],
+  "scenarios": [
+    [
+      "Verified receipt → matched payout",
+      35,
+      {
+        "b7P": 0,
+        "b7Set": 0
+      }
+    ],
+    [
+      "Pending return / missing provider reference",
+      35,
+      {
+        "b7P": 3
+      }
+    ],
+    [
+      "Late-paid service resolution",
+      35,
+      {
+        "b7P": 2
+      }
+    ],
+    [
+      "Amount mismatch / long business name",
+      35,
+      {
+        "b7P": 8
+      }
+    ],
+    [
+      "Partial refund · Awaiting approval",
+      37,
+      {
+        "b7RfSource": 0,
+        "b7P": 0
+      }
+    ],
+    [
+      "Partial refund · Authorised study",
+      37,
+      {
+        "b7RfSource": 0,
+        "b7P": 0,
+        "b7ApprovalCase": true,
+        "b7RfStage0": 2
+      }
+    ],
+    [
+      "Full refund · Authorised separate study",
+      37,
+      {
+        "b7RfSource": 1,
+        "b7P": 4,
+        "b7RfAmount": 10000,
+        "b7RfReason": "Pre-service full-refund study",
+        "b7ApprovalCase": true,
+        "b7RfStage1": 2
+      }
+    ],
+    [
+      "Refund amount exceeds affected line",
+      37,
+      {
+        "b7RfSource": 0,
+        "b7P": 0,
+        "b7RfAmount": 4300,
+        "b7ApprovalCase": true,
+        "b7RfStage0": 2,
+        "b7RfError": true
+      }
+    ],
+    [
+      "Refund failure / stable retry",
+      37,
+      {
+        "b7RfSource": 0,
+        "b7P": 0,
+        "b7ApprovalCase": true,
+        "b7RfStage0": 5,
+        "b7RfFail": true
+      }
+    ],
+    [
+      "Settlement mismatch / MoMo",
+      39,
+      {
+        "b7Set": 1
+      }
+    ],
+    [
+      "Pending settlement / fee unavailable",
+      39,
+      {
+        "b7Set": 2
+      }
+    ],
+    [
+      "Split-allocation study",
+      38,
+      {
+        "b7SplitStudy": true,
+        "b7Matched1": false,
+        "b7Auto": 10
+      }
+    ],
+    [
+      "Correction permission · Separate study",
+      38,
+      {
+        "b7Correction": true,
+        "b7Auto": 11
+      }
+    ],
+    [
+      "Partial split / amount difference",
+      38,
+      {
+        "b7SplitStudy": true,
+        "b7Matched1": false,
+        "b7SplitB": 5800,
+        "b7Auto": 10
+      }
+    ],
+    [
+      "Read-only financial review",
+      37,
+      {
+        "b7RefundWrite": false,
+        "b7PayWrite": false,
+        "b7ReconcileWrite": false
+      }
+    ],
+    [
+      "Payment read denied",
+      34,
+      {
+        "b7PayRead": false
+      }
+    ],
+    [
+      "Reconciliation read denied",
+      38,
+      {
+        "b7ReconcileRead": false
+      }
+    ],
+    [
+      "Loading",
+      34,
+      {
+        "b7Load": 1
+      }
+    ],
+    [
+      "Empty",
+      36,
+      {
+        "b7Load": 2
+      }
+    ],
+    [
+      "Statement import failed",
+      38,
+      {
+        "b7Load": 4
+      }
+    ],
+    [
+      "Stale statement evidence",
+      39,
+      {
+        "b7Set": 1,
+        "b7Load": 5
+      }
+    ],
+    [
+      "Included collection / no extra charge",
+      34,
+      {
+        "b7Auto": 15
+      }
+    ]
+  ],
+  "document": 4,
+  "overview": 37398
+}

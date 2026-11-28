@@ -1,0 +1,56 @@
+{
+  "id": "A32",
+  "route": "/returns",
+  "heading": "Return and retrieval planner",
+  "text": "Return and retrieval plannerMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Company binsWashingReturns & retrievalsSearch task, bin or customerTask outcomeAll obligationsOutstandingPartial · work remainsCustomer handovers completeNeeds reviewClearTask / customer / locationOriginalTemporary / rubbishAppointment / resourcesActionWASH-KOFIKofi Owusu · 18 Baatsona RoadDMP-M02 · Washing in progressOutstanding · Not selectedAppointment unresolvedDriver unresolved · Vehicle unresolvedOpen task WASH-KOFIRET-FEB-02Ama Mensah · 22 Baatsona RoadDMP-M01 · Ready for returnOutstanding · TMP-M01Retrieval owed · Included rubbish owed2027-02-15 · 09:00–12:00DRV-007 · GA-2418-24Open task RET-FEB-02WASH-ADJOAAdjoa Asare · 16 Community RoadDMP-M04 · Awaiting collectionOutstanding · Not selected2027-02-19 · 09:00–12:00Driver unresolved · Vehicle unresolvedOpen task WASH-ADJOA",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Company bins",
+      "href": "/bins"
+    },
+    {
+      "text": "Washing",
+      "href": "/washing"
+    },
+    {
+      "text": "Returns & retrievals",
+      "href": "/returns"
+    },
+    {
+      "text": "WASH-KOFI",
+      "href": "/returns/WASH-KOFI"
+    },
+    {
+      "text": "Open task WASH-KOFI",
+      "href": "/returns/WASH-KOFI"
+    },
+    {
+      "text": "RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Open task RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "WASH-ADJOA",
+      "href": "/returns/WASH-ADJOA"
+    },
+    {
+      "text": "Open task WASH-ADJOA",
+      "href": "/returns/WASH-ADJOA"
+    }
+  ],
+  "inputs": 2,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

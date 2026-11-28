@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-23",
+  "application": "Installed FigCraft 0.18.1, existing attached instance on 7979",
+  "method": "Visible Windows native presenter operated through CUA; six connected journeys ran without authoring-variable resets between them. This is FigCraft prototype playback, not product-runtime testing.",
+  "journeys": [
+    {"id":"A", "name":"Partial receipt", "pass":true, "observed":"PO-BIN-DEMO-02: 100 ordered, 60 delivered, 0 rejected, 60 accepted, 40 outstanding; 0 released pending individual identity intake. Evidence and inspected-quantity confirmation required; submitting precedes acceptance; no new expense."},
+    {"id":"B", "name":"Issue washing supplies", "pass":true, "observed":"ISS-WASH-DEMO-01: purpose, evidence and recipient acknowledgement reviewed; pending leaves stock unchanged, acceptance issues4 containers to Abena. A51 retained16 on hand /2 reserved /14 available; source retained."},
+    {"id":"C", "name":"Count after issue", "pass":true, "observed":"Count this item used updated16 expected /14 measured /-2 discrepancy. Submitted review did not change stock. Specific APR-COUNT-DEMO-01 review, apply and result retained original16, physical14, accepted-2 and current14; no financial loss or wage deduction."},
+    {"id":"D", "name":"Equipment damage", "pass":true, "observed":"PW-001 damage note and synthetic condition evidence accepted after submitting. INC-PW-DEMO-02 opened; Damaged/Quarantined and unavailable while office wash depot and Abena EMP-DEMO-011 custody remained. Repair quote pending; no financial adjustment."},
+    {"id":"E", "name":"Loss investigation", "pass":true, "observed":"INC-TOOL-DEMO-01: TOOL-004 last office/Kwesi custody,80 estimate only. Saved factual investigation note returned to incident with note retained; no financial adjustment or wage liability."},
+    {"id":"F", "name":"Duplicate stock issue", "pass":true, "observed":"Reopening issue with accepted ISS-WASH-DEMO-01 and reviewing rejected reused reference. Recovery opened original4-container issue. Current office/combined quantity remained14 after the earlier count adjustment;12 available. No second issue or expense."}
+  ],
+  "narrowCheck": {"pass":true, "frame":46941, "width":1024, "observed":"Remaining columns exposed source/destination, signed quantity/unit and actor/time. Vertical content scrolling exposed final condition/write-off rows and source-history control; fixed shell remained outside content. First columns restored reference/item/type. New detergent and gloves item labels fit their rows."},
+  "additionalObservedValidation":"Receipt without inspected-quantity confirmation and damage report without attached evidence displayed recovery feedback. Completing the missing control then allowed the same retained draft to proceed.",
+  "limits":["Click-to-fill fields, synthetic attachments and specific-case authorities are prototype fixtures.","No real-browser frontend, product native runtime, OS-keyboard, screen-reader, live inventory, financial posting or provider/backend test ran.","CUA observations were viewed in the tool transcript; no additional native-window screenshots were saved as exported design previews."]
+}

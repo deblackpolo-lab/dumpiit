@@ -1,0 +1,1747 @@
+[
+  {
+    "href": "/calendar",
+    "from": [
+      "A01",
+      "A03",
+      "A09",
+      "A10",
+      "A10",
+      "A11",
+      "A17",
+      "A19",
+      "A67",
+      "A72"
+    ],
+    "title": "Service calendar and capacity"
+  },
+  {
+    "href": "/bookings",
+    "from": [
+      "A01",
+      "A01",
+      "A01",
+      "A01",
+      "A01",
+      "A10"
+    ],
+    "title": "Bookings"
+  },
+  {
+    "href": "/attention",
+    "from": [
+      "A01",
+      "A08",
+      "A08",
+      "A21"
+    ],
+    "title": "Attention and exceptions"
+  },
+  {
+    "href": "/routes",
+    "from": [
+      "A01",
+      "A04",
+      "A04",
+      "A04",
+      "A04",
+      "A04",
+      "A08",
+      "A08",
+      "A10",
+      "A21",
+      "A23",
+      "A23",
+      "A23",
+      "A25",
+      "A27",
+      "A27"
+    ],
+    "title": "Routes & monitoring"
+  },
+  {
+    "href": "/bookings/COL-B01-03",
+    "from": [
+      "A01",
+      "A02",
+      "A04",
+      "A08",
+      "A10",
+      "A11",
+      "A15",
+      "A35",
+      "A37",
+      "A48"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/bookings/COL-B01-05",
+    "from": [
+      "A01",
+      "A02",
+      "A04",
+      "A08",
+      "A10",
+      "A11",
+      "A65",
+      "A67"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/dispatch",
+    "from": [
+      "A01",
+      "A03",
+      "A10",
+      "A11",
+      "A33",
+      "A67"
+    ],
+    "title": "Dispatch and assignment"
+  },
+  {
+    "href": "/payments",
+    "from": [
+      "A01",
+      "A34",
+      "A35",
+      "A35",
+      "A36",
+      "A37",
+      "A38",
+      "A39"
+    ],
+    "title": "Customer payments"
+  },
+  {
+    "href": "/expenses",
+    "from": [
+      "A01",
+      "A25",
+      "A27",
+      "A40",
+      "A41",
+      "A41",
+      "A42",
+      "A43",
+      "A44",
+      "A45"
+    ],
+    "title": "Expenses"
+  },
+  {
+    "href": "/money-accounts",
+    "from": [
+      "A01",
+      "A34",
+      "A35",
+      "A35",
+      "A36",
+      "A37",
+      "A37",
+      "A38",
+      "A39",
+      "A41",
+      "A43",
+      "A43",
+      "A46",
+      "A47",
+      "A47",
+      "A47",
+      "A48",
+      "A48",
+      "A48",
+      "A49",
+      "A49",
+      "A49",
+      "A49",
+      "A57",
+      "A60",
+      "A73"
+    ],
+    "title": "Business accounts and cashbook"
+  },
+  {
+    "href": "/stock/PPE-002",
+    "from": [
+      "A01",
+      "A07",
+      "A08",
+      "A50",
+      "A50",
+      "A52",
+      "A52",
+      "A52",
+      "A55"
+    ],
+    "title": "Stock item details"
+  },
+  {
+    "href": "/stock/CLN-003",
+    "from": [
+      "A01",
+      "A07",
+      "A08",
+      "A50",
+      "A50",
+      "A52",
+      "A55"
+    ],
+    "title": "Stock item details"
+  },
+  {
+    "href": "/incidents",
+    "from": [
+      "A01",
+      "A07",
+      "A08",
+      "A50",
+      "A50",
+      "A51",
+      "A51",
+      "A52",
+      "A53",
+      "A54",
+      "A54",
+      "A54",
+      "A55",
+      "A55",
+      "A55",
+      "A62"
+    ],
+    "title": "Losses and damage"
+  },
+  {
+    "href": "/stock",
+    "from": [
+      "A01",
+      "A07",
+      "A08",
+      "A50",
+      "A50",
+      "A51",
+      "A51",
+      "A52",
+      "A53",
+      "A54",
+      "A55",
+      "A55"
+    ],
+    "title": "Consumable stock"
+  },
+  {
+    "href": "/fuel",
+    "from": [
+      "A01",
+      "A07",
+      "A08",
+      "A56",
+      "A56",
+      "A57",
+      "A58",
+      "A59",
+      "A59"
+    ],
+    "title": "Office fuel balances"
+  },
+  {
+    "href": "/bookings/PAY-B01-06",
+    "from": [
+      "A01",
+      "A02",
+      "A04",
+      "A10",
+      "A11"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/washing/DMP-M02",
+    "from": [
+      "A02",
+      "A30",
+      "A30"
+    ],
+    "title": "Per-bin wash details"
+  },
+  {
+    "href": "/returns/WASH-KOFI",
+    "from": [
+      "A02",
+      "A08",
+      "A32",
+      "A32"
+    ],
+    "title": "Return task details"
+  },
+  {
+    "href": "/bookings/COL-M5-01",
+    "from": [
+      "A02",
+      "A10",
+      "A11",
+      "A23",
+      "A65",
+      "A67",
+      "A75"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/bookings/COL-M5-04",
+    "from": [
+      "A02",
+      "A10",
+      "A11",
+      "A23"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/washing/DMP-M04",
+    "from": [
+      "A02",
+      "A03",
+      "A30",
+      "A30"
+    ],
+    "title": "Per-bin wash details"
+  },
+  {
+    "href": "/returns/WASH-ADJOA",
+    "from": [
+      "A02",
+      "A03",
+      "A32",
+      "A32"
+    ],
+    "title": "Return task details"
+  },
+  {
+    "href": "/payments/PAY-B01-03",
+    "from": [
+      "A02",
+      "A34",
+      "A34",
+      "A36",
+      "A37",
+      "A39",
+      "A61",
+      "A63",
+      "A63",
+      "A63",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-B01-04",
+    "from": [
+      "A02",
+      "A34",
+      "A34",
+      "A61",
+      "A63",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/bookings/COL-B01-04",
+    "from": [
+      "A02",
+      "A08",
+      "A10",
+      "A11"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/payments/PAY-B01-06",
+    "from": [
+      "A02",
+      "A34",
+      "A34",
+      "A61",
+      "A63",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/customers/CUS-B01-3",
+    "from": [
+      "A03",
+      "A20",
+      "A35",
+      "A37"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/areas/SUB-BA01",
+    "from": [
+      "A03",
+      "A09",
+      "A09",
+      "A10",
+      "A11",
+      "A11"
+    ],
+    "title": "Area detail and coverage"
+  },
+  {
+    "href": "/pricing/SAMPLE-PRICE-01",
+    "from": [
+      "A03",
+      "A15",
+      "A17"
+    ],
+    "title": "Pricing rule editor"
+  },
+  {
+    "href": "/plans/PLAN-PAYG-01",
+    "from": [
+      "A03",
+      "A13"
+    ],
+    "title": "Plan definition editor"
+  },
+  {
+    "href": "/drivers/DRV-007",
+    "from": [
+      "A05",
+      "A05",
+      "A22",
+      "A25",
+      "A25",
+      "A26",
+      "A27",
+      "A33",
+      "A48",
+      "A70",
+      "A70"
+    ],
+    "title": "Driver profile, access and availability"
+  },
+  {
+    "href": "/vehicles/GA-2418-24",
+    "from": [
+      "A05",
+      "A05",
+      "A23",
+      "A25",
+      "A26",
+      "A26",
+      "A33",
+      "A54"
+    ],
+    "title": "Vehicle details, maintenance and fuel history"
+  },
+  {
+    "href": "/drivers/DRV-008",
+    "from": [
+      "A05",
+      "A22",
+      "A26",
+      "A70"
+    ],
+    "title": "Driver profile, access and availability"
+  },
+  {
+    "href": "/vehicles/GA-3260-24",
+    "from": [
+      "A05",
+      "A26",
+      "A26",
+      "A54"
+    ],
+    "title": "Vehicle details, maintenance and fuel history"
+  },
+  {
+    "href": "/handover",
+    "from": [
+      "A07"
+    ],
+    "title": "Daily close and handover"
+  },
+  {
+    "href": "/returns/RET-FEB-02",
+    "from": [
+      "A08",
+      "A21",
+      "A29",
+      "A31",
+      "A32",
+      "A32",
+      "A65",
+      "A66",
+      "A66",
+      "A66",
+      "A66",
+      "A67",
+      "A68",
+      "A69"
+    ],
+    "title": "Return task details"
+  },
+  {
+    "href": "/areas",
+    "from": [
+      "A09",
+      "A10",
+      "A11",
+      "A72"
+    ],
+    "title": "Communities and subareas"
+  },
+  {
+    "href": "/bookings/COL-SUB-AMA01",
+    "from": [
+      "A10",
+      "A19",
+      "A69"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/bookings/COL-SUB-AMA02",
+    "from": [
+      "A10",
+      "A19",
+      "A69"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/bookings/COL-SUB-AMA03",
+    "from": [
+      "A10",
+      "A19",
+      "A68",
+      "A69",
+      "A74"
+    ],
+    "title": "Booking details"
+  },
+  {
+    "href": "/price-preview",
+    "from": [
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A14",
+      "A15",
+      "A15",
+      "A15",
+      "A15",
+      "A16",
+      "A16",
+      "A17"
+    ],
+    "title": "Automatic price preview"
+  },
+  {
+    "href": "/catalogue",
+    "from": [
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A72"
+    ],
+    "title": "Service catalogue"
+  },
+  {
+    "href": "/plans",
+    "from": [
+      "A12",
+      "A13",
+      "A14",
+      "A14",
+      "A15",
+      "A16",
+      "A17"
+    ],
+    "title": "Plan definitions"
+  },
+  {
+    "href": "/pricing",
+    "from": [
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A16",
+      "A17"
+    ],
+    "title": "Pricing versions"
+  },
+  {
+    "href": "/plans/new",
+    "from": [
+      "A13",
+      "A14"
+    ],
+    "title": "Plan definition editor"
+  },
+  {
+    "href": "/plans/PLAN-MONTHLY-01",
+    "from": [
+      "A13",
+      "A19"
+    ],
+    "title": "Plan definition editor"
+  },
+  {
+    "href": "/plans/PLAN-WEEKLY-01",
+    "from": [
+      "A13"
+    ],
+    "title": "Plan definition editor"
+  },
+  {
+    "href": "/pricing/new",
+    "from": [
+      "A15"
+    ],
+    "title": "Pricing rule editor"
+  },
+  {
+    "href": "/pricing/SAMPLE-PRICE-00",
+    "from": [
+      "A15"
+    ],
+    "title": "Pricing rule editor"
+  },
+  {
+    "href": "/pricing/SAMPLE-PRICE-02",
+    "from": [
+      "A15"
+    ],
+    "title": "Pricing rule editor"
+  },
+  {
+    "href": "/subscriptions",
+    "from": [
+      "A18",
+      "A19",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A34"
+    ],
+    "title": "Subscriptions"
+  },
+  {
+    "href": "/customers",
+    "from": [
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A21",
+      "A22",
+      "A23"
+    ],
+    "title": "Customer and business accounts"
+  },
+  {
+    "href": "/drivers",
+    "from": [
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27"
+    ],
+    "title": "Drivers"
+  },
+  {
+    "href": "/subscriptions/new",
+    "from": [
+      "A18"
+    ],
+    "title": "Subscription detail and entitlement ledger"
+  },
+  {
+    "href": "/customers/CUS-AMA",
+    "from": [
+      "A18",
+      "A19",
+      "A19",
+      "A20",
+      "A23",
+      "A27",
+      "A29",
+      "A31",
+      "A33",
+      "A66",
+      "A69",
+      "A69"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/subscriptions/SUB-FEB-AMA",
+    "from": [
+      "A18",
+      "A21",
+      "A69"
+    ],
+    "title": "Subscription detail and entitlement ledger"
+  },
+  {
+    "href": "/customers/CUS-B01-2",
+    "from": [
+      "A18",
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/subscriptions/SUB-COVERAGE-COL-M5-04",
+    "from": [
+      "A18"
+    ],
+    "title": "Subscription detail and entitlement ledger"
+  },
+  {
+    "href": "/customers/CUS-B01-5",
+    "from": [
+      "A18",
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/subscriptions/SUB-COVERAGE-COL-B01-05",
+    "from": [
+      "A18"
+    ],
+    "title": "Subscription detail and entitlement ledger"
+  },
+  {
+    "href": "/customers/new",
+    "from": [
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/customers/CUS-B01-1",
+    "from": [
+      "A20",
+      "A75"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/customers/CUS-B01-4",
+    "from": [
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/customers/CUS-B01-6",
+    "from": [
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/customers/CUS-MENSAH",
+    "from": [
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/customers/CUS-ESI",
+    "from": [
+      "A20"
+    ],
+    "title": "Customer account details"
+  },
+  {
+    "href": "/support",
+    "from": [
+      "A21",
+      "A65",
+      "A66",
+      "A66",
+      "A67",
+      "A68",
+      "A69"
+    ],
+    "title": "Support cases"
+  },
+  {
+    "href": "/support/SUP-B13-DEMO-01",
+    "from": [
+      "A21",
+      "A65",
+      "A66",
+      "A67"
+    ],
+    "title": "Support case details"
+  },
+  {
+    "href": "/deletion-requests",
+    "from": [
+      "A21",
+      "A21",
+      "A65",
+      "A66",
+      "A67",
+      "A68",
+      "A69"
+    ],
+    "title": "Account deletion requests"
+  },
+  {
+    "href": "/salary-periods/SAL-FEB-DEMO-01",
+    "from": [
+      "A23",
+      "A25",
+      "A46",
+      "A49",
+      "A63",
+      "A63"
+    ],
+    "title": "Salary period review"
+  },
+  {
+    "href": "/salary-periods/SAL-JAN-DEMO-01",
+    "from": [
+      "A23",
+      "A25",
+      "A46"
+    ],
+    "title": "Salary period review"
+  },
+  {
+    "href": "/staff-funds",
+    "from": [
+      "A23",
+      "A23",
+      "A25",
+      "A25",
+      "A46",
+      "A47",
+      "A48",
+      "A49"
+    ],
+    "title": "Advances and driver floats"
+  },
+  {
+    "href": "/employees/EMP-007",
+    "from": [
+      "A23",
+      "A24",
+      "A24",
+      "A47",
+      "A48",
+      "A48",
+      "A70",
+      "A70",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees",
+    "from": [
+      "A24",
+      "A25",
+      "A25",
+      "A26",
+      "A27"
+    ],
+    "title": "Employees"
+  },
+  {
+    "href": "/vehicles",
+    "from": [
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "A27",
+      "A54"
+    ],
+    "title": "Vehicles"
+  },
+  {
+    "href": "/employees/new",
+    "from": [
+      "A24"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees/EMP-008",
+    "from": [
+      "A24",
+      "A24",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees/EMP-DEMO-011",
+    "from": [
+      "A24",
+      "A24",
+      "A47",
+      "A54",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees/EMP-DEMO-012",
+    "from": [
+      "A24",
+      "A24",
+      "A54",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees/EMP-DEMO-013",
+    "from": [
+      "A24",
+      "A24",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees/EMP-DEMO-014",
+    "from": [
+      "A24",
+      "A24",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/employees/EMP-DEMO-015",
+    "from": [
+      "A24",
+      "A24",
+      "A70"
+    ],
+    "title": "Employee profile and pay history"
+  },
+  {
+    "href": "/expenses/EXP-FLOAT-120",
+    "from": [
+      "A25",
+      "A40",
+      "A48",
+      "A63",
+      "A63"
+    ],
+    "title": "Expense details"
+  },
+  {
+    "href": "/vehicles/new",
+    "from": [
+      "A26"
+    ],
+    "title": "Vehicle details, maintenance and fuel history"
+  },
+  {
+    "href": "/vehicles/GA-DEMO-10",
+    "from": [
+      "A26",
+      "A26",
+      "A54"
+    ],
+    "title": "Vehicle details, maintenance and fuel history"
+  },
+  {
+    "href": "/vehicles/GA-DEMO-11",
+    "from": [
+      "A26",
+      "A26",
+      "A54"
+    ],
+    "title": "Vehicle details, maintenance and fuel history"
+  },
+  {
+    "href": "/fuel-issues",
+    "from": [
+      "A27",
+      "A56",
+      "A56",
+      "A57",
+      "A58",
+      "A59"
+    ],
+    "title": "Fuel issues to vehicles"
+  },
+  {
+    "href": "/assets",
+    "from": [
+      "A27",
+      "A29",
+      "A50",
+      "A51",
+      "A52",
+      "A53",
+      "A54",
+      "A54",
+      "A54",
+      "A55",
+      "A55"
+    ],
+    "title": "Company equipment and assets"
+  },
+  {
+    "href": "/bins",
+    "from": [
+      "A28",
+      "A29",
+      "A29",
+      "A30",
+      "A31",
+      "A32",
+      "A33",
+      "A54"
+    ],
+    "title": "Company bin register"
+  },
+  {
+    "href": "/washing",
+    "from": [
+      "A28",
+      "A29",
+      "A30",
+      "A31",
+      "A31",
+      "A32",
+      "A33"
+    ],
+    "title": "Washing queue"
+  },
+  {
+    "href": "/returns",
+    "from": [
+      "A28",
+      "A29",
+      "A30",
+      "A31",
+      "A32",
+      "A33",
+      "A33"
+    ],
+    "title": "Return and retrieval planner"
+  },
+  {
+    "href": "/bins/new",
+    "from": [
+      "A28"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/DMP-M02",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/DMP-M01",
+    "from": [
+      "A28",
+      "A28",
+      "A29",
+      "A31",
+      "A33",
+      "A54",
+      "A66",
+      "A69"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/TMP-M01",
+    "from": [
+      "A28",
+      "A28",
+      "A29",
+      "A31",
+      "A33",
+      "A54",
+      "A66",
+      "A69"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/DMP-M04",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/DMP-L01",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/TMP-M02",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/TMP-M03",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/DMP-DEMO-03",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/bins/DMP-DEMO-04",
+    "from": [
+      "A28",
+      "A28",
+      "A54"
+    ],
+    "title": "Bin identity and custody timeline"
+  },
+  {
+    "href": "/washing/DMP-M01",
+    "from": [
+      "A29",
+      "A30",
+      "A30",
+      "A31"
+    ],
+    "title": "Per-bin wash details"
+  },
+  {
+    "href": "/refunds",
+    "from": [
+      "A34",
+      "A35",
+      "A36",
+      "A37",
+      "A37",
+      "A38",
+      "A39"
+    ],
+    "title": "Refunds"
+  },
+  {
+    "href": "/reconciliation",
+    "from": [
+      "A34",
+      "A35",
+      "A36",
+      "A37",
+      "A38",
+      "A39",
+      "A39",
+      "A49"
+    ],
+    "title": "Payment reconciliation"
+  },
+  {
+    "href": "/payments/HISTORICAL-COL-M5-01",
+    "from": [
+      "A34",
+      "A34"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-SUB-AMA01",
+    "from": [
+      "A34",
+      "A34",
+      "A69"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-REN-AMA01",
+    "from": [
+      "A34",
+      "A34",
+      "A38",
+      "A69"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-DEMO-FULL-07",
+    "from": [
+      "A34",
+      "A34",
+      "A36",
+      "A39",
+      "A61",
+      "A63",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-PEND-07",
+    "from": [
+      "A34",
+      "A34",
+      "A38",
+      "A61",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-INIT-07",
+    "from": [
+      "A34",
+      "A34",
+      "A38",
+      "A61",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-FAIL-07",
+    "from": [
+      "A34",
+      "A34",
+      "A38",
+      "A61",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-VERIFY-07",
+    "from": [
+      "A34",
+      "A34",
+      "A38",
+      "A61",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/payments/PAY-UNRESOLVED-07",
+    "from": [
+      "A34",
+      "A34",
+      "A38",
+      "A61",
+      "A64"
+    ],
+    "title": "Payment details and receipt"
+  },
+  {
+    "href": "/refunds/new",
+    "from": [
+      "A35",
+      "A36"
+    ],
+    "title": "Request refund"
+  },
+  {
+    "href": "/settlements/SET-DEMO-01",
+    "from": [
+      "A35",
+      "A38",
+      "A38",
+      "A49",
+      "A60"
+    ],
+    "title": "Settlement details"
+  },
+  {
+    "href": "/refunds/RF-DEMO-01",
+    "from": [
+      "A35",
+      "A36"
+    ],
+    "title": "Refund details"
+  },
+  {
+    "href": "/refunds/RF-DEMO-02",
+    "from": [
+      "A36"
+    ],
+    "title": "Refund details"
+  },
+  {
+    "href": "/settlements/SET-DEMO-02",
+    "from": [
+      "A38",
+      "A38",
+      "A38",
+      "A38",
+      "A38",
+      "A49",
+      "A60"
+    ],
+    "title": "Settlement details"
+  },
+  {
+    "href": "/settlements/SET-DEMO-03",
+    "from": [
+      "A38",
+      "A49",
+      "A60"
+    ],
+    "title": "Settlement details"
+  },
+  {
+    "href": "/suppliers",
+    "from": [
+      "A40",
+      "A41",
+      "A42",
+      "A43",
+      "A43",
+      "A44",
+      "A45"
+    ],
+    "title": "Suppliers"
+  },
+  {
+    "href": "/purchases",
+    "from": [
+      "A40",
+      "A41",
+      "A42",
+      "A43",
+      "A44",
+      "A45",
+      "A45"
+    ],
+    "title": "Purchases and orders"
+  },
+  {
+    "href": "/expenses/EXP-REPAIR-DEMO-01",
+    "from": [
+      "A40",
+      "A63",
+      "A63"
+    ],
+    "title": "Expense details"
+  },
+  {
+    "href": "/expenses/EXP-NET-DEMO-01",
+    "from": [
+      "A40",
+      "A49",
+      "A63",
+      "A63"
+    ],
+    "title": "Expense details"
+  },
+  {
+    "href": "/expenses/EXP-DISPOSAL-DEMO-01",
+    "from": [
+      "A40"
+    ],
+    "title": "Expense details"
+  },
+  {
+    "href": "/financial-adjustments",
+    "from": [
+      "A41",
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A64"
+    ],
+    "title": "Financial adjustments"
+  },
+  {
+    "href": "/suppliers/SUP-DEMO-01",
+    "from": [
+      "A42",
+      "A45",
+      "A49"
+    ],
+    "title": "Supplier details and payables"
+  },
+  {
+    "href": "/suppliers/SUP-DEMO-02",
+    "from": [
+      "A42",
+      "A49"
+    ],
+    "title": "Supplier details and payables"
+  },
+  {
+    "href": "/suppliers/SUP-DEMO-03",
+    "from": [
+      "A42"
+    ],
+    "title": "Supplier details and payables"
+  },
+  {
+    "href": "/suppliers/SUP-DEMO-04",
+    "from": [
+      "A42",
+      "A57"
+    ],
+    "title": "Supplier details and payables"
+  },
+  {
+    "href": "/purchases/new",
+    "from": [
+      "A43",
+      "A44"
+    ],
+    "title": "Purchase details and goods receipt"
+  },
+  {
+    "href": "/purchases/PO-BIN-DEMO-01",
+    "from": [
+      "A43",
+      "A43",
+      "A44"
+    ],
+    "title": "Purchase details and goods receipt"
+  },
+  {
+    "href": "/purchases/PO-BIN-DEMO-02",
+    "from": [
+      "A43",
+      "A44",
+      "A50"
+    ],
+    "title": "Purchase details and goods receipt"
+  },
+  {
+    "href": "/purchases/PO-FUEL-DEMO-01",
+    "from": [
+      "A44",
+      "A57"
+    ],
+    "title": "Purchase details and goods receipt"
+  },
+  {
+    "href": "/stock-movements",
+    "from": [
+      "A45",
+      "A50",
+      "A51",
+      "A51",
+      "A51",
+      "A51",
+      "A52",
+      "A53",
+      "A53",
+      "A54",
+      "A55"
+    ],
+    "title": "Stock movement ledger"
+  },
+  {
+    "href": "/salary-periods",
+    "from": [
+      "A46",
+      "A47",
+      "A47",
+      "A48",
+      "A49",
+      "A60"
+    ],
+    "title": "Salary periods"
+  },
+  {
+    "href": "/salary-periods/SAL-MAR-DEMO-01",
+    "from": [
+      "A46"
+    ],
+    "title": "Salary period review"
+  },
+  {
+    "href": "/stock-counts",
+    "from": [
+      "A50",
+      "A50",
+      "A51",
+      "A51",
+      "A52",
+      "A53",
+      "A53",
+      "A54",
+      "A55",
+      "A62"
+    ],
+    "title": "Physical stock count"
+  },
+  {
+    "href": "/stock/DET-001",
+    "from": [
+      "A50",
+      "A51",
+      "A51",
+      "A52",
+      "A52"
+    ],
+    "title": "Stock item details"
+  },
+  {
+    "href": "/stock/LIN-001",
+    "from": [
+      "A50",
+      "A52",
+      "A52"
+    ],
+    "title": "Stock item details"
+  },
+  {
+    "href": "/stock/BIN-INTAKE",
+    "from": [
+      "A50",
+      "A52"
+    ],
+    "title": "Stock item details"
+  },
+  {
+    "href": "/fuel-purchases",
+    "from": [
+      "A56",
+      "A56",
+      "A57",
+      "A58",
+      "A59"
+    ],
+    "title": "Fuel purchases and receipts"
+  },
+  {
+    "href": "/fuel-counts",
+    "from": [
+      "A56",
+      "A56",
+      "A56",
+      "A56",
+      "A56",
+      "A57",
+      "A58",
+      "A59",
+      "A62"
+    ],
+    "title": "Fuel count and variances"
+  },
+  {
+    "href": "/financial-overview",
+    "from": [
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A64",
+      "A73"
+    ],
+    "title": "Financial overview"
+  },
+  {
+    "href": "/income-ledger",
+    "from": [
+      "A60",
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A64"
+    ],
+    "title": "Income and earned-revenue ledger"
+  },
+  {
+    "href": "/profit-loss",
+    "from": [
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A64"
+    ],
+    "title": "Provisional profit and loss"
+  },
+  {
+    "href": "/reports",
+    "from": [
+      "A60",
+      "A60",
+      "A60",
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A63",
+      "A63",
+      "A64"
+    ],
+    "title": "Reports and analytics"
+  },
+  {
+    "href": "/service-recovery",
+    "from": [
+      "A65",
+      "A66",
+      "A66",
+      "A67",
+      "A68",
+      "A69"
+    ],
+    "title": "Service recovery queue"
+  },
+  {
+    "href": "/notifications",
+    "from": [
+      "A65",
+      "A66",
+      "A67",
+      "A68",
+      "A69",
+      "A72"
+    ],
+    "title": "Notifications and templates"
+  },
+  {
+    "href": "/support/SUP-B13-DEMO-02",
+    "from": [
+      "A65",
+      "A67"
+    ],
+    "title": "Support case details"
+  },
+  {
+    "href": "/support/SUP-B13-DEMO-03",
+    "from": [
+      "A65",
+      "A67"
+    ],
+    "title": "Support case details"
+  },
+  {
+    "href": "/roles",
+    "from": [
+      "A70",
+      "A71",
+      "A72",
+      "A72",
+      "A73",
+      "A74",
+      "A75"
+    ],
+    "title": "Roles and permissions"
+  },
+  {
+    "href": "/audit",
+    "from": [
+      "A70",
+      "A70",
+      "A71",
+      "A72",
+      "A73",
+      "A74",
+      "A74",
+      "A75"
+    ],
+    "title": "Audit history"
+  },
+  {
+    "href": "/settings",
+    "from": [
+      "A70",
+      "A71",
+      "A72",
+      "A73",
+      "A74",
+      "A75"
+    ],
+    "title": "Settings and policy configuration"
+  },
+  {
+    "href": "/imports",
+    "from": [
+      "A70",
+      "A71",
+      "A72",
+      "A73",
+      "A74",
+      "A75"
+    ],
+    "title": "Imports and opening balances"
+  },
+  {
+    "href": "/system-recovery",
+    "from": [
+      "A70",
+      "A71",
+      "A72",
+      "A73",
+      "A74",
+      "A75"
+    ],
+    "title": "System recovery and background jobs"
+  },
+  {
+    "href": "/media-cleanup",
+    "from": [
+      "A70",
+      "A71",
+      "A72",
+      "A73",
+      "A74",
+      "A75"
+    ],
+    "title": "Pickup-media deletion monitor"
+  }
+]

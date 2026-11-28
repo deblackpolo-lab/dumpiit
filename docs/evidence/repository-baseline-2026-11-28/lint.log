@@ -1,0 +1,8 @@
+
+> lint
+> npm run lint --workspace @dumpiit/admin
+
+
+> @dumpiit/admin@0.1.0 lint
+> eslint .
+

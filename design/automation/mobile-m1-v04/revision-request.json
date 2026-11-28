@@ -1,0 +1,2616 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 3,
+    "label": "M1 official logo and essential copy cleanup",
+    "commands": [
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            451
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            452
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            466
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            467
+          ],
+          "props": {
+            "characters": "Welcome",
+            "visible": true,
+            "height": 40,
+            "y": 80
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            468
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            497
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            499
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            504
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            524
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            526
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            544
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            561
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            570
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            587
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            588
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            592
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            634
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            635
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            654
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            656
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            661
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            681
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            683
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            712
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            714
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            743
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            745
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            774
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            776
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            781
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            801
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            803
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            821
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            843
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            845
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            889
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            891
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            935
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            937
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            981
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            983
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1023
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1025
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1065
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1067
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1085
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1102
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1108
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1120
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1126
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1138
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1147
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1165
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1167
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1185
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1202
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1211
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1231
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1232
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1246
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1247
+          ],
+          "props": {
+            "characters": "Welcome",
+            "visible": true,
+            "height": 36,
+            "y": 72
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1248
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1277
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1279
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1284
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1304
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1306
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1324
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1341
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1350
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1367
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1368
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1372
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1418
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1420
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1425
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1445
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1446
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1450
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            469
+          ],
+          "props": {
+            "x": 42,
+            "y": 184,
+            "width": 306,
+            "height": 306
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            471
+          ],
+          "props": {
+            "y": 552
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            473
+          ],
+          "props": {
+            "y": 616
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            475
+          ],
+          "props": {
+            "y": 680
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            500
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            505
+          ],
+          "props": {
+            "y": 328
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            507
+          ],
+          "props": {
+            "y": 404
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            525
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            527
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            530
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            531
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            545
+          ],
+          "props": {
+            "y": 332
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            547
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            549
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            528
+          ],
+          "props": {
+            "x": 115,
+            "y": 460
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            589
+          ],
+          "props": {
+            "y": 212
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            591
+          ],
+          "props": {
+            "y": 486
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            593
+          ],
+          "props": {
+            "y": 548
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            657
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            662
+          ],
+          "props": {
+            "y": 328
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            664
+          ],
+          "props": {
+            "y": 404
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            684
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            692
+          ],
+          "props": {
+            "y": 308
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            688
+          ],
+          "props": {
+            "y": 306
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            693
+          ],
+          "props": {
+            "y": 356
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            695
+          ],
+          "props": {
+            "y": 432
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            715
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            723
+          ],
+          "props": {
+            "y": 308
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            719
+          ],
+          "props": {
+            "y": 306
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            724
+          ],
+          "props": {
+            "y": 356
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            726
+          ],
+          "props": {
+            "y": 432
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            746
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            754
+          ],
+          "props": {
+            "y": 308
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            750
+          ],
+          "props": {
+            "y": 306
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            755
+          ],
+          "props": {
+            "y": 376
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            757
+          ],
+          "props": {
+            "y": 452
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            777
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            782
+          ],
+          "props": {
+            "y": 328
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            784
+          ],
+          "props": {
+            "y": 404
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            802
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            804
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            807
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            808
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            822
+          ],
+          "props": {
+            "y": 332
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            824
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            826
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            805
+          ],
+          "props": {
+            "x": 115,
+            "y": 460
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            844
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            846
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            849
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            850
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            867
+          ],
+          "props": {
+            "y": 312
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            863
+          ],
+          "props": {
+            "y": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            868
+          ],
+          "props": {
+            "y": 380
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            870
+          ],
+          "props": {
+            "y": 444
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            872
+          ],
+          "props": {
+            "y": 444
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            847
+          ],
+          "props": {
+            "x": 115,
+            "y": 508
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            890
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            892
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            895
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            896
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            913
+          ],
+          "props": {
+            "y": 312
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            909
+          ],
+          "props": {
+            "y": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            914
+          ],
+          "props": {
+            "y": 380
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            916
+          ],
+          "props": {
+            "y": 444
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            918
+          ],
+          "props": {
+            "y": 444
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            893
+          ],
+          "props": {
+            "x": 115,
+            "y": 508
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            936
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            938
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            941
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            942
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            959
+          ],
+          "props": {
+            "y": 312
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            955
+          ],
+          "props": {
+            "y": 310
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            960
+          ],
+          "props": {
+            "y": 380
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            962
+          ],
+          "props": {
+            "y": 444
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            964
+          ],
+          "props": {
+            "y": 444
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            939
+          ],
+          "props": {
+            "x": 115,
+            "y": 508
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            982
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            984
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            987
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            988
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1001
+          ],
+          "props": {
+            "y": 312
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1002
+          ],
+          "props": {
+            "y": 360
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1004
+          ],
+          "props": {
+            "y": 424
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1006
+          ],
+          "props": {
+            "y": 424
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            985
+          ],
+          "props": {
+            "x": 115,
+            "y": 488
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1024
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1026
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1029
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1030
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1043
+          ],
+          "props": {
+            "y": 312
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1044
+          ],
+          "props": {
+            "y": 360
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1046
+          ],
+          "props": {
+            "y": 424
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1048
+          ],
+          "props": {
+            "y": 424
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1027
+          ],
+          "props": {
+            "x": 115,
+            "y": 488
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1066
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1068
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1071
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1072
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1086
+          ],
+          "props": {
+            "y": 332
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1088
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1090
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1069
+          ],
+          "props": {
+            "x": 115,
+            "y": 460
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1166
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1168
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1171
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1172
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1186
+          ],
+          "props": {
+            "y": 332
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1188
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1190
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1169
+          ],
+          "props": {
+            "x": 115,
+            "y": 460
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1249
+          ],
+          "props": {
+            "x": 88.5,
+            "y": 164,
+            "width": 198,
+            "height": 198
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1251
+          ],
+          "props": {
+            "y": 400
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1253
+          ],
+          "props": {
+            "y": 464
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1255
+          ],
+          "props": {
+            "y": 528
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1280
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1285
+          ],
+          "props": {
+            "y": 328
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1287
+          ],
+          "props": {
+            "y": 404
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1305
+          ],
+          "props": {
+            "characters": "Verify your email"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1307
+          ],
+          "props": {
+            "characters": "",
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1310
+          ],
+          "props": {
+            "y": 204
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1311
+          ],
+          "props": {
+            "y": 236
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1325
+          ],
+          "props": {
+            "y": 332
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1327
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1329
+          ],
+          "props": {
+            "y": 396
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1308
+          ],
+          "props": {
+            "x": 107.5,
+            "y": 460
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1369
+          ],
+          "props": {
+            "y": 172
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1371
+          ],
+          "props": {
+            "y": 366
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1373
+          ],
+          "props": {
+            "y": 420
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1421
+          ],
+          "props": {
+            "y": 244
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1426
+          ],
+          "props": {
+            "y": 382
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1428
+          ],
+          "props": {
+            "y": 470
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1447
+          ],
+          "props": {
+            "y": 248
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1449
+          ],
+          "props": {
+            "y": 450
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            1451
+          ],
+          "props": {
+            "y": 520
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "officialLogo",
+        "params": {
+          "type": "component",
+          "parent": 322,
+          "name": "M1/Brand/Official dumpiit logo",
+          "x": 1180,
+          "y": 680,
+          "width": 342,
+          "height": 114,
+          "props": {
+            "fill": "none",
+            "clip": true,
+            "description": "Owner-approved supplied dumpiit logo: upright white lettering with green dustbin forming u. Preserve supplied proportions and colours. Full mobile logo on Splash only; approval is for logo direction, not M1 screens."
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "image.place",
+        "as": "officialLogoImage",
+        "params": {
+          "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/assets/dumpiit-official-logo-source.png",
+          "parent": {
+            "$ref": "officialLogo"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 114,
+          "name": "Official logo · supplied artwork",
+          "mode": "fit"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "officialLogoImage"
+            }
+          ],
+          "props": {
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "scale"
+            }
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "logo-441",
+        "params": {
+          "component": {
+            "$ref": "officialLogo"
+          },
+          "parent": 441,
+          "x": 24,
+          "y": 300
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "logo-441"
+            }
+          ],
+          "props": {
+            "name": "Official dumpiit logo",
+            "width": 342,
+            "height": 114,
+            "pluginData": {
+              "dumpit.imageDescription": "Official dumpiit wordmark: white upright letters; green dustbin forms the u. Decorative Splash branding.",
+              "dumpit.approval": "Logo direction approved. M1 visual approval pending."
+            }
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "logo-624",
+        "params": {
+          "component": {
+            "$ref": "officialLogo"
+          },
+          "parent": 624,
+          "x": 24,
+          "y": 300
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "logo-624"
+            }
+          ],
+          "props": {
+            "name": "Official dumpiit logo",
+            "width": 342,
+            "height": 114,
+            "pluginData": {
+              "dumpit.imageDescription": "Official dumpiit wordmark: white upright letters; green dustbin forms the u. Decorative Splash branding.",
+              "dumpit.approval": "Logo direction approved. M1 visual approval pending."
+            }
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "as": "logo-1221",
+        "params": {
+          "component": {
+            "$ref": "officialLogo"
+          },
+          "parent": 1221,
+          "x": 20,
+          "y": 220
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "logo-1221"
+            }
+          ],
+          "props": {
+            "name": "Official dumpiit logo",
+            "width": 335,
+            "height": 111.66666666666667,
+            "pluginData": {
+              "dumpit.imageDescription": "Official dumpiit wordmark: white upright letters; green dustbin forms the u. Decorative Splash branding.",
+              "dumpit.approval": "Logo direction approved. M1 visual approval pending."
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "A44",
+  "route": "/purchases",
+  "heading": "Purchases and orders",
+  "text": "Purchases and orders17 Feb · Spintex / Baatsona · Updated 10:40ExpensesSuppliersPurchasesFind purchasing recordsRecord statusAll statusesDraftSubmittedApproved · test-onlyPartially receivedFully receivedCancelledSource date filterClear filtersPurchase supplier filterAll suppliersTema Container WorksSpintex Auto WorkshopBaatsona Supply StoreOffice Fuel SupplyCreate purchase orderOrder / supplierItems / classificationValueDelivery / reviewPO-BIN-DEMO-01Tema Container WorksMedium reusable binsCompany bin · 100 binsGH₵12,000.00Order value; no inferred cost/paymentPartially received40 bins undeliveredPO-BIN-DEMO-02Tema Container WorksMedium reusable bins · receiving studyCompany bin · 100 binsGH₵12,000.00Order value; no inferred cost/paymentDraft100 bins undeliveredPO-FUEL-DEMO-01Office Fuel SupplyMeasured office-fuel purchase studyFuel · 40 litresGH₵600.00Order value; no inferred cost/paymentDraft40 litres undelivered",
+  "buttons": [
+    {
+      "text": "Clear filters",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "Create purchase order",
+      "href": "/purchases/new"
+    },
+    {
+      "text": "PO-BIN-DEMO-01",
+      "href": "/purchases/PO-BIN-DEMO-01"
+    },
+    {
+      "text": "PO-BIN-DEMO-02",
+      "href": "/purchases/PO-BIN-DEMO-02"
+    },
+    {
+      "text": "PO-FUEL-DEMO-01",
+      "href": "/purchases/PO-FUEL-DEMO-01"
+    }
+  ],
+  "inputs": 4,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

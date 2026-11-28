@@ -1,0 +1,1738 @@
+{
+  "primaries": 15,
+  "coverage": [
+    {
+      "number": 46,
+      "root": 45963,
+      "label": "46 · Today · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 45963,
+          "size": "normal",
+          "state": "main",
+          "label": "46 · Today · normal · main"
+        },
+        {
+          "root": 46059,
+          "size": "compact",
+          "state": "main",
+          "label": "46 · Today · compact · main"
+        },
+        {
+          "root": 46155,
+          "size": "large",
+          "state": "main",
+          "label": "46 · Today · large · main"
+        },
+        {
+          "root": 46251,
+          "size": "android",
+          "state": "main",
+          "label": "46 · Today · android · main"
+        },
+        {
+          "root": 46347,
+          "size": "compact-large",
+          "state": "main",
+          "label": "46 · Today · compact-large · main"
+        },
+        {
+          "root": 46443,
+          "size": "normal",
+          "state": "empty",
+          "label": "46 · Today · normal · empty"
+        },
+        {
+          "root": 46455,
+          "size": "normal",
+          "state": "unavailable",
+          "label": "46 · Today · normal · unavailable"
+        },
+        {
+          "root": 46467,
+          "size": "normal",
+          "state": "offline-stale",
+          "label": "46 · Today · normal · offline-stale"
+        },
+        {
+          "root": 46479,
+          "size": "normal",
+          "state": "revoked",
+          "label": "46 · Today · normal · revoked"
+        },
+        {
+          "root": 46491,
+          "size": "normal",
+          "state": "loading",
+          "label": "46 · Today · normal · loading"
+        },
+        {
+          "root": 46503,
+          "size": "normal",
+          "state": "vehicle-unavailable",
+          "label": "46 · Today · normal · vehicle-unavailable"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "root": 45975,
+      "label": "47 · Assigned jobs · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 45975,
+          "size": "normal",
+          "state": "main",
+          "label": "47 · Assigned jobs · normal · main"
+        },
+        {
+          "root": 46071,
+          "size": "compact",
+          "state": "main",
+          "label": "47 · Assigned jobs · compact · main"
+        },
+        {
+          "root": 46167,
+          "size": "large",
+          "state": "main",
+          "label": "47 · Assigned jobs · large · main"
+        },
+        {
+          "root": 46263,
+          "size": "android",
+          "state": "main",
+          "label": "47 · Assigned jobs · android · main"
+        },
+        {
+          "root": 46359,
+          "size": "compact-large",
+          "state": "main",
+          "label": "47 · Assigned jobs · compact-large · main"
+        },
+        {
+          "root": 46515,
+          "size": "normal",
+          "state": "empty",
+          "label": "47 · Assigned jobs · normal · empty"
+        },
+        {
+          "root": 46527,
+          "size": "normal",
+          "state": "loading",
+          "label": "47 · Assigned jobs · normal · loading"
+        },
+        {
+          "root": 46539,
+          "size": "normal",
+          "state": "failure",
+          "label": "47 · Assigned jobs · normal · failure"
+        },
+        {
+          "root": 46551,
+          "size": "normal",
+          "state": "offline-stale",
+          "label": "47 · Assigned jobs · normal · offline-stale"
+        },
+        {
+          "root": 46563,
+          "size": "normal",
+          "state": "collections",
+          "label": "47 · Assigned jobs · normal · collections"
+        },
+        {
+          "root": 46575,
+          "size": "normal",
+          "state": "bin-movements",
+          "label": "47 · Assigned jobs · normal · bin-movements"
+        },
+        {
+          "root": 46587,
+          "size": "normal",
+          "state": "completed",
+          "label": "47 · Assigned jobs · normal · completed"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "root": 45987,
+      "label": "48 · Assigned route · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 45987,
+          "size": "normal",
+          "state": "main",
+          "label": "48 · Assigned route · normal · main"
+        },
+        {
+          "root": 46083,
+          "size": "compact",
+          "state": "main",
+          "label": "48 · Assigned route · compact · main"
+        },
+        {
+          "root": 46179,
+          "size": "large",
+          "state": "main",
+          "label": "48 · Assigned route · large · main"
+        },
+        {
+          "root": 46275,
+          "size": "android",
+          "state": "main",
+          "label": "48 · Assigned route · android · main"
+        },
+        {
+          "root": 46371,
+          "size": "compact-large",
+          "state": "main",
+          "label": "48 · Assigned route · compact-large · main"
+        },
+        {
+          "root": 46599,
+          "size": "normal",
+          "state": "loading",
+          "label": "48 · Assigned route · normal · loading"
+        },
+        {
+          "root": 46617,
+          "size": "normal",
+          "state": "failure",
+          "label": "48 · Assigned route · normal · failure"
+        },
+        {
+          "root": 46635,
+          "size": "normal",
+          "state": "location-denied",
+          "label": "48 · Assigned route · normal · location-denied"
+        },
+        {
+          "root": 46653,
+          "size": "normal",
+          "state": "location-unavailable",
+          "label": "48 · Assigned route · normal · location-unavailable"
+        },
+        {
+          "root": 46671,
+          "size": "normal",
+          "state": "offline-stale",
+          "label": "48 · Assigned route · normal · offline-stale"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "root": 46005,
+      "label": "49 · Job details · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 46005,
+          "size": "normal",
+          "state": "main",
+          "label": "49 · Job details · normal · main"
+        },
+        {
+          "root": 46101,
+          "size": "compact",
+          "state": "main",
+          "label": "49 · Job details · compact · main"
+        },
+        {
+          "root": 46197,
+          "size": "large",
+          "state": "main",
+          "label": "49 · Job details · large · main"
+        },
+        {
+          "root": 46293,
+          "size": "android",
+          "state": "main",
+          "label": "49 · Job details · android · main"
+        },
+        {
+          "root": 46389,
+          "size": "compact-large",
+          "state": "main",
+          "label": "49 · Job details · compact-large · main"
+        },
+        {
+          "root": 46689,
+          "size": "normal",
+          "state": "washing-no-temporary",
+          "label": "49 · Job details · normal · washing-no-temporary"
+        },
+        {
+          "root": 46707,
+          "size": "normal",
+          "state": "no-washing",
+          "label": "49 · Job details · normal · no-washing"
+        },
+        {
+          "root": 46725,
+          "size": "normal",
+          "state": "original-return",
+          "label": "49 · Job details · normal · original-return"
+        },
+        {
+          "root": 46743,
+          "size": "normal",
+          "state": "temporary-retrieval",
+          "label": "49 · Job details · normal · temporary-retrieval"
+        },
+        {
+          "root": 46761,
+          "size": "normal",
+          "state": "delivery",
+          "label": "49 · Job details · normal · delivery"
+        },
+        {
+          "root": 46779,
+          "size": "normal",
+          "state": "combined-stop",
+          "label": "49 · Job details · normal · combined-stop"
+        },
+        {
+          "root": 46797,
+          "size": "normal",
+          "state": "completed-media-unavailable",
+          "label": "49 · Job details · normal · completed-media-unavailable"
+        },
+        {
+          "root": 46815,
+          "size": "normal",
+          "state": "assignment-removed",
+          "label": "49 · Job details · normal · assignment-removed"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "root": 46023,
+      "label": "50 · Identify bin · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 46023,
+          "size": "normal",
+          "state": "main",
+          "label": "50 · Identify bin · normal · main"
+        },
+        {
+          "root": 46119,
+          "size": "compact",
+          "state": "main",
+          "label": "50 · Identify bin · compact · main"
+        },
+        {
+          "root": 46215,
+          "size": "large",
+          "state": "main",
+          "label": "50 · Identify bin · large · main"
+        },
+        {
+          "root": 46311,
+          "size": "android",
+          "state": "main",
+          "label": "50 · Identify bin · android · main"
+        },
+        {
+          "root": 46407,
+          "size": "compact-large",
+          "state": "main",
+          "label": "50 · Identify bin · compact-large · main"
+        },
+        {
+          "root": 46833,
+          "size": "normal",
+          "state": "manual-empty",
+          "label": "50 · Identify bin · normal · manual-empty"
+        },
+        {
+          "root": 46851,
+          "size": "normal",
+          "state": "manual-entered",
+          "label": "50 · Identify bin · normal · manual-entered"
+        },
+        {
+          "root": 46869,
+          "size": "normal",
+          "state": "matched",
+          "label": "50 · Identify bin · normal · matched"
+        },
+        {
+          "root": 46887,
+          "size": "normal",
+          "state": "wrong-bin",
+          "label": "50 · Identify bin · normal · wrong-bin"
+        },
+        {
+          "root": 46905,
+          "size": "normal",
+          "state": "unknown-bin",
+          "label": "50 · Identify bin · normal · unknown-bin"
+        },
+        {
+          "root": 46923,
+          "size": "normal",
+          "state": "duplicate",
+          "label": "50 · Identify bin · normal · duplicate"
+        },
+        {
+          "root": 46941,
+          "size": "normal",
+          "state": "permission-denied",
+          "label": "50 · Identify bin · normal · permission-denied"
+        },
+        {
+          "root": 46959,
+          "size": "normal",
+          "state": "scanner-failure",
+          "label": "50 · Identify bin · normal · scanner-failure"
+        },
+        {
+          "root": 51890,
+          "size": "normal",
+          "state": "scanning",
+          "label": "50 · Identify bin · normal · scanning"
+        },
+        {
+          "root": 51908,
+          "size": "normal",
+          "state": "manual-confirmed",
+          "label": "50 · Identify bin · normal · manual-confirmed"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "root": 46041,
+      "label": "51 · Collection checklist · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 46041,
+          "size": "normal",
+          "state": "main",
+          "label": "51 · Collection checklist · normal · main"
+        },
+        {
+          "root": 46137,
+          "size": "compact",
+          "state": "main",
+          "label": "51 · Collection checklist · compact · main"
+        },
+        {
+          "root": 46233,
+          "size": "large",
+          "state": "main",
+          "label": "51 · Collection checklist · large · main"
+        },
+        {
+          "root": 46329,
+          "size": "android",
+          "state": "main",
+          "label": "51 · Collection checklist · android · main"
+        },
+        {
+          "root": 46425,
+          "size": "compact-large",
+          "state": "main",
+          "label": "51 · Collection checklist · compact-large · main"
+        },
+        {
+          "root": 46977,
+          "size": "normal",
+          "state": "all-recorded",
+          "label": "51 · Collection checklist · normal · all-recorded"
+        },
+        {
+          "root": 46995,
+          "size": "normal",
+          "state": "partial",
+          "label": "51 · Collection checklist · normal · partial"
+        },
+        {
+          "root": 47013,
+          "size": "normal",
+          "state": "incorrect-quantity",
+          "label": "51 · Collection checklist · normal · incorrect-quantity"
+        },
+        {
+          "root": 47031,
+          "size": "normal",
+          "state": "changed-contents",
+          "label": "51 · Collection checklist · normal · changed-contents"
+        },
+        {
+          "root": 47049,
+          "size": "normal",
+          "state": "unsafe-load",
+          "label": "51 · Collection checklist · normal · unsafe-load"
+        },
+        {
+          "root": 47067,
+          "size": "normal",
+          "state": "access-problem",
+          "label": "51 · Collection checklist · normal · access-problem"
+        },
+        {
+          "root": 47085,
+          "size": "normal",
+          "state": "saved",
+          "label": "51 · Collection checklist · normal · saved"
+        },
+        {
+          "root": 47103,
+          "size": "normal",
+          "state": "offline-saved",
+          "label": "51 · Collection checklist · normal · offline-saved"
+        },
+        {
+          "root": 47121,
+          "size": "normal",
+          "state": "save-failure",
+          "label": "51 · Collection checklist · normal · save-failure"
+        },
+        {
+          "root": 47139,
+          "size": "normal",
+          "state": "validation",
+          "label": "51 · Collection checklist · normal · validation"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "root": 54489,
+      "label": "52 · Complete pickup · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 54489,
+          "size": "normal",
+          "state": "main",
+          "label": "52 · Complete pickup · normal · main"
+        },
+        {
+          "root": 54597,
+          "size": "compact",
+          "state": "main",
+          "label": "52 · Complete pickup · compact · main"
+        },
+        {
+          "root": 54705,
+          "size": "large",
+          "state": "main",
+          "label": "52 · Complete pickup · large · main"
+        },
+        {
+          "root": 54813,
+          "size": "android",
+          "state": "main",
+          "label": "52 · Complete pickup · android · main"
+        },
+        {
+          "root": 54921,
+          "size": "compact-large",
+          "state": "main",
+          "label": "52 · Complete pickup · compact-large · main"
+        },
+        {
+          "root": 55029,
+          "size": "normal",
+          "state": "ready",
+          "label": "52 · Complete pickup · normal · ready"
+        },
+        {
+          "root": 55047,
+          "size": "normal",
+          "state": "missing-handover",
+          "label": "52 · Complete pickup · normal · missing-handover"
+        },
+        {
+          "root": 55065,
+          "size": "normal",
+          "state": "partial",
+          "label": "52 · Complete pickup · normal · partial"
+        },
+        {
+          "root": 55083,
+          "size": "normal",
+          "state": "pending",
+          "label": "52 · Complete pickup · normal · pending"
+        },
+        {
+          "root": 55101,
+          "size": "normal",
+          "state": "accepted",
+          "label": "52 · Complete pickup · normal · accepted"
+        },
+        {
+          "root": 55119,
+          "size": "normal",
+          "state": "failed",
+          "label": "52 · Complete pickup · normal · failed"
+        },
+        {
+          "root": 55137,
+          "size": "normal",
+          "state": "duplicate",
+          "label": "52 · Complete pickup · normal · duplicate"
+        },
+        {
+          "root": 55155,
+          "size": "normal",
+          "state": "offline",
+          "label": "52 · Complete pickup · normal · offline"
+        },
+        {
+          "root": 55173,
+          "size": "normal",
+          "state": "temporary-required",
+          "label": "52 · Complete pickup · normal · temporary-required"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "root": 54507,
+      "label": "53 · Return job · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 54507,
+          "size": "normal",
+          "state": "main",
+          "label": "53 · Return job · normal · main"
+        },
+        {
+          "root": 54615,
+          "size": "compact",
+          "state": "main",
+          "label": "53 · Return job · compact · main"
+        },
+        {
+          "root": 54723,
+          "size": "large",
+          "state": "main",
+          "label": "53 · Return job · large · main"
+        },
+        {
+          "root": 54831,
+          "size": "android",
+          "state": "main",
+          "label": "53 · Return job · android · main"
+        },
+        {
+          "root": 54939,
+          "size": "compact-large",
+          "state": "main",
+          "label": "53 · Return job · compact-large · main"
+        },
+        {
+          "root": 55191,
+          "size": "normal",
+          "state": "no-temporary",
+          "label": "53 · Return job · normal · no-temporary"
+        },
+        {
+          "root": 55209,
+          "size": "normal",
+          "state": "one-original-one-temporary",
+          "label": "53 · Return job · normal · one-original-one-temporary"
+        },
+        {
+          "root": 55227,
+          "size": "normal",
+          "state": "multiple-originals",
+          "label": "53 · Return job · normal · multiple-originals"
+        },
+        {
+          "root": 55245,
+          "size": "normal",
+          "state": "missing-original",
+          "label": "53 · Return job · normal · missing-original"
+        },
+        {
+          "root": 55263,
+          "size": "normal",
+          "state": "access-failed",
+          "label": "53 · Return job · normal · access-failed"
+        },
+        {
+          "root": 55281,
+          "size": "normal",
+          "state": "combined",
+          "label": "53 · Return job · normal · combined"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "root": 54525,
+      "label": "54 · Return & retrieval · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 54525,
+          "size": "normal",
+          "state": "main",
+          "label": "54 · Return & retrieval · normal · main"
+        },
+        {
+          "root": 54633,
+          "size": "compact",
+          "state": "main",
+          "label": "54 · Return & retrieval · compact · main"
+        },
+        {
+          "root": 54741,
+          "size": "large",
+          "state": "main",
+          "label": "54 · Return & retrieval · large · main"
+        },
+        {
+          "root": 54849,
+          "size": "android",
+          "state": "main",
+          "label": "54 · Return & retrieval · android · main"
+        },
+        {
+          "root": 54957,
+          "size": "compact-large",
+          "state": "main",
+          "label": "54 · Return & retrieval · compact-large · main"
+        },
+        {
+          "root": 55299,
+          "size": "normal",
+          "state": "all-recorded",
+          "label": "54 · Return & retrieval · normal · all-recorded"
+        },
+        {
+          "root": 55317,
+          "size": "normal",
+          "state": "original-only",
+          "label": "54 · Return & retrieval · normal · original-only"
+        },
+        {
+          "root": 55335,
+          "size": "normal",
+          "state": "temporary-only",
+          "label": "54 · Return & retrieval · normal · temporary-only"
+        },
+        {
+          "root": 55353,
+          "size": "normal",
+          "state": "wrong-bin",
+          "label": "54 · Return & retrieval · normal · wrong-bin"
+        },
+        {
+          "root": 55371,
+          "size": "normal",
+          "state": "missing-bin",
+          "label": "54 · Return & retrieval · normal · missing-bin"
+        },
+        {
+          "root": 55389,
+          "size": "normal",
+          "state": "customer-unavailable",
+          "label": "54 · Return & retrieval · normal · customer-unavailable"
+        },
+        {
+          "root": 55407,
+          "size": "normal",
+          "state": "multiple-partial",
+          "label": "54 · Return & retrieval · normal · multiple-partial"
+        },
+        {
+          "root": 55425,
+          "size": "normal",
+          "state": "save-failed",
+          "label": "54 · Return & retrieval · normal · save-failed"
+        },
+        {
+          "root": 55443,
+          "size": "normal",
+          "state": "pending-sync",
+          "label": "54 · Return & retrieval · normal · pending-sync"
+        },
+        {
+          "root": 55461,
+          "size": "normal",
+          "state": "accepted",
+          "label": "54 · Return & retrieval · normal · accepted"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "root": 54543,
+      "label": "55 · Report a problem · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 54543,
+          "size": "normal",
+          "state": "main",
+          "label": "55 · Report a problem · normal · main"
+        },
+        {
+          "root": 54651,
+          "size": "compact",
+          "state": "main",
+          "label": "55 · Report a problem · compact · main"
+        },
+        {
+          "root": 54759,
+          "size": "large",
+          "state": "main",
+          "label": "55 · Report a problem · large · main"
+        },
+        {
+          "root": 54867,
+          "size": "android",
+          "state": "main",
+          "label": "55 · Report a problem · android · main"
+        },
+        {
+          "root": 54975,
+          "size": "compact-large",
+          "state": "main",
+          "label": "55 · Report a problem · compact-large · main"
+        },
+        {
+          "root": 55479,
+          "size": "normal",
+          "state": "validation",
+          "label": "55 · Report a problem · normal · validation"
+        },
+        {
+          "root": 55497,
+          "size": "normal",
+          "state": "bin-problem",
+          "label": "55 · Report a problem · normal · bin-problem"
+        },
+        {
+          "root": 55515,
+          "size": "normal",
+          "state": "quantity",
+          "label": "55 · Report a problem · normal · quantity"
+        },
+        {
+          "root": 55533,
+          "size": "normal",
+          "state": "unsafe",
+          "label": "55 · Report a problem · normal · unsafe"
+        },
+        {
+          "root": 55551,
+          "size": "normal",
+          "state": "vehicle",
+          "label": "55 · Report a problem · normal · vehicle"
+        },
+        {
+          "root": 55569,
+          "size": "normal",
+          "state": "submitted",
+          "label": "55 · Report a problem · normal · submitted"
+        },
+        {
+          "root": 55587,
+          "size": "normal",
+          "state": "failed",
+          "label": "55 · Report a problem · normal · failed"
+        },
+        {
+          "root": 55605,
+          "size": "normal",
+          "state": "offline",
+          "label": "55 · Report a problem · normal · offline"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "root": 54561,
+      "label": "56 · Sync & pending · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 54561,
+          "size": "normal",
+          "state": "main",
+          "label": "56 · Sync & pending · normal · main"
+        },
+        {
+          "root": 54669,
+          "size": "compact",
+          "state": "main",
+          "label": "56 · Sync & pending · compact · main"
+        },
+        {
+          "root": 54777,
+          "size": "large",
+          "state": "main",
+          "label": "56 · Sync & pending · large · main"
+        },
+        {
+          "root": 54885,
+          "size": "android",
+          "state": "main",
+          "label": "56 · Sync & pending · android · main"
+        },
+        {
+          "root": 54993,
+          "size": "compact-large",
+          "state": "main",
+          "label": "56 · Sync & pending · compact-large · main"
+        },
+        {
+          "root": 55623,
+          "size": "normal",
+          "state": "saved-on-device",
+          "label": "56 · Sync & pending · normal · saved-on-device"
+        },
+        {
+          "root": 55641,
+          "size": "normal",
+          "state": "waiting",
+          "label": "56 · Sync & pending · normal · waiting"
+        },
+        {
+          "root": 55659,
+          "size": "normal",
+          "state": "accepted",
+          "label": "56 · Sync & pending · normal · accepted"
+        },
+        {
+          "root": 55677,
+          "size": "normal",
+          "state": "failed",
+          "label": "56 · Sync & pending · normal · failed"
+        },
+        {
+          "root": 55695,
+          "size": "normal",
+          "state": "conflict",
+          "label": "56 · Sync & pending · normal · conflict"
+        },
+        {
+          "root": 55713,
+          "size": "normal",
+          "state": "stale-assignment",
+          "label": "56 · Sync & pending · normal · stale-assignment"
+        },
+        {
+          "root": 55731,
+          "size": "normal",
+          "state": "retrying",
+          "label": "56 · Sync & pending · normal · retrying"
+        },
+        {
+          "root": 55749,
+          "size": "normal",
+          "state": "empty",
+          "label": "56 · Sync & pending · normal · empty"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "root": 54579,
+      "label": "57 · Day review · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 54579,
+          "size": "normal",
+          "state": "main",
+          "label": "57 · Day review · normal · main"
+        },
+        {
+          "root": 54687,
+          "size": "compact",
+          "state": "main",
+          "label": "57 · Day review · compact · main"
+        },
+        {
+          "root": 54795,
+          "size": "large",
+          "state": "main",
+          "label": "57 · Day review · large · main"
+        },
+        {
+          "root": 54903,
+          "size": "android",
+          "state": "main",
+          "label": "57 · Day review · android · main"
+        },
+        {
+          "root": 55011,
+          "size": "compact-large",
+          "state": "main",
+          "label": "57 · Day review · compact-large · main"
+        },
+        {
+          "root": 55767,
+          "size": "normal",
+          "state": "all-stops-completed",
+          "label": "57 · Day review · normal · all-stops-completed"
+        },
+        {
+          "root": 55785,
+          "size": "normal",
+          "state": "unfinished",
+          "label": "57 · Day review · normal · unfinished"
+        },
+        {
+          "root": 55803,
+          "size": "normal",
+          "state": "open-exception",
+          "label": "57 · Day review · normal · open-exception"
+        },
+        {
+          "root": 55821,
+          "size": "normal",
+          "state": "pending-sync",
+          "label": "57 · Day review · normal · pending-sync"
+        },
+        {
+          "root": 55839,
+          "size": "normal",
+          "state": "vehicle-problem",
+          "label": "57 · Day review · normal · vehicle-problem"
+        },
+        {
+          "root": 55857,
+          "size": "normal",
+          "state": "no-work",
+          "label": "57 · Day review · normal · no-work"
+        },
+        {
+          "root": 55875,
+          "size": "normal",
+          "state": "closed-unfinished",
+          "label": "57 · Day review · normal · closed-unfinished"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "root": 59906,
+      "label": "58 · Work history · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 59906,
+          "size": "normal",
+          "state": "main",
+          "label": "58 · Work history · normal · main"
+        },
+        {
+          "root": 59952,
+          "size": "normal",
+          "state": "empty",
+          "label": "58 · Work history · normal · empty"
+        },
+        {
+          "root": 59969,
+          "size": "normal",
+          "state": "loading",
+          "label": "58 · Work history · normal · loading"
+        },
+        {
+          "root": 59986,
+          "size": "normal",
+          "state": "failure",
+          "label": "58 · Work history · normal · failure"
+        },
+        {
+          "root": 60003,
+          "size": "normal",
+          "state": "record-collection",
+          "label": "58 · Service record · normal · record-collection"
+        },
+        {
+          "root": 60020,
+          "size": "normal",
+          "state": "record-return",
+          "label": "58 · Service record · normal · record-return"
+        },
+        {
+          "root": 60037,
+          "size": "normal",
+          "state": "record-earlier",
+          "label": "58 · Service record · normal · record-earlier"
+        },
+        {
+          "root": 60054,
+          "size": "normal",
+          "state": "record-combined",
+          "label": "58 · Service record · normal · record-combined"
+        },
+        {
+          "root": 60221,
+          "size": "compact-large",
+          "state": "compact-enlarged",
+          "label": "58 · Work history · compact-large · compact-enlarged"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "root": 59923,
+      "label": "59 · Vehicle & fuel · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 59923,
+          "size": "normal",
+          "state": "main",
+          "label": "59 · Vehicle & fuel · normal · main"
+        },
+        {
+          "root": 60071,
+          "size": "normal",
+          "state": "no-vehicle",
+          "label": "59 · Vehicle & fuel · normal · no-vehicle"
+        },
+        {
+          "root": 60088,
+          "size": "normal",
+          "state": "fuel-not-issued",
+          "label": "59 · Vehicle & fuel · normal · fuel-not-issued"
+        },
+        {
+          "root": 60105,
+          "size": "normal",
+          "state": "unavailable",
+          "label": "59 · Vehicle & fuel · normal · unavailable"
+        },
+        {
+          "root": 60122,
+          "size": "normal",
+          "state": "reported",
+          "label": "59 · Vehicle & fuel · normal · reported"
+        },
+        {
+          "root": 60139,
+          "size": "normal",
+          "state": "stale",
+          "label": "59 · Vehicle & fuel · normal · stale"
+        },
+        {
+          "root": 60156,
+          "size": "normal",
+          "state": "failure",
+          "label": "59 · Vehicle & fuel · normal · failure"
+        },
+        {
+          "root": 60238,
+          "size": "compact-large",
+          "state": "compact-enlarged",
+          "label": "59 · Vehicle & fuel · compact-large · compact-enlarged"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "root": 59940,
+      "label": "60 · Account · normal · main",
+      "nativeExists": true,
+      "layoutsAndStates": [
+        {
+          "root": 59940,
+          "size": "normal",
+          "state": "main",
+          "label": "60 · Account · normal · main"
+        },
+        {
+          "root": 60173,
+          "size": "normal",
+          "state": "dual-authorised",
+          "label": "60 · Account · normal · dual-authorised"
+        },
+        {
+          "root": 60185,
+          "size": "normal",
+          "state": "unavailable-access",
+          "label": "60 · Account · normal · unavailable-access"
+        },
+        {
+          "root": 60197,
+          "size": "normal",
+          "state": "revoked-access",
+          "label": "60 · Account · normal · revoked-access"
+        },
+        {
+          "root": 60209,
+          "size": "normal",
+          "state": "account-error",
+          "label": "60 · Account · normal · account-error"
+        },
+        {
+          "root": 60255,
+          "size": "compact-large",
+          "state": "compact-enlarged",
+          "label": "60 · Account · compact-large · compact-enlarged"
+        }
+      ]
+    }
+  ],
+  "contextual": [
+    {
+      "root": 47157,
+      "body": 47157,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Navigate",
+      "actions": {
+        "Open Google Maps": 47215,
+        "Open map in browser": 47217,
+        "Back to job": 47219
+      }
+    },
+    {
+      "root": 47159,
+      "body": 47159,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Contact customer",
+      "actions": {
+        "Call contact": 47224,
+        "Back to job": 47226
+      }
+    },
+    {
+      "root": 47161,
+      "body": 47161,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Arrival",
+      "actions": {
+        "Confirm arrival": 47230,
+        "Access problem": 47232,
+        "Cancel": 47234
+      }
+    },
+    {
+      "root": 47163,
+      "body": 47163,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Access problem",
+      "actions": {
+        "Keep access observation": 47237,
+        "Back to job": 47239
+      }
+    },
+    {
+      "root": 47165,
+      "body": 47165,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Record a difference",
+      "actions": {
+        "Quantity differs": 47241,
+        "Contents changed": 47243,
+        "Unsafe or unsupported load": 47245,
+        "Access problem": 47247,
+        "Extra waste": 47249,
+        "Cancel": 47252
+      }
+    },
+    {
+      "root": 47167,
+      "body": 47167,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Manual bin ID",
+      "actions": {
+        "Enter bin ID": 47271,
+        "Cancel": 47273
+      }
+    },
+    {
+      "root": 47169,
+      "body": 47169,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Camera access",
+      "actions": {
+        "Enter bin ID": 47255,
+        "Return from settings": 47257
+      }
+    },
+    {
+      "root": 47171,
+      "body": 47171,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Pickup media",
+      "actions": {
+        "Close": 47262
+      }
+    },
+    {
+      "root": 47173,
+      "body": 47173,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Save progress",
+      "actions": {
+        "Back to checklist": 47265
+      }
+    },
+    {
+      "root": 47175,
+      "body": 47175,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Assignment changed",
+      "actions": {
+        "View saved work": 47268
+      }
+    },
+    {
+      "root": 47201,
+      "body": 47201,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Assigned work filter",
+      "actions": {
+        "All assigned": 47203,
+        "Collections": 47205,
+        "Bin movements": 47207,
+        "Completed": 47209,
+        "Cancel": 47211
+      }
+    },
+    {
+      "root": 51939,
+      "body": 51939,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Bin exception",
+      "actions": {
+        "Bin missing": 51944,
+        "Incorrect bin": 51946,
+        "Partial collection": 51948,
+        "Quantity mismatch": 51950,
+        "Unsafe contents": 51952,
+        "Cannot access bin": 51954,
+        "Contents changed": 51956,
+        "Cancel": 51959
+      }
+    },
+    {
+      "root": 51941,
+      "body": 51941,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Confirm bin exception",
+      "actions": {
+        "Record exception": 51964,
+        "Back": 51966
+      }
+    },
+    {
+      "root": 55893,
+      "body": 55896,
+      "footer": 55897,
+      "view": 55895,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55898,
+        "Check assigned original ID": 56008,
+        "Record bin taken": 56010
+      },
+      "title": "Bin taking"
+    },
+    {
+      "root": 55900,
+      "body": 55903,
+      "footer": 55904,
+      "view": 55902,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55905,
+        "Check assigned original ID": 56075,
+        "Record bin taken": 56077
+      },
+      "title": "Bin taking"
+    },
+    {
+      "root": 55907,
+      "body": 55910,
+      "footer": 55911,
+      "view": 55909,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55912,
+        "Identify temporary bin": 56015,
+        "Record temporary delivered": 56017
+      },
+      "title": "Temporary delivery"
+    },
+    {
+      "root": 55914,
+      "body": 55917,
+      "footer": 55918,
+      "view": 55916,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55919,
+        "Identify temporary bin": 56082,
+        "Record temporary delivered": 56084
+      },
+      "title": "Temporary delivery"
+    },
+    {
+      "root": 55921,
+      "body": 55924,
+      "footer": 55925,
+      "view": 55923,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55926,
+        "Confirm assigned location": 56022,
+        "Record received at depot": 56024
+      },
+      "title": "Depot handover"
+    },
+    {
+      "root": 55928,
+      "body": 55931,
+      "footer": 55932,
+      "view": 55930,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55933,
+        "Confirm assigned location": 56089,
+        "Record received at depot": 56091
+      },
+      "title": "Depot handover"
+    },
+    {
+      "root": 55935,
+      "body": 55938,
+      "footer": 55939,
+      "view": 55937,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55940,
+        "Open Google Maps": 56029,
+        "Open map in browser": 56031
+      },
+      "title": "Navigate"
+    },
+    {
+      "root": 55942,
+      "body": 55945,
+      "footer": 55946,
+      "view": 55944,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55947,
+        "Open Google Maps": 56096,
+        "Open map in browser": 56098
+      },
+      "title": "Navigate"
+    },
+    {
+      "root": 55949,
+      "body": 55952,
+      "footer": 55953,
+      "view": 55951,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55954,
+        "Call contact": 56034
+      },
+      "title": "Contact"
+    },
+    {
+      "root": 55956,
+      "body": 55959,
+      "footer": 55960,
+      "view": 55958,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55961,
+        "Call contact": 56101
+      },
+      "title": "Contact"
+    },
+    {
+      "root": 55963,
+      "body": 55966,
+      "footer": 55967,
+      "view": 55965,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55968,
+        "Customer unavailable": 56036,
+        "Cannot access premises": 56038,
+        "Wrong collection address": 56040,
+        "Bin missing": 56042,
+        "Wrong bin ID": 56044,
+        "Unexpected quantity": 56046,
+        "Unsafe contents": 56048,
+        "Vehicle breakdown": 56050,
+        "Partial collection": 56052,
+        "Original return failed": 56054,
+        "Temporary bin unavailable": 56056
+      },
+      "title": "Issue category"
+    },
+    {
+      "root": 55970,
+      "body": 55973,
+      "footer": 55974,
+      "view": 55972,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55975,
+        "Customer unavailable": 56103,
+        "Cannot access premises": 56105,
+        "Wrong collection address": 56107,
+        "Bin missing": 56109,
+        "Wrong bin ID": 56111,
+        "Unexpected quantity": 56113,
+        "Unsafe contents": 56115,
+        "Vehicle breakdown": 56117,
+        "Partial collection": 56119,
+        "Original return failed": 56121,
+        "Temporary bin unavailable": 56123
+      },
+      "title": "Issue category"
+    },
+    {
+      "root": 55977,
+      "body": 55980,
+      "footer": 55981,
+      "view": 55979,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55982,
+        "DMP-M02": 56058,
+        "DMP-M03": 56060,
+        "DMP-M01": 56062,
+        "TMP-M01": 56064,
+        "No bin selected": 56066
+      },
+      "title": "Affected bin"
+    },
+    {
+      "root": 55984,
+      "body": 55987,
+      "footer": 55988,
+      "view": 55986,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 55989,
+        "DMP-M02": 56125,
+        "DMP-M03": 56127,
+        "DMP-M01": 56129,
+        "TMP-M01": 56131,
+        "No bin selected": 56133
+      },
+      "title": "Affected bin"
+    },
+    {
+      "root": 55991,
+      "body": 55994,
+      "footer": 55995,
+      "view": 55993,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "actions": {
+        "Cancel": 55996,
+        "Save day review": 56070
+      },
+      "title": "End day"
+    },
+    {
+      "root": 55998,
+      "body": 56001,
+      "footer": 56002,
+      "view": 56000,
+      "c": 327,
+      "w": 375,
+      "large": true,
+      "actions": {
+        "Cancel": 56003,
+        "Save day review": 56137
+      },
+      "title": "End day"
+    },
+    {
+      "root": 60267,
+      "body": 60267,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "History filters",
+      "actions": {
+        "Apply filters": 60661,
+        "Cancel": 60663
+      }
+    },
+    {
+      "root": 60269,
+      "body": 60269,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Report vehicle problem",
+      "actions": {
+        "Submit report": 60673,
+        "Cancel": 60675
+      }
+    },
+    {
+      "root": 60271,
+      "body": 60271,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Vehicle issue",
+      "actions": {
+        "Vehicle breakdown": 60677,
+        "Tyre problem": 60679,
+        "Mechanical fault": 60681,
+        "Vehicle unavailable": 60683,
+        "Other operational issue": 60685,
+        "Cancel": 60687
+      }
+    },
+    {
+      "root": 60273,
+      "body": 60273,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Sign out?",
+      "actions": {
+        "Sign out": 60690,
+        "Cancel": 60692
+      }
+    },
+    {
+      "root": 60275,
+      "body": 60275,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Edit contact details",
+      "actions": {
+        "Save contact details": 60700,
+        "Cancel": 60702
+      }
+    },
+    {
+      "root": 60277,
+      "body": 60277,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Notification preferences",
+      "actions": {
+        "Done": 60708
+      }
+    },
+    {
+      "root": 60279,
+      "body": 60279,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Help & support",
+      "actions": {
+        "Done": 60713
+      }
+    },
+    {
+      "root": 60281,
+      "body": 60281,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Privacy & account information",
+      "actions": {
+        "Done": 60718
+      }
+    },
+    {
+      "root": 60283,
+      "body": 60283,
+      "c": 342,
+      "w": 390,
+      "large": false,
+      "title": "Switch to Customer?",
+      "actions": {
+        "Switch workspace": 60721,
+        "Cancel": 60723
+      }
+    },
+    {
+      "root": 61118,
+      "title": "Assigned delivery"
+    },
+    {
+      "root": 61130,
+      "title": "Assigned delivery compact"
+    },
+    {
+      "root": 61142,
+      "title": "Assigned delivery enlarged"
+    }
+  ]
+}

@@ -1,0 +1,2280 @@
+{
+  "commands": 511,
+  "newVariables": 3,
+  "templateValues": [
+    {
+      "body": "Collection {booking_reference} is scheduled for {collection_date} at {service_location}.",
+      "rendered": "Collection COL-SUP-DEMO-02 is scheduled for 19 February 2027, 09:00–12:00, Spintex / Baatsona."
+    },
+    {
+      "body": "Booking {booking_reference} is confirmed for {collection_date} at {service_location}.",
+      "rendered": "Booking COL-SUP-DEMO-02 is confirmed. Open the existing booking for service details."
+    },
+    {
+      "body": "Payment {payment_reference} is confirmed for {customer_name}.",
+      "rendered": "Payment PAY-TEMPLATE-DEMO-13 is confirmed in this isolated preview."
+    },
+    {
+      "body": "Payment {payment_reference} failed. Review the payment record in your account.",
+      "rendered": "Payment PAY-TEMPLATE-DEMO-13 failed in this isolated preview."
+    },
+    {
+      "body": "Collection {booking_reference} is delayed. Review its current service status in your account.",
+      "rendered": "Collection COL-TEMPLATE-DEMO-13 is delayed. A revised appointment is not yet confirmed."
+    },
+    {
+      "body": "Collection {booking_reference} is complete.",
+      "rendered": "Collection COL-TEMPLATE-COMPLETE-13 is complete in this isolated event preview."
+    },
+    {
+      "body": "Original bin {bin_identifier} was taken for washing. Washing status: {washing_status}.",
+      "rendered": "Original DMP-M01 was taken for washing; return remains a separate obligation."
+    },
+    {
+      "body": "Washing is complete for original bin {bin_identifier}. Return remains separately tracked.",
+      "rendered": "Washing of DMP-M01 is complete; original handback is still owed."
+    },
+    {
+      "body": "Original bin {bin_identifier} is ready for return. Appointment: {return_appointment}.",
+      "rendered": "Original DMP-M01 is ready for return. The return arrangement remains under review."
+    },
+    {
+      "body": "Original bin {bin_identifier} has been returned under the recorded handover.",
+      "rendered": "Original DEMO-ORIG-13 was handed back in this separate completed-event preview, not RET-FEB-02."
+    },
+    {
+      "body": "Temporary bin {bin_identifier} has been retrieved under the recorded handover.",
+      "rendered": "Temporary DEMO-TEMP-13 was retrieved in this separate completed-event preview."
+    },
+    {
+      "body": "Your subscription renewal reminder is available for {customer_name}. Review your existing subscription.",
+      "rendered": "A subscription renewal is available for review. No automatic charge or unconfirmed collection date."
+    },
+    {
+      "body": "Support case update for {customer_name}. Review the customer-visible update in your account.",
+      "rendered": "Support case SUP-B13-DEMO-01 is under review. Original return and temporary retrieval remain open."
+    }
+  ],
+  "common": [
+    {
+      "type": "setVariable",
+      "variable": "VariableID:2782",
+      "value": "19 Feb 15:00 · Proposed follow-up"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2539"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 2
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2625"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2782",
+              "value": "19 Feb 15:00 · Recorded staff follow-up"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:2783",
+      "value": "Open · Return owed"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2558"
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2626"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2783",
+              "value": "Resolved · Source outcomes verified"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:2784",
+      "value": "Request received"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "equals",
+              "args": [
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2603"
+                  }
+                },
+                {
+                  "value": {
+                    "type": "number",
+                    "value": 1
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2784",
+              "value": "Identity review needed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "equals",
+              "args": [
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2603"
+                  }
+                },
+                {
+                  "value": {
+                    "type": "number",
+                    "value": 2
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2784",
+              "value": "Coordination required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "equals",
+              "args": [
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2603"
+                  }
+                },
+                {
+                  "value": {
+                    "type": "number",
+                    "value": 3
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2784",
+              "value": "Processing · Privacy decision pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "equals",
+              "args": [
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2603"
+                  }
+                },
+                {
+                  "value": {
+                    "type": "number",
+                    "value": 4
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2784",
+              "value": "Processing failed · Request retained"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Missed collection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 1
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Partially completed collection"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 2
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Customer access problem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Payment complaint"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 4
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Subscription problem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 5
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Damaged or missing bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 6
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Original bin not returned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 7
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Washing delay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 8
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Temporary bin not retrieved"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2525"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2579"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 9
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:2726",
+              "value": "Other customer service issue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 0
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2634"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Collection {booking_reference} is scheduled for {collection_date} at {service_location}. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Collection COL-SUP-DEMO-02 is scheduled for 19 February 2027, 09:00–12:00, Spintex / Baatsona. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Collection {booking_reference} is scheduled for {collection_date} at {service_location}."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Collection COL-SUP-DEMO-02 is scheduled for 19 February 2027, 09:00–12:00, Spintex / Baatsona."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 1
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2635"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Booking {booking_reference} is confirmed for {collection_date} at {service_location}. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Booking COL-SUP-DEMO-02 is confirmed. Open the existing booking for service details. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Booking {booking_reference} is confirmed for {collection_date} at {service_location}."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Booking COL-SUP-DEMO-02 is confirmed. Open the existing booking for service details."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 2
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2636"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Payment {payment_reference} is confirmed for {customer_name}. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Payment PAY-TEMPLATE-DEMO-13 is confirmed in this isolated preview. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Payment {payment_reference} is confirmed for {customer_name}."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Payment PAY-TEMPLATE-DEMO-13 is confirmed in this isolated preview."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 3
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2637"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Payment {payment_reference} failed. Review the payment record in your account. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Payment PAY-TEMPLATE-DEMO-13 failed in this isolated preview. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Payment {payment_reference} failed. Review the payment record in your account."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Payment PAY-TEMPLATE-DEMO-13 failed in this isolated preview."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 4
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2638"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Collection {booking_reference} is delayed. Review its current service status in your account. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Collection COL-TEMPLATE-DEMO-13 is delayed. A revised appointment is not yet confirmed. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Collection {booking_reference} is delayed. Review its current service status in your account."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Collection COL-TEMPLATE-DEMO-13 is delayed. A revised appointment is not yet confirmed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 5
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2639"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Collection {booking_reference} is complete. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Collection COL-TEMPLATE-COMPLETE-13 is complete in this isolated event preview. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Collection {booking_reference} is complete."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Collection COL-TEMPLATE-COMPLETE-13 is complete in this isolated event preview."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 6
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2640"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Original bin {bin_identifier} was taken for washing. Washing status: {washing_status}. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Original DMP-M01 was taken for washing; return remains a separate obligation. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Original bin {bin_identifier} was taken for washing. Washing status: {washing_status}."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Original DMP-M01 was taken for washing; return remains a separate obligation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 7
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2641"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Washing is complete for original bin {bin_identifier}. Return remains separately tracked. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Washing of DMP-M01 is complete; original handback is still owed. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Washing is complete for original bin {bin_identifier}. Return remains separately tracked."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Washing of DMP-M01 is complete; original handback is still owed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 8
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2642"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Original bin {bin_identifier} is ready for return. Appointment: {return_appointment}. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Original DMP-M01 is ready for return. The return arrangement remains under review. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Original bin {bin_identifier} is ready for return. Appointment: {return_appointment}."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Original DMP-M01 is ready for return. The return arrangement remains under review."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 9
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2643"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Original bin {bin_identifier} has been returned under the recorded handover. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Original DEMO-ORIG-13 was handed back in this separate completed-event preview, not RET-FEB-02. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Original bin {bin_identifier} has been returned under the recorded handover."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Original DEMO-ORIG-13 was handed back in this separate completed-event preview, not RET-FEB-02."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 10
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2644"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Temporary bin {bin_identifier} has been retrieved under the recorded handover. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Temporary DEMO-TEMP-13 was retrieved in this separate completed-event preview. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Temporary bin {bin_identifier} has been retrieved under the recorded handover."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Temporary DEMO-TEMP-13 was retrieved in this separate completed-event preview."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 11
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2645"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Your subscription renewal reminder is available for {customer_name}. Review your existing subscription. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "A subscription renewal is available for review. No automatic charge or unconfirmed collection date. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Your subscription renewal reminder is available for {customer_name}. Review your existing subscription."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "A subscription renewal is available for review. No automatic charge or unconfirmed collection date."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "condition": {
+            "op": {
+              "op": "and",
+              "args": [
+                {
+                  "op": {
+                    "op": "equals",
+                    "args": [
+                      {
+                        "value": {
+                          "type": "alias",
+                          "value": "VariableID:2591"
+                        }
+                      },
+                      {
+                        "value": {
+                          "type": "number",
+                          "value": 12
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": {
+                    "type": "alias",
+                    "value": "VariableID:2593"
+                  }
+                }
+              ]
+            }
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "condition": {
+                    "op": {
+                      "op": "or",
+                      "args": [
+                        {
+                          "value": {
+                            "type": "alias",
+                            "value": "VariableID:2592"
+                          }
+                        },
+                        {
+                          "op": {
+                            "op": "greater",
+                            "args": [
+                              {
+                                "value": {
+                                  "type": "alias",
+                                  "value": "VariableID:2646"
+                                }
+                              },
+                              {
+                                "value": {
+                                  "type": "number",
+                                  "value": 1
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Support case update for {customer_name}. Review the customer-visible update in your account. Open the existing service record for updates."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Support case SUP-B13-DEMO-01 is under review. Original return and temporary retrieval remain open. Open the existing service record for updates."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2760",
+                      "value": "Support case update for {customer_name}. Review the customer-visible update in your account."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:2779",
+                      "value": "Support case SUP-B13-DEMO-01 is under review. Original return and temporary retrieval remain open."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

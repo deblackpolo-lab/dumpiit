@@ -1,0 +1,20 @@
+{
+  "rules": [
+    [
+      "bankBasisText",
+      "10000 opening + confirmed movements",
+      "Row Business bank A ·••2048"
+    ],
+    [
+      "momoBasisText",
+      "3000 opening + confirmed movements",
+      "Row Business MoMo B ·••4107"
+    ],
+    [
+      "cashBasisText",
+      "800 opening + custody movements",
+      "Row Office cash"
+    ]
+  ],
+  "commands": 58
+}

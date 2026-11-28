@@ -1,0 +1,144 @@
+{
+  "id": "A54",
+  "route": "/assets",
+  "heading": "Company equipment and assets",
+  "text": "Company equipment and assets18 Feb · Spintex / Baatsona · Updated 10:40StockMovementsStock countAssetsLosses & damageFind asset or custodianAsset type filterAll asset typesEquipmentBinVehicleAsset availability filterAll statesUnavailable / reviewRegister equipment draftScroll horizontally for more columns.Asset / categoryCanonical location / custodianConditionOperational availabilitySourcePressure washerPW-001 · Washing equipmentST-DEPEMP-DEMO-011OperationalAvailableB10 retained acquisition reference; valuation unresolvedHand toolTOOL-004 · Company toolST-OFEMP-DEMO-012MissingUnavailable / retained obligationB10 retained acquisition referenceDMP-M02 · company binDMP-M02 · Company binCompany depotUnassignedServiceableUnavailable / retained obligationCanonical A28–A33 custodyDMP-M01 · company binDMP-M01 · Company binReady at depot · return owedUnassignedServiceableUnavailable / retained obligationCanonical A28–A33 custodyTMP-M01 · company binTMP-M01 · Company binWith Ama MensahCUS-AMAServiceableUnavailable / retained obligationCanonical A28–A33 custodyDMP-M04 · company binDMP-M04 · Company binWith Adjoa AsareCUS-B01-3ServiceableUnavailable / retained obligationCanonical A28–A33 custodyDMP-L01 · company binDMP-L01 · Company binCompany depotUnassignedServiceableUnavailable / retained obligationCanonical A28–A33 custodyTMP-M02 · company binTMP-M02 · Company binCompany depotUnassignedServiceableUnavailable / retained obligationCanonical A28–A33 custodyTMP-M03 · company binTMP-M03 · Company binCompany depotUnassignedServiceableAvailableCanonical A28–A33 custodyDMP-DEMO-03 · company binDMP-DEMO-03 · Company binCompany depotUnassignedDamagedUnavailable / retained obligationCanonical A28–A33 custodyDMP-DEMO-04 · company binDMP-DEMO-04 · Company binPhysical location unresolvedUnassignedUnknownUnavailable / retained obligationCanonical A28–A33 custodyGA-2418-24GA-2418-24 · Company vehicleCanonical fleet recordSee retained assignmentsAvailableAvailableCanonical A26–A27 fleet/maintenanceGA-3260-24GA-3260-24 · Company vehicleCanonical fleet recordSee retained assignmentsRequires reviewUnavailable / retained obligationCanonical A26–A27 fleet/maintenanceGA-DEMO-10GA-DEMO-10 · Company vehicleCanonical fleet recordSee retained assignmentsDraftUnavailable / retained obligationCanonical A26–A27 fleet/maintenanceGA-DEMO-11GA-DEMO-11 · Company vehicleCanonical fleet recordSee retained assignmentsUnder maintenanceUnavailable / retained obligationCanonical A26–A27 fleet/maintenancePW-001 · Pressure washerOriginal acquisition sourceB10 retained acquisition reference; valuation unresolvedReceivedRetained accepted B10 physical sourceRecorded locationST-DEPRecorded custodianEMP-DEMO-011ConditionOperationalOperational availabilityAvailableIllustrative acquisitionGH₵1,800.00 · valuation/depreciation unresolvedEquipment location PW-001Office storesWash depotCompany-bin identity intakeEquipment custodian PW-001UnassignedEMP-007EMP-008EMP-DEMO-011EMP-DEMO-012EMP-DEMO-013EMP-DEMO-014EMP-DEMO-015Equipment evidence PW-001Equipment action reason PW-001Review custody PW-001Review repair or recovery PW-001Report property incidentPW-001 repair fixture: REPAIR-PW-001. TOOL-004 physical recovery: RECOVER-TOOL-004. Separate evidence and review are required; no new expense or valuation.Inventory source historyTOOL-004 · Hand toolOriginal acquisition sourceB10 retained acquisition referenceReceivedRetained accepted B10 physical sourceRecorded locationST-OFRecorded custodianEMP-DEMO-012ConditionMissingOperational availabilityUnavailableIllustrative acquisitionGH₵120.00 · valuation/depreciation unresolvedEquipment location TOOL-004Office storesWash depotCompany-bin identity intakeEquipment custodian TOOL-004UnassignedEMP-007EMP-008EMP-DEMO-011EMP-DEMO-012EMP-DEMO-013EMP-DEMO-014EMP-DEMO-015Equipment evidence TOOL-004Equipment action reason TOOL-004Review custody TOOL-004Review repair or recovery TOOL-004Report property incidentPW-001 repair fixture: REPAIR-PW-001. TOOL-004 physical recovery: RECOVER-TOOL-004. Separate evidence and review are required; no new expense or valuation.Inventory source historySpecialist recordsCompany bin registerVehicles and maintenanceThese links use the same physical identities. Bin custody and vehicle maintenance remain in their existing modules.",
+  "buttons": [
+    {
+      "text": "Register equipment draft",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review custody PW-001",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review repair or recovery PW-001",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review custody TOOL-004",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review repair or recovery TOOL-004",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Movements",
+      "href": "/stock-movements"
+    },
+    {
+      "text": "Stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Assets",
+      "href": "/assets"
+    },
+    {
+      "text": "Losses & damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "Pressure washer",
+      "href": "/assets?asset=PW-001"
+    },
+    {
+      "text": "Hand tool",
+      "href": "/assets?asset=TOOL-004"
+    },
+    {
+      "text": "DMP-M02 · company bin",
+      "href": "/bins/DMP-M02"
+    },
+    {
+      "text": "DMP-M01 · company bin",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "TMP-M01 · company bin",
+      "href": "/bins/TMP-M01"
+    },
+    {
+      "text": "DMP-M04 · company bin",
+      "href": "/bins/DMP-M04"
+    },
+    {
+      "text": "DMP-L01 · company bin",
+      "href": "/bins/DMP-L01"
+    },
+    {
+      "text": "TMP-M02 · company bin",
+      "href": "/bins/TMP-M02"
+    },
+    {
+      "text": "TMP-M03 · company bin",
+      "href": "/bins/TMP-M03"
+    },
+    {
+      "text": "DMP-DEMO-03 · company bin",
+      "href": "/bins/DMP-DEMO-03"
+    },
+    {
+      "text": "DMP-DEMO-04 · company bin",
+      "href": "/bins/DMP-DEMO-04"
+    },
+    {
+      "text": "GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "GA-3260-24",
+      "href": "/vehicles/GA-3260-24"
+    },
+    {
+      "text": "GA-DEMO-10",
+      "href": "/vehicles/GA-DEMO-10"
+    },
+    {
+      "text": "GA-DEMO-11",
+      "href": "/vehicles/GA-DEMO-11"
+    },
+    {
+      "text": "EMP-DEMO-011",
+      "href": "/employees/EMP-DEMO-011"
+    },
+    {
+      "text": "Report property incident",
+      "href": "/incidents?target=Equipment&asset=PW-001"
+    },
+    {
+      "text": "EMP-DEMO-012",
+      "href": "/employees/EMP-DEMO-012"
+    },
+    {
+      "text": "Report property incident",
+      "href": "/incidents?target=Equipment&asset=TOOL-004"
+    },
+    {
+      "text": "Company bin register",
+      "href": "/bins"
+    },
+    {
+      "text": "Vehicles and maintenance",
+      "href": "/vehicles"
+    }
+  ],
+  "inputs": 11,
+  "rows": 15,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,26 @@
+{
+  "screens": [
+    "A04",
+    "A05"
+  ],
+  "booking": "COL-B01-03",
+  "detail": "Back to bookings\nBooking details\n\nMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40\n\n15 Feb · Spintex / Baatsona\nCustomer account\nCOL-B01-03 · Adjoa Asare\nConfirmed\nInspect dispatch\nArea details\nService calendar\nService\nPayment\nHistory\nService and fulfilment\nCollection\nNot started\nDate / window\n15 Feb 2027 · 09:00–12:00\nInternal assignment\nYaw Owusu · GA-2418-24\nWaste configuration\n1 medium · General waste\nService arrangement\nPay as you go\nPhysical bin custody\nWith Adjoa Asare\nOpen linked washing job Open return obligation\nDMP-M04\nWashing requested · Not taken\nTemporary replacement\nNot selected\nOriginal return\n19 Feb · 09:00–12:00\nPickup media\nNo pickup media\nChanges\nReview change · Unavailable\nReview cancellation · Unavailable\nCustomer and location\nAdjoa Asare\n\n16 Community Road\n\nSpintex / Baatsona\n\nUse the side gate. Call on arrival.\n\nView saved location\nAccepted price\nCollection\nGH₵20.00\nSpecial date\nGH₵15.00\nWashing\nGH₵7.00\nTotal paid\nGH₵42.00\n\nSAMPLE-PRICE-01 · PAY-B01-03\n\nHistorical configuration\n\nPricing reference: SAMPLE-PRICE-01\n\nInspect preserved pricing reference\n\nInspect original service definition\n\nThe recorded amount, service and dates are accepted snapshots. New drafts do not recalculate them.",
+  "routes": "Routes & monitoring\n\nMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40\n\n15 Feb · Spintex / Baatsona\nDriver\nAll drivers\nYaw Owusu\nKwame Adu\nVehicle\nAll vehicles\nGA-2418-24\nGA-3260-24\nGA-DEMO-10\nGA-DEMO-11\nDate\nArea\nAll areas\nSpintex / Baatsona\nClear filters\nStops\nBin work\nMap\nCustomer / reference\tDriver / vehicle\tDate / window\tCollection\tAction\nKofi Owusu\nCOL-M5-01\n\tYaw Owusu\nGA-2418-24\n\t15 Feb 2027\n09:00–12:00\n\tCompleted\nWashing / return tracked separately\n\tOpen\nBaatsona Clinic\nCOL-M5-04\n\tYaw Owusu\nGA-2418-24\n\t15 Feb 2027\nCompleted 08:10\n\tCompleted\n\tOpen\nAdjoa Asare\nCOL-B01-03\n\tYaw Owusu\nGA-2418-24\n\t15 Feb 2027\n09:00–12:00\n\tNot started\nWashing / return tracked separately\n\tOpen\nKwesi Appiah\nCOL-B01-04\n\tKwame Adu\nGA-3260-24\n\t15 Feb 2027\n09:00–12:00\n\tIn progress\n\tOpen\nAdjoa Asare · Collection progress\n\nCOL-B01-03 · Yaw Owusu · GA-2418-24\n\nRecorded step: Planned · Not started\n\nOpen booking details\nRecord En route\nInspect assignment\nProgress / issue note\nFlag collection issue\n\nDMP-M04 · Washing requested · Not taken · Original return 19 Feb · 09:00–12:00. No washing or return outcome is completed by pickup completion.",
+  "assignment": [
+    {
+      "id": "a8ee6106-f038-415e-a85e-7b66c71b09f2",
+      "bookingIds": [
+        "COL-B01-03"
+      ],
+      "driverId": "DRV-007",
+      "vehicleId": "GA-2418-24",
+      "date": "2027-02-15",
+      "start": 540,
+      "end": 720,
+      "routeId": "SPF-01"
+    }
+  ],
+  "reassignmentAvailable": false,
+  "stopOrderControlsAvailable": false,
+  "acceptedStatePreserved": true
+}

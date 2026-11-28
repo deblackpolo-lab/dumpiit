@@ -1,0 +1,4 @@
+import fs from 'node:fs';const dir='design/automation/mobile-m2-19-24/',req=JSON.parse(fs.readFileSync(dir+'flows-request.json')).arguments.commands,z=JSON.parse(JSON.parse(fs.readFileSync(dir+'flows-results.json'))[0].content[0].text),map={};
+for(let i=0;i<req.length;i++)if(req[i].as)map[req[i].as]=z[i];
+function resolve(x){if(Array.isArray(x))return x.map(resolve);if(x&&typeof x==='object'){if(x.$ref){const v=map[x.$ref];if(!v)throw Error('Missing alias '+x.$ref);if(x.field)return x.field.split('/').reduce((a,k)=>a[k],v);return v.id;}return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)]));}return x;}
+const r=resolve(JSON.parse(fs.readFileSync(dir+'screen-ids-flow-pending.json')));r.flowAliases=map;r.flowCommands=resolve(req);fs.writeFileSync(dir+'screen-ids.json',JSON.stringify(r,null,2));console.log({home:r.homeConfirmed,newDisplays:r.vars.DetailBins,main:r.screens.filter(s=>s.group==='main').map(s=>[s.number,s.root])});

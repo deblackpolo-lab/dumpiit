@@ -1,0 +1,2274 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 4,
+    "label": "M2 large-text reflow, retry and static system-bar completion",
+    "commands": [
+      {
+        "command": "node.create",
+        "as": "large_0",
+        "params": {
+          "type": "component",
+          "name": "M2/Field/Large focused",
+          "parent": 1497,
+          "x": 0,
+          "y": 380,
+          "width": 342,
+          "height": 100,
+          "props": {
+            "fill": "none"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_1",
+        "params": {
+          "type": "text",
+          "name": "Label",
+          "parent": {
+            "$ref": "large_0"
+          },
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 28,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Email address"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_2",
+        "params": {
+          "type": "frame",
+          "name": "Input",
+          "parent": {
+            "$ref": "large_0"
+          },
+          "x": 0,
+          "y": 36,
+          "width": 342,
+          "height": 64,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 14,
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2,
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_3",
+        "params": {
+          "type": "text",
+          "name": "Value",
+          "parent": {
+            "$ref": "large_2"
+          },
+          "x": 16,
+          "y": 18,
+          "width": 310,
+          "height": 28,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "ama@example.com"
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_0"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "large_1"
+          },
+          "default": "Email address"
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_0"
+          },
+          "name": "Value",
+          "type": "text",
+          "layer": {
+            "$ref": "large_3"
+          },
+          "default": "ama@example.com"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_4",
+        "params": {
+          "type": "component",
+          "name": "M2/Button/Large Primary",
+          "parent": 1497,
+          "x": 430,
+          "y": 380,
+          "width": 342,
+          "height": 64,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 16
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_5",
+        "params": {
+          "type": "text",
+          "name": "Label",
+          "parent": {
+            "$ref": "large_4"
+          },
+          "x": 0,
+          "y": 18,
+          "width": 342,
+          "height": 28,
+          "props": {
+            "fill": "#070707",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "large_5"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_4"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "large_5"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_6",
+        "params": {
+          "type": "component",
+          "name": "M2/Button/Large Secondary",
+          "parent": 1497,
+          "x": 430,
+          "y": 480,
+          "width": 342,
+          "height": 64,
+          "props": {
+            "fill": "#191919",
+            "cornerRadius": 16,
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_7",
+        "params": {
+          "type": "text",
+          "name": "Label",
+          "parent": {
+            "$ref": "large_6"
+          },
+          "x": 0,
+          "y": 18,
+          "width": 342,
+          "height": 28,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "large_7"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_6"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "large_7"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_8",
+        "params": {
+          "type": "component",
+          "name": "M2/Button/Large Text",
+          "parent": 1497,
+          "x": 430,
+          "y": 580,
+          "width": 342,
+          "height": 48,
+          "props": {
+            "fill": "none",
+            "cornerRadius": 16
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_9",
+        "params": {
+          "type": "text",
+          "name": "Label",
+          "parent": {
+            "$ref": "large_8"
+          },
+          "x": 0,
+          "y": 11,
+          "width": 342,
+          "height": 26,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 18,
+            "lineHeight": 26,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Continue"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "large_9"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_8"
+          },
+          "name": "Label",
+          "type": "text",
+          "layer": {
+            "$ref": "large_9"
+          },
+          "default": "Continue"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_10",
+        "params": {
+          "type": "component",
+          "name": "M2/Segment/Large business",
+          "parent": 1497,
+          "x": 850,
+          "y": 380,
+          "width": 342,
+          "height": 48,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#6F6F6F",
+            "strokeWeight": 1,
+            "cornerRadius": 14
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_11",
+        "params": {
+          "type": "rectangle",
+          "name": "Selected",
+          "parent": {
+            "$ref": "large_10"
+          },
+          "x": 171,
+          "y": 0,
+          "width": 171,
+          "height": 48,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 14
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_12",
+        "params": {
+          "type": "text",
+          "name": "First",
+          "parent": {
+            "$ref": "large_10"
+          },
+          "x": 0,
+          "y": 11,
+          "width": 171,
+          "height": 26,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 18,
+            "lineHeight": 26,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Household"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_13",
+        "params": {
+          "type": "text",
+          "name": "Second",
+          "parent": {
+            "$ref": "large_10"
+          },
+          "x": 171,
+          "y": 11,
+          "width": 171,
+          "height": 26,
+          "props": {
+            "fill": "#070707",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 18,
+            "lineHeight": 26,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Business"
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "large_12"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "large_13"
+            }
+          ],
+          "props": {
+            "textAlign": "center"
+          }
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_10"
+          },
+          "name": "First",
+          "type": "text",
+          "layer": {
+            "$ref": "large_12"
+          },
+          "default": "Household"
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_10"
+          },
+          "name": "Second",
+          "type": "text",
+          "layer": {
+            "$ref": "large_13"
+          },
+          "default": "Business"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_14",
+        "params": {
+          "type": "component",
+          "name": "M2/Location/Large selected",
+          "parent": 1497,
+          "x": 850,
+          "y": 480,
+          "width": 342,
+          "height": 132,
+          "props": {
+            "fill": "#191919",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1,
+            "cornerRadius": 16
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_15",
+        "params": {
+          "type": "ellipse",
+          "name": "Radio",
+          "parent": {
+            "$ref": "large_14"
+          },
+          "x": 16,
+          "y": 20,
+          "width": 24,
+          "height": 24,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 2
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_16",
+        "params": {
+          "type": "ellipse",
+          "name": "Selected",
+          "parent": {
+            "$ref": "large_14"
+          },
+          "x": 23,
+          "y": 27,
+          "width": 10,
+          "height": 10,
+          "props": {
+            "fill": "#F6F6F6"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_17",
+        "params": {
+          "type": "text",
+          "name": "Title",
+          "parent": {
+            "$ref": "large_14"
+          },
+          "x": 56,
+          "y": 16,
+          "width": 216,
+          "height": 30,
+          "props": {
+            "fill": "#F6F6F6",
+            "fontFamily": "Poppins",
+            "fontStyle": "SemiBold",
+            "fontSize": 22,
+            "lineHeight": 30,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Home"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_18",
+        "params": {
+          "type": "text",
+          "name": "Address",
+          "parent": {
+            "$ref": "large_14"
+          },
+          "x": 56,
+          "y": 52,
+          "width": 216,
+          "height": 26,
+          "props": {
+            "fill": "#B9B9B9",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 18,
+            "lineHeight": 26,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "22 Baatsona Road"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "large_19",
+        "params": {
+          "type": "text",
+          "name": "Context",
+          "parent": {
+            "$ref": "large_14"
+          },
+          "x": 56,
+          "y": 84,
+          "width": 216,
+          "height": 26,
+          "props": {
+            "fill": "#B9B9B9",
+            "fontFamily": "Poppins",
+            "fontStyle": "Regular",
+            "fontSize": 18,
+            "lineHeight": 26,
+            "textAutoResize": "height",
+            "constraints": {
+              "horizontal": "scale",
+              "vertical": "top"
+            }
+          },
+          "select": false,
+          "text": "Personal"
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_14"
+          },
+          "name": "Title",
+          "type": "text",
+          "layer": {
+            "$ref": "large_17"
+          },
+          "default": "Home"
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_14"
+          },
+          "name": "Address",
+          "type": "text",
+          "layer": {
+            "$ref": "large_18"
+          },
+          "default": "22 Baatsona Road"
+        }
+      },
+      {
+        "command": "component.addProperty",
+        "params": {
+          "id": {
+            "$ref": "large_14"
+          },
+          "name": "Context",
+          "type": "text",
+          "layer": {
+            "$ref": "large_19"
+          },
+          "default": "Personal"
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3588
+          ],
+          "component": {
+            "$ref": "large_0"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3588
+          ],
+          "properties": {
+            "Label": "Email address",
+            "Value": "ama@example.com"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3588
+          ],
+          "props": {
+            "height": 100
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3592
+          ],
+          "component": {
+            "$ref": "large_4"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3592
+          ],
+          "properties": {
+            "Label": "Send verification code"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3594
+          ],
+          "component": {
+            "$ref": "large_8"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3594
+          ],
+          "properties": {
+            "Label": "Create an account"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3612
+          ],
+          "component": {
+            "$ref": "large_0"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3612
+          ],
+          "properties": {
+            "Label": "Full name",
+            "Value": "Ama Mensah"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3612
+          ],
+          "props": {
+            "height": 100
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3616
+          ],
+          "component": {
+            "$ref": "large_0"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3616
+          ],
+          "properties": {
+            "Label": "Contact phone",
+            "Value": "+233 20 000 0101"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3616
+          ],
+          "props": {
+            "height": 100
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3621
+          ],
+          "component": {
+            "$ref": "large_10"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3621
+          ],
+          "properties": {
+            "First": "Household",
+            "Second": "Business"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3627
+          ],
+          "component": {
+            "$ref": "large_0"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3627
+          ],
+          "properties": {
+            "Label": "Business name",
+            "Value": "Mensah Stores"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3627
+          ],
+          "props": {
+            "height": 100
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3631
+          ],
+          "component": {
+            "$ref": "large_4"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3631
+          ],
+          "properties": {
+            "Label": "Save profile"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3612
+          ],
+          "props": {
+            "y": 184
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3616
+          ],
+          "props": {
+            "y": 308
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3627
+          ],
+          "props": {
+            "y": 540
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3631
+          ],
+          "props": {
+            "y": 672
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3620
+          ],
+          "props": {
+            "y": 432
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3621
+          ],
+          "props": {
+            "y": 468
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3625
+          ],
+          "props": {
+            "y": 468
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3626
+          ],
+          "props": {
+            "y": 468
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3653
+          ],
+          "component": {
+            "$ref": "large_14"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3653
+          ],
+          "properties": {
+            "Title": "Home",
+            "Address": "22 Baatsona Road",
+            "Context": "Personal"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3653
+          ],
+          "props": {
+            "height": 132
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3664
+          ],
+          "component": {
+            "$ref": "large_4"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3664
+          ],
+          "properties": {
+            "Label": "Use this location"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3682
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26,
+            "height": 26
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3685
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26,
+            "height": 26
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3686
+          ],
+          "component": {
+            "$ref": "large_8"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3686
+          ],
+          "properties": {
+            "Label": "Change"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3693
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26,
+            "height": 26
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3697
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26,
+            "height": 26
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3698
+          ],
+          "props": {
+            "fontSize": 18,
+            "lineHeight": 26,
+            "height": 26
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3699
+          ],
+          "component": {
+            "$ref": "large_4"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3699
+          ],
+          "properties": {
+            "Label": "Choose bins"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3699
+          ],
+          "props": {
+            "y": 672
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3992
+          ],
+          "component": {
+            "$ref": "large_0"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3992
+          ],
+          "properties": {
+            "Label": "Email address",
+            "Value": "ama@example.com"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3992
+          ],
+          "props": {
+            "height": 100
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            3996
+          ],
+          "component": {
+            "$ref": "large_4"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            3996
+          ],
+          "properties": {
+            "Label": "Send verification code"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            4008
+          ],
+          "component": {
+            "$ref": "large_6"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            4008
+          ],
+          "properties": {
+            "Label": "Map pin"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            4010
+          ],
+          "component": {
+            "$ref": "large_6"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            4010
+          ],
+          "properties": {
+            "Label": "Manual address"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            4012
+          ],
+          "component": {
+            "$ref": "large_0"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            4012
+          ],
+          "properties": {
+            "Label": "Street address",
+            "Value": "22 Baatsona Road"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            4012
+          ],
+          "props": {
+            "height": 100
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            4017
+          ],
+          "component": {
+            "$ref": "large_6"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            4017
+          ],
+          "properties": {
+            "Label": "Baatsona / Sector B"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            4019
+          ],
+          "component": {
+            "$ref": "large_6"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            4019
+          ],
+          "properties": {
+            "Label": "Contact & access"
+          }
+        }
+      },
+      {
+        "command": "instance.swap",
+        "params": {
+          "ids": [
+            4022
+          ],
+          "component": {
+            "$ref": "large_4"
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            4022
+          ],
+          "properties": {
+            "Label": "Save location"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2192
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2199
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2203
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2207
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2208
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2212
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2213
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2214
+          ],
+          "props": {
+            "y": 280
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2947
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "instance.create",
+        "params": {
+          "component": 394,
+          "parent": 2895,
+          "x": 24,
+          "y": 736
+        },
+        "as": "coverageRetry"
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "coverageRetry"
+            }
+          ],
+          "properties": {
+            "Label": "Try again"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "coverageRetry"
+          },
+          "dest": 2949
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3870
+          ],
+          "props": {
+            "stroke": "#070707"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3907
+          ],
+          "props": {
+            "stroke": "#070707"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 3979,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 3979,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 3979,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 3979,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 3979,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 3979,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 3998,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 3998,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 3998,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 3998,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 3998,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 3998,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4024,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4024,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4024,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 4024,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 4024,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 4024,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4040,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4040,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4040,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 4040,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 4040,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 4040,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4057,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4057,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4057,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 4057,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 4057,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 4057,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4076,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4076,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4076,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 4076,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 4076,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 4076,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4095,
+          "x": 299,
+          "y": 23,
+          "width": 3,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4095,
+          "x": 304,
+          "y": 20,
+          "width": 3,
+          "height": 8,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "System signal",
+          "parent": 4095,
+          "x": 309,
+          "y": 17,
+          "width": 3,
+          "height": 11,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery",
+          "parent": 4095,
+          "x": 328,
+          "y": 17,
+          "width": 24,
+          "height": 11,
+          "props": {
+            "fill": "none",
+            "stroke": "#F6F6F6",
+            "strokeWeight": 1.2,
+            "cornerRadius": 3
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery fill",
+          "parent": 4095,
+          "x": 331,
+          "y": 20,
+          "width": 17,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "rectangle",
+          "name": "Battery terminal",
+          "parent": 4095,
+          "x": 353,
+          "y": 20,
+          "width": 2,
+          "height": 5,
+          "props": {
+            "fill": "#F6F6F6",
+            "cornerRadius": 1
+          },
+          "select": false
+        }
+      }
+    ]
+  }
+}

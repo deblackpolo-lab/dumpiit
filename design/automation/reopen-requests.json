@@ -1,0 +1,9 @@
+[
+ {"name":"run_command","arguments":{"command":"file.close","params":{}}},
+ {"name":"open_file","arguments":{"path":"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-representative-v0.1.figcraft"}},
+ {"name":"inspect_document","arguments":{"depth":6,"maxBytes":500000}},
+ {"name":"export","arguments":{"ids":[2],"path":"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/customer-home.png","scale":2}},
+ {"name":"export","arguments":{"ids":[66],"path":"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/driver-task.png","scale":2}},
+ {"name":"export","arguments":{"ids":[243],"path":"C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/admin-assignment-saved.png","scale":2}},
+ {"name":"run_command","arguments":{"command":"proto.present","params":{"start":2}}}
+]

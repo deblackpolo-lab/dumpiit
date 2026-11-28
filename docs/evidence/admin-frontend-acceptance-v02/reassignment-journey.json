@@ -1,0 +1,80 @@
+{
+  "old": {
+    "id": "d2b48637-a050-4561-9986-748c38060694",
+    "bookingIds": [
+      "COL-B01-03"
+    ],
+    "driverId": "DRV-007",
+    "vehicleId": "GA-2418-24",
+    "date": "2027-02-15",
+    "start": 540,
+    "end": 720,
+    "routeId": "SPF-01"
+  },
+  "current": {
+    "id": "23866d70-be3a-4bf4-b550-258b10a0647d",
+    "bookingIds": [
+      "COL-B01-03"
+    ],
+    "driverId": "DRV-008",
+    "vehicleId": "GA-2418-24",
+    "date": "2027-02-15",
+    "start": 540,
+    "end": 720,
+    "routeId": "SPF-01",
+    "previousAssignmentId": "d2b48637-a050-4561-9986-748c38060694",
+    "reason": "Reviewed synthetic replacement; retain customer, progress and physical obligations.",
+    "actor": "staff@example.test",
+    "time": "2027-02-15T10:40:04.000Z",
+    "outcome": "Accepted",
+    "auditId": "23866d70-be3a-4bf4-b550-258b10a0647d"
+  },
+  "audit": {
+    "id": "23866d70-be3a-4bf4-b550-258b10a0647d",
+    "time": "2027-02-15T10:40:04.000Z",
+    "actor": "staff@example.test",
+    "sourceId": "COL-B01-03",
+    "action": "reassign",
+    "family": "reassign",
+    "before": {
+      "booking": "Confirmed",
+      "date": "2027-02-15",
+      "window": "09:00–12:00",
+      "acceptedPesewas": 4200,
+      "collection": "Not started",
+      "assignment": "d2b48637-a050-4561-9986-748c38060694",
+      "driverId": "DRV-007",
+      "vehicleId": "GA-2418-24"
+    },
+    "after": {
+      "booking": "Confirmed",
+      "date": "2027-02-15",
+      "window": "09:00–12:00",
+      "acceptedPesewas": 4200,
+      "collection": "Not started",
+      "assignment": "23866d70-be3a-4bf4-b550-258b10a0647d",
+      "driverId": "DRV-008",
+      "vehicleId": "GA-2418-24"
+    },
+    "reason": "Reviewed synthetic replacement; retain customer, progress and physical obligations.",
+    "seal": "ADM-749c23b2"
+  },
+  "preservedSources": [
+    "bookings",
+    "payments",
+    "financialPayments",
+    "financialEvents",
+    "entitlements",
+    "entitlementEvents",
+    "progress",
+    "bins",
+    "binMovements",
+    "purchasingEvents",
+    "treasuryEvents",
+    "inventoryEvents",
+    "fuelEvents",
+    "reportingEvents",
+    "supportEvents"
+  ],
+  "refresh": true
+}

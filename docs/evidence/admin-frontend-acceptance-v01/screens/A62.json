@@ -1,0 +1,52 @@
+{
+  "id": "A62",
+  "route": "/financial-adjustments",
+  "heading": "Financial adjustments",
+  "text": "Financial adjustments28 Feb · Spintex / Baatsona · Updated 10:40OverviewIncomeAdjustmentsProfit & lossReportsSynthetic sources · 2027-02-01 to 2027-02-28 · Recorded/provisional basis · O7 unresolvedAdjustment history spans source periods; each review retains its source date and evidence.Find financial adjustment or sourceAdjustment status filterAll statusesPendingAcceptedRejectedReversedPrepare financial adjustmentAdjustment review evidenceAdjustment approval authorityAdjustment outcome evidenceAdjustment review reasonB12 internet180 mapping only: APP-B12-NET-CATEGORY / B12-NET-CATEGORY-EVIDENCE. Separately reviewed reversal: APP-B12-NET-REVERSAL / B12-NET-REVERSAL-EVIDENCE. General approval and accounting policy remain unresolved.No matching proposed adjustments.Physical and financial review boundariesPhysical stock count investigationsAsset and damage investigationsFuel variances and quantity correctionsThese sources do not create a recognised financial loss automatically.",
+  "buttons": [
+    {
+      "text": "Prepare financial adjustment",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Overview",
+      "href": "/financial-overview"
+    },
+    {
+      "text": "Income",
+      "href": "/income-ledger"
+    },
+    {
+      "text": "Adjustments",
+      "href": "/financial-adjustments"
+    },
+    {
+      "text": "Profit & loss",
+      "href": "/profit-loss"
+    },
+    {
+      "text": "Reports",
+      "href": "/reports"
+    },
+    {
+      "text": "Physical stock count investigations",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Asset and damage investigations",
+      "href": "/incidents"
+    },
+    {
+      "text": "Fuel variances and quantity corrections",
+      "href": "/fuel-counts"
+    }
+  ],
+  "inputs": 5,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

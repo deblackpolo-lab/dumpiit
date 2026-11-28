@@ -1,0 +1,116 @@
+[
+  {
+    "at": "2026-11-26T11:41:05.273Z",
+    "case": "A",
+    "note": "A70 visibly displayed, unchanged source route",
+    "path": "playback/001-A.png"
+  },
+  {
+    "at": "2026-11-26T11:41:13.697Z",
+    "case": "A",
+    "note": "A01 Dashboard visibly reached from A70",
+    "path": "playback/002-A.png"
+  },
+  {
+    "at": "2026-11-26T11:41:21.797Z",
+    "case": "A",
+    "note": "A02 Bookings visibly reached, sample records retained",
+    "path": "playback/003-A.png"
+  },
+  {
+    "at": "2026-11-26T11:41:38.665Z",
+    "case": "A",
+    "note": "Back returned A02 to A01 without fixture reset",
+    "path": "playback/004-A.png"
+  },
+  {
+    "at": "2026-11-26T11:42:00.425Z",
+    "case": "A",
+    "note": "A06 session recovery visibly reached; sample staff path only",
+    "path": "playback/005-A.png"
+  },
+  {
+    "at": "2026-11-26T11:42:56.464Z",
+    "case": "A",
+    "note": "A recovery defect: after native Back to A01 and signout, reauthentication resumed A02 rather than current A01",
+    "path": "playback/006-A.png"
+  },
+  {
+    "at": "2026-11-26T11:44:11.939Z",
+    "case": "B",
+    "note": "B before: RET-FEB-02 Ama, original owed, temporary owed, no accepted handover",
+    "path": "playback/007-B.png"
+  },
+  {
+    "at": "2026-11-26T11:45:08.277Z",
+    "case": "B",
+    "note": "Depot release accepted; customer original return explicitly still owed",
+    "path": "playback/008-B.png"
+  },
+  {
+    "at": "2026-11-26T11:45:50.930Z",
+    "case": "B",
+    "note": "B original handback physically accepted; separate temporary owed",
+    "path": "playback/009-B.png"
+  },
+  {
+    "at": "2026-11-26T11:45:58.756Z",
+    "case": "B",
+    "note": "B partial: original accepted, temporary still owed",
+    "path": "playback/010-B.png"
+  },
+  {
+    "at": "2026-11-26T11:46:16.152Z",
+    "case": "B",
+    "note": "B A21 current Ama custody: DMP-M01 with Ama/return complete; TMP-M01 still outstanding",
+    "path": "playback/011-B.png"
+  },
+  {
+    "at": "2026-11-26T11:47:06.534Z",
+    "case": "B",
+    "note": "B temporary retrieval accepted independently; included rubbish remains separate",
+    "path": "playback/012-B.png"
+  },
+  {
+    "at": "2026-11-26T11:47:26.893Z",
+    "case": "B",
+    "note": "B real scrolling exposes included-rubbish action; original and temporary accepted, task still partial",
+    "path": "playback/013-B.png"
+  },
+  {
+    "at": "2026-11-26T11:48:09.248Z",
+    "case": "B",
+    "note": "B included rubbish pending; accepted custody remains unchanged",
+    "path": "playback/014-B.png"
+  },
+  {
+    "at": "2026-11-26T11:48:21.062Z",
+    "case": "B",
+    "note": "B complete: original, separate temporary retrieval and included rubbish all accepted only after their own flows",
+    "path": "playback/015-B.png"
+  },
+  {
+    "at": "2026-11-26T11:48:55.811Z",
+    "case": "B",
+    "note": "B final reopened A21: original with Ama, original return complete; TMP with Yaw and retrieval plus included rubbish complete",
+    "path": "playback/016-B.png"
+  },
+  {
+    "at": "2026-11-26T11:49:48.341Z",
+    "case": "C",
+    "note": "C start SET-DEMO-01, gross142 fees3 transfer139 to bank2048",
+    "path": "playback/017-C.png"
+  },
+  {
+    "at": "2026-11-26T11:50:56.872Z",
+    "case": "C",
+    "note": "C A39 route reached A49 shell, but account body and Financial overview action remained absent on a fresh observation; no state was forced",
+    "path": "playback/018-C.png"
+  },
+  {
+    "at": "2026-11-26T11:59:49.408Z",
+    "case": "D",
+    "note": "D initial authorised support case SUP-B13-DEMO-01, original return and temporary retrieval owed, no physical outcome accepted",
+    "path": "playback/019-D.png"
+  }
+]

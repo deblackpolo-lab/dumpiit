@@ -1,0 +1,60 @@
+{
+  "id": "A18",
+  "route": "/subscriptions",
+  "heading": "Subscriptions",
+  "text": "SubscriptionsMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40SubscriptionsCustomersDriversSearch subscription or customerSubscription statusAll statusesActive sampleCoverage contextDraftExpired samplePlanAll plansPay as you goMonthly · four collectionsWeekly planAreaAll areasSpintex / BaatsonaClearCreate subscription draftCustomer / subscriptionPlan / statusPeriod / fulfilmentLocationActionAma MensahSUB-FEB-AMAMonthly · four collectionsActive sample2 fulfilled · 1 reserved · 1 available · 0 unresolved4 monthly/plan collection quantity22 Baatsona RoadOpen SUB-FEB-AMABaatsona ClinicSUB-COVERAGE-COL-M5-04Monthly · four collectionsCoverage context1 fulfilled · 0 reserved · 0 available · 3 unresolved4 monthly/plan collection quantity4 Clinic RoadOpen SUB-COVERAGE-COL-M5-04Abena AddoSUB-COVERAGE-COL-B01-05Monthly · four collectionsCoverage context0 fulfilled · 1 reserved · 0 available · 3 unresolved4 monthly/plan collection quantity10 Baatsona RoadOpen SUB-COVERAGE-COL-B01-05",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Subscriptions",
+      "href": "/subscriptions"
+    },
+    {
+      "text": "Customers",
+      "href": "/customers"
+    },
+    {
+      "text": "Drivers",
+      "href": "/drivers"
+    },
+    {
+      "text": "Create subscription draft",
+      "href": "/subscriptions/new"
+    },
+    {
+      "text": "Ama Mensah",
+      "href": "/customers/CUS-AMA"
+    },
+    {
+      "text": "Open SUB-FEB-AMA",
+      "href": "/subscriptions/SUB-FEB-AMA"
+    },
+    {
+      "text": "Baatsona Clinic",
+      "href": "/customers/CUS-B01-2"
+    },
+    {
+      "text": "Open SUB-COVERAGE-COL-M5-04",
+      "href": "/subscriptions/SUB-COVERAGE-COL-M5-04"
+    },
+    {
+      "text": "Abena Addo",
+      "href": "/customers/CUS-B01-5"
+    },
+    {
+      "text": "Open SUB-COVERAGE-COL-B01-05",
+      "href": "/subscriptions/SUB-COVERAGE-COL-B01-05"
+    }
+  ],
+  "inputs": 4,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "A16",
+  "route": "/pricing/SAMPLE-PRICE-02",
+  "heading": "Pricing rule editor",
+  "text": "Pricing rule editorMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40CataloguePlansPricingPrice previewBack to versionsSave pricing draftReview publication proposalPreview these rulesSAMPLE-PRICE-02Draft · Derived from SAMPLE-PRICE-01Version configurationVersion namePricing areaSpintex / BaatsonaEffective fromEffective until (optional)Pricing change reasonProposed medium collection 20 →22; current version unchanged.Currency: GHS · Amounts use integer pesewas. Enter up to two decimal places; fractional pesewas are rejected, never rounded silently.ComponentSize / unitRate (GHS)Source comparisonEnabled / actionCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵12.00EnabledRemove rule collection SmallCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵20.00EnabledRemove rule collection MediumCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵32.00EnabledRemove rule collection LargeCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵4.00EnabledRemove rule washing SmallCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵7.00EnabledRemove rule washing MediumCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵10.00EnabledRemove rule washing LargeCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵5.00EnabledRemove rule temporary SmallCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵8.00EnabledRemove rule temporary MediumCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵12.00EnabledRemove rule temporary LargeCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵15.00EnabledRemove rule special AnyCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵10.00EnabledRemove rule loose AnyCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵10.00EnabledRemove rule garden AnyCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵30.00EnabledRemove rule bulky AnyCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵20.00EnabledRemove rule long AnyCollectionSelected washingTemporary replacementSpecial dateLoose itemsGarden load extraBulky load extraLong-item extraVehicle upgradeSmallMediumLargeAnyGH₵24.00EnabledRemove rule vehicle AnyAdd pricing ruleMissing/disabled components block applicable scenarios. Original rules and accepted prices remain unchanged.Inherited synthetic eligibilityBins per size: 2 · Loose items: 12 · Longest item: 180cm. These are B03 simulation limits, not permanent vehicle capabilities.Other material classes, eligibility and publication authority remain unresolved. Catalogue drafts do not automatically become eligible.",
+  "buttons": [
+    {
+      "text": "Save pricing draft",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review publication proposal",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule collection Small",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule collection Medium",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule collection Large",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule washing Small",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule washing Medium",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule washing Large",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule temporary Small",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule temporary Medium",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule temporary Large",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule special Any",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule loose Any",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule garden Any",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule bulky Any",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule long Any",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Remove rule vehicle Any",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Add pricing rule",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Catalogue",
+      "href": "/catalogue"
+    },
+    {
+      "text": "Plans",
+      "href": "/plans"
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing"
+    },
+    {
+      "text": "Price preview",
+      "href": "/price-preview"
+    },
+    {
+      "text": "Back to versions",
+      "href": "/pricing"
+    },
+    {
+      "text": "Preview these rules",
+      "href": "/price-preview?version=SAMPLE-PRICE-02"
+    }
+  ],
+  "inputs": 65,
+  "rows": 15,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,86 @@
+{
+  "passed": 20,
+  "total": 20,
+  "checks": [
+    {
+      "name": "Ama source retains original and temporary obligations independently",
+      "pass": true
+    },
+    {
+      "name": "Concurrent ownership blocks source update",
+      "pass": true
+    },
+    {
+      "name": "Customer update sent keeps case open and delivery unknown",
+      "pass": true
+    },
+    {
+      "name": "Private customer message is blocked at preview",
+      "pass": true
+    },
+    {
+      "name": "Source-complete fixture resolves support only and can reopen",
+      "pass": true
+    },
+    {
+      "name": "Restricted custody source remains unavailable without substitute",
+      "pass": true
+    },
+    {
+      "name": "Recovery proposal requires reason and source",
+      "pass": true
+    },
+    {
+      "name": "Recovery review exposes separate appointment and commercial effects",
+      "pass": true
+    },
+    {
+      "name": "Saving recovery proposal creates no charge, credit debit or booked visit",
+      "pass": true
+    },
+    {
+      "name": "Recovery failure retries same source and effect once",
+      "pass": true
+    },
+    {
+      "name": "Duplicate initial retry cannot create another attempt",
+      "pass": true
+    },
+    {
+      "name": "Sent push remains delivery unknown without device evidence",
+      "pass": true
+    },
+    {
+      "name": "Template blocks private variable",
+      "pass": true
+    },
+    {
+      "name": "Privacy-denied workspace does not reveal deletion rows",
+      "pass": true
+    },
+    {
+      "name": "Deletion coordination preserves request and services, not erasure",
+      "pass": true
+    },
+    {
+      "name": "Deletion coordination failure retains source/note and retries once",
+      "pass": true
+    },
+    {
+      "name": "Completed deletion is an isolated read-only test account, not Ama",
+      "pass": true
+    },
+    {
+      "name": "No-service identity fixture opens its own empty source",
+      "pass": true
+    },
+    {
+      "name": "Dirty template draft has Keep editing/Discard recovery",
+      "pass": true
+    },
+    {
+      "name": "Long business-name fixture retains source and width study",
+      "pass": true
+    }
+  ]
+}

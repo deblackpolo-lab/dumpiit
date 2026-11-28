@@ -1,0 +1,902 @@
+{
+  "home": {
+    "plan-normal": {
+      "root": 43217,
+      "body": 43228,
+      "viewport": 43227,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · plan · normal",
+      "kind": "plan",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View subscription": 43238,
+        "View plan": 43243,
+        "Book a pickup": 43245
+      }
+    },
+    "plan-compact": {
+      "root": 43272,
+      "body": 43283,
+      "viewport": 43282,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · plan · compact",
+      "kind": "plan",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View subscription": 43293,
+        "View plan": 43298,
+        "Book a pickup": 43300
+      }
+    },
+    "plan-large": {
+      "root": 43327,
+      "body": 43338,
+      "viewport": 43337,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · plan · large",
+      "kind": "plan",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View subscription": 43348,
+        "View plan": 43353,
+        "Book a pickup": 43355
+      }
+    },
+    "washing-normal": {
+      "root": 43382,
+      "body": 43393,
+      "viewport": 43392,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · washing · normal",
+      "kind": "washing",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View washing": 43404,
+        "View plan": 43409,
+        "Book a pickup": 43411
+      }
+    },
+    "washing-compact": {
+      "root": 43438,
+      "body": 43449,
+      "viewport": 43448,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · washing · compact",
+      "kind": "washing",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View washing": 43460,
+        "View plan": 43465,
+        "Book a pickup": 43467
+      }
+    },
+    "washing-large": {
+      "root": 43494,
+      "body": 43505,
+      "viewport": 43504,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · washing · large",
+      "kind": "washing",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View washing": 43516,
+        "View plan": 43521,
+        "Book a pickup": 43523
+      }
+    },
+    "return-normal": {
+      "root": 43550,
+      "body": 43561,
+      "viewport": 43560,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · return · normal",
+      "kind": "return",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bin return": 43573,
+        "View plan": 43578,
+        "Book a pickup": 43580
+      }
+    },
+    "return-compact": {
+      "root": 43607,
+      "body": 43618,
+      "viewport": 43617,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · return · compact",
+      "kind": "return",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bin return": 43630,
+        "View plan": 43635,
+        "Book a pickup": 43637
+      }
+    },
+    "return-large": {
+      "root": 43664,
+      "body": 43675,
+      "viewport": 43674,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · return · large",
+      "kind": "return",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bin return": 43687,
+        "View plan": 43692,
+        "Book a pickup": 43694
+      }
+    },
+    "temporary-normal": {
+      "root": 43721,
+      "body": 43732,
+      "viewport": 43731,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · temporary · normal",
+      "kind": "temporary",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View temporary bin": 43743,
+        "View plan": 43748,
+        "Book a pickup": 43750
+      }
+    },
+    "temporary-compact": {
+      "root": 43777,
+      "body": 43788,
+      "viewport": 43787,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · temporary · compact",
+      "kind": "temporary",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View temporary bin": 43799,
+        "View plan": 43804,
+        "Book a pickup": 43806
+      }
+    },
+    "temporary-large": {
+      "root": 43833,
+      "body": 43844,
+      "viewport": 43843,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · temporary · large",
+      "kind": "temporary",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View temporary bin": 43855,
+        "View plan": 43860,
+        "Book a pickup": 43862
+      }
+    },
+    "noUpcomingReturn-normal": {
+      "root": 43889,
+      "body": 43900,
+      "viewport": 43899,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · noUpcomingReturn · normal",
+      "kind": "noUpcomingReturn",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bin return": 43912,
+        "Book a pickup": 43916
+      }
+    },
+    "noUpcomingReturn-compact": {
+      "root": 43943,
+      "body": 43954,
+      "viewport": 43953,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · noUpcomingReturn · compact",
+      "kind": "noUpcomingReturn",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bin return": 43966,
+        "Book a pickup": 43970
+      }
+    },
+    "noUpcomingReturn-large": {
+      "root": 43997,
+      "body": 44008,
+      "viewport": 44007,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · noUpcomingReturn · large",
+      "kind": "noUpcomingReturn",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bin return": 44020,
+        "Book a pickup": 44024
+      }
+    },
+    "none-normal": {
+      "root": 44051,
+      "body": 44062,
+      "viewport": 44061,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · none · normal",
+      "kind": "none",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bookings": 44070,
+        "Book a pickup": 44072
+      }
+    },
+    "none-compact": {
+      "root": 44099,
+      "body": 44110,
+      "viewport": 44109,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · none · compact",
+      "kind": "none",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bookings": 44118,
+        "Book a pickup": 44120
+      }
+    },
+    "none-large": {
+      "root": 44147,
+      "body": 44158,
+      "viewport": 44157,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · none · large",
+      "kind": "none",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "View bookings": 44166,
+        "Book a pickup": 44168
+      }
+    },
+    "payment-normal": {
+      "root": 44195,
+      "body": 44206,
+      "viewport": 44205,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": false,
+      "compact": false,
+      "top": 112,
+      "end": 730,
+      "label": "06 / CU-01 · payment · normal",
+      "kind": "payment",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "Review payment": 44215,
+        "View plan": 44220,
+        "Book a pickup": 44222
+      }
+    },
+    "payment-compact": {
+      "root": 44249,
+      "body": 44260,
+      "viewport": 44259,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": false,
+      "compact": true,
+      "top": 112,
+      "end": 553,
+      "label": "06 / CU-01 · payment · compact",
+      "kind": "payment",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "Review payment": 44269,
+        "View plan": 44274,
+        "Book a pickup": 44276
+      }
+    },
+    "payment-large": {
+      "root": 44303,
+      "body": 44314,
+      "viewport": 44313,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 120,
+      "end": 730,
+      "label": "06 / CU-01 · payment · large",
+      "kind": "payment",
+      "number": "06",
+      "id": "CU-01",
+      "actions": {
+        "Review payment": 44323,
+        "View plan": 44328,
+        "Book a pickup": 44330
+      }
+    }
+  },
+  "entry": {
+    "02-large": {
+      "root": 44357,
+      "body": 44373,
+      "viewport": 44372,
+      "back": 44366,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "02 / SH-02 · large"
+    },
+    "04-empty-large": {
+      "root": 44384,
+      "body": 44400,
+      "viewport": 44399,
+      "back": 44393,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "04 / SH-04 · empty · large",
+      "verify": 44415,
+      "code": 44402,
+      "paste": 44417,
+      "resend": 44419
+    },
+    "04-entered-large": {
+      "root": 44423,
+      "body": 44439,
+      "viewport": 44438,
+      "back": 44432,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "04 / SH-04 · entered · large",
+      "verify": 44454,
+      "code": 44441,
+      "paste": 44456,
+      "resend": 44458
+    },
+    "04-wrong-large": {
+      "root": 44462,
+      "body": 44478,
+      "viewport": 44477,
+      "back": 44471,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "04 / SH-04 · wrong · large",
+      "verify": 44494,
+      "code": 44480,
+      "paste": 44496,
+      "resend": 44498
+    },
+    "04-expired-large": {
+      "root": 44502,
+      "body": 44518,
+      "viewport": 44517,
+      "back": 44511,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "04 / SH-04 · expired · large",
+      "verify": 44534,
+      "code": 44520,
+      "paste": 44536,
+      "resend": 44538
+    },
+    "04-failure-large": {
+      "root": 44542,
+      "body": 44558,
+      "viewport": 44557,
+      "back": 44551,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "04 / SH-04 · failure · large",
+      "verify": 44574,
+      "code": 44560,
+      "paste": 44576,
+      "resend": 44578
+    },
+    "04-resent-large": {
+      "root": 44582,
+      "body": 44598,
+      "viewport": 44597,
+      "back": 44591,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "04 / SH-04 · resent · large",
+      "verify": 44614,
+      "code": 44600,
+      "paste": 44616,
+      "resend": 44618
+    },
+    "05-large": {
+      "root": 44622,
+      "body": 44638,
+      "viewport": 44637,
+      "back": 44631,
+      "w": 390,
+      "h": 844,
+      "g": 24,
+      "c": 342,
+      "large": true,
+      "compact": false,
+      "top": 164,
+      "end": 808,
+      "label": "05 / SH-05 · static success · large"
+    },
+    "02-compact-large": {
+      "root": 44647,
+      "body": 44663,
+      "viewport": 44662,
+      "back": 44656,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "02 / SH-02 · compact-large"
+    },
+    "04-empty-compact-large": {
+      "root": 44674,
+      "body": 44690,
+      "viewport": 44689,
+      "back": 44683,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "04 / SH-04 · empty · compact-large",
+      "verify": 44705,
+      "code": 44692,
+      "paste": 44707,
+      "resend": 44709
+    },
+    "04-entered-compact-large": {
+      "root": 44713,
+      "body": 44729,
+      "viewport": 44728,
+      "back": 44722,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "04 / SH-04 · entered · compact-large",
+      "verify": 44744,
+      "code": 44731,
+      "paste": 44746,
+      "resend": 44748
+    },
+    "04-wrong-compact-large": {
+      "root": 44752,
+      "body": 44768,
+      "viewport": 44767,
+      "back": 44761,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "04 / SH-04 · wrong · compact-large",
+      "verify": 44784,
+      "code": 44770,
+      "paste": 44786,
+      "resend": 44788
+    },
+    "04-expired-compact-large": {
+      "root": 44792,
+      "body": 44808,
+      "viewport": 44807,
+      "back": 44801,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "04 / SH-04 · expired · compact-large",
+      "verify": 44824,
+      "code": 44810,
+      "paste": 44826,
+      "resend": 44828
+    },
+    "04-failure-compact-large": {
+      "root": 44832,
+      "body": 44848,
+      "viewport": 44847,
+      "back": 44841,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "04 / SH-04 · failure · compact-large",
+      "verify": 44864,
+      "code": 44850,
+      "paste": 44866,
+      "resend": 44868
+    },
+    "04-resent-compact-large": {
+      "root": 44872,
+      "body": 44888,
+      "viewport": 44887,
+      "back": 44881,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "04 / SH-04 · resent · compact-large",
+      "verify": 44904,
+      "code": 44890,
+      "paste": 44906,
+      "resend": 44908
+    },
+    "05-compact-large": {
+      "root": 44912,
+      "body": 44928,
+      "viewport": 44927,
+      "back": 44921,
+      "w": 375,
+      "h": 667,
+      "g": 20,
+      "c": 335,
+      "large": true,
+      "compact": true,
+      "top": 164,
+      "end": 631,
+      "label": "05 / SH-05 · static success · compact-large"
+    }
+  },
+  "route": [
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "auditFreshAccount && !m3HasConfirmedBooking && !m7HasPlan && !m7HasBins",
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 572
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "(m7HasPlan && ((!m9Business && m2Location == 1 && m7Location == \"Home · Spintex / Baatsona\\n22 Baatsona Road\") || (m9Business && m2Location == 2 && m7Location == \"Shop · Spintex / Baatsona\\nMensah Stores · 8 Market Lane\"))) && (m7RenewState == 5 || m7RenewState == 6)",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 44195
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "(!m9Business && m2Location == 1) && m7HasBins && m7NoFutureBooking && m7BinStage != 3",
+                          "actions": [
+                            {
+                              "type": "navigate",
+                              "dest": 43889
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "(!m9Business && m2Location == 1) && m7HasBins && (m7BinStage == 0 || m7BinStage == 7 || m7BinStage == 8)",
+                                  "actions": [
+                                    {
+                                      "type": "navigate",
+                                      "dest": 43382
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "conditional",
+                                      "blocks": [
+                                        {
+                                          "expression": "(!m9Business && m2Location == 1) && m7HasBins && (m7BinStage == 1 || m7BinStage == 4 || m7BinStage == 5 || m7BinStage == 6)",
+                                          "actions": [
+                                            {
+                                              "type": "navigate",
+                                              "dest": 43550
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "actions": [
+                                            {
+                                              "type": "conditional",
+                                              "blocks": [
+                                                {
+                                                  "expression": "(!m9Business && m2Location == 1) && m7HasBins && m7BinStage == 2",
+                                                  "actions": [
+                                                    {
+                                                      "type": "navigate",
+                                                      "dest": 43721
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "actions": [
+                                                    {
+                                                      "type": "conditional",
+                                                      "blocks": [
+                                                        {
+                                                          "expression": "m7HasPlan && ((!m9Business && m2Location == 1 && m7Location == \"Home · Spintex / Baatsona\\n22 Baatsona Road\") || (m9Business && m2Location == 2 && m7Location == \"Shop · Spintex / Baatsona\\nMensah Stores · 8 Market Lane\"))",
+                                                          "actions": [
+                                                            {
+                                                              "type": "navigate",
+                                                              "dest": 43217
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "actions": [
+                                                            {
+                                                              "type": "conditional",
+                                                              "blocks": [
+                                                                {
+                                                                  "expression": "m3HasConfirmedBooking && bkLocation == m2Location",
+                                                                  "actions": [
+                                                                    {
+                                                                      "type": "navigate",
+                                                                      "dest": 12587
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "actions": [
+                                                                    {
+                                                                      "type": "navigate",
+                                                                      "dest": 44051
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "launcher": 44938,
+  "entryReview": 44969
+}

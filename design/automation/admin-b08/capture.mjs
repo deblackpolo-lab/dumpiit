@@ -1,0 +1,7 @@
+import fs from'node:fs';import{Sim,walk}from'./simulate.mjs';
+const d='design/automation/admin-b08/',m=JSON.parse(fs.readFileSync(d+'model.json')),out='C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/admin-B08-v0.1/',internal='C:/Users/Nana Kwadwo/Documents/DumpiiT/.impeccable/review/admin-b08/',jobs=[];
+const state=s=>({name:'batch',arguments:{document:m.document,label:'B08 rendered sample state',onError:'abort',commands:Object.entries(m.V).map(([n,id])=>({command:'variable.set',params:{variable:id,value:s.v[id]??m.defaults[n]}})).filter(x=>x.params.value!==undefined)}}),png=(id,path)=>({name:'export',arguments:{document:m.document,ids:[id],format:'png',path,scale:1,colorProfile:'srgb'}});
+for(const s of m.screens){const fixture=new Sim(s.root,m.defaults).tick();jobs.push(state(fixture),png(s.root,s.w===1440?out+'A'+s.num+'.png':internal+'A'+s.num+'-'+s.w+'.png'));}
+if(!process.argv.includes('--main-only'))for(const c of JSON.parse(fs.readFileSync(d+'capture-states.json'))){jobs.push(state({v:c.values}),png(c.id,out+c.name+'.png'));}
+const base=new Sim(m.main[40].root,m.defaults).tick();jobs.push(state(base),{name:'save_file',arguments:{document:m.document,path:'C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-Admin-B08-A40-45-v0.1.figcraft'},out:d+'save-result.json'});
+fs.writeFileSync(d+'capture-job.json',JSON.stringify(jobs));console.log(JSON.stringify({exports:jobs.filter(x=>x.name==='export').length}));

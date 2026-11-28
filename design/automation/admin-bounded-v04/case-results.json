@@ -1,0 +1,40 @@
+{
+  "A": {
+    "structural": "Included action ASTs unchanged from saved v0.2",
+    "visibleNavigation": "PASS A70 to A01 to A02",
+    "nativeBack": "PASS A02 to A01",
+    "sessionRecovery": "FAIL current-context restoration: after Back to A01 and signout, A06 verification resumed A02",
+    "productFinding": "Stale recovery destination after native Back; source acReturnRoot likely retains last forward route, mechanism requires targeted confirmation",
+    "nativeFinal": "A-ui-result.json"
+  },
+  "B": {
+    "structural": "Included action ASTs unchanged from saved v0.2",
+    "visible": "PASS at bounded case scope",
+    "before": "No accepted original handback; TMP-M01 owed",
+    "partial": "A33 original handback accepted; connected A21 original with Ama/return complete while temporary still owed",
+    "separateRetrieval": "TMP retrieval accepted separately; included rubbish remained outstanding",
+    "pending": "Included rubbish awaited confirmation and did not complete task until existing Refresh confirmation action",
+    "complete": "A33 all applicable outcomes complete; reopened A21 retains original with Ama, temporary with Yaw and retrieval plus included rubbish complete",
+    "scrolling": "Real scroll revealed lower included-rubbish control",
+    "nativeFinal": "B-ui-result.json"
+  },
+  "C": {
+    "structural": "Included action ASTs unchanged from saved v0.2",
+    "visible": "PARTIAL: A39 SET-DEMO-01,142 gross/3fee/139transfer; clicking bank2048 reached actual A49 shell",
+    "failure": "A49 loaded body/Financial overview absent on two observations; stopped without forcing runtime state or retrying route",
+    "A60Reached": false,
+    "classification": "Visibility/loading or presentation issue unresolved; no duplicate-sale outcome observed, no financial continuity PASS",
+    "nativeFinal": "C-ui-result.json"
+  },
+  "D": {
+    "setupFinding": "Offline fixture initial ready variable true disagreed with cached loaded visibility false; supported variable import alone did not change same-value cache",
+    "setupCorrection": "One false-to-true editor binding refresh preserved final initial value, materialised visibility true, and saved D-v0.4.1. No business outcome or action substituted",
+    "visibleBefore": "SUP-B13-DEMO-01 Ama/RET-FEB-02 with original and temporary owed, Support heading fully visible",
+    "lastAttempt": "Clicked Customer update; Windows locked before the resulting screen could be inspected",
+    "currentStatus": "Awaiting user unlock; no further Windows UI input",
+    "completedBusinessSequence": false
+  },
+  "fullAssemblyPlaybackAttempted": false,
+  "anyNativeProcessRestartedOrTerminated": false,
+  "overall": "BLOCKED; diagnostic incomplete while desktop locked"
+}

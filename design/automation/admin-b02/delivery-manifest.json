@@ -1,0 +1,186 @@
+{
+  "date": "2026-11-21",
+  "native": {
+    "path": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft",
+    "bytes": 30162492,
+    "sha256": "7e7ea49b3c8e4f2002d39e35f73fae3dc87206bec6f886e21d70daa3a42386ab"
+  },
+  "previews": [
+    {
+      "name": "A07-attention-exceptions.png",
+      "path": "design/exports/admin-B02-v0.1/A07-attention-exceptions.png",
+      "bytes": 194236,
+      "width": 1440,
+      "height": 900,
+      "sha256": "166b784d8ec2f9046784d5bcd60d899bc37971037b4a638217641188b5893bc6"
+    },
+    {
+      "name": "A07-followup-validation.png",
+      "path": "design/exports/admin-B02-v0.1/A07-followup-validation.png",
+      "bytes": 46901,
+      "width": 560,
+      "height": 616,
+      "sha256": "63327553244ee77d98543d4d20b98ffe4a6a53b8044758a43f6e415f30b79232"
+    },
+    {
+      "name": "A07-payment-source.png",
+      "path": "design/exports/admin-B02-v0.1/A07-payment-source.png",
+      "bytes": 94698,
+      "width": 580,
+      "height": 900,
+      "sha256": "4f937abb91ed1977d9d97c4bb830ab34fde8377674bdedea97cc04bd01e4d702"
+    },
+    {
+      "name": "A07-recorded-problem-1.png",
+      "path": "design/exports/admin-B02-v0.1/A07-recorded-problem-1.png",
+      "bytes": 199553,
+      "width": 1440,
+      "height": 900,
+      "sha256": "057928947dd55b49826cb8f0c771cc69d0fe1a520f2b2076756401e0cc81054a"
+    },
+    {
+      "name": "A07-recorded-problem-8.png",
+      "path": "design/exports/admin-B02-v0.1/A07-recorded-problem-8.png",
+      "bytes": 197907,
+      "width": 1440,
+      "height": 900,
+      "sha256": "c4962c95592f520f9e5248457f307d1fa2b20ab3704fab519f34759c9f378fac"
+    },
+    {
+      "name": "A08-daily-handover.png",
+      "path": "design/exports/admin-B02-v0.1/A08-daily-handover.png",
+      "bytes": 270077,
+      "width": 1440,
+      "height": 900,
+      "sha256": "f7581adeef5f79dfab198ed0637530a1ba4e3798e0333bdd609b544800c98bc1"
+    },
+    {
+      "name": "A08-outstanding-obligations-with-exception.png",
+      "path": "design/exports/admin-B02-v0.1/A08-outstanding-obligations-with-exception.png",
+      "bytes": 106291,
+      "width": 660,
+      "height": 900,
+      "sha256": "1fd5f2d27334673824bba2925986d3e94c47700d3149789499fc139d7150dcf5"
+    },
+    {
+      "name": "A08-recorded-handover-pending-sync.png",
+      "path": "design/exports/admin-B02-v0.1/A08-recorded-handover-pending-sync.png",
+      "bytes": 280228,
+      "width": 1440,
+      "height": 900,
+      "sha256": "3d87ec07e1e95452ce579a60940bc23e8f306a75877e34e80c0580f42cb3c808"
+    },
+    {
+      "name": "A09-communities-subareas.png",
+      "path": "design/exports/admin-B02-v0.1/A09-communities-subareas.png",
+      "bytes": 171832,
+      "width": 1440,
+      "height": 900,
+      "sha256": "4f0725bba1a25632f984ec9680687b67cffeb20b950cf2eb5511c0aa153eb4d8"
+    },
+    {
+      "name": "A09-unpublished-community-subarea.png",
+      "path": "design/exports/admin-B02-v0.1/A09-unpublished-community-subarea.png",
+      "bytes": 198475,
+      "width": 1440,
+      "height": 900,
+      "sha256": "556a0a3cee1d92bf88eae99369198120c455368b9667578d6625785629192479"
+    },
+    {
+      "name": "A10-area-coverage.png",
+      "path": "design/exports/admin-B02-v0.1/A10-area-coverage.png",
+      "bytes": 193790,
+      "width": 1440,
+      "height": 900,
+      "sha256": "3593bf54658d3edfcc4131eb4ce2a69d1c18bdc98ea1501968297fb38d0d8336"
+    },
+    {
+      "name": "A10-classification-map-recovery.png",
+      "path": "design/exports/admin-B02-v0.1/A10-classification-map-recovery.png",
+      "bytes": 202867,
+      "width": 1440,
+      "height": 900,
+      "sha256": "d84ff070d5328ec80dda00d18a1c9671a43aa5e412f66b152fa89ebfe43069eb"
+    },
+    {
+      "name": "A11-affected-bookings-review.png",
+      "path": "design/exports/admin-B02-v0.1/A11-affected-bookings-review.png",
+      "bytes": 156165,
+      "width": 700,
+      "height": 1280,
+      "sha256": "66ebdc1bfc2860696430cddfd0fdbb4f1426ce5202b6f05495155d9014889dca"
+    },
+    {
+      "name": "A11-capacity-conflict.png",
+      "path": "design/exports/admin-B02-v0.1/A11-capacity-conflict.png",
+      "bytes": 96864,
+      "width": 620,
+      "height": 1160,
+      "sha256": "155e9dea981bc5a5c3f2861f56dbf0c77e27e9bbafaa9148c93d08325f33223d"
+    },
+    {
+      "name": "A11-closure-review.png",
+      "path": "design/exports/admin-B02-v0.1/A11-closure-review.png",
+      "bytes": 109347,
+      "width": 700,
+      "height": 1280,
+      "sha256": "d626e2eb3362f2d55c6f99753a0c731c4446d9fd9220f42870f8426fd9a819de"
+    },
+    {
+      "name": "A11-published-preserved-work.png",
+      "path": "design/exports/admin-B02-v0.1/A11-published-preserved-work.png",
+      "bytes": 259598,
+      "width": 1440,
+      "height": 900,
+      "sha256": "24d5659d765384e0f9feee0c5e3e8f6500dde98d13f58a21489d7a8564bea2dd"
+    },
+    {
+      "name": "A11-regular-change-review.png",
+      "path": "design/exports/admin-B02-v0.1/A11-regular-change-review.png",
+      "bytes": 119011,
+      "width": 700,
+      "height": 1280,
+      "sha256": "37361b576e8c2f9d8643edf26b63c7d8fbf4919e1919e6eeed29330ebd715aac"
+    },
+    {
+      "name": "A11-regular-configuration-draft.png",
+      "path": "design/exports/admin-B02-v0.1/A11-regular-configuration-draft.png",
+      "bytes": 91244,
+      "width": 620,
+      "height": 1160,
+      "sha256": "6f58f7cd8312766021a98a4106e12e764549768ac70d66cdc7c9ed1132046dc6"
+    },
+    {
+      "name": "A11-service-calendar-1024.png",
+      "path": "design/exports/admin-B02-v0.1/A11-service-calendar-1024.png",
+      "bytes": 154863,
+      "width": 1024,
+      "height": 900,
+      "sha256": "e8df91e15f86fc2206ad7fb4aceb8fd57a07c5fe35ce762630e6924c7fc09529"
+    },
+    {
+      "name": "A11-service-calendar.png",
+      "path": "design/exports/admin-B02-v0.1/A11-service-calendar.png",
+      "bytes": 245014,
+      "width": 1440,
+      "height": 900,
+      "sha256": "eb8849e6f73c8463a91f4d84ffdf165cad3981ebd4cb793bcbb141b1ea7fdb65"
+    },
+    {
+      "name": "A11-unavailable-date.png",
+      "path": "design/exports/admin-B02-v0.1/A11-unavailable-date.png",
+      "bytes": 243813,
+      "width": 1440,
+      "height": 900,
+      "sha256": "04056a5aec518c16fbeb4c83a303c04504da3fc4945ed418e6caf2a152eadf4f"
+    },
+    {
+      "name": "B02-A07-11-overview.png",
+      "path": "design/exports/admin-B02-v0.1/B02-A07-11-overview.png",
+      "bytes": 593930,
+      "width": 2256,
+      "height": 1130,
+      "sha256": "5ee8f9aaa04e5d301997b52646d73bd7968f965a1cbb929a2925a601c08ef58d"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "A05",
+  "route": "/routes",
+  "heading": "Routes & monitoring",
+  "text": "Routes & monitoringMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / BaatsonaRouteAll routesSPF-01 · 2027-02-15 · Yaw Owusu · GA-2418-24SPF-02 · 2027-02-15 · Kwame Adu · GA-3260-24DriverAll driversYaw OwusuKwame AduVehicleAll vehiclesGA-2418-24GA-3260-24GA-DEMO-10GA-DEMO-11DateAreaAll areasSpintex / BaatsonaClear filtersStopsBin workMapCustomer / referenceDriver / vehicleDate / windowCollectionActionKofi OwusuCOL-M5-01Yaw OwusuGA-2418-2415 Feb 202709:00–12:00CompletedWashing / return tracked separatelyOpenBaatsona ClinicCOL-M5-04Yaw OwusuGA-2418-2415 Feb 2027Completed 08:10CompletedOpenKwesi AppiahCOL-B01-04Kwame AduGA-3260-2415 Feb 202709:00–12:00In progressOpen",
+  "buttons": [
+    {
+      "text": "Clear filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Stops",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Bin work",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Map",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open",
+      "label": "Monitor Kofi Owusu",
+      "disabled": false
+    },
+    {
+      "text": "Open",
+      "label": "Monitor Baatsona Clinic",
+      "disabled": false
+    },
+    {
+      "text": "Open",
+      "label": "Monitor Kwesi Appiah",
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Yaw Owusu",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "Yaw Owusu",
+      "href": "/drivers/DRV-007"
+    },
+    {
+      "text": "GA-2418-24",
+      "href": "/vehicles/GA-2418-24"
+    },
+    {
+      "text": "Kwame Adu",
+      "href": "/drivers/DRV-008"
+    },
+    {
+      "text": "GA-3260-24",
+      "href": "/vehicles/GA-3260-24"
+    }
+  ],
+  "inputs": 5,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

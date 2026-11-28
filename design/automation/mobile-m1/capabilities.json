@@ -1,0 +1,7 @@
+[
+ {"name":"run_command","arguments":{"command":"text.fonts","params":{"family":"Poppins"}}},
+ {"name":"list_commands","arguments":{"filter":"icon"}},
+ {"name":"list_commands","arguments":{"filter":"component.create"}},
+ {"name":"list_commands","arguments":{"filter":"component.instance"}},
+ {"name":"list_commands","arguments":{"filter":"proto.interaction"}}
+]

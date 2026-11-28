@@ -1,0 +1,472 @@
+[
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M1-v0.2.figcraft"
+    }
+  },
+  {
+    "name": "run_command",
+    "arguments": {
+      "command": "page.select",
+      "params": {
+        "id": 440
+      }
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "depth": 7,
+      "maxBytes": 1800000,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "x",
+        "y",
+        "width",
+        "height",
+        "absoluteBounds",
+        "characters",
+        "visible",
+        "fontFamily",
+        "fontSize",
+        "fontStyle",
+        "lineHeight",
+        "fills",
+        "strokeWeight",
+        "interactions",
+        "pluginData"
+      ]
+    }
+  },
+  {
+    "name": "screenshot",
+    "arguments": {
+      "maxSize": 2000
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        441
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/01-sh-01.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        456
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/02-sh-02.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        482
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/03-sh-03.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        509
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/04-sh-04.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        551
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/05-sh-05.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        572
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/06-cu-01.png"
+    }
+  },
+  {
+    "name": "run_command",
+    "arguments": {
+      "command": "page.select",
+      "params": {
+        "id": 623
+      }
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "depth": 7,
+      "maxBytes": 1800000,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "x",
+        "y",
+        "width",
+        "height",
+        "absoluteBounds",
+        "characters",
+        "visible",
+        "fontFamily",
+        "fontSize",
+        "fontStyle",
+        "lineHeight",
+        "fills",
+        "strokeWeight",
+        "interactions",
+        "pluginData"
+      ]
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        624
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/01-sh-01-session-unavailable.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        639
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/03-sh-03-email-entered.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        666
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/03-sh-03-required-field.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        697
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/03-sh-03-invalid-email.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        728
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/03-sh-03-recoverable-send-failure.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        759
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/03-sh-03-sending-code.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        786
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-code-entered.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        828
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-wrong-code.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        874
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-expired-code.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        920
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-connection-failure.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        966
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-resending.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1008
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-new-code-sent.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1050
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-verification-accepted-simulation.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1092
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/05-sh-05-animation-1-release.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1110
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/05-sh-05-animation-2-drop.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1128
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/05-sh-05-reduced-motion-static.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1150
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/04-sh-04-code-entered-reduced-motion.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1192
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/states/05-sh-05-artwork-unavailable-static-fallback.png"
+    }
+  },
+  {
+    "name": "run_command",
+    "arguments": {
+      "command": "page.select",
+      "params": {
+        "id": 1220
+      }
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "depth": 7,
+      "maxBytes": 1800000,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "x",
+        "y",
+        "width",
+        "height",
+        "absoluteBounds",
+        "characters",
+        "visible",
+        "fontFamily",
+        "fontSize",
+        "fontStyle",
+        "lineHeight",
+        "fills",
+        "strokeWeight",
+        "interactions",
+        "pluginData"
+      ]
+    }
+  },
+  {
+    "name": "screenshot",
+    "arguments": {
+      "ids": [
+        1221,
+        1236,
+        1262,
+        1289,
+        1331,
+        1352
+      ],
+      "maxSize": 1900
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1221
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/compact/01-sh-01-compact-375-667.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1236
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/compact/02-sh-02-compact-375-667.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1262
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/compact/03-sh-03-compact-375-667.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1289
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/compact/04-sh-04-compact-375-667.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1331
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/compact/05-sh-05-compact-375-667.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1352
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/compact/06-cu-01-compact-375-667.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1403
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/large-text/03-sh-03-enlarged-text-study.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "ids": [
+        1430
+      ],
+      "scale": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.2/large-text/06-cu-01-enlarged-text-study.png"
+    }
+  },
+  {
+    "name": "run_command",
+    "arguments": {
+      "command": "page.select",
+      "params": {
+        "id": 440
+      }
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 2
+    }
+  }
+]

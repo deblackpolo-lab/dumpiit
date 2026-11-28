@@ -1,0 +1,6 @@
+import fs from'node:fs';import{readNative}from'../admin-acceptance/archive.mjs';
+const p='design/automation/admin-remediation-v02/',m=JSON.parse(fs.readFileSync(p+'model.json')),d=readNative(process.argv[2]||'design/checkpoints/admin-acceptance-v02/imported-before-remediation.figcraft');
+const walk=id=>[d.nodes[id],...(d.nodes[id]?.children||[]).flatMap(walk)].filter(Boolean),nv=Object.fromEntries(d.variables.variables.map(v=>[v.id,v.name]));
+const screens={};for(const[n,s]of Object.entries(m.main))screens[n]=walk(s.root).filter(n=>n.type==='text'||n.interactions?.length).map(n=>({id:n.id,name:n.name,text:n.text?.characters,bound:Object.fromEntries(Object.entries(n.bound||{}).map(([k,v])=>[k,nv[v]||v])),xy:n.transform?.slice(4),w:n.size?.[0],h:n.size?.[1],interactions:n.interactions}));
+const dialogs=Object.fromEntries(Object.entries(m.dialogs).map(([k,v])=>[k,walk(v.root).filter(n=>n.type==='text'||n.interactions?.length).map(n=>({id:n.id,name:n.name,text:n.text?.characters,bound:n.bound,xy:n.transform?.slice(4),interactions:n.interactions}))]));
+fs.writeFileSync(p+'inspection.json',JSON.stringify({screens,dialogs,variables:d.variables.variables.map(v=>({id:v.id,name:v.name,type:v.resolvedType,value:Object.values(v.values)[0].value}))}));console.log(JSON.stringify({screens:Object.keys(screens).length,dialogs:Object.keys(dialogs).length}));

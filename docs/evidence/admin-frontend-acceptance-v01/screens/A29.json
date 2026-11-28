@@ -1,0 +1,75 @@
+{
+  "id": "A29",
+  "route": "/bins/DMP-M01",
+  "heading": "Bin identity and custody timeline",
+  "text": "Bin identity and custody timelineMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:40Related inventory sourcesOpen canonical asset projectionNo additional cost, employee liability or substitute physical custody.Company binsWashingReturns & retrievalsBack to binsEdit descriptive detailsRecord conditionReview customer reservationDMP-M01 · Medium · Company-ownedCurrent physical recordReady at depot · return owedServiceable · ReadyOriginal · Company binNot available for another allocationAllocation and serviceAma MensahRET-FEB-02Open bin DMP-M01Open customer custodyOpen wash DMP-M01Open return RET-FEB-02Open paired bin TMP-M01Source pickup reference not loadedAccepted physical historyImported baselineImported accepted snapshot · source time unverified · Synthetic source importImported current accepted custody/washing snapshot. Earlier individual stage timestamps are not loaded. Legacy custody history remains preserved.Depot · Ready · ServiceableObservations and recovery — DMP-M01Observation outcomeFailedPendingObservation or recovery noteRecord observation DMP-M01",
+  "buttons": [
+    {
+      "text": "Edit descriptive details",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record condition",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review customer reservation",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record observation DMP-M01",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Open canonical asset projection",
+      "href": "/assets?q=DMP-M01"
+    },
+    {
+      "text": "Company bins",
+      "href": "/bins"
+    },
+    {
+      "text": "Washing",
+      "href": "/washing"
+    },
+    {
+      "text": "Returns & retrievals",
+      "href": "/returns"
+    },
+    {
+      "text": "Back to bins",
+      "href": "/bins"
+    },
+    {
+      "text": "Open bin DMP-M01",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "Open customer custody",
+      "href": "/customers/CUS-AMA?tab=Bins"
+    },
+    {
+      "text": "Open wash DMP-M01",
+      "href": "/washing/DMP-M01"
+    },
+    {
+      "text": "Open return RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "Open paired bin TMP-M01",
+      "href": "/bins/TMP-M01"
+    }
+  ],
+  "inputs": 2,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+    "label": "Remove redundant date echo exposed by validation playback",
+    "commands": [
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            5077,
+            6019,
+            6064,
+            6109,
+            6154,
+            6199,
+            6244,
+            6289,
+            7008,
+            7307,
+            8006
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      }
+    ]
+  }
+}

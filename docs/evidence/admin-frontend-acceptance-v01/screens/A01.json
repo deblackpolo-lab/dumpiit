@@ -1,0 +1,94 @@
+{
+  "id": "A01",
+  "route": "/",
+  "heading": "Dashboard",
+  "text": "DashboardMon 15 Feb 2027 · Spintex / Baatsona · Updated 10:4015 Feb · Spintex / Baatsona5 / 5 collection reservations · 0 remaining synthetic slots · Service calendarScheduled collections5Completed2Unassigned2In progress1Original returns2Exceptions2Collection progress5 confirmed collections · Selected dayCompleted2In progress1Not started2View source bookingsBin obligationsOriginals ready for return1Originals being washed1Temporary bins to retrieve1View bin workReady to assignAdjoa AsareCOL-B01-03 · Paid GH₵42.00Open Adjoa AsareAbena AddoCOL-B01-05 · Monthly collection coveredOpen Abena Addo1 company driver available · Yaw OwusuOpen dispatchPayment and settlement evidenceOperational receipts · known amountsGH₵82.00Operational confirmed refundsGH₵0.00Operational retained · known amountsGH₵82.00B07 study receipts · separate scopeGH₵100.00SET-DEMO-01 grossGH₵142.00SET-DEMO-01 feesGH₵3.00SET-DEMO-01 transfer · not new salesGH₵139.002 accepted sources have amounts not loaded. Statements, receipts and refunds are separate; this is not company profit or accounting close.Inspect financial recordsPurchasing source snapshotAccepted provisional source costs · O7 pendingGH₵750.00Disputed source amountsGH₵200.00Confirmed supplier/direct paymentsGH₵2,330.00Verified supplier payables outstandingGH₵5,500.00Orders, receipts and payments do not add another cost. Accounting basis and profit remain unresolved.Inspect expenses and purchasingRecorded money and payrollConfigured account cohortGH₵10,589.00Unmatched confirmed money sources1February salary obligationsGH₵2,850.00February confirmed salary paymentsGH₵1,200.00Recorded mock money and obligations are separate from cost recognition and company profit.Inspect money sourcesStock and property follow-up3 inventory exceptions · no automatic financial loss or operational completionDisposable work gloves · 0 pairs available · threshold 10Cleaning cloths · 3 packs available · threshold 5INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains openOpen stock and assetsOffice fuel follow-up0 fuel exceptions · physical stock and consumption remain separateOpen office fuelFinancial snapshotPayments receivedGH₵82.003 matched sample receiptsRecorded expensesGH₵12.001 sample office expense1 payment needs service reviewPAY-B01-06 · GH₵20.00Accounting basis not configured",
+  "buttons": [],
+  "links": [
+    {
+      "text": "Service calendar",
+      "href": "/calendar?area=SUB-BA01&date=2027-02-15"
+    },
+    {
+      "text": "Scheduled collections5",
+      "href": "/bookings?status=Confirmed"
+    },
+    {
+      "text": "Completed2",
+      "href": "/bookings?collection=Completed"
+    },
+    {
+      "text": "Unassigned2",
+      "href": "/bookings?assignment=eligible"
+    },
+    {
+      "text": "In progress1",
+      "href": "/bookings?collection=In+progress"
+    },
+    {
+      "text": "Exceptions2",
+      "href": "/attention"
+    },
+    {
+      "text": "View source bookings",
+      "href": "/bookings?status=Confirmed"
+    },
+    {
+      "text": "View bin work",
+      "href": "/routes?view=bins"
+    },
+    {
+      "text": "Open Adjoa Asare",
+      "href": "/bookings/COL-B01-03"
+    },
+    {
+      "text": "Open Abena Addo",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "Open dispatch",
+      "href": "/dispatch"
+    },
+    {
+      "text": "Inspect financial records",
+      "href": "/payments"
+    },
+    {
+      "text": "Inspect expenses and purchasing",
+      "href": "/expenses"
+    },
+    {
+      "text": "Inspect money sources",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Disposable work gloves · 0 pairs available · threshold 10",
+      "href": "/stock/PPE-002"
+    },
+    {
+      "text": "Cleaning cloths · 3 packs available · threshold 5",
+      "href": "/stock/CLN-003"
+    },
+    {
+      "text": "INC-TOOL-DEMO-01 · Equipment TOOL-004 · investigation remains open",
+      "href": "/incidents?incident=INC-TOOL-DEMO-01"
+    },
+    {
+      "text": "Open stock and assets",
+      "href": "/stock"
+    },
+    {
+      "text": "Open office fuel",
+      "href": "/fuel"
+    },
+    {
+      "text": "1 payment needs service review",
+      "href": "/bookings/PAY-B01-06"
+    }
+  ],
+  "inputs": 0,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

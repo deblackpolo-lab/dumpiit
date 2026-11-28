@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const p='design/automation/admin-bounded-v04/',m=JSON.parse(fs.readFileSync('design/automation/admin-remediation-v02/model.json')),n=JSON.parse(fs.readFileSync(p+'source-index.json')),dialogById=new Map(Object.entries(m.dialogs).map(([k,x])=>[x.root,k])),plans={};
+const cases={A:{screens:[70,1,2,6],start:70,values:'A70-saved-corrected-1440'},B:{screens:[33,21,29,6],start:33,values:'A66-saved-corrected-1440'},C:{screens:[39,49,60,6],start:39,values:'A39-saved-corrected-1440'},D:{screens:[66,33,21,29,6],start:66,values:'A66-saved-corrected-1440'}};
+for(const[letter,c]of Object.entries(cases)){const ids=new Set(),add=id=>{if(ids.has(id))return;if(!n[id])throw Error('Missing source '+id);ids.add(id);for(const ch of n[id].children)add(ch)};for(const s of c.screens)add(m.main[s].root);add(m.nodeMap[1]);
+ for(const key of['B01/Search workspace','B01/Account','B01/Session expired','B01/Sign out','B01/B01 review boundary'])add(m.dialogs[key].root);
+ let changed=true;while(changed){changed=false;for(const id of [...ids])for(const r of n[id].refs){const name=dialogById.get(r.dest);if(['openOverlay','swapOverlay'].includes(r.type)&&name&&!/scenarios|review boundary/i.test(name)&&!ids.has(r.dest)){add(r.dest);changed=true}}}
+ for(const id of [...ids]){let parent=n[id].parent;while(parent&&!ids.has(parent)){if(n[parent].type!=='page')throw Error('Unexpected ancestor '+parent);ids.add(parent);parent=n[parent].parent}}
+ const outside=[];for(const id of ids)for(const r of n[id].refs)if(!ids.has(r.dest))outside.push({from:id,type:r.type,dest:r.dest,name:n[r.dest]?.name});
+ plans[letter]={...c,root:m.main[c.start].root,ids:[...ids].sort((a,b)=>a-b),nodes:ids.size,dialogs:[...ids].filter(id=>dialogById.has(id)).map(id=>dialogById.get(id)),outsideReferences:outside,scope:'Actual primary trees, shared masters and reachable business overlays. Untested other-module/historical-review references remain unchanged and are explicitly outside this fixture; no success substitute added.'};
+}
+fs.writeFileSync(p+'fixture-plan.json',JSON.stringify(plans,null,2));console.log(JSON.stringify(Object.fromEntries(Object.entries(plans).map(([k,x])=>[k,{nodes:x.nodes,roots:x.screens,dialogs:x.dialogs,outsideReferences:x.outsideReferences.length} ])),null,2));

@@ -1,0 +1,37 @@
+{
+  "scope": "Focused saved FigCraft action-model and geometry inspection; separate from actual playback/native runtime",
+  "results": [
+    {
+      "name": "Account opens permitted history; completed record has no job-changing actions or pickup media",
+      "pass": true
+    },
+    {
+      "name": "Date, type and outcome filters combine and no-match Clear restores own rows",
+      "pass": true
+    },
+    {
+      "name": "Vehicle report validates required fields and changes no earlier job, fuel-stock or money variables",
+      "pass": true
+    },
+    {
+      "name": "Single-role account hides Customer switch; dual fixture permits it without granting permission",
+      "pass": true
+    },
+    {
+      "name": "Unauthorised switch is refused; revoked account exposes only support and sign-out",
+      "pass": true
+    },
+    {
+      "name": "Cancel contact edits preserves saved values; Save commits only permitted contact fixtures",
+      "pass": true
+    },
+    {
+      "name": "Sign-out clears staff access but retains earlier work/custody values",
+      "pass": true
+    },
+    {
+      "name": "New Account uses approved tab names and gives 36 points to gesture reserve; compact scroll remains clear",
+      "pass": true
+    }
+  ]
+}

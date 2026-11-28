@@ -1,0 +1,27 @@
+{
+  "kind": "Native action replay with no artificial afterDelay tick on same-view return/close/confirmation",
+  "checks": 5,
+  "passed": 5,
+  "results": [
+    {
+      "name": "Approval returning to the same purchase exposes goods receipt without re-enter delay",
+      "pass": true
+    },
+    {
+      "name": "Confirmed filter updates underlying table when the dialog closes without re-enter delay",
+      "pass": true
+    },
+    {
+      "name": "Payment confirmation updates supplier balance while remaining in the same overlay",
+      "pass": true
+    },
+    {
+      "name": "Accepted receipt remains60of100on return without a new entry calculation",
+      "pass": true
+    },
+    {
+      "name": "Same-view review scenario derives its fully-paid values before returning",
+      "pass": true
+    }
+  ]
+}

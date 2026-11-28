@@ -1,0 +1,117 @@
+{
+  "id": "A47",
+  "route": "/salary-periods/SAL-FEB-DEMO-01",
+  "heading": "Salary period review",
+  "text": "Salary period review17 Feb · Spintex / Baatsona · Updated 10:40Salary periodsAdvances & floatsMoney accountsBack to periodsFebruary 2027Period identitySAL-FEB-DEMO-01Dates2027-02-01 → 2027-02-28Review stateSource reviewEmployeesEMP-007, EMP-DEMO-011Period approval reasonReview salary source approvalYaw OwusuEmployeeEMP-007Base salaryGH₵1,500.00Configured allowanceGH₵100.00Configured adjustment · original duplicate retainedGH₵50.00Original source obligationGH₵1,700.00Current obligationGH₵1,650.00Confirmed salary paidGH₵0.00Unpaid salary obligationGH₵1,650.00Terms / sourceB09 agreed synthetic terms; original 1,700 corrected onceSalary action reason SAL-YAW-FEBSALPAY-YAW-500 · PendingSAL-YAW-FEB-500 · GH₵500.00 · MOMO-DEMO-BNo confirmed payment evidenceSimulate salary processing SALPAY-YAW-500Record salary failure SALPAY-YAW-500Record salary uncertainty SALPAY-YAW-500Review salary confirmation SALPAY-YAW-500Open cashbook sourceTreasury source historyPropose salary correctionProposed salary amount GH₵ SAL-YAW-FEBReview correction proposal SAL-YAW-FEBRecheck original correctionProposals alter no wages. The original 1,700→1,650 correction is already retained once.New pending salary instructionSalary instruction reference SAL-YAW-FEBSalary instruction amount GH₵ SAL-YAW-FEBReview pending salary instruction SAL-YAW-FEBTreasury source historysalary correct2027-02-17T09:00:00Z · B09 retained source historyOriginal 1,700 less duplicate allowance correction 50 equals 1,650. No second correction applied.GH₵50.00Abena OforiEmployeeEMP-DEMO-011Base salaryGH₵1,200.00Original source obligationGH₵1,200.00Current obligationGH₵1,200.00Confirmed salary paidGH₵1,200.00Unpaid salary obligationGH₵0.00Terms / sourceB09 agreed synthetic 1,200; no Driver access impliedSalary action reason SAL-ABENA-FEBSALPAY-ABENA-1200 · confirmedSAL-ABENA-FEB-1200 · GH₵1,200.00 · MOMO-DEMO-BB09-CONFIRMED-ABENA-1200Simulate salary processing SALPAY-ABENA-1200Record salary failure SALPAY-ABENA-1200Record salary uncertainty SALPAY-ABENA-1200Review salary confirmation SALPAY-ABENA-1200Open cashbook sourceTreasury source historyPropose salary correctionProposed salary amount GH₵ SAL-ABENA-FEBReview correction proposal SAL-ABENA-FEBProposals alter no wages. The original 1,700→1,650 correction is already retained once.New pending salary instructionSalary instruction reference SAL-ABENA-FEBSalary instruction amount GH₵ SAL-ABENA-FEBReview pending salary instruction SAL-ABENA-FEBTreasury source historyTreasury source history",
+  "buttons": [
+    {
+      "text": "Review salary source approval",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate salary processing SALPAY-YAW-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record salary failure SALPAY-YAW-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record salary uncertainty SALPAY-YAW-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review salary confirmation SALPAY-YAW-500",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review correction proposal SAL-YAW-FEB",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Recheck original correction",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review pending salary instruction SAL-YAW-FEB",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Simulate salary processing SALPAY-ABENA-1200",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record salary failure SALPAY-ABENA-1200",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record salary uncertainty SALPAY-ABENA-1200",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review salary confirmation SALPAY-ABENA-1200",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review correction proposal SAL-ABENA-FEB",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review pending salary instruction SAL-ABENA-FEB",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Salary periods",
+      "href": "/salary-periods"
+    },
+    {
+      "text": "Advances & floats",
+      "href": "/staff-funds"
+    },
+    {
+      "text": "Money accounts",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Back to periods",
+      "href": "/salary-periods"
+    },
+    {
+      "text": "EMP-007",
+      "href": "/employees/EMP-007"
+    },
+    {
+      "text": "Open cashbook source",
+      "href": "/money-accounts?source=SALPAY-YAW-500"
+    },
+    {
+      "text": "EMP-DEMO-011",
+      "href": "/employees/EMP-DEMO-011"
+    },
+    {
+      "text": "Open cashbook source",
+      "href": "/money-accounts?source=SALPAY-ABENA-1200"
+    }
+  ],
+  "inputs": 9,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

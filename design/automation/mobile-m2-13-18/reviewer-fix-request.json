@@ -1,0 +1,237 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 6,
+    "label": "Finish-review correction · retain bin and loose-load context together",
+    "commands": [
+      {
+        "command": "node.create",
+        "as": "vehicleBins0",
+        "params": {
+          "type": "text",
+          "parent": 5010,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "variable.bind",
+        "params": {
+          "ids": [
+            {
+              "$ref": "vehicleBins0"
+            }
+          ],
+          "field": "characters",
+          "variable": "VariableID:65"
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins1",
+        "params": {
+          "type": "text",
+          "parent": 5798,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins2",
+        "params": {
+          "type": "text",
+          "parent": 5837,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins3",
+        "params": {
+          "type": "text",
+          "parent": 5876,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins4",
+        "params": {
+          "type": "text",
+          "parent": 5915,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "2 medium, 2 large",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins5",
+        "params": {
+          "type": "text",
+          "parent": 5954,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins6",
+        "params": {
+          "type": "text",
+          "parent": 6943,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 335,
+          "height": 24,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins7",
+        "params": {
+          "type": "text",
+          "parent": 7242,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 28,
+          "text": "1 medium",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 20,
+            "lineHeight": 28,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      },
+      {
+        "command": "node.create",
+        "as": "vehicleBins8",
+        "params": {
+          "type": "text",
+          "parent": 7943,
+          "index": 0,
+          "name": "Retained bins",
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 24,
+          "text": "No bins",
+          "props": {
+            "fontFamily": "Poppins",
+            "fontStyle": "Medium",
+            "fontSize": 16,
+            "lineHeight": 24,
+            "fill": "#F6F6F6",
+            "textAutoResize": "height"
+          },
+          "select": false
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "kind": "Compiled native FigCraft interaction AST; separate from visible playback and real runtime",
+  "checks": 26,
+  "passed": 26,
+  "results": [
+    {
+      "name": "Asset or held-stock classification cannot become automatic operating expense",
+      "pass": true
+    },
+    {
+      "name": "Part-paid intent without actual source does not mark expense paid",
+      "pass": true
+    },
+    {
+      "name": "Duplicate expense reference opens existing source without another record",
+      "pass": true
+    },
+    {
+      "name": "Expense failure retains values and retries same reference once",
+      "pass": true
+    },
+    {
+      "name": "Unconfirmed expense and unsupported category are rejected",
+      "pass": true
+    },
+    {
+      "name": "Concurrent expense edits cannot accept stale source",
+      "pass": true
+    },
+    {
+      "name": "Supplier submission requires contact authority; duplicate contact rejected",
+      "pass": true
+    },
+    {
+      "name": "Employee expense submission does not grant supplier or finance read",
+      "pass": true
+    },
+    {
+      "name": "New request and approval alone receive no goods or invoice",
+      "pass": true
+    },
+    {
+      "name": "100ordered/60delivered/60accepted leaves40 and no invoice yet",
+      "pass": true
+    },
+    {
+      "name": "Over-receipt and wrong units do not create stock",
+      "pass": true
+    },
+    {
+      "name": "Duplicate goods-receipt source accepts no second quantity",
+      "pass": true
+    },
+    {
+      "name": "Receipt retry and lost authority preserve quantities until acceptance",
+      "pass": true
+    },
+    {
+      "name": "Invoice is separately evidenced and does not receive goods or duplicate expense",
+      "pass": true
+    },
+    {
+      "name": "Invoice write permission is independent of financial read",
+      "pass": true
+    },
+    {
+      "name": "Partial payment pending is not paid and keeps the full obligation",
+      "pass": true
+    },
+    {
+      "name": "Confirmed2000payment reduces7200to5200 without another expense or receipt",
+      "pass": true
+    },
+    {
+      "name": "Second distinct payment settles the remaining source once",
+      "pass": true
+    },
+    {
+      "name": "Failed payment retries same identity and one accepted effect",
+      "pass": true
+    },
+    {
+      "name": "Duplicate payment reference and unavailable account are recoverable errors",
+      "pass": true
+    },
+    {
+      "name": "Unconfirmed payment evidence remains in reconciliation with no balancing fee",
+      "pass": true
+    },
+    {
+      "name": "Revoked payment authority or changed source cannot reduce balance",
+      "pass": true
+    },
+    {
+      "name": "Office fuel purchase40L/600is not received or consumed by ordering",
+      "pass": true
+    },
+    {
+      "name": "Office fuel receipt hands off40Lonce, without issue, consumption or extra expense",
+      "pass": true
+    },
+    {
+      "name": "Posted correction and retained business receipt remain readable",
+      "pass": true
+    },
+    {
+      "name": "Correction requires authority and reason and does not rewrite accepted amount",
+      "pass": true
+    }
+  ]
+}

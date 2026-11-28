@@ -1,0 +1,1453 @@
+{
+  "milestone": "Admin A60–A64",
+  "date": "2026-11-27",
+  "completedAt": "2026-11-27T17:14:43.593Z",
+  "status": "Ready for owner functional review; not owner acceptance",
+  "application": "Existing React/TypeScript synthetic frontend, loopback5173",
+  "unit": {
+    "total": 256,
+    "passed": 256,
+    "failed": 0,
+    "files": 14,
+    "result": "unit-results.json"
+  },
+  "checks": {
+    "date": "2026-11-27",
+    "typecheck": {
+      "command": "npm run typecheck",
+      "status": "passed"
+    },
+    "lint": {
+      "command": "npm run lint",
+      "status": "passed"
+    },
+    "build": {
+      "command": "npm run build",
+      "status": "passed",
+      "modules": 147,
+      "htmlKB": 0.45,
+      "cssKB": 20.18,
+      "cssGzipKB": 4.88,
+      "jsKB": 917.79,
+      "jsGzipKB": 238.6,
+      "advisory": "Existing Vite500kB minified-chunk advisory; broad optimisation outside this milestone."
+    }
+  },
+  "chrome": {
+    "uniqueCases": 163,
+    "finalOutcomesPassed": 163,
+    "unresolved": [],
+    "fullRun": {
+      "startTime": "2026-11-27T13:42:45.631Z",
+      "duration": 12478648.523,
+      "expected": 156,
+      "skipped": 0,
+      "unexpected": 7,
+      "flaky": 0
+    },
+    "correctedRerun": {
+      "startTime": "2026-11-27T17:12:11.441Z",
+      "duration": 57640.073,
+      "expected": 7,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "newReportingCases": 15,
+    "newReportingPassed": 15,
+    "fullRunFile": "browser-full-results.json",
+    "correctedRerunFile": "browser-final-rerun-results.json",
+    "fullFailureTraces": "full-run-artifacts/",
+    "cleanFullSuiteRepeatedAfterHarnessCorrections": false,
+    "note": "156 passed in the complete163-case run;7 corrected fixture/navigation or bounded-duration cases passed on targeted rerun. All163 distinct cases have a passing final outcome across those runs. Individual functional assertions were retained; no application change followed the full run."
+  },
+  "browserCases": [
+    {
+      "key": "admin.spec.ts::status columns remain readable through scrolling at 1024px::",
+      "file": "admin.spec.ts",
+      "title": "status columns remain readable through scrolling at 1024px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::status columns remain readable through scrolling at 390px::",
+      "file": "admin.spec.ts",
+      "title": "status columns remain readable through scrolling at 390px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::compact navigation opens the real Bookings view::",
+      "file": "admin.spec.ts",
+      "title": "compact navigation opens the real Bookings view",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::connected booking journey retains filters, selected record and table position::",
+      "file": "admin.spec.ts",
+      "title": "connected booking journey retains filters, selected record and table position",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::filters, empty state, live dialog keyboard and global search work::",
+      "file": "admin.spec.ts",
+      "title": "filters, empty state, live dialog keyboard and global search work",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::session and permission simulations retain current detail and back destination::",
+      "file": "admin.spec.ts",
+      "title": "session and permission simulations retain current detail and back destination",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::loading and refresh error keep records; retry and render error recovery work::",
+      "file": "admin.spec.ts",
+      "title": "loading and refresh error keep records; retry and render error recovery work",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::detail tabs, saved location dialog and unimplemented modules have honest behaviour::",
+      "file": "admin.spec.ts",
+      "title": "detail tabs, saved location dialog and unimplemented modules have honest behaviour",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::renders A01–A03 without page overflow at 1440px::",
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 1440px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::renders A01–A03 without page overflow at 1366px::",
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 1366px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::renders A01–A03 without page overflow at 1024px::",
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 1024px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "admin.spec.ts::renders A01–A03 without page overflow at 390px::",
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 390px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::Journey A: coverage configuration survives reopening and browser refresh::",
+      "file": "areas.spec.ts",
+      "title": "Journey A: coverage configuration survives reopening and browser refresh",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::Journey B/C/E: calendar derives reservations and blocks invalid capacity or closure::",
+      "file": "areas.spec.ts",
+      "title": "Journey B/C/E: calendar derives reservations and blocks invalid capacity or closure",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::Journey D: area/calendar context connects to dispatch and all accepted state persists::",
+      "file": "areas.spec.ts",
+      "title": "Journey D: area/calendar context connects to dispatch and all accepted state persists",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::Journey F: explicit reset discards accepted area changes only after confirmation::",
+      "file": "areas.spec.ts",
+      "title": "Journey F: explicit reset discards accepted area changes only after confirmation",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::area editing uses stable IDs, validates duplicates, and keeps new locations unpublished::",
+      "file": "areas.spec.ts",
+      "title": "area editing uses stable IDs, validates duplicates, and keeps new locations unpublished",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::incompatible and corrupted storage need explicit recovery without silent replacement::",
+      "file": "areas.spec.ts",
+      "title": "incompatible and corrupted storage need explicit recovery without silent replacement",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::save failure, read-only permission and session recovery preserve the configuration draft::",
+      "file": "areas.spec.ts",
+      "title": "save failure, read-only permission and session recovery preserve the configuration draft",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "areas.spec.ts::A09–A11 remain usable at 1024px with keyboard-accessible forms and bounded calendar scrolling::",
+      "file": "areas.spec.ts",
+      "title": "A09–A11 remain usable at 1024px with keyboard-accessible forms and bounded calendar scrolling",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::A: register/edit a company bin, reject duplicate registration and double reservation, retain allocation through refresh::",
+      "file": "bins.spec.ts",
+      "title": "A: register/edit a company bin, reject duplicate registration and double reservation, retain allocation through refresh",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::B: actual pickup creates taken custody; intake, start, completion and inspection each advance only their own stage::",
+      "file": "bins.spec.ts",
+      "title": "B: actual pickup creates taken custody; intake, start, completion and inspection each advance only their own stage",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::B no replacement: Kofi washing can finish without future paid collection or automatic original return::",
+      "file": "bins.spec.ts",
+      "title": "B no replacement: Kofi washing can finish without future paid collection or automatic original return",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::C/H: Ama original release and handover agree across customer, register, timeline, planner, Routes and Handover::",
+      "file": "bins.spec.ts",
+      "title": "C/H: Ama original release and handover agree across customer, register, timeline, planner, Routes and Handover",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::D: temporary retrieval, included rubbish and depot intake remain distinct without another charge or credit debit::",
+      "file": "bins.spec.ts",
+      "title": "D: temporary retrieval, included rubbish and depot intake remain distinct without another charge or credit debit",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::E: typed identity lookup alone cannot move custody; wrong original, duplicate handover and repeated stage are rejected::",
+      "file": "bins.spec.ts",
+      "title": "E: typed identity lookup alone cannot move custody; wrong original, duplicate handover and repeated stage are rejected",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::F: failed and pending observations preserve released custody and survive navigation/refresh with a partial return::",
+      "file": "bins.spec.ts",
+      "title": "F: failed and pending observations preserve released custody and survive navigation/refresh with a partial return",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::G: conflicting/unconfigured proposals retain existing appointment and eligible confirmation respects shared calendar::",
+      "file": "bins.spec.ts",
+      "title": "G: conflicting/unconfigured proposals retain existing appointment and eligible confirmation respects shared calendar",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::H: accepted movements survive refresh; confirmed reset restores coherent originals and independent temporary custody::",
+      "file": "bins.spec.ts",
+      "title": "H: accepted movements survive refresh; confirmed reset restores coherent originals and independent temporary custody",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::schema4 accepted history migrates once without hydration writes and later saves schema6::",
+      "file": "bins.spec.ts",
+      "title": "schema4 accepted history migrates once without hydration writes and later saves schema6",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::read-only and failed saves reject bin movements; reviewed retry records one accepted release::",
+      "file": "bins.spec.ts",
+      "title": "read-only and failed saves reject bin movements; reviewed retry records one accepted release",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::damaged and missing company bins connect Attention to their actual physical record::",
+      "file": "bins.spec.ts",
+      "title": "damaged and missing company bins connect Attention to their actual physical record",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "bins.spec.ts::six primaries at 1024px and compact browser layouts preserve readable actions without page overflow::",
+      "file": "bins.spec.ts",
+      "title": "six primaries at 1024px and compact browser layouts preserve readable actions without page overflow",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::A: verified42 receipt, booking and customer use one accepted amount/reference; duplicate provider evidence creates no new receipt::",
+      "file": "finance.spec.ts",
+      "title": "A: verified42 receipt, booking and customer use one accepted amount/reference; duplicate provider evidence creates no new receipt",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::B: redirect, missing reference and amount mismatch stay unverified with no paid receipt or confirmed booking::",
+      "file": "finance.spec.ts",
+      "title": "B: redirect, missing reference and amount mismatch stay unverified with no paid receipt or confirmed booking",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::C/H:7 refund processes with zero effect, confirms once to35 retained and keeps completed collection/bin-return obligations after refresh::",
+      "file": "finance.spec.ts",
+      "title": "C/H:7 refund processes with zero effect, confirms once to35 retained and keeps completed collection/bin-return obligations after refresh",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::C: failed and uncertain processing preserve money, prohibit unsafe resend and allow one supported confirmation::",
+      "file": "finance.spec.ts",
+      "title": "C: failed and uncertain processing preserve money, prohibit unsafe resend and allow one supported confirmation",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::refund request validates amount, reason and duplicate intent; a new request grants no policy or money effect::",
+      "file": "finance.spec.ts",
+      "title": "refund request validates amount, reason and duplicate intent; a new request grants no policy or money effect",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::full100 test refund retains receipt and leaves the82 operating receipts and real bookings intact::",
+      "file": "finance.spec.ts",
+      "title": "full100 test refund retains receipt and leaves the82 operating receipts and real bookings intact",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::D:142 gross minus3 fees equals139 historical transfer; repeated match adds no sale or credit::",
+      "file": "finance.spec.ts",
+      "title": "D:142 gross minus3 fees equals139 historical transfer; repeated match adds no sale or credit",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::E/H:19.50 versus18.50 stays unresolved; valid alternative matches once while original differing evidence remains::",
+      "file": "finance.spec.ts",
+      "title": "E/H:19.50 versus18.50 stays unresolved; valid alternative matches once while original differing evidence remains",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::explicit1000+950 split matches1950; unrelated bank evidence is rejected::",
+      "file": "finance.spec.ts",
+      "title": "explicit1000+950 split matches1950; unrelated bank evidence is rejected",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::F: a new draft rate leaves accepted42 payment and original booking snapshots intact::",
+      "file": "finance.spec.ts",
+      "title": "F: a new draft rate leaves accepted42 payment and original booking snapshots intact",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::G: subscription-covered collection links its paid-period source without anotherPAYG receipt or credit debit::",
+      "file": "finance.spec.ts",
+      "title": "G: subscription-covered collection links its paid-period source without anotherPAYG receipt or credit debit",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::H: schema5 accepted custody migrates without hydration writes; finance acceptance writes6 and confirmed reset restores coherent fixtures::",
+      "file": "finance.spec.ts",
+      "title": "H: schema5 accepted custody migrates without hydration writes; finance acceptance writes6 and confirmed reset restores coherent fixtures",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::mock capability loss and failed save preserve refund state; reviewed retry confirms once::",
+      "file": "finance.spec.ts",
+      "title": "mock capability loss and failed save preserve refund state; reviewed retry confirms once",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "finance.spec.ts::matching verification fixture changes only its commercial study; six primaries remain usable at1024 and390 with contained tables::",
+      "file": "finance.spec.ts",
+      "title": "matching verification fixture changes only its commercial study; six primaries remain usable at1024 and390 with contained tables",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::A/B/C/I: actual UI60 receipt, independent12/8 issues and40L; canonical vehicles and consumption stay unchanged::",
+      "file": "fuel.spec.ts",
+      "title": "A/B/C/I: actual UI60 receipt, independent12/8 issues and40L; canonical vehicles and consumption stay unchanged",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::H:900 invoice/300 confirmed payment/600 payable shared with supplier, A45 and cashbook; paid-only stock0::",
+      "file": "fuel.spec.ts",
+      "title": "H:900 invoice/300 confirmed payment/600 payable shared with supplier, A45 and cashbook; paid-only stock0",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::D: unknown real fuel, incompatible product, unavailable vehicle and invalid precision are blocked::",
+      "file": "fuel.spec.ts",
+      "title": "D: unknown real fuel, incompatible product, unavailable vehicle and invalid precision are blocked",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::E: insufficient41 from40 rejected with no deduction or money effect::",
+      "file": "fuel.spec.ts",
+      "title": "E: insufficient41 from40 rejected with no deduction or money effect",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::repeated receipt/issue confirms and duplicate source identities cannot add/deduct again::",
+      "file": "fuel.spec.ts",
+      "title": "repeated receipt/issue confirms and duplicate source identities cannot add/deduct again",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::pending/failure/uncertain recovery does not move stock; blind uncertain retry rejected::",
+      "file": "fuel.spec.ts",
+      "title": "pending/failure/uncertain recovery does not move stock; blind uncertain retry rejected",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::F/G:40/38 variance stays unadjusted until specific correction; repeated correction blocked and no financial loss::",
+      "file": "fuel.spec.ts",
+      "title": "F/G:40/38 variance stays unadjusted until specific correction; repeated correction blocked and no financial loss",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::G: later issue invalidates earlier count and preserves39L through reload::",
+      "file": "fuel.spec.ts",
+      "title": "G: later issue invalidates earlier count and preserves39L through reload",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::exact container transfer conserves40L, usable return restores2L, and invalid return is blocked::",
+      "file": "fuel.spec.ts",
+      "title": "exact container transfer conserves40L, usable return restores2L, and invalid return is blocked",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::fractional partial delivery30.125/rejected0.125 accepts30 without changing supplier money::",
+      "file": "fuel.spec.ts",
+      "title": "fractional partial delivery30.125/rejected0.125 accepts30 without changing supplier money",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::existing accepted A45 physical source associates once without recreating a receipt::",
+      "file": "fuel.spec.ts",
+      "title": "existing accepted A45 physical source associates once without recreating a receipt",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::failed browser save retains pending source and read-only profile cannot accept fuel action::",
+      "file": "fuel.spec.ts",
+      "title": "failed browser save retains pending source and read-only profile cannot accept fuel action",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::J: schema9 hydration preserves raw data, accepted fuel saves10, refresh/reset retain consistent identities::",
+      "file": "fuel.spec.ts",
+      "title": "J: schema9 hydration preserves raw data, accepted fuel saves10, refresh/reset retain consistent identities",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::four primary screens and compact data tables render with contained keyboard horizontal scrolling::",
+      "file": "fuel.spec.ts",
+      "title": "four primary screens and compact data tables render with contained keyboard horizontal scrolling",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::Dashboard, Attention and Handover retain the unresolved fuel count after a recorded handover::",
+      "file": "fuel.spec.ts",
+      "title": "Dashboard, Attention and Handover retain the unresolved fuel count after a recorded handover",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "fuel.spec.ts::fuel filters and source disclosure operate without changing accepted records::",
+      "file": "fuel.spec.ts",
+      "title": "fuel filters and source disclosure operate without changing accepted records",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::A/I: A45 accepted55 contributes once to reusable-bin intake, with rejected5,undelivered40 and no new financial effect::",
+      "file": "inventory.spec.ts",
+      "title": "A/I: A45 accepted55 contributes once to reusable-bin intake, with rejected5,undelivered40 and no new financial effect",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::B: pending stock issue preserves20, accepted4 leaves16/14 and duplicate confirmation cannot deduct again::",
+      "file": "inventory.spec.ts",
+      "title": "B: pending stock issue preserves20, accepted4 leaves16/14 and duplicate confirmation cannot deduct again",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::C: unused2 restores18 once; damaged return and excessive returned quantity cannot become usable stock::",
+      "file": "inventory.spec.ts",
+      "title": "C: unused2 restores18 once; damaged return and excessive returned quantity cannot become usable stock",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::D: failed transfer leaves quantities, retry moves3 with conserved company20, repeat is rejected::",
+      "file": "inventory.spec.ts",
+      "title": "D: failed transfer leaves quantities, retry moves3 with conserved company20, repeat is rejected",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::E: count40/38 is variance only; submit and specific correction apply-minus2 once without a financial loss::",
+      "file": "inventory.spec.ts",
+      "title": "E: count40/38 is variance only; submit and specific correction apply-minus2 once without a financial loss",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::F: later liner transfer makes submitted count stale; correction preserves the later39 balance::",
+      "file": "inventory.spec.ts",
+      "title": "F: later liner transfer makes submitted count stale; correction preserves the later39 balance",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::G: assets link to the exact canonical bin and vehicle without duplicating custody or fleet records::",
+      "file": "inventory.spec.ts",
+      "title": "G: assets link to the exact canonical bin and vehicle without duplicating custody or fleet records",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::H: damage preserves custody and financial sources, equipment transfer stays unavailable until separate repair::",
+      "file": "inventory.spec.ts",
+      "title": "H: damage preserves custody and financial sources, equipment transfer stays unavailable until separate repair",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::stock damage holds2 while recorded20 and payroll/cashbook stay unchanged::",
+      "file": "inventory.spec.ts",
+      "title": "stock damage holds2 while recorded20 and payroll/cashbook stay unchanged",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::item drafts validate identity and unit; threshold is explicit and saved draft has no invented stock::",
+      "file": "inventory.spec.ts",
+      "title": "item drafts validate identity and unit; threshold is explicit and saved draft has no invented stock",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::equipment draft cannot duplicate a canonical bin, infer receipt or become available from a purchase reference::",
+      "file": "inventory.spec.ts",
+      "title": "equipment draft cannot duplicate a canonical bin, infer receipt or become available from a purchase reference",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::failed save leaves source stock untouched; same reviewed movement retries once::",
+      "file": "inventory.spec.ts",
+      "title": "failed save leaves source stock untouched; same reviewed movement retries once",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::read-only mock access can inspect inventory but cannot accept a new issue::",
+      "file": "inventory.spec.ts",
+      "title": "read-only mock access can inspect inventory but cannot accept a new issue",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::J: schema8 hydration writes nothing, action saves10, refresh retains shared stock and confirmed reset restores all fixtures::",
+      "file": "inventory.spec.ts",
+      "title": "J: schema8 hydration writes nothing, action saves10, refresh retains shared stock and confirmed reset restores all fixtures",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::filters use item/category/location and actual movement type; empty states are honest::",
+      "file": "inventory.spec.ts",
+      "title": "filters use item/category/location and actual movement type; empty states are honest",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "inventory.spec.ts::six primaries at1024 and390 preserve readable controls, source columns and contained table scrolling::",
+      "file": "inventory.spec.ts",
+      "title": "six primaries at1024 and390 preserve readable controls, source columns and contained table scrolling",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::an interrupted collection stays unfinished through investigation and handover::",
+      "file": "operations.spec.ts",
+      "title": "an interrupted collection stays unfinished through investigation and handover",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::source inspection and recovery retain notes with the correct record::",
+      "file": "operations.spec.ts",
+      "title": "source inspection and recovery retain notes with the correct record",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::Journey A: assignment updates details, list, dashboard and history::",
+      "file": "operations.spec.ts",
+      "title": "Journey A: assignment updates details, list, dashboard and history",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::Journey B: accepted collection progress updates all projections and keeps bin work owed::",
+      "file": "operations.spec.ts",
+      "title": "Journey B: accepted collection progress updates all projections and keeps bin work owed",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::Journey C: unresolved paid booking cannot be assigned and its source stays unchanged::",
+      "file": "operations.spec.ts",
+      "title": "Journey C: unresolved paid booking cannot be assigned and its source stays unchanged",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::Journey D: sign-in recovery preserves the dispatch destination and resource draft::",
+      "file": "operations.spec.ts",
+      "title": "Journey D: sign-in recovery preserves the dispatch destination and resource draft",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::Journey E: daily review retains owed originals, temporary retrieval and pending actions::",
+      "file": "operations.spec.ts",
+      "title": "Journey E: daily review retains owed originals, temporary retrieval and pending actions",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::conflicts and failed saves retain the draft and accepted assignments::",
+      "file": "operations.spec.ts",
+      "title": "conflicts and failed saves retain the draft and accepted assignments",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::investigation updates shared history without resolving payment, capacity or custody::",
+      "file": "operations.spec.ts",
+      "title": "investigation updates shared history without resolving payment, capacity or custody",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::mock sign-out denies unknown staff and restores the exact record with read-only permissions::",
+      "file": "operations.spec.ts",
+      "title": "mock sign-out denies unknown staff and restores the exact record with read-only permissions",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "operations.spec.ts::reset is explicit and representative new screens remain operable at 1024px::",
+      "file": "operations.spec.ts",
+      "title": "reset is explicit and representative new screens remain operable at 1024px",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::A/H: create two-address account, edit stable identity, refresh and confirmed reset::",
+      "file": "people.spec.ts",
+      "title": "A/H: create two-address account, edit stable identity, refresh and confirmed reset",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::B/H: four-slot monthly ledger rejects fifth proposal, keeps terms, and saves a no-payment draft::",
+      "file": "people.spec.ts",
+      "title": "B/H: four-slot monthly ledger rejects fifth proposal, keeps terms, and saves a no-payment draft",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::C: covered booking links to its entitlement and failed/retried completion fulfils once without PAYG charge::",
+      "file": "people.spec.ts",
+      "title": "C: covered booking links to its entitlement and failed/retried completion fulfils once without PAYG charge",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::D: newer pricing draft preserves customer accepted GH₵42 and monthly snapshots::",
+      "file": "people.spec.ts",
+      "title": "D: newer pricing draft preserves customer accepted GH₵42 and monthly snapshots",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::E: Ama original-return event updates customer and Routes; temporary bin stays owed after refresh and handover::",
+      "file": "people.spec.ts",
+      "title": "E: Ama original-return event updates customer and Routes; temporary bin stays owed after refresh and handover",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::F: Yaw access revocation retains shared identity, unfinished and historical work, and blocks dispatch::",
+      "file": "people.spec.ts",
+      "title": "F: Yaw access revocation retains shared identity, unfinished and historical work, and blocks dispatch",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::G: known conflicting assignment and availability changes are rejected; dated restriction persists::",
+      "file": "people.spec.ts",
+      "title": "G: known conflicting assignment and availability changes are rejected; dated restriction persists",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::safe v2 migration retains saved assignment/pricing draft and writes v6 only after accepted change::",
+      "file": "people.spec.ts",
+      "title": "safe v2 migration retains saved assignment/pricing draft and writes v6 only after accepted change",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::failed saves, read-only profile and session recovery guard new customer/driver routes::",
+      "file": "people.spec.ts",
+      "title": "failed saves, read-only profile and session recovery guard new customer/driver routes",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "people.spec.ts::all six primaries are usable at 1024px with working lists and no page overflow::",
+      "file": "people.spec.ts",
+      "title": "all six primaries are usable at 1024px with working lists and no page overflow",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::Journey A: catalogue draft validation, persistence and original usage::",
+      "file": "pricing.spec.ts",
+      "title": "Journey A: catalogue draft validation, persistence and original usage",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::Journey B: monthly draft remains four and original subscriptions stay intact::",
+      "file": "pricing.spec.ts",
+      "title": "Journey B: monthly draft remains four and original subscriptions stay intact",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::Journey C/G: pricing successor comparison preserves source version and GH₵42 booking::",
+      "file": "pricing.spec.ts",
+      "title": "Journey C/G: pricing successor comparison preserves source version and GH₵42 booking",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::Journey D/E: exact components, quantities, washing and temporary rubbish inclusion::",
+      "file": "pricing.spec.ts",
+      "title": "Journey D/E: exact components, quantities, washing and temporary rubbish inclusion",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::Journey F: invalid quantities, unknown waste/vehicle, unconfigured fees and duplicate rules block totals::",
+      "file": "pricing.spec.ts",
+      "title": "Journey F: invalid quantities, unknown waste/vehicle, unconfigured fees and duplicate rules block totals",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::included collection and separate loose-load branches preserve explicit fixture eligibility::",
+      "file": "pricing.spec.ts",
+      "title": "included collection and separate loose-load branches preserve explicit fixture eligibility",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::Journey H: new pricing persistence survives reload and confirmed reset restores original fixtures::",
+      "file": "pricing.spec.ts",
+      "title": "Journey H: new pricing persistence survives reload and confirmed reset restores original fixtures",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::v1 migration preserves an accepted assignment, area change and price through refresh::",
+      "file": "pricing.spec.ts",
+      "title": "v1 migration preserves an accepted assignment, area change and price through refresh",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::save failure and read-only permission retain price drafts without committing them::",
+      "file": "pricing.spec.ts",
+      "title": "save failure and read-only permission retain price drafts without committing them",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "pricing.spec.ts::A12–A17 remain usable at 1024px and preserve local artwork::",
+      "file": "pricing.spec.ts",
+      "title": "A12–A17 remain usable at 1024px and preserve local artwork",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::A/G: expense input validation, saved draft, vehicle/employee connection and refresh retain sources without payment::",
+      "file": "purchasing.spec.ts",
+      "title": "A/G: expense input validation, saved draft, vehicle/employee connection and refresh retain sources without payment",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::B: supplier creation, duplicate validation, contact identity and inactive obligations retained::",
+      "file": "purchasing.spec.ts",
+      "title": "B: supplier creation, duplicate validation, contact identity and inactive obligations retained",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::C: multi-line draft calculates 237.50, submits without invented approval or expense::",
+      "file": "purchasing.spec.ts",
+      "title": "C: multi-line draft calculates 237.50, submits without invented approval or expense",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::D: inspected partial receipt is 60 delivered,5 rejected,55 accepted,40 undelivered; duplicate and overreceipt rejected::",
+      "file": "purchasing.spec.ts",
+      "title": "D: inspected partial receipt is 60 delivered,5 rejected,55 accepted,40 undelivered; duplicate and overreceipt rejected",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-final-rerun-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::E: 7200 invoice less confirmed2000 leaves5200 and duplicate2000 cannot reduce it again::",
+      "file": "purchasing.spec.ts",
+      "title": "E: 7200 invoice less confirmed2000 leaves5200 and duplicate2000 cannot reduce it again",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::H: failed and uncertain supplier payments retain payable; supported confirmation reduces it once::",
+      "file": "purchasing.spec.ts",
+      "title": "H: failed and uncertain supplier payments retain payable; supported confirmation reduces it once",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::F: correction keeps450 original and430 current without changing invoice or paid150::",
+      "file": "purchasing.spec.ts",
+      "title": "F: correction keeps450 original and430 current without changing invoice or paid150",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::H: failed receipt save keeps quantities; same reviewed draft retries safely::",
+      "file": "purchasing.spec.ts",
+      "title": "H: failed receipt save keeps quantities; same reviewed draft retries safely",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::new supplier invoice remains unverified; source duplication and inconsistent supplier prevented::",
+      "file": "purchasing.spec.ts",
+      "title": "new supplier invoice remains unverified; source duplication and inconsistent supplier prevented",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::fuel receipt uses measured litres without issuing or consuming fuel or making usable stock::",
+      "file": "purchasing.spec.ts",
+      "title": "fuel receipt uses measured litres without issuing or consuming fuel or making usable stock",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::read-only and capability loss cannot accept purchasing actions::",
+      "file": "purchasing.spec.ts",
+      "title": "read-only and capability loss cannot accept purchasing actions",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::I: schema6 retains accepted refund and custody without hydration write; action writes7 and reset is confirmed::",
+      "file": "purchasing.spec.ts",
+      "title": "I: schema6 retains accepted refund and custody without hydration write; action writes7 and reset is confirmed",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "purchasing.spec.ts::screens, filters, navigation and compact tables render at1024 and390 without page overflow or exceptions::",
+      "file": "purchasing.spec.ts",
+      "title": "screens, filters, navigation and compact tables render at1024 and390 without page overflow or exceptions",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::A: source-derived overview and three owning-module drill-downs preserve custom reporting dates::",
+      "file": "reporting.spec.ts",
+      "title": "A: source-derived overview and three owning-module drill-downs preserve custom reporting dates",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::B:142 gross/3fee/139 settlement stays one transfer and does not create a second sale::",
+      "file": "reporting.spec.ts",
+      "title": "B:142 gross/3fee/139 settlement stays one transfer and does not create a second sale",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::C: paid subscription unknown amount, four entitlements and two fulfilled services remain separate from earned revenue::",
+      "file": "reporting.spec.ts",
+      "title": "C: paid subscription unknown amount, four entitlements and two fulfilled services remain separate from earned revenue",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::D: salary2850 terms/1700paid/1150outstanding and supplier sources are not duplicate expenses::",
+      "file": "reporting.spec.ts",
+      "title": "D: salary2850 terms/1700paid/1150outstanding and supplier sources are not duplicate expenses",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::E: fuel20L issued is not consumption and minus2L variance has no recognised financial loss::",
+      "file": "reporting.spec.ts",
+      "title": "E: fuel20L issued is not consumption and minus2L variance has no recognised financial loss",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::F: actual pending adjustment, accepted mapping once, preserved original180 amount and traceable reversal::",
+      "file": "reporting.spec.ts",
+      "title": "F: actual pending adjustment, accepted mapping once, preserved original180 amount and traceable reversal",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::G: stale competing proposal and rejected review retain accepted classification and money::",
+      "file": "reporting.spec.ts",
+      "title": "G: stale competing proposal and rejected review retain accepted classification and money",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::H: incomplete or empty selected period never fabricates recognised revenue, consumption or complete profit::",
+      "file": "reporting.spec.ts",
+      "title": "H: incomplete or empty selected period never fabricates recognised revenue, consumption or complete profit",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::I: filtered report chart/table share source rows and an actual CSV download contains the selected records::",
+      "file": "reporting.spec.ts",
+      "title": "I: filtered report chart/table share source rows and an actual CSV download contains the selected records",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::J: accepted500 transfer is paired and conserved without appearing as income or operating expense::",
+      "file": "reporting.spec.ts",
+      "title": "J: accepted500 transfer is paired and conserved without appearing as income or operating expense",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::K: schema10 migration does not write on hydration; accepted mapping saves11, refresh and confirmed reset are coherent::",
+      "file": "reporting.spec.ts",
+      "title": "K: schema10 migration does not write on hydration; accepted mapping saves11, refresh and confirmed reset are coherent",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::read-only reports hide payroll/fuel and cannot approve adjustments or export restricted evidence::",
+      "file": "reporting.spec.ts",
+      "title": "read-only reports hide payroll/fuel and cannot approve adjustments or export restricted evidence",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::failed approval save keeps pending proposal and retries the same reviewed mapping once::",
+      "file": "reporting.spec.ts",
+      "title": "failed approval save keeps pending proposal and retries the same reviewed mapping once",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::CSV text quoting and formula protection survive a real browser export of an arbitrary draft source::",
+      "file": "reporting.spec.ts",
+      "title": "CSV text quoting and formula protection survive a real browser export of an arbitrary draft source",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "reporting.spec.ts::all five primaries and compact source columns remain usable at1024 and390 without page overflow::",
+      "file": "reporting.spec.ts",
+      "title": "all five primaries and compact source columns remain usable at1024 and390 without page overflow",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::A: create uncalculated period draft, retain it after refresh and reject overlapping employee periods::",
+      "file": "treasury.spec.ts",
+      "title": "A: create uncalculated period draft, retain it after refresh and reject overlapping employee periods",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::B/G: Yaw1500+100+50 yields1650,500 confirmation leaves1150 once and shares employee/cashbook sources::",
+      "file": "treasury.spec.ts",
+      "title": "B/G: Yaw1500+100+50 yields1650,500 confirmation leaves1150 once and shares employee/cashbook sources",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::C: proposed correction preserves original1700/current1650, original correction cannot run twice::",
+      "file": "treasury.spec.ts",
+      "title": "C: proposed correction preserves original1700/current1650, original correction cannot run twice",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::D: advance300, pending recovery then separately confirmed100 gives200 without salary deduction::",
+      "file": "treasury.spec.ts",
+      "title": "D: advance300, pending recovery then separately confirmed100 gives200 without salary deduction",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::E/I: float200 with uncertain spend then supported120 and return50 leaves30 without duplicate cost or money outflow::",
+      "file": "treasury.spec.ts",
+      "title": "E/I: float200 with uncertain spend then supported120 and return50 leaves30 without duplicate cost or money outflow",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::F:500 MoMo-to-bank transfer has paired legs and conserves aggregate; repeat creates no second move::",
+      "file": "treasury.spec.ts",
+      "title": "F:500 MoMo-to-bank transfer has paired legs and conserves aggregate; repeat creates no second move",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::G/H: supplier2000 and settlement139 cashbook links retain payable,fees and customer sales without reposting::",
+      "file": "treasury.spec.ts",
+      "title": "G/H: supplier2000 and settlement139 cashbook links retain payable,fees and customer sales without reposting",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::I: failed salary and pending/failed transfer preserve confirmed balances; reviewed retry succeeds::",
+      "file": "treasury.spec.ts",
+      "title": "I: failed salary and pending/failed transfer preserve confirmed balances; reviewed retry succeeds",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::account-only access masks payroll identities and cannot open payroll or accept actions::",
+      "file": "treasury.spec.ts",
+      "title": "account-only access masks payroll identities and cannot open payroll or accept actions",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::unmatched source account allocation has one money effect and no repeated expense payment::",
+      "file": "treasury.spec.ts",
+      "title": "unmatched source account allocation has one money effect and no repeated expense payment",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::cash proposals remain pending until explicit owner-funding case confirmation; not customer revenue::",
+      "file": "treasury.spec.ts",
+      "title": "cash proposals remain pending until explicit owner-funding case confirmation; not customer revenue",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::J: schema7 migration retains all earlier accepted sources without hydration writes, saves8 and confirmed reset restores coherent fixtures::",
+      "file": "treasury.spec.ts",
+      "title": "J: schema7 migration retains all earlier accepted sources without hydration writes, saves8 and confirmed reset restores coherent fixtures",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::unconfigured account opening stays unknown and blocks outgoing transfer without inventing zero money::",
+      "file": "treasury.spec.ts",
+      "title": "unconfigured account opening stays unknown and blocks outgoing transfer without inventing zero money",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "treasury.spec.ts::four primaries and compact scrolled data tables render at1024 and390; filters retain source context::",
+      "file": "treasury.spec.ts",
+      "title": "four primaries and compact scrolled data tables render at1024 and390; filters retain source context",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::A: employee/Driver identity and contact edits stay connected without rewriting pay or assigned work::",
+      "file": "workforce.spec.ts",
+      "title": "A: employee/Driver identity and contact edits stay connected without rewriting pay or assigned work",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::B/H: new employee validates fields/contact, persists, grants no Driver access, and confirmed reset restores relationships::",
+      "file": "workforce.spec.ts",
+      "title": "B/H: new employee validates fields/contact, persists, grants no Driver access, and confirmed reset restores relationships",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::C/D: maintenance restriction blocks Dispatch; recovery requires completed maintenance and retains all customer work::",
+      "file": "workforce.spec.ts",
+      "title": "C/D: maintenance restriction blocks Dispatch; recovery requires completed maintenance and retains all customer work",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::E: accepted booking assignment resolves identically in Booking, Dispatch, Routes, Driver and Vehicle details::",
+      "file": "workforce.spec.ts",
+      "title": "E: accepted booking assignment resolves identically in Booking, Dispatch, Routes, Driver and Vehicle details",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::F: duplicate registration and invalid/unconfigured vehicle assignments are blocked::",
+      "file": "workforce.spec.ts",
+      "title": "F: duplicate registration and invalid/unconfigured vehicle assignments are blocked",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::G: B05 20L issue is not consumption and unknown vehicle fuel types remain unknown::",
+      "file": "workforce.spec.ts",
+      "title": "G: B05 20L issue is not consumption and unknown vehicle fuel types remain unknown",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::employment status separately blocks new Driver work and retains explicit authorisation and history::",
+      "file": "workforce.spec.ts",
+      "title": "employment status separately blocks new Driver work and retains explicit authorisation and history",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::schema3 accepted customer/custody/pricing data migrates without hydration writes and later saves schema6::",
+      "file": "workforce.spec.ts",
+      "title": "schema3 accepted customer/custody/pricing data migrates without hydration writes and later saves schema6",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::restricted personnel/pay/fuel, failed save and session recovery preserve accepted data and destination::",
+      "file": "workforce.spec.ts",
+      "title": "restricted personnel/pay/fuel, failed save and session recovery preserve accepted data and destination",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::dated restrictions block the selected booking window; switching back to all dates ignores hidden blank times::",
+      "file": "workforce.spec.ts",
+      "title": "dated restrictions block the selected booking window; switching back to all dates ignores hidden blank times",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    },
+    {
+      "key": "workforce.spec.ts::all four primaries have readable controls at 1024px without page overflow::",
+      "file": "workforce.spec.ts",
+      "title": "all four primaries have readable controls at 1024px without page overflow",
+      "status": "expected",
+      "lastOutcome": "passed",
+      "run": "browser-full-results.json"
+    }
+  ],
+  "persistence": {
+    "key": "dumpiit.admin.synthetic.v1",
+    "schema": 11,
+    "from": 10,
+    "hydrationWrite": false,
+    "newPersistedField": "reportingEvents, initially empty",
+    "copiedReportTotals": false
+  },
+  "previews": {
+    "total": 29,
+    "openedAndInspected": 19,
+    "index": "preview-inspection.json"
+  },
+  "csv": [
+    {
+      "name": "A64-filtered-fuel.csv",
+      "sha256": "e8680c35a13df0747c7aea26d58edac1f89fd2176a692eb0afbaed814723a8d3",
+      "bytes": 744,
+      "contentsVerifiedInChrome": true
+    },
+    {
+      "name": "A64-safe-draft-text.csv",
+      "sha256": "c98c29e9b406b9df092e8967f83ad4c141689764990f110aea84fa8b156f975e",
+      "bytes": 736,
+      "contentsVerifiedInChrome": true
+    }
+  ],
+  "preservation": {
+    "checked": 2731,
+    "changed": [],
+    "time": "2026-11-27T17:13:02.954Z",
+    "scope": "Original native FigCraft documents, reusable assets, references and existing exports; installation, connection and unsaved FigCraft work not modified."
+  },
+  "catalogueImagesIdentical": true,
+  "sourceHashes": [
+    {
+      "path": "packages/domain/src/reporting.ts",
+      "sha256": "55e361a6810b44ed66c418aafd5c7501e0a8f0e2fd303f023de5d52dd2bd3d5b"
+    },
+    {
+      "path": "packages/domain/src/business.ts",
+      "sha256": "8d1aad6ff53989e871ef92db029513959032cd17604c184dffbab44e4e103809"
+    },
+    {
+      "path": "apps/admin/src/pages/Reporting.tsx",
+      "sha256": "555fb51b42d12bbeea65e8758fc08c575216022969460e9994d4ecf24b35d45a"
+    },
+    {
+      "path": "apps/admin/src/data/persistence.ts",
+      "sha256": "e0a629897f982a83ed95508951564a130c58e3a6ca4a834a77336bce62fc82e1"
+    },
+    {
+      "path": "apps/admin/src/test/reporting.test.ts",
+      "sha256": "77039a0c988d91ae8660dcdad76614fc63528644122f06d496a6043d9bb0ef00"
+    },
+    {
+      "path": "apps/admin/e2e/reporting.spec.ts",
+      "sha256": "3bc43a6f072aa516766281587a033765f2a7a93acb9fb6bb2226b94d18df6248"
+    },
+    {
+      "path": "apps/admin/e2e/fuel.spec.ts",
+      "sha256": "5bf6767b03e6da02d4e5785dc092f70c8a98ad17482b4f4058ca0a89bd884036"
+    },
+    {
+      "path": "apps/admin/e2e/purchasing.spec.ts",
+      "sha256": "deb393996f1d8fa14931cfa9776af8ef122d98e201db516401211fbe032d1ce2"
+    }
+  ],
+  "remaining": [
+    "Owner functional review",
+    "O1–O8, especially O7 recognition, costing, opening balances and allocation",
+    "General approval/staff authority and actual vehicle fuel configuration",
+    "Historical complete FigCraft acceptance BLOCKED",
+    "Existing Vite500kB minified-chunk advisory; broad optimisation deferred"
+  ],
+  "notRun": [
+    "Native mobile/runtime",
+    "OS-keyboard",
+    "Screen-reader",
+    "FigCraft playback",
+    "Real financial/provider/accounting/security operations"
+  ],
+  "stop": "A64. A65 onward, mobile/public, backend/database/providers/live operations and production held."
+}

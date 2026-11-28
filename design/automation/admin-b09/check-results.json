@@ -1,0 +1,159 @@
+{
+  "scope": "Actual inspected native actions; no artificial afterDelay tick between in-place/return actions",
+  "checks": 38,
+  "passed": 38,
+  "results": [
+    {
+      "name": "Salary pending retains unpaid obligation and account balance",
+      "pass": true
+    },
+    {
+      "name": "Partial salary confirmed once;500 paid,1150 due; existing obligation count unchanged",
+      "pass": true
+    },
+    {
+      "name": "Repeated salary confirmation cannot create a second settlement",
+      "pass": true
+    },
+    {
+      "name": "Existing payment reference rejects another salary effect",
+      "pass": true
+    },
+    {
+      "name": "Missing salary reference retains draft and no payment",
+      "pass": true
+    },
+    {
+      "name": "Overpayment and nonpositive salary amount rejected",
+      "pass": true
+    },
+    {
+      "name": "Full salary uses remaining balance without another salary obligation",
+      "pass": true
+    },
+    {
+      "name": "Failed salary keeps balances and evidence; retained retry settles once",
+      "pass": true
+    },
+    {
+      "name": "Unapproved salary cannot pay; authorised case records the obligation before payment",
+      "pass": true
+    },
+    {
+      "name": "Unapproved adjustment leaves agreed obligation and wages unchanged",
+      "pass": true
+    },
+    {
+      "name": "No arrangement or unverified March period creates no payable salary",
+      "pass": true
+    },
+    {
+      "name": "Period draft requires reason and creates no obligation or payment",
+      "pass": true
+    },
+    {
+      "name": "Advance approval and pending issue do not yet change cash or owed amount",
+      "pass": true
+    },
+    {
+      "name": "Advance issue300 then100 voluntary recovery leaves200 owed and wages unchanged",
+      "pass": true
+    },
+    {
+      "name": "Repeated issue and recovery confirmations keep one accepted identity",
+      "pass": true
+    },
+    {
+      "name": "Repayment uses reviewed amount even if an input is altered while pending",
+      "pass": true
+    },
+    {
+      "name": "Float links existing120 spend plus50 cash return;30 remains without new expense",
+      "pass": true
+    },
+    {
+      "name": "Float repeated source rejects a second returned cash effect",
+      "pass": true
+    },
+    {
+      "name": "Internal transfer pending changes neither account",
+      "pass": true
+    },
+    {
+      "name": "Confirmed500 MoMo-to-bank transfer balances both legs and conserves company money",
+      "pass": true
+    },
+    {
+      "name": "Failed transfer retains evidence; retry applies once",
+      "pass": true
+    },
+    {
+      "name": "Unmatched transfer has no balance effect and stays for reconciliation",
+      "pass": true
+    },
+    {
+      "name": "Repeated transfer confirmation and reused reference cannot duplicate movement",
+      "pass": true
+    },
+    {
+      "name": "Missing reference, same account, insufficient funds and unconfigured opening block transfer",
+      "pass": true
+    },
+    {
+      "name": "Account selection and direction filter preserve matching transaction context",
+      "pass": true
+    },
+    {
+      "name": "Owner cash source is recorded once without a customer sale or expense",
+      "pass": true
+    },
+    {
+      "name": "Read-only and employee-only scopes cannot expose or mutate sensitive payroll",
+      "pass": true
+    },
+    {
+      "name": "Revoked financial authority at confirmation prevents salary effect",
+      "pass": true
+    },
+    {
+      "name": "Sequential salary, advance/recovery and transfer retain one shared ledger",
+      "pass": true
+    },
+    {
+      "name": "Denied-access dialog has an unconditional escape",
+      "pass": true
+    },
+    {
+      "name": "January navigation cannot overwrite February source history",
+      "pass": true
+    },
+    {
+      "name": "Accounts read without payroll read masks employee source identity",
+      "pass": true
+    },
+    {
+      "name": "Period approval and payment labels match their underlying records",
+      "pass": true
+    },
+    {
+      "name": "Transfer evidence and confirmation controls acknowledge retained input",
+      "pass": true
+    },
+    {
+      "name": "Failed-state export snapshots stay frozen after later retries",
+      "pass": true
+    },
+    {
+      "name": "Empty reference fields display required placeholders while retaining empty validation values",
+      "pass": true
+    },
+    {
+      "name": "Account basis captions remain true after movements and unknown openings",
+      "pass": true
+    },
+    {
+      "name": "Duplicate recovery opens the accepted transfer record with confirmed status",
+      "pass": true
+    }
+  ]
+}

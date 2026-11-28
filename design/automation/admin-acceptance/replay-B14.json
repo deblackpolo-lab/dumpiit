@@ -1,0 +1,143 @@
+{
+  "passed": 33,
+  "total": 34,
+  "checks": [
+    {
+      "name": "A permission proposal can cancel without changing access",
+      "pass": true
+    },
+    {
+      "name": "A cancellation is attributable and preserves the existing Driver grant",
+      "pass": true
+    },
+    {
+      "name": "B revocation changes only app access, preserves work and records, appends audit",
+      "pass": true
+    },
+    {
+      "name": "Unknown staff authority remains pending approval",
+      "pass": true
+    },
+    {
+      "name": "Access failure retains reason and repeat-safe retry",
+      "pass": true
+    },
+    {
+      "name": "Expired invitation draft creates no employee or authority",
+      "pass": true
+    },
+    {
+      "name": "Audit category actually filters row visibility",
+      "pass": true
+    },
+    {
+      "name": "Audit export preview preserves restricted columns",
+      "pass": true
+    },
+    {
+      "name": "Restricted audit source masks facts and evidence",
+      "pass": true
+    },
+    {
+      "name": "Unavailable audit source stays unavailable",
+      "pass": true
+    },
+    {
+      "name": "Audit is read-only and exposes no original-record editor",
+      "pass": true
+    },
+    {
+      "name": "F configuration draft reviews impact then confirms and appends audit",
+      "pass": true
+    },
+    {
+      "name": "Config failure retains draft and same-proposal retry",
+      "pass": true
+    },
+    {
+      "name": "C duplicate/invalid import rows are explicit, skipped/rejected and not silently accepted",
+      "pass": true
+    },
+    {
+      "name": "Import review cannot skip explicit rejected-row acknowledgement",
+      "pass": true
+    },
+    {
+      "name": "Employee import matches Yaw as one person and grants no Driver authority",
+      "pass": true
+    },
+    {
+      "name": "Failed import retains batch and retry is repeat-safe",
+      "pass": true
+    },
+    {
+      "name": "D background retry has pending/in-progress/evidence result with no duplicate effect",
+      "pass": true
+    },
+    {
+      "name": "Background retry failure retains key and reason",
+      "pass": true
+    },
+    {
+      "name": "Uncertain payment / offline source cannot blind retry 2",
+      "pass": true
+    },
+    {
+      "name": "Uncertain payment / offline source cannot blind retry 3",
+      "pass": true
+    },
+    {
+      "name": "E failed media cleanup preserves accepted collection and separately tracks cache",
+      "pass": true
+    },
+    {
+      "name": "Cleanup failed attempt stays failed and retries same event",
+      "pass": true
+    },
+    {
+      "name": "All cleanup complete requires original, derivative and device acknowledgements",
+      "pass": true
+    },
+    {
+      "name": "Missing cleanup source cannot confirm a retry",
+      "pass": true
+    },
+    {
+      "name": "Screen 70 contextual loading / empty / failure / no-results / denied",
+      "pass": true
+    },
+    {
+      "name": "Screen 71 contextual loading / empty / failure / no-results / denied",
+      "pass": true
+    },
+    {
+      "name": "Screen 72 contextual loading / empty / failure / no-results / denied",
+      "pass": true
+    },
+    {
+      "name": "Screen 73 contextual loading / empty / failure / no-results / denied",
+      "pass": true
+    },
+    {
+      "name": "Screen 74 contextual loading / empty / failure / no-results / denied",
+      "pass": true
+    },
+    {
+      "name": "Screen 75 contextual loading / empty / failure / no-results / denied",
+      "pass": true
+    },
+    {
+      "name": "Read-only imports mutation controls unavailable",
+      "pass": true
+    },
+    {
+      "name": "Dirty permission draft offers keep/edit/discard",
+      "pass": true
+    },
+    {
+      "name": "All actual action references resolve and important workflows are reachable",
+      "pass": false,
+      "error": "The expression evaluated to a falsy value:\n\n  assert(ids.has(a.dest))\n"
+    }
+  ]
+}

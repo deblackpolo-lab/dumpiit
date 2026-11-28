@@ -1,0 +1,92 @@
+{
+  "id": "A38",
+  "route": "/reconciliation",
+  "heading": "Payment reconciliation",
+  "text": "Payment reconciliation16 Feb · Spintex / Baatsona · Updated 10:40PaymentsRefundsReconciliationOpen business cashbookSearch payment, settlement or provider referenceStatusAll statesMatchedUnresolvedDateClearSettlement / source paymentsGross / feesExpected transferMatch stateDestination / dateActionSET-DEMO-01PAY-B01-03 + PAY-DEMO-FULL-07GH₵142.00Fees GH₵3.00GH₵139.00Matched · transfer onlyBANK-DEMO-A2027-02-16Open settlement SET-DEMO-01SET-DEMO-02PAY-B01-06GH₵20.00Fees GH₵0.50GH₵19.50Unmatched evidenceMOMO-DEMO-B2027-02-16Open settlement SET-DEMO-02SET-DEMO-03PAY-B01-04GH₵20.00Fees Amount not recordedAmount not recordedFee/net unresolvedBANK-DEMO-A2027-02-16Open settlement SET-DEMO-03Statement evidenceEvidence / provider referenceStatement amountEligible settlementAccepted allocationUnmatched evidenceBANK-DEMO-01PS-PAYOUT-DEMO-01GH₵139.00SET-DEMO-01GH₵139.00GH₵0.00MOMO-DEMO-02APS-PAYOUT-DEMO-02GH₵18.50SET-DEMO-02GH₵0.00GH₵18.50MOMO-DEMO-02BPS-PAYOUT-DEMO-02GH₵19.50SET-DEMO-02GH₵0.00GH₵19.50MOMO-SPLIT-02APS-PAYOUT-DEMO-02GH₵10.00SET-DEMO-02GH₵0.00GH₵10.00MOMO-SPLIT-02BPS-PAYOUT-DEMO-02GH₵9.50SET-DEMO-02GH₵0.00GH₵9.50Payment evidence reviewPAY-REN-AMA01 · Pending verificationPAY-PEND-07 · Pending verificationPAY-INIT-07 · InitiatedPAY-FAIL-07 · FailedPAY-VERIFY-07 · Pending verificationPAY-UNRESOLVED-07 · Verification unresolvedDuplicate provider observations remain linked to their original commercial payment. Matching a payout is not additional earned revenue or bank verification.",
+  "buttons": [
+    {
+      "text": "Clear",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Payments",
+      "href": "/payments"
+    },
+    {
+      "text": "Refunds",
+      "href": "/refunds"
+    },
+    {
+      "text": "Reconciliation",
+      "href": "/reconciliation"
+    },
+    {
+      "text": "Open business cashbook",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Open settlement SET-DEMO-01",
+      "href": "/settlements/SET-DEMO-01"
+    },
+    {
+      "text": "Open settlement SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "Open settlement SET-DEMO-03",
+      "href": "/settlements/SET-DEMO-03"
+    },
+    {
+      "text": "SET-DEMO-01",
+      "href": "/settlements/SET-DEMO-01"
+    },
+    {
+      "text": "SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "SET-DEMO-02",
+      "href": "/settlements/SET-DEMO-02"
+    },
+    {
+      "text": "PAY-REN-AMA01",
+      "href": "/payments/PAY-REN-AMA01"
+    },
+    {
+      "text": "PAY-PEND-07",
+      "href": "/payments/PAY-PEND-07"
+    },
+    {
+      "text": "PAY-INIT-07",
+      "href": "/payments/PAY-INIT-07"
+    },
+    {
+      "text": "PAY-FAIL-07",
+      "href": "/payments/PAY-FAIL-07"
+    },
+    {
+      "text": "PAY-VERIFY-07",
+      "href": "/payments/PAY-VERIFY-07"
+    },
+    {
+      "text": "PAY-UNRESOLVED-07",
+      "href": "/payments/PAY-UNRESOLVED-07"
+    }
+  ],
+  "inputs": 3,
+  "rows": 8,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

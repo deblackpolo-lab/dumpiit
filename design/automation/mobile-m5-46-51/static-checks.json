@@ -1,0 +1,127 @@
+{
+  "method": "Read-only evaluation of saved native action AST, not actual FigCraft playback, device, GPS, QR camera, OS-keyboard, screen-reader or provider testing.",
+  "results": [
+    {
+      "name": "45 accepted Customer primary roots and exactly six authorised Driver mains exist",
+      "result": "PASS",
+      "detail": {
+        "customer": 45,
+        "driver": 6
+      }
+    },
+    {
+      "name": "Welcome Driver choice does not grant staff permissions",
+      "result": "PASS",
+      "detail": 1893
+    },
+    {
+      "name": "Authorised staff gate opens Today; revoked role denies work",
+      "result": "PASS",
+      "detail": 46479
+    },
+    {
+      "name": "All 44 required state entries are reachable with explicit synthetic context",
+      "result": "PASS",
+      "detail": 44
+    },
+    {
+      "name": "Assigned list filters keep only the relevant owned assigned work",
+      "result": "PASS",
+      "detail": "5 all /2 collection /3 movements /2 completed"
+    },
+    {
+      "name": "Map selection preserves Ama address and external navigation destination",
+      "result": "PASS",
+      "detail": {
+        "external": "https://www.google.com/maps/dir/?api=1&destination=22%20Baatsona%20Road%2C%20Spintex%2C%20Ghana"
+      }
+    },
+    {
+      "name": "Map to Job Details Back returns to map with the same selected stop",
+      "result": "PASS",
+      "detail": 45987
+    },
+    {
+      "name": "Arrival is required and identification does not record collection",
+      "result": "PASS",
+      "detail": {
+        "identified": true,
+        "recorded": false
+      }
+    },
+    {
+      "name": "Both assigned bins can be identified and separately emptied; no Customer business state changes",
+      "result": "PASS",
+      "detail": {
+        "recorded": 2,
+        "serviced": 2,
+        "customerStateUnchanged": true
+      }
+    },
+    {
+      "name": "Partial collection records two outcomes and one serviced bin; Back retains progress",
+      "result": "PASS",
+      "detail": "COL-M5-01"
+    },
+    {
+      "name": "Wrong, unknown and duplicate IDs cannot add service quantity",
+      "result": "PASS",
+      "detail": "guarded"
+    },
+    {
+      "name": "Manual empty Check bin ID is disabled, and camera-denied manual recovery works",
+      "result": "PASS",
+      "detail": "No camera service required by prototype fallback"
+    },
+    {
+      "name": "Save failure recovers through Retry without discarding valid outcomes",
+      "result": "PASS",
+      "detail": "1 of 2 bins recorded"
+    },
+    {
+      "name": "Offline saves only a draft and leaves all Customer state unchanged",
+      "result": "PASS",
+      "detail": "local draft / not submitted"
+    },
+    {
+      "name": "Changed/unsafe/access observations do not set a price or finalise pickup",
+      "result": "PASS",
+      "detail": "No Customer/pricing/physical completion writes"
+    },
+    {
+      "name": "Next-step action stops at an explicit non-primary authoring boundary",
+      "result": "PASS",
+      "detail": "52 and later remain held"
+    },
+    {
+      "name": "Location-denied settings recovery is location-specific and keeps assigned-address navigation",
+      "result": "PASS",
+      "detail": "GPS-independent assigned address"
+    },
+    {
+      "name": "Return-only, retrieval-only and combined variants preserve distinct responsibilities",
+      "result": "PASS",
+      "detail": "No new paid collection, charge or entitlement deduction"
+    },
+    {
+      "name": "No-washing variant excludes washing tasks; completed-media variant is unavailable",
+      "result": "PASS",
+      "detail": "Conditional purchased work and media lifecycle preserved"
+    },
+    {
+      "name": "Customer verification illustration/check automatically enters empty Home, with no paid services",
+      "result": "PASS",
+      "detail": "Illustration -> green check -> automatic empty Home"
+    },
+    {
+      "name": "Reduced-motion and enlarged static success retain fallback and automatic Home",
+      "result": "PASS",
+      "detail": 4
+    },
+    {
+      "name": "All prototype destination IDs exist",
+      "result": "PASS",
+      "detail": 0
+    }
+  ]
+}

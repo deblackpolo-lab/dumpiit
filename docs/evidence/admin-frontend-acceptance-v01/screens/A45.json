@@ -1,0 +1,74 @@
+{
+  "id": "A45",
+  "route": "/purchases/PO-BIN-DEMO-02",
+  "heading": "Purchase details and goods receipt",
+  "text": "Purchase details and goods receipt17 Feb · Spintex / Baatsona · Updated 10:40ExpensesSuppliersPurchasesBack to purchasesRelated inventory sourcesView accepted receipt quantities in stockNo additional cost, employee liability or substitute physical custody.PO-BIN-DEMO-02SupplierTema Container WorksOrder valueGH₵12,000.00Order statusDraftDate2027-02-17Source noteB08 synthetic source; O6/O7 authority and accounting treatment unresolvedEdit draft orderRecord goods receiptOrder action reasonReview submissionReview test-only approvalReview cancellationItem / unit / treatmentOrderedDeliveredRejectedAcceptedUndeliveredOrder valueMedium reusable bins · receiving studyBIN-02 · bins · Company bin · costing pending O7100000100GH₵12,000.00Accepted receipt sourcesRecord supplier invoiceInvoice referenceInvoice amount GH₵Invoice evidenceInvoice reasonReview unverified invoiceNew evidence remains unverified; no new payable approval policy is configured.Purchasing activity historyRetained original B08 synthetic sourcePO-BIN-DEMO-02 · PO-BIN-DEMO-02Investigation / proposed correctionPurchasing investigation noteReview investigation",
+  "buttons": [
+    {
+      "text": "Edit draft order",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record goods receipt",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review submission",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review test-only approval",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review cancellation",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review unverified invoice",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review investigation",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Expenses",
+      "href": "/expenses"
+    },
+    {
+      "text": "Suppliers",
+      "href": "/suppliers"
+    },
+    {
+      "text": "Purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "Back to purchases",
+      "href": "/purchases"
+    },
+    {
+      "text": "View accepted receipt quantities in stock",
+      "href": "/stock-movements?order=PO-BIN-DEMO-02"
+    },
+    {
+      "text": "Tema Container Works",
+      "href": "/suppliers/SUP-DEMO-01"
+    }
+  ],
+  "inputs": 6,
+  "rows": 1,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

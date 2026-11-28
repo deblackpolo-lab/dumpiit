@@ -1,0 +1,73 @@
+{
+  "method": "Saved FigCraft action-graph simulation, not application/browser/native-runtime tests",
+  "results": [
+    {
+      "name": "Confirmed-collection KPI excludes paid/service-resolution record",
+      "pass": true
+    },
+    {
+      "name": "Unassigned queue opens exact accepted booking and selects it for dispatch",
+      "pass": true
+    },
+    {
+      "name": "Incomplete assignment has no work effect",
+      "pass": true
+    },
+    {
+      "name": "Unavailable vehicle cannot confirm",
+      "pass": true
+    },
+    {
+      "name": "Revoked company driver cannot confirm",
+      "pass": true
+    },
+    {
+      "name": "Save failure retains selected job/resources and retries once",
+      "pass": true
+    },
+    {
+      "name": "Partial bulk result leaves second booking eligible and separate",
+      "pass": true
+    },
+    {
+      "name": "Manual reorder changes Adjoa/Esi order with no outcome completion",
+      "pass": true
+    },
+    {
+      "name": "Search shortcut graph destination is in B01",
+      "pass": true
+    },
+    {
+      "name": "Expired session resumes allowed route and retains work",
+      "pass": true
+    },
+    {
+      "name": "Unauthorised Admin entry never grants access",
+      "pass": true
+    },
+    {
+      "name": "Completed pickup has unavailable media and owed original return",
+      "pass": true
+    },
+    {
+      "name": "Accepted sample itemisation and version persist independently of assignment",
+      "pass": true
+    },
+    {
+      "name": "Booking load Retry retains filters and query",
+      "pass": true
+    },
+    {
+      "name": "Required recovery controls have an action",
+      "pass": true
+    },
+    {
+      "name": "Clear filters resets query/filter labels together with values",
+      "pass": true
+    },
+    {
+      "name": "All links target existing B01 nodes",
+      "pass": true
+    }
+  ]
+}

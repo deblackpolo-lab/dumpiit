@@ -1,0 +1,137 @@
+{
+  "source": "SPF-01|2027-02-15|DRV-007|GA-2418-24",
+  "destination": "SPF-02|2027-02-15|DRV-008|GA-3260-24",
+  "sourceOrder": [
+    "COL-M5-01",
+    "COL-M5-04"
+  ],
+  "destinationOrder": [
+    "COL-B01-04",
+    "COL-B01-05",
+    "COL-B01-03"
+  ],
+  "assignments": [
+    {
+      "id": "ASG-M5-COMPLETED",
+      "bookingIds": [
+        "COL-M5-01",
+        "COL-M5-04"
+      ],
+      "driverId": "DRV-007",
+      "vehicleId": "GA-2418-24",
+      "date": "2027-02-15",
+      "start": 480,
+      "end": 720,
+      "routeId": "SPF-01"
+    },
+    {
+      "id": "ASG-B01-KWESI",
+      "bookingIds": [
+        "COL-B01-04"
+      ],
+      "driverId": "DRV-008",
+      "vehicleId": "GA-3260-24",
+      "date": "2027-02-15",
+      "start": 540,
+      "end": 720,
+      "routeId": "SPF-02"
+    },
+    {
+      "id": "c940445c-0263-4e0e-8f49-73af1a441540",
+      "bookingIds": [
+        "COL-B01-03",
+        "COL-B01-05"
+      ],
+      "driverId": "DRV-007",
+      "vehicleId": "GA-2418-24",
+      "date": "2027-02-15",
+      "start": 540,
+      "end": 720,
+      "routeId": "SPF-01"
+    },
+    {
+      "id": "2d837d16-4172-4ba9-8a51-8d2f9fad1b4e",
+      "bookingIds": [
+        "COL-B01-03"
+      ],
+      "driverId": "DRV-008",
+      "vehicleId": "GA-3260-24",
+      "date": "2027-02-15",
+      "start": 540,
+      "end": 720,
+      "routeId": "SPF-02",
+      "previousAssignmentId": "c940445c-0263-4e0e-8f49-73af1a441540",
+      "reason": "Reviewed synthetic replacement; retain customer, progress and physical obligations.",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:05.000Z",
+      "outcome": "Accepted",
+      "auditId": "2d837d16-4172-4ba9-8a51-8d2f9fad1b4e"
+    },
+    {
+      "id": "79767e39-2235-4dd3-8847-e8eaff44fe0d",
+      "bookingIds": [
+        "COL-B01-05"
+      ],
+      "driverId": "DRV-008",
+      "vehicleId": "GA-3260-24",
+      "date": "2027-02-15",
+      "start": 540,
+      "end": 720,
+      "routeId": "SPF-02",
+      "previousAssignmentId": "c940445c-0263-4e0e-8f49-73af1a441540",
+      "reason": "Reviewed synthetic replacement; retain customer, progress and physical obligations.",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:06.000Z",
+      "outcome": "Accepted",
+      "auditId": "79767e39-2235-4dd3-8847-e8eaff44fe0d"
+    }
+  ],
+  "orders": [
+    {
+      "id": "b508c5e6-c19c-4cce-94f1-3e46d11d5a22",
+      "routeKey": "SPF-01|2027-02-15|DRV-007|GA-2418-24",
+      "bookingIds": [
+        "COL-M5-01",
+        "COL-M5-04",
+        "COL-B01-05",
+        "COL-B01-03"
+      ],
+      "assignmentIds": [
+        "ASG-M5-COMPLETED",
+        "ASG-M5-COMPLETED",
+        "c940445c-0263-4e0e-8f49-73af1a441540",
+        "c940445c-0263-4e0e-8f49-73af1a441540"
+      ],
+      "previousOrderId": null,
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:04.000Z",
+      "reason": "Reviewed manual order within the accepted booked window.",
+      "outcome": "Accepted",
+      "auditId": "b508c5e6-c19c-4cce-94f1-3e46d11d5a22",
+      "seal": "ADM-ae8ea14e"
+    },
+    {
+      "id": "d25f57e6-3b9d-4bf1-a31d-4613d4796238",
+      "routeKey": "SPF-02|2027-02-15|DRV-008|GA-3260-24",
+      "bookingIds": [
+        "COL-B01-04",
+        "COL-B01-05",
+        "COL-B01-03"
+      ],
+      "assignmentIds": [
+        "ASG-B01-KWESI",
+        "79767e39-2235-4dd3-8847-e8eaff44fe0d",
+        "2d837d16-4172-4ba9-8a51-8d2f9fad1b4e"
+      ],
+      "previousOrderId": null,
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:07.000Z",
+      "reason": "Reviewed manual order within the accepted booked window.",
+      "outcome": "Accepted",
+      "auditId": "d25f57e6-3b9d-4bf1-a31d-4613d4796238",
+      "seal": "ADM-3a9d1637"
+    }
+  ],
+  "syntheticCompatibilityOnly": true,
+  "actualGAFuelEligibilityUnchanged": true
+}

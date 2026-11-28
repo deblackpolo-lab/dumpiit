@@ -1,0 +1,166 @@
+[
+  {
+    "name": "Exactly A56–A59 canonical names, four primaries and eight width studies",
+    "pass": true
+  },
+  {
+    "name": "Owner example60 received minus12 and8 issued gives40 office litres",
+    "pass": true
+  },
+  {
+    "name": "Paid purchase without received fuel leaves physical office stock0",
+    "pass": true
+  },
+  {
+    "name": "Receipt pending leaves0 stock; accepted measured60 adds once",
+    "pass": true
+  },
+  {
+    "name": "Partial40 of60 receipt credits measured40 only",
+    "pass": true
+  },
+  {
+    "name": "Receipt evidence and measurement confirmation are required",
+    "pass": true
+  },
+  {
+    "name": "Capacity exceeded rejected without stock",
+    "pass": true
+  },
+  {
+    "name": "Negative receipt rejected without stock",
+    "pass": true
+  },
+  {
+    "name": "Invalid receipt unit rejected without stock",
+    "pass": true
+  },
+  {
+    "name": "Unmeasured capacity rejected without stock",
+    "pass": true
+  },
+  {
+    "name": "Receipt failure retains litres/evidence and retries same reference once",
+    "pass": true
+  },
+  {
+    "name": "Issue pending retains60; accepted12 leaves48 and vehicle history12",
+    "pass": true
+  },
+  {
+    "name": "Two connected vehicle issues leave40 with separate source references",
+    "pass": true
+  },
+  {
+    "name": "Accepted issue replay and same reference do not duplicate litres",
+    "pass": true
+  },
+  {
+    "name": "Insufficient fuel prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Negative issue prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Incompatible type prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Unverified real fuel type prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Unavailable vehicle prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Missing driver prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Wrong issue unit prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Unavailable stock basis prevents confirmation",
+    "pass": true
+  },
+  {
+    "name": "Issue failure retry preserves source and avoids extra expense",
+    "pass": true
+  },
+  {
+    "name": "Shortage40/38 stays draft and submitted without changing40",
+    "pass": true
+  },
+  {
+    "name": "Unauthorised count adjustment is blocked",
+    "pass": true
+  },
+  {
+    "name": "Authorised shortage adjustment posts-2 once with history and no financial loss",
+    "pass": true
+  },
+  {
+    "name": "Rejected and stale counts do not overwrite stock",
+    "pass": true
+  },
+  {
+    "name": "Count failure retains reviewed authority and succeeds on retry",
+    "pass": true
+  },
+  {
+    "name": "Returned2 L conserves office plus vehicle custody",
+    "pass": true
+  },
+  {
+    "name": "Container transfer5 L preserves combined40 litres",
+    "pass": true
+  },
+  {
+    "name": "Correction appends linked reversal rather than deleting original issue",
+    "pass": true
+  },
+  {
+    "name": "Permission and Driver-only states hide office controls without granting authority",
+    "pass": true
+  },
+  {
+    "name": "Filtered no-results can clear without changing records",
+    "pass": true
+  },
+  {
+    "name": "Back navigation retains received and issued records",
+    "pass": true
+  },
+  {
+    "name": "Location scope hides second container and Clear restores it",
+    "pass": true
+  },
+  {
+    "name": "Unconfigured opening does not expose numeric available cells",
+    "pass": true
+  },
+  {
+    "name": "Receipt capacity rechecked at acceptance",
+    "pass": true
+  },
+  {
+    "name": "Receipt result replay preserves one accepted movement",
+    "pass": true
+  },
+  {
+    "name": "Matching physical count records zero variance without stock change",
+    "pass": true
+  },
+  {
+    "name": "Surplus measured42 against40 needs reviewed+2 adjustment",
+    "pass": true
+  },
+  {
+    "name": "Reported spill opens attributed investigation without stock or financial change",
+    "pass": true
+  }
+]

@@ -1,0 +1,444 @@
+{
+  "time": "2026-11-28T05:22:26.969Z",
+  "files": 9362,
+  "groups": {
+    "Documentation/tooling/root configuration": {
+      "files": 97,
+      "bytes": 1820794
+    },
+    "Application/domain/test/config source": {
+      "files": 125,
+      "bytes": 9400237
+    },
+    "Native FigCraft": {
+      "files": 80,
+      "bytes": 2528830198
+    },
+    "Original artwork/references": {
+      "files": 50,
+      "bytes": 21956437
+    },
+    "Design authoring/review evidence": {
+      "files": 3412,
+      "bytes": 474627892
+    },
+    "Historical design checkpoints": {
+      "files": 73,
+      "bytes": 3452522
+    },
+    "Design review exports": {
+      "files": 2631,
+      "bytes": 393429822
+    },
+    "Acceptance/repository evidence": {
+      "files": 2894,
+      "bytes": 306214494
+    }
+  },
+  "nonLfsBytes": 1210902198,
+  "regularOver100": [],
+  "nativeCount": 80,
+  "nativeBytes": 2528830198,
+  "native": [
+    {
+      "path": "design/DumpIt-Admin-Acceptance-v0.2.figcraft",
+      "bytes": 59539998,
+      "sha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded"
+    },
+    {
+      "path": "design/DumpIt-Admin-B01-A01-06-v0.1.figcraft",
+      "bytes": 2231203,
+      "sha256": "9854746378a191a6b74a5ea21807deac86749802fd29cdb91cfedb47e0af243f"
+    },
+    {
+      "path": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft",
+      "bytes": 3970981,
+      "sha256": "2db69ba8f361432036e63e9a43aaf2887ddd1fe82b9c16a952b2e3bfa9586e1a"
+    },
+    {
+      "path": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft",
+      "bytes": 30162492,
+      "sha256": "7e7ea49b3c8e4f2002d39e35f73fae3dc87206bec6f886e21d70daa3a42386ab"
+    },
+    {
+      "path": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft",
+      "bytes": 78309601,
+      "sha256": "ec9194d4c7bc39763bc0fe561fef33f23958a7bb25c759c41e8f871067f3a666"
+    },
+    {
+      "path": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft",
+      "bytes": 80972525,
+      "sha256": "008673963062040e97a6dbde5ad0862b0676ba8c6d8d772af53d928e9b657355"
+    },
+    {
+      "path": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+      "bytes": 83413345,
+      "sha256": "0aada341fcda4c170b152e002ab6c67bf6fdff65c6fa2d2f850c16e1b152a511"
+    },
+    {
+      "path": "design/DumpIt-Admin-B06-A28-33-recovery-checkpoint.figcraft",
+      "bytes": 76128411,
+      "sha256": "cc17d5d63070c81b942f5bd7d6829c95167c356f03dbddd7b0489543cd709c07"
+    },
+    {
+      "path": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft",
+      "bytes": 76322948,
+      "sha256": "89bf23ec4a162606a75aee9419e5ca76ed8064bdb663e611b33016af3f0fba75"
+    },
+    {
+      "path": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft",
+      "bytes": 78314105,
+      "sha256": "e6d975d1c12bdab64e133c0629f9c8831b8e9c3a739d9650f0969d963044fccb"
+    },
+    {
+      "path": "design/DumpIt-Admin-B08-A40-45-v0.1.figcraft",
+      "bytes": 118018026,
+      "sha256": "0978c0488b846292d950e64114454228a0573433aa399c69ccaed3ed0a3e4492"
+    },
+    {
+      "path": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+      "bytes": 72515871,
+      "sha256": "05255b727c14c54c4b9ff6cfa629f63e7b5f57e16fbd3485ade03e543efa42c7"
+    },
+    {
+      "path": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft",
+      "bytes": 72176730,
+      "sha256": "5fb294f1112e612fc5c9ebde7bdbf110b01047f45239b9e9d4fdcfc64bdf6f05"
+    },
+    {
+      "path": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft",
+      "bytes": 76005434,
+      "sha256": "e0176a2242ff0b5713d08a1467e44c91c32517ae37fd9cafe914a217a98eee82"
+    },
+    {
+      "path": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+      "bytes": 76534120,
+      "sha256": "fffa8c30a240c4b0190c897526482950fcaa29b9b1411839a1d2f83885028175"
+    },
+    {
+      "path": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+      "bytes": 78506933,
+      "sha256": "efa91da1f0278e77240708aaa656ce5c277532a045fee103f198ebf386479f55"
+    },
+    {
+      "path": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft",
+      "bytes": 80268506,
+      "sha256": "b7e32f734e82c891276f75cdf5d40a9e781be318c3b8829d602125ef91f7edda"
+    },
+    {
+      "path": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+      "bytes": 82992201,
+      "sha256": "7883c8fe1684f876359569b1e08997bdc7f82dc6a0ddd51f50506ddad125e1ba"
+    },
+    {
+      "path": "design/DumpIt-Admin-Diagnostic-A-v0.4.figcraft",
+      "bytes": 6972192,
+      "sha256": "2b07e65e73f9319aba11764f1db6b2089e81baec7ad10d4dd07d78410fc1cfb2"
+    },
+    {
+      "path": "design/DumpIt-Admin-Diagnostic-B-v0.4.figcraft",
+      "bytes": 7143548,
+      "sha256": "c244dcbfc9aa9e08240debdb49e403e3a957c18aa3a900c313bf1b3df8b9a34d"
+    },
+    {
+      "path": "design/DumpIt-Admin-Diagnostic-C-v0.4.figcraft",
+      "bytes": 7504003,
+      "sha256": "0c008bee032ed432faa78008060553c8144d54cb2fe10809e3f0f0952dffb87f"
+    },
+    {
+      "path": "design/DumpIt-Admin-Diagnostic-D-v0.4.1.figcraft",
+      "bytes": 7568065,
+      "sha256": "283109d992b166872da58108868ee514096e8d21062fc737009800f42e15b1a9"
+    },
+    {
+      "path": "design/DumpIt-Admin-Diagnostic-D-v0.4.figcraft",
+      "bytes": 7228530,
+      "sha256": "fa23e79214b7144cc79a9eb6b33c4c58e138cca82672b8496d77c0a24e0c0830"
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.2.figcraft",
+      "bytes": 1094726,
+      "sha256": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172"
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.3.figcraft",
+      "bytes": 1965930,
+      "sha256": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435"
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.4.figcraft",
+      "bytes": 2472006,
+      "sha256": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "bytes": 2587894,
+      "sha256": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "bytes": 2843162,
+      "sha256": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "bytes": 10191082,
+      "sha256": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "bytes": 10191822,
+      "sha256": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "bytes": 17809478,
+      "sha256": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "bytes": 17869240,
+      "sha256": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "bytes": 23319969,
+      "sha256": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "bytes": 23372449,
+      "sha256": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621"
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "bytes": 23400521,
+      "sha256": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637"
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "bytes": 25207783,
+      "sha256": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd"
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+      "bytes": 26706864,
+      "sha256": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5"
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+      "bytes": 29243849,
+      "sha256": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190"
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.2.figcraft",
+      "bytes": 29406875,
+      "sha256": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754"
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+      "bytes": 32156857,
+      "sha256": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9"
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.2.figcraft",
+      "bytes": 34750077,
+      "sha256": "32993398d8e9f9f3b47c18d8ed785b95c36804d27337ea506af687d84f35271f"
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.1.figcraft",
+      "bytes": 34866497,
+      "sha256": "91368042d11c29d2304008f7801629b3cde33ae647ce14c368f4d99003327fe5"
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.2.figcraft",
+      "bytes": 35006164,
+      "sha256": "c1d25aacd86ee8c23533121db213661567a24ec1404a341a386da61f9d230743"
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.3.figcraft",
+      "bytes": 38191749,
+      "sha256": "11dfa67b069888fe2dfe6686ec902c698fd28a6bd5df15ec2210b96abe025366"
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.1.figcraft",
+      "bytes": 41765738,
+      "sha256": "244276ca2ca1705c04c12ee7ce18f0f6978e9cb12eaef2ca7f5918f5757a5c07"
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.2.figcraft",
+      "bytes": 45267407,
+      "sha256": "9d710b6d5633bcbd554880fda8a20a3d70f34695858981a47ff50ac52decdf3d"
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-52-57-v0.1.figcraft",
+      "bytes": 54260874,
+      "sha256": "495c678d2c8bc4dbe59189f7b6a58ae70ef47d0ad022537ae519dbbe769bb5d7"
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-58-60-v0.1.figcraft",
+      "bytes": 54304938,
+      "sha256": "7696f9eff6dc1594dff1464811d8567060f45fdaba05700ebad5d6e5f24d5d15"
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-58-60-v0.2.figcraft",
+      "bytes": 54429341,
+      "sha256": "578922a5231d7e5a1c5812cbb183c7fad239ecd63860c4d72c54129a0063d96a"
+    },
+    {
+      "path": "design/DumpIt-representative-v0.1.figcraft",
+      "bytes": 69369,
+      "sha256": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425"
+    },
+    {
+      "path": "design/automation/admin-remediation-v02/probe-host.figcraft",
+      "bytes": 2769,
+      "sha256": "bea83ffd787befd1c1f07390053200488206f89ce6b5cead8a3336ac05462dbf"
+    },
+    {
+      "path": "design/automation/admin-remediation-v02/probe-source.figcraft",
+      "bytes": 4661,
+      "sha256": "1ccad99a8bc727588db44edf8ae726cd1300e13f712aeb265d9ffccdfb9f22ac"
+    },
+    {
+      "path": "design/automation/admin-remediation-v02/scoped-import.figcraft",
+      "bytes": 23089487,
+      "sha256": "c3670a0c9f3e30852c044c755a27422c4e6cd38bea886d7ce01829eabdf0a9a5"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-M2-07-12-first-render.figcraft",
+      "bytes": 2572701,
+      "sha256": "5b0d754800468009369342299f047d3f199d0db87bfddeb0f075a846256a038d"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-before-M2-07-12/DumpIt-mobile-M1-v0.4.figcraft",
+      "bytes": 2472006,
+      "sha256": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-before-M2-v02/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "bytes": 2587894,
+      "sha256": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-before-branding-correction/DumpIt-mobile-M1-v0.2.figcraft",
+      "bytes": 1094726,
+      "sha256": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-before-logo-copy-cleanup/DumpIt-mobile-M1-v0.3.figcraft",
+      "bytes": 1965930,
+      "sha256": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-before-mobile-correction/DumpIt-representative-v0.1.figcraft",
+      "bytes": 69369,
+      "sha256": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425"
+    },
+    {
+      "path": "design/checkpoints/2026-11-16-mobile-M1-first-render.figcraft",
+      "bytes": 1094425,
+      "sha256": "49dd160e62e8a3be4d6ffafa8251bf7ac441bc7c3972a572077037c20f4dcf16"
+    },
+    {
+      "path": "design/checkpoints/2026-11-17-before-13-18-v02/with-existing-unsaved-prototype-settings.figcraft",
+      "bytes": 10191106,
+      "sha256": "dc02472f671dc7de5874f2ab6f7abd3dc2a5ee678f17d315da6177770e61a974"
+    },
+    {
+      "path": "design/checkpoints/2026-11-17-before-13-18-v03/with-current-prototype-settings.figcraft",
+      "bytes": 10769744,
+      "sha256": "2ed925a6bd4551cc10478ce557ce825fa84e775098df064c22353859d4134424"
+    },
+    {
+      "path": "design/checkpoints/2026-11-17-before-13-18-v04/with-current-settings.figcraft",
+      "bytes": 17809472,
+      "sha256": "4514db1ea6492d8a3f16b3c8b0ce499db2fe57ecdf23165f66c154cd5a6f9045"
+    },
+    {
+      "path": "design/checkpoints/2026-11-17-before-13-18/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "bytes": 2843162,
+      "sha256": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e"
+    },
+    {
+      "path": "design/checkpoints/2026-11-17-before-19-24-v02/with-current-settings.figcraft",
+      "bytes": 23319958,
+      "sha256": "de174a6f45af001ac578f5ba7de2fefe3c1fef794e3414a80760644100c1b9e7"
+    },
+    {
+      "path": "design/checkpoints/2026-11-17-before-19-24/with-current-settings.figcraft",
+      "bytes": 17869240,
+      "sha256": "fb2315ffaf9e6015e60d4696d1c7af19bff5f036af79f38f05ea3483aa84e115"
+    },
+    {
+      "path": "design/checkpoints/2026-11-18-before-19-24-v03/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "bytes": 23372449,
+      "sha256": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621"
+    },
+    {
+      "path": "design/checkpoints/2026-11-18-before-25-30-v02/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "bytes": 25207783,
+      "sha256": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd"
+    },
+    {
+      "path": "design/checkpoints/2026-11-18-before-25-30/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "bytes": 23400521,
+      "sha256": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637"
+    },
+    {
+      "path": "design/checkpoints/2026-11-19-before-customer-acceptance/DumpIt-mobile-M4-43-45-v0.1.figcraft",
+      "bytes": 34866497,
+      "sha256": "91368042d11c29d2304008f7801629b3cde33ae647ce14c368f4d99003327fe5"
+    },
+    {
+      "path": "design/checkpoints/admin-acceptance-v02/imported-before-remediation.figcraft",
+      "bytes": 24767866,
+      "sha256": "ad0c1261b3fae79893a0701c5c5e0d926ac9fd7fdac20d236c9e1d14f7e4b79a"
+    },
+    {
+      "path": "design/checkpoints/admin-acceptance-v02/phase-a-after-timeout.figcraft",
+      "bytes": 23788244,
+      "sha256": "460fdb4446c22e02e0439cf80581fc01553f800801d85bc3be8534d9e9fbb7f8"
+    },
+    {
+      "path": "design/checkpoints/admin-acceptance-v02/phase-b-after-depth-limit.figcraft",
+      "bytes": 24342925,
+      "sha256": "2ec786d2b8dd5b03fc77682e938428b9e27666ab1abad98fa46100a989acdea2"
+    },
+    {
+      "path": "design/checkpoints/admin-acceptance-v02/phase-b-partial.figcraft",
+      "bytes": 23802416,
+      "sha256": "811a1e6eae6f0af98f83884397a6fef782cb467759624da8640156fc51720628"
+    },
+    {
+      "path": "design/checkpoints/admin-acceptance-v02/phase-c-after-export-timeout.figcraft",
+      "bytes": 28222196,
+      "sha256": "d0e5f7e960430fbddc4b946d34355ae17406a5d5027f7e640671a4ec81a9ce2c"
+    },
+    {
+      "path": "design/checkpoints/admin-b13/B13-before-finish-coverage.figcraft",
+      "bytes": 82318271,
+      "sha256": "d07878a42e88b7c15ad6e61d2c264597683e982712de15d77a22c456c9ac35a0"
+    },
+    {
+      "path": "design/checkpoints/admin-bounded-v04/D-after-supported-initialisation.figcraft",
+      "bytes": 7567416,
+      "sha256": "09a9618bc4f19dae1383d1812e75acdb366285052e8904ad1df7a28f698ee5df"
+    },
+    {
+      "path": "design/checkpoints/admin-recovery-v03/DumpIt-Admin-Acceptance-v0.2.figcraft",
+      "bytes": 59539998,
+      "sha256": "04990ea45a272d4fecfd8f0c923585bf4fb35e2cda442b62d53db082fd19dded"
+    },
+    {
+      "path": "design/checkpoints/admin-recovery-v03/owner-recovery-16332-1.figcraft",
+      "bytes": 94319876,
+      "sha256": "2ade22476520b2c788d8e1c0e0856047b302a18f1e5030e730543c4225452546"
+    },
+    {
+      "path": "design/checkpoints/admin-recovery-v03/probe-source-readonly.figcraft",
+      "bytes": 4661,
+      "sha256": "1ccad99a8bc727588db44edf8ae726cd1300e13f712aeb265d9ffccdfb9f22ac"
+    }
+  ]
+}

@@ -1,0 +1,4872 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 14,
+    "label": "Finish reviewer fix · coherent last-media cleanup and failed-upload guard",
+    "commands": [
+      {
+        "command": "proto.interaction.set",
+        "params": {
+          "id": 8733,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:124",
+              "value": false
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "!m3Photo && !m3Video",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:126",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:186",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:127",
+                      "value": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkFunding == 1 && bkTotal == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:161",
+                      "value": "Covered"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Confirm collection"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:161",
+                      "expression": "'GH₵' + bkTotal"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Continue to payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3AttemptExists && (m3PayState == 1 || m3PayState == 2)",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Check existing payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkFunding == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "value": "Covered by plan"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Included collection"
+                    }
+                  ]
+                },
+                {
+                  "expression": "bkFunding == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "expression": "'GH₵' + bkCollection"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Additional service"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "expression": "'GH₵' + bkCollection"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Pay as you go"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:163",
+              "expression": "'GH₵' + bkVehicleFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:164",
+              "expression": "'GH₵' + bkDateFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:165",
+              "expression": "'GH₵' + bkWashFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:166",
+              "expression": "'GH₵' + bkTempFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:189",
+              "expression": "bkDate == 3"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkLocation == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:168",
+                      "value": "Shop · Spintex / Baatsona\nMensah Stores · 22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:121",
+                      "value": "Shop · Spintex / Baatsona\nMensah Stores"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:168",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:121",
+                      "value": "Home · Spintex / Baatsona"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:169",
+              "value": ""
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkGeneral",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:169",
+                      "value": "General waste"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkGarden",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3WasteText == ''",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "Garden waste"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "expression": "m3WasteText + ' · Garden waste'"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkBulky",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3WasteText == ''",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "Bulky household items"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "expression": "m3WasteText + ' · Bulky household items'"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkVehicle == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:170",
+                      "value": "Box truck · upgrade"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:170",
+                      "value": "Open-bed truck · included transport"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkWashCount > 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:171",
+                      "expression": "'' + bkWashCount + ' bin(s) · GH₵' + bkWashFee"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:171",
+                      "value": "No washing"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:172",
+              "expression": "bkOriginalsText + '\\n' + bkReturnText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:176",
+              "expression": "bkBinsText + ' · ' + m3WasteText"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkHasLoose",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "m3BookingServices + '\\n' + bkLooseText"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkHasWash",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "m3BookingServices + '\\nWashing · original-bin return'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:150",
+              "expression": "m3PayState == 0"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Ready to pay"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Continue to the simulated Paystack checkout."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Continue to Paystack"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:151",
+              "expression": "m3PayState == 1"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment processing"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your checkout is in progress."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Check payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:152",
+              "expression": "m3PayState == 2"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Awaiting confirmation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your booking is not confirmed yet."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Check payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:153",
+              "expression": "m3PayState == 3"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Simulated return · no charge was made."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "View confirmation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:154",
+              "expression": "m3PayState == 4"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 4",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment failed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your selections are saved."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Retry payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:155",
+              "expression": "m3PayState == 5"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your selections are saved."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Try again"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:156",
+              "expression": "m3PayState == 6"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 6",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment needs review"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Simulated payment received. Booking not confirmed."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Get help"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:145",
+              "expression": "(m3HasConfirmedBooking || m3HistoryExamples) && (m3HistoryFilter == 0 || m3HistoryFilter == 1) && (m3HistoryLocation == 0 || m3HistoryLocation == m3ConfirmedLocationKind)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:146",
+              "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 2) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:147",
+              "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 3) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:148",
+              "expression": "(m3HistoryExamples || (m3AttemptExists && (m3PayState == 1 || m3PayState == 2) && !m3BookingCreated)) && (m3HistoryFilter == 0 || m3HistoryFilter == 4) && (m3HistoryLocation == 0 || m3HistoryLocation == bkLocation)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:149",
+              "expression": "!m3HistoryUpcoming && !m3HistoryCompleted && !m3HistoryCancelled && !m3HistoryPending"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:212",
+              "expression": "m3HistoryFilter == 0"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:213",
+              "expression": "m3HistoryFilter == 1"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:214",
+              "expression": "m3HistoryFilter == 2"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:215",
+              "expression": "m3HistoryFilter == 3"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:216",
+              "expression": "m3HistoryFilter == 4"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HistoryFilter > 0 || m3HistoryLocation > 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:191",
+                      "value": "No matching bookings"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:191",
+                      "value": "No bookings yet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HasConfirmedBooking",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:192",
+                      "expression": "m3ConfirmedDate + '\\n' + m3ConfirmedLocation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:223",
+                      "expression": "m3ConfirmedBins + ' · ' + m3ConfirmedWaste"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:192",
+                      "expression": "bkDateText + '\\n' + m3LocationText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:223",
+                      "expression": "m3BookingServices"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "m3BookingReference"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "expression": "bkDateText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:198",
+              "expression": "m3LocationText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:199",
+              "expression": "m3DueText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:218",
+              "expression": "bkBinsText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:219",
+              "expression": "m3WasteText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:220",
+              "expression": "bkOriginalsText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:221",
+              "expression": "m3VehicleTextSummary"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:222",
+              "expression": "bkNeedsVehicle"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:183",
+              "expression": "bkHasWash"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:184",
+              "expression": "bkHasTemp"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:175",
+              "value": "Booking confirmed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:177",
+              "value": "Scheduled"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:178",
+              "value": "Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:179",
+              "expression": "bkReturnText + '\\nReturn scheduled'"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:180",
+              "value": "Temporary replacement issued\nRetrieval due with original return"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:181",
+              "value": "Pickup photos/videos available until collection completes"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:185",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:182",
+              "value": "Payment confirmed · simulated"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HasConfirmedBooking && m3DetailRecord == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "expression": "m3ConfirmedReference"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "expression": "m3ConfirmedDate"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "expression": "m3ConfirmedLocation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "expression": "m3ConfirmedTotal"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "expression": "m3ConfirmedBins"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "expression": "m3ConfirmedWaste"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "expression": "m3ConfirmedOriginals"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:221",
+                      "expression": "m3ConfirmedVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:222",
+                      "expression": "m3ConfirmedNeedsVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "expression": "m3ConfirmedHasWash"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "expression": "m3ConfirmedHasTemp"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "expression": "m3ConfirmedReturn + '\\nReturn scheduled'"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3ConfirmedFunding == 'Included collection' && m3ConfirmedTotal == 'Covered'",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:182",
+                              "value": "Covered by subscription"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 1 || (m3DetailMode >= 4 && m3DetailMode != 7)",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Completed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Bin taken · washing in progress"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:185",
+                      "value": true
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup photos/videos are no longer available."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Payment pending"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Not confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment pending · not confirmed"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment outcome under review"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 4",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Small · DMP-S01 · Returned\nMedium · DMP-M01 · Washing"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "1 original bin still due"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed · ready for return"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 6",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Same original bin returned"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary bin retrieved\nNew rubbish included in its fee"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 7",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Payment/service review"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Not confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Simulated payment needs review"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 8",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup media unavailable. Cleanup retrying."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 9",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Same original returned"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary bin retrieval still due"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-0031"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "value": "Fri 13 Nov 2026"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "value": "GH₵27"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "value": "1 medium"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "value": "General waste"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": true
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "value": "Medium · DMP-M01"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Wed 18 Nov · 09:00–12:00\nReturn scheduled"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-0020"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "value": "Fri 6 Nov 2026"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "value": "GH₵20"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-DRAFT"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 120,
+          "index": 0
+        }
+      },
+      {
+        "command": "proto.interaction.set",
+        "params": {
+          "id": 8740,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:125",
+              "value": false
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "!m3Photo && !m3Video",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:126",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:186",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:127",
+                      "value": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkFunding == 1 && bkTotal == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:161",
+                      "value": "Covered"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Confirm collection"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:161",
+                      "expression": "'GH₵' + bkTotal"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Continue to payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3AttemptExists && (m3PayState == 1 || m3PayState == 2)",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Check existing payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkFunding == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "value": "Covered by plan"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Included collection"
+                    }
+                  ]
+                },
+                {
+                  "expression": "bkFunding == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "expression": "'GH₵' + bkCollection"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Additional service"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "expression": "'GH₵' + bkCollection"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Pay as you go"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:163",
+              "expression": "'GH₵' + bkVehicleFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:164",
+              "expression": "'GH₵' + bkDateFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:165",
+              "expression": "'GH₵' + bkWashFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:166",
+              "expression": "'GH₵' + bkTempFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:189",
+              "expression": "bkDate == 3"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkLocation == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:168",
+                      "value": "Shop · Spintex / Baatsona\nMensah Stores · 22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:121",
+                      "value": "Shop · Spintex / Baatsona\nMensah Stores"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:168",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:121",
+                      "value": "Home · Spintex / Baatsona"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:169",
+              "value": ""
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkGeneral",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:169",
+                      "value": "General waste"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkGarden",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3WasteText == ''",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "Garden waste"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "expression": "m3WasteText + ' · Garden waste'"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkBulky",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3WasteText == ''",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "Bulky household items"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "expression": "m3WasteText + ' · Bulky household items'"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkVehicle == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:170",
+                      "value": "Box truck · upgrade"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:170",
+                      "value": "Open-bed truck · included transport"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkWashCount > 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:171",
+                      "expression": "'' + bkWashCount + ' bin(s) · GH₵' + bkWashFee"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:171",
+                      "value": "No washing"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:172",
+              "expression": "bkOriginalsText + '\\n' + bkReturnText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:176",
+              "expression": "bkBinsText + ' · ' + m3WasteText"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkHasLoose",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "m3BookingServices + '\\n' + bkLooseText"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkHasWash",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "m3BookingServices + '\\nWashing · original-bin return'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:150",
+              "expression": "m3PayState == 0"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Ready to pay"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Continue to the simulated Paystack checkout."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Continue to Paystack"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:151",
+              "expression": "m3PayState == 1"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment processing"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your checkout is in progress."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Check payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:152",
+              "expression": "m3PayState == 2"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Awaiting confirmation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your booking is not confirmed yet."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Check payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:153",
+              "expression": "m3PayState == 3"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Simulated return · no charge was made."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "View confirmation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:154",
+              "expression": "m3PayState == 4"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 4",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment failed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your selections are saved."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Retry payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:155",
+              "expression": "m3PayState == 5"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your selections are saved."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Try again"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:156",
+              "expression": "m3PayState == 6"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 6",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment needs review"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Simulated payment received. Booking not confirmed."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Get help"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:145",
+              "expression": "(m3HasConfirmedBooking || m3HistoryExamples) && (m3HistoryFilter == 0 || m3HistoryFilter == 1) && (m3HistoryLocation == 0 || m3HistoryLocation == m3ConfirmedLocationKind)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:146",
+              "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 2) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:147",
+              "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 3) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:148",
+              "expression": "(m3HistoryExamples || (m3AttemptExists && (m3PayState == 1 || m3PayState == 2) && !m3BookingCreated)) && (m3HistoryFilter == 0 || m3HistoryFilter == 4) && (m3HistoryLocation == 0 || m3HistoryLocation == bkLocation)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:149",
+              "expression": "!m3HistoryUpcoming && !m3HistoryCompleted && !m3HistoryCancelled && !m3HistoryPending"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:212",
+              "expression": "m3HistoryFilter == 0"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:213",
+              "expression": "m3HistoryFilter == 1"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:214",
+              "expression": "m3HistoryFilter == 2"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:215",
+              "expression": "m3HistoryFilter == 3"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:216",
+              "expression": "m3HistoryFilter == 4"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HistoryFilter > 0 || m3HistoryLocation > 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:191",
+                      "value": "No matching bookings"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:191",
+                      "value": "No bookings yet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HasConfirmedBooking",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:192",
+                      "expression": "m3ConfirmedDate + '\\n' + m3ConfirmedLocation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:223",
+                      "expression": "m3ConfirmedBins + ' · ' + m3ConfirmedWaste"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:192",
+                      "expression": "bkDateText + '\\n' + m3LocationText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:223",
+                      "expression": "m3BookingServices"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "m3BookingReference"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "expression": "bkDateText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:198",
+              "expression": "m3LocationText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:199",
+              "expression": "m3DueText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:218",
+              "expression": "bkBinsText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:219",
+              "expression": "m3WasteText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:220",
+              "expression": "bkOriginalsText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:221",
+              "expression": "m3VehicleTextSummary"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:222",
+              "expression": "bkNeedsVehicle"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:183",
+              "expression": "bkHasWash"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:184",
+              "expression": "bkHasTemp"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:175",
+              "value": "Booking confirmed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:177",
+              "value": "Scheduled"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:178",
+              "value": "Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:179",
+              "expression": "bkReturnText + '\\nReturn scheduled'"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:180",
+              "value": "Temporary replacement issued\nRetrieval due with original return"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:181",
+              "value": "Pickup photos/videos available until collection completes"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:185",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:182",
+              "value": "Payment confirmed · simulated"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HasConfirmedBooking && m3DetailRecord == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "expression": "m3ConfirmedReference"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "expression": "m3ConfirmedDate"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "expression": "m3ConfirmedLocation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "expression": "m3ConfirmedTotal"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "expression": "m3ConfirmedBins"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "expression": "m3ConfirmedWaste"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "expression": "m3ConfirmedOriginals"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:221",
+                      "expression": "m3ConfirmedVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:222",
+                      "expression": "m3ConfirmedNeedsVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "expression": "m3ConfirmedHasWash"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "expression": "m3ConfirmedHasTemp"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "expression": "m3ConfirmedReturn + '\\nReturn scheduled'"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3ConfirmedFunding == 'Included collection' && m3ConfirmedTotal == 'Covered'",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:182",
+                              "value": "Covered by subscription"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 1 || (m3DetailMode >= 4 && m3DetailMode != 7)",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Completed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Bin taken · washing in progress"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:185",
+                      "value": true
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup photos/videos are no longer available."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Payment pending"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Not confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment pending · not confirmed"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment outcome under review"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 4",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Small · DMP-S01 · Returned\nMedium · DMP-M01 · Washing"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "1 original bin still due"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed · ready for return"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 6",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Same original bin returned"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary bin retrieved\nNew rubbish included in its fee"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 7",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Payment/service review"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Not confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Simulated payment needs review"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 8",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup media unavailable. Cleanup retrying."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 9",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Same original returned"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary bin retrieval still due"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-0031"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "value": "Fri 13 Nov 2026"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "value": "GH₵27"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "value": "1 medium"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "value": "General waste"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": true
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "value": "Medium · DMP-M01"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Wed 18 Nov · 09:00–12:00\nReturn scheduled"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-0020"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "value": "Fri 6 Nov 2026"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "value": "GH₵20"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-DRAFT"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 120,
+          "index": 0
+        }
+      },
+      {
+        "command": "proto.interaction.set",
+        "params": {
+          "id": 12476,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PreviewVideo",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:125",
+                      "value": false
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:124",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "!m3Photo && !m3Video",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:126",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:186",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:127",
+                      "value": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "closeOverlay"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkFunding == 1 && bkTotal == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:161",
+                      "value": "Covered"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Confirm collection"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:161",
+                      "expression": "'GH₵' + bkTotal"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Continue to payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3AttemptExists && (m3PayState == 1 || m3PayState == 2)",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:173",
+                      "value": "Check existing payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkFunding == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "value": "Covered by plan"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Included collection"
+                    }
+                  ]
+                },
+                {
+                  "expression": "bkFunding == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "expression": "'GH₵' + bkCollection"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Additional service"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:162",
+                      "expression": "'GH₵' + bkCollection"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:167",
+                      "value": "Pay as you go"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:163",
+              "expression": "'GH₵' + bkVehicleFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:164",
+              "expression": "'GH₵' + bkDateFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:165",
+              "expression": "'GH₵' + bkWashFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:166",
+              "expression": "'GH₵' + bkTempFee"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:189",
+              "expression": "bkDate == 3"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkLocation == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:168",
+                      "value": "Shop · Spintex / Baatsona\nMensah Stores · 22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:121",
+                      "value": "Shop · Spintex / Baatsona\nMensah Stores"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:168",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:121",
+                      "value": "Home · Spintex / Baatsona"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:169",
+              "value": ""
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkGeneral",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:169",
+                      "value": "General waste"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkGarden",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3WasteText == ''",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "Garden waste"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "expression": "m3WasteText + ' · Garden waste'"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkBulky",
+                  "actions": [
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3WasteText == ''",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "Bulky household items"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "expression": "m3WasteText + ' · Bulky household items'"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkVehicle == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:170",
+                      "value": "Box truck · upgrade"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:170",
+                      "value": "Open-bed truck · included transport"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkWashCount > 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:171",
+                      "expression": "'' + bkWashCount + ' bin(s) · GH₵' + bkWashFee"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:171",
+                      "value": "No washing"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:172",
+              "expression": "bkOriginalsText + '\\n' + bkReturnText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:176",
+              "expression": "bkBinsText + ' · ' + m3WasteText"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkHasLoose",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "m3BookingServices + '\\n' + bkLooseText"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "bkHasWash",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "m3BookingServices + '\\nWashing · original-bin return'"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:150",
+              "expression": "m3PayState == 0"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Ready to pay"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Continue to the simulated Paystack checkout."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Continue to Paystack"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:151",
+              "expression": "m3PayState == 1"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment processing"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your checkout is in progress."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Check payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:152",
+              "expression": "m3PayState == 2"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Awaiting confirmation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your booking is not confirmed yet."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Check payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:153",
+              "expression": "m3PayState == 3"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Simulated return · no charge was made."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "View confirmation"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:154",
+              "expression": "m3PayState == 4"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 4",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment failed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your selections are saved."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Retry payment"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:155",
+              "expression": "m3PayState == 5"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Your selections are saved."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Try again"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:156",
+              "expression": "m3PayState == 6"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3PayState == 6",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:157",
+                      "value": "Payment needs review"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:158",
+                      "value": "Simulated payment received. Booking not confirmed."
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:159",
+                      "value": "Get help"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:145",
+              "expression": "(m3HasConfirmedBooking || m3HistoryExamples) && (m3HistoryFilter == 0 || m3HistoryFilter == 1) && (m3HistoryLocation == 0 || m3HistoryLocation == m3ConfirmedLocationKind)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:146",
+              "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 2) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:147",
+              "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 3) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:148",
+              "expression": "(m3HistoryExamples || (m3AttemptExists && (m3PayState == 1 || m3PayState == 2) && !m3BookingCreated)) && (m3HistoryFilter == 0 || m3HistoryFilter == 4) && (m3HistoryLocation == 0 || m3HistoryLocation == bkLocation)"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:149",
+              "expression": "!m3HistoryUpcoming && !m3HistoryCompleted && !m3HistoryCancelled && !m3HistoryPending"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:212",
+              "expression": "m3HistoryFilter == 0"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:213",
+              "expression": "m3HistoryFilter == 1"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:214",
+              "expression": "m3HistoryFilter == 2"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:215",
+              "expression": "m3HistoryFilter == 3"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:216",
+              "expression": "m3HistoryFilter == 4"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HistoryFilter > 0 || m3HistoryLocation > 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:191",
+                      "value": "No matching bookings"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:191",
+                      "value": "No bookings yet"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HasConfirmedBooking",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:192",
+                      "expression": "m3ConfirmedDate + '\\n' + m3ConfirmedLocation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:223",
+                      "expression": "m3ConfirmedBins + ' · ' + m3ConfirmedWaste"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:192",
+                      "expression": "bkDateText + '\\n' + m3LocationText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:223",
+                      "expression": "m3BookingServices"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:196",
+              "expression": "m3BookingReference"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:197",
+              "expression": "bkDateText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:198",
+              "expression": "m3LocationText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:199",
+              "expression": "m3DueText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:218",
+              "expression": "bkBinsText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:219",
+              "expression": "m3WasteText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:220",
+              "expression": "bkOriginalsText"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:221",
+              "expression": "m3VehicleTextSummary"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:222",
+              "expression": "bkNeedsVehicle"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:183",
+              "expression": "bkHasWash"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:184",
+              "expression": "bkHasTemp"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:175",
+              "value": "Booking confirmed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:177",
+              "value": "Scheduled"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:178",
+              "value": "Not started"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:179",
+              "expression": "bkReturnText + '\\nReturn scheduled'"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:180",
+              "value": "Temporary replacement issued\nRetrieval due with original return"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:181",
+              "value": "Pickup photos/videos available until collection completes"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:185",
+              "value": false
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:182",
+              "value": "Payment confirmed · simulated"
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3HasConfirmedBooking && m3DetailRecord == 0",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "expression": "m3ConfirmedReference"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "expression": "m3ConfirmedDate"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "expression": "m3ConfirmedLocation"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "expression": "m3ConfirmedTotal"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "expression": "m3ConfirmedBins"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "expression": "m3ConfirmedWaste"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "expression": "m3ConfirmedOriginals"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:221",
+                      "expression": "m3ConfirmedVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:222",
+                      "expression": "m3ConfirmedNeedsVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "expression": "m3ConfirmedHasWash"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "expression": "m3ConfirmedHasTemp"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "expression": "m3ConfirmedReturn + '\\nReturn scheduled'"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3ConfirmedFunding == 'Included collection' && m3ConfirmedTotal == 'Covered'",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:182",
+                              "value": "Covered by subscription"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 1 || (m3DetailMode >= 4 && m3DetailMode != 7)",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Completed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Bin taken · washing in progress"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:185",
+                      "value": true
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup photos/videos are no longer available."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Payment pending"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Not confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment pending · not confirmed"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Cancelled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment outcome under review"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 4",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Small · DMP-S01 · Returned\nMedium · DMP-M01 · Washing"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "1 original bin still due"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 5",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed · ready for return"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 6",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Same original bin returned"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary bin retrieved\nNew rubbish included in its fee"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 7",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Payment/service review"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Not confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Simulated payment needs review"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 8",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup media unavailable. Cleanup retrying."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailMode == 9",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Washed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Same original returned"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary bin retrieval still due"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-0031"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "value": "Fri 13 Nov 2026"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "value": "GH₵27"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "value": "1 medium"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "value": "General waste"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": true
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "value": "Medium · DMP-M01"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "value": "Wed 18 Nov · 09:00–12:00\nReturn scheduled"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 2",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-0020"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "value": "Fri 6 Nov 2026"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "value": "GH₵20"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m3DetailRecord == 3",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "value": "DEMO-DRAFT"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "value": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 120,
+          "index": 0
+        }
+      },
+      {
+        "command": "proto.interaction.set",
+        "params": {
+          "id": 8719,
+          "trigger": {
+            "type": "onClick"
+          },
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "(m3Photo || m3Video) && m3MediaFailed",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:127",
+                      "value": "Upload failed. Retry, remove the media, or skip for now."
+                    }
+                  ]
+                },
+                {
+                  "expression": "m3MediaBusy",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:127",
+                      "value": "Uploads are still in progress. Check or remove them to continue."
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:129",
+                      "value": ""
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:130",
+                      "value": false
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkFunding == 1 && bkTotal == 0",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:161",
+                              "value": "Covered"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:173",
+                              "value": "Confirm collection"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:161",
+                              "expression": "'GH₵' + bkTotal"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:173",
+                              "value": "Continue to payment"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3AttemptExists && (m3PayState == 1 || m3PayState == 2)",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:173",
+                              "value": "Check existing payment"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkFunding == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:162",
+                              "value": "Covered by plan"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:167",
+                              "value": "Included collection"
+                            }
+                          ]
+                        },
+                        {
+                          "expression": "bkFunding == 2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:162",
+                              "expression": "'GH₵' + bkCollection"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:167",
+                              "value": "Additional service"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:162",
+                              "expression": "'GH₵' + bkCollection"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:167",
+                              "value": "Pay as you go"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:163",
+                      "expression": "'GH₵' + bkVehicleFee"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:164",
+                      "expression": "'GH₵' + bkDateFee"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:165",
+                      "expression": "'GH₵' + bkWashFee"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:166",
+                      "expression": "'GH₵' + bkTempFee"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:189",
+                      "expression": "bkDate == 3"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkLocation == 2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:168",
+                              "value": "Shop · Spintex / Baatsona\nMensah Stores · 22 Baatsona Road"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:121",
+                              "value": "Shop · Spintex / Baatsona\nMensah Stores"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:168",
+                              "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:121",
+                              "value": "Home · Spintex / Baatsona"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:169",
+                      "value": ""
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkGeneral",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:169",
+                              "value": "General waste"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkGarden",
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "m3WasteText == ''",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:169",
+                                      "value": "Garden waste"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:169",
+                                      "expression": "m3WasteText + ' · Garden waste'"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkBulky",
+                          "actions": [
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "m3WasteText == ''",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:169",
+                                      "value": "Bulky household items"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:169",
+                                      "expression": "m3WasteText + ' · Bulky household items'"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkVehicle == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:170",
+                              "value": "Box truck · upgrade"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:170",
+                              "value": "Open-bed truck · included transport"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkWashCount > 0",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:171",
+                              "expression": "'' + bkWashCount + ' bin(s) · GH₵' + bkWashFee"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:171",
+                              "value": "No washing"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:172",
+                      "expression": "bkOriginalsText + '\\n' + bkReturnText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:176",
+                      "expression": "bkBinsText + ' · ' + m3WasteText"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkHasLoose",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:176",
+                              "expression": "m3BookingServices + '\\n' + bkLooseText"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "bkHasWash",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:176",
+                              "expression": "m3BookingServices + '\\nWashing · original-bin return'"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:150",
+                      "expression": "m3PayState == 0"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 0",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Ready to pay"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Continue to the simulated Paystack checkout."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "Continue to Paystack"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:151",
+                      "expression": "m3PayState == 1"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Payment processing"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Your checkout is in progress."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "Check payment"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:152",
+                      "expression": "m3PayState == 2"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Awaiting confirmation"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Your booking is not confirmed yet."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "Check payment"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:153",
+                      "expression": "m3PayState == 3"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Payment confirmed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Simulated return · no charge was made."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "View confirmation"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:154",
+                      "expression": "m3PayState == 4"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 4",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Payment failed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Your selections are saved."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "Retry payment"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:155",
+                      "expression": "m3PayState == 5"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 5",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Payment cancelled"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Your selections are saved."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "Try again"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:156",
+                      "expression": "m3PayState == 6"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3PayState == 6",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:157",
+                              "value": "Payment needs review"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:158",
+                              "value": "Simulated payment received. Booking not confirmed."
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:159",
+                              "value": "Get help"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:145",
+                      "expression": "(m3HasConfirmedBooking || m3HistoryExamples) && (m3HistoryFilter == 0 || m3HistoryFilter == 1) && (m3HistoryLocation == 0 || m3HistoryLocation == m3ConfirmedLocationKind)"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:146",
+                      "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 2) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:147",
+                      "expression": "m3HistoryExamples && (m3HistoryFilter == 0 || m3HistoryFilter == 3) && (m3HistoryLocation == 0 || m3HistoryLocation == 1)"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:148",
+                      "expression": "(m3HistoryExamples || (m3AttemptExists && (m3PayState == 1 || m3PayState == 2) && !m3BookingCreated)) && (m3HistoryFilter == 0 || m3HistoryFilter == 4) && (m3HistoryLocation == 0 || m3HistoryLocation == bkLocation)"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:149",
+                      "expression": "!m3HistoryUpcoming && !m3HistoryCompleted && !m3HistoryCancelled && !m3HistoryPending"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:212",
+                      "expression": "m3HistoryFilter == 0"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:213",
+                      "expression": "m3HistoryFilter == 1"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:214",
+                      "expression": "m3HistoryFilter == 2"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:215",
+                      "expression": "m3HistoryFilter == 3"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:216",
+                      "expression": "m3HistoryFilter == 4"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3HistoryFilter > 0 || m3HistoryLocation > 0",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:191",
+                              "value": "No matching bookings"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:191",
+                              "value": "No bookings yet"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3HasConfirmedBooking",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:192",
+                              "expression": "m3ConfirmedDate + '\\n' + m3ConfirmedLocation"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:223",
+                              "expression": "m3ConfirmedBins + ' · ' + m3ConfirmedWaste"
+                            }
+                          ]
+                        },
+                        {
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:192",
+                              "expression": "bkDateText + '\\n' + m3LocationText"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:223",
+                              "expression": "m3BookingServices"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:196",
+                      "expression": "m3BookingReference"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:197",
+                      "expression": "bkDateText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:198",
+                      "expression": "m3LocationText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:199",
+                      "expression": "m3DueText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:218",
+                      "expression": "bkBinsText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:219",
+                      "expression": "m3WasteText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:220",
+                      "expression": "bkOriginalsText"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:221",
+                      "expression": "m3VehicleTextSummary"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:222",
+                      "expression": "bkNeedsVehicle"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:183",
+                      "expression": "bkHasWash"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:184",
+                      "expression": "bkHasTemp"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:175",
+                      "value": "Booking confirmed"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:177",
+                      "value": "Scheduled"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:178",
+                      "value": "Not started"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:179",
+                      "expression": "bkReturnText + '\\nReturn scheduled'"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:180",
+                      "value": "Temporary replacement issued\nRetrieval due with original return"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:181",
+                      "value": "Pickup photos/videos available until collection completes"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:185",
+                      "value": false
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:182",
+                      "value": "Payment confirmed · simulated"
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3HasConfirmedBooking && m3DetailRecord == 0",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:196",
+                              "expression": "m3ConfirmedReference"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:197",
+                              "expression": "m3ConfirmedDate"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:198",
+                              "expression": "m3ConfirmedLocation"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:199",
+                              "expression": "m3ConfirmedTotal"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:218",
+                              "expression": "m3ConfirmedBins"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:219",
+                              "expression": "m3ConfirmedWaste"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:220",
+                              "expression": "m3ConfirmedOriginals"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:221",
+                              "expression": "m3ConfirmedVehicle"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:222",
+                              "expression": "m3ConfirmedNeedsVehicle"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:183",
+                              "expression": "m3ConfirmedHasWash"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:184",
+                              "expression": "m3ConfirmedHasTemp"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:179",
+                              "expression": "m3ConfirmedReturn + '\\nReturn scheduled'"
+                            },
+                            {
+                              "type": "conditional",
+                              "blocks": [
+                                {
+                                  "expression": "m3ConfirmedFunding == 'Included collection' && m3ConfirmedTotal == 'Covered'",
+                                  "actions": [
+                                    {
+                                      "type": "setVariable",
+                                      "variable": "VariableID:182",
+                                      "value": "Covered by subscription"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 1 || (m3DetailMode >= 4 && m3DetailMode != 7)",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:177",
+                              "value": "Completed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:178",
+                              "value": "Bin taken · washing in progress"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:185",
+                              "value": true
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:181",
+                              "value": "Pickup photos/videos are no longer available."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:175",
+                              "value": "Payment pending"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:177",
+                              "value": "Not confirmed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:182",
+                              "value": "Payment pending · not confirmed"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:175",
+                              "value": "Cancelled"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:177",
+                              "value": "Cancelled"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:182",
+                              "value": "Payment outcome under review"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 4",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:178",
+                              "value": "Small · DMP-S01 · Returned\nMedium · DMP-M01 · Washing"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:179",
+                              "value": "1 original bin still due"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 5",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:178",
+                              "value": "Washed · ready for return"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 6",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:178",
+                              "value": "Washed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:179",
+                              "value": "Same original bin returned"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:180",
+                              "value": "Temporary bin retrieved\nNew rubbish included in its fee"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 7",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:175",
+                              "value": "Payment/service review"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:177",
+                              "value": "Not confirmed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:182",
+                              "value": "Simulated payment needs review"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 8",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:181",
+                              "value": "Pickup media unavailable. Cleanup retrying."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailMode == 9",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:178",
+                              "value": "Washed"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:179",
+                              "value": "Same original returned"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:180",
+                              "value": "Temporary bin retrieval still due"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailRecord == 1",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:196",
+                              "value": "DEMO-0031"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:197",
+                              "value": "Fri 13 Nov 2026"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:198",
+                              "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:199",
+                              "value": "GH₵27"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:218",
+                              "value": "1 medium"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:219",
+                              "value": "General waste"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:183",
+                              "value": true
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:184",
+                              "value": false
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:220",
+                              "value": "Medium · DMP-M01"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:179",
+                              "value": "Wed 18 Nov · 09:00–12:00\nReturn scheduled"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailRecord == 2",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:196",
+                              "value": "DEMO-0020"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:197",
+                              "value": "Fri 6 Nov 2026"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:199",
+                              "value": "GH₵20"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:198",
+                              "value": "Home · Spintex / Baatsona\n22 Baatsona Road"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:183",
+                              "value": false
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:184",
+                              "value": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "conditional",
+                      "blocks": [
+                        {
+                          "expression": "m3DetailRecord == 3",
+                          "actions": [
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:196",
+                              "value": "DEMO-DRAFT"
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:183",
+                              "value": false
+                            },
+                            {
+                              "type": "setVariable",
+                              "variable": "VariableID:184",
+                              "value": false
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "navigate",
+                      "dest": 8751
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 120,
+          "index": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "removed": [
+    "saved.json",
+    "compact.json",
+    "optimize-jobs.json",
+    "refine-job.json",
+    "refine-commands.json",
+    "build-job.json",
+    "build-commands.json",
+    "feedback-scope-job.json",
+    "finish-correction-job.json",
+    "finish-correction-commands.json"
+  ],
+  "bytes": 490090878,
+  "scope": "Only new temporary serialization under admin-b02; native designs, PNGs, assets, models, source helpers and check reports retained."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "A67",
+  "route": "/service-recovery",
+  "heading": "Service recovery queue",
+  "text": "Service recovery queue19 Feb · Spintex / Baatsona · Updated 10:40CasesRecoveryNotificationsDeletion requestsSynthetic fixture clock: 19 February 2027 · 13:30 UTC. Communications and coordination are mock records.Recovery issue filterAll operational issuesMissed collectionIncomplete collectionDelayed collectionPayment disputeSubscription problemOriginal bin not returnedTemporary bin not retrievedWashing delayDamaged or missing binScheduling problemOtherClear recovery filtersInspect shared calendarOpen existing DispatchScroll horizontally for more columns.Case / customerActual work still owedOwning source / arrangementFollow-upSUP-B13-DEMO-01Ama MensahOriginal bin not returnedDMP-M01 · Original return · OwedTMP-M01 · Temporary retrieval · OwedTMP-M01-rubbish · Included temporary-bin rubbish · OwedReturn · RET-FEB-02Review original return and separate temporary retrievalOpenUnassignedPropose follow-up SUP-B13-DEMO-01SUP-B13-DEMO-02Abena AddoMissed collectionCOL-B01-05 · Initial waste collection · OwedBooking · COL-B01-05Investigate original service and arrangementInvestigatingUnassignedPropose follow-up SUP-B13-DEMO-02SUP-B13-DEMO-03Kofi OwusuWashing delayCOL-M5-01 · Initial waste collection · FulfilledDMP-M02 · Original return · OwedBooking · COL-M5-01Inspect washing source; no turnaround promiseOpenUnassignedPropose follow-up SUP-B13-DEMO-03Recorded recovery proposalsNo recovery follow-up accepted yet.",
+  "buttons": [
+    {
+      "text": "Clear recovery filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Propose follow-up SUP-B13-DEMO-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Propose follow-up SUP-B13-DEMO-02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Propose follow-up SUP-B13-DEMO-03",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Cases",
+      "href": "/support"
+    },
+    {
+      "text": "Recovery",
+      "href": "/service-recovery"
+    },
+    {
+      "text": "Notifications",
+      "href": "/notifications"
+    },
+    {
+      "text": "Deletion requests",
+      "href": "/deletion-requests"
+    },
+    {
+      "text": "Inspect shared calendar",
+      "href": "/calendar"
+    },
+    {
+      "text": "Open existing Dispatch",
+      "href": "/dispatch"
+    },
+    {
+      "text": "SUP-B13-DEMO-01",
+      "href": "/support/SUP-B13-DEMO-01"
+    },
+    {
+      "text": "Return · RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "SUP-B13-DEMO-02",
+      "href": "/support/SUP-B13-DEMO-02"
+    },
+    {
+      "text": "Booking · COL-B01-05",
+      "href": "/bookings/COL-B01-05"
+    },
+    {
+      "text": "SUP-B13-DEMO-03",
+      "href": "/support/SUP-B13-DEMO-03"
+    },
+    {
+      "text": "Booking · COL-M5-01",
+      "href": "/bookings/COL-M5-01"
+    }
+  ],
+  "inputs": 1,
+  "rows": 3,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

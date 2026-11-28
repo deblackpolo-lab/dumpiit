@@ -1,0 +1,242 @@
+{
+  "V": {
+    "b4Load": "VariableID:577",
+    "b4Ready": "VariableID:578",
+    "b4Loading": "VariableID:579",
+    "b4Empty": "VariableID:580",
+    "b4NoResults": "VariableID:581",
+    "b4Failure": "VariableID:582",
+    "b4Denied": "VariableID:583",
+    "b4Stale": "VariableID:584",
+    "b4Read": "VariableID:585",
+    "b4Write": "VariableID:586",
+    "b4Finance": "VariableID:587",
+    "b4Access": "VariableID:588",
+    "b4Commercial": "VariableID:589",
+    "b4Info": "VariableID:590",
+    "b4InfoShow": "VariableID:591",
+    "b4Query": "VariableID:592",
+    "b4Filter": "VariableID:593",
+    "b4FilterKind": "VariableID:594",
+    "b4Customer": "VariableID:595",
+    "b4Ama": "VariableID:596",
+    "b4Kofi": "VariableID:597",
+    "b4Business": "VariableID:598",
+    "b4Person": "VariableID:599",
+    "b4Account": "VariableID:600",
+    "b4Contact": "VariableID:601",
+    "b4Address": "VariableID:602",
+    "b4SiteCount": "VariableID:603",
+    "b4Service": "VariableID:604",
+    "b4CustomerTab": "VariableID:605",
+    "b4Overview": "VariableID:606",
+    "b4Locations": "VariableID:607",
+    "b4Bookings": "VariableID:608",
+    "b4Plans": "VariableID:609",
+    "b4Bins": "VariableID:610",
+    "b4Payments": "VariableID:611",
+    "b4Issues": "VariableID:612",
+    "b4SubTab": "VariableID:613",
+    "b4Entitlements": "VariableID:614",
+    "b4Period": "VariableID:615",
+    "b4SubHistory": "VariableID:616",
+    "b4Driver": "VariableID:617",
+    "b4Yaw": "VariableID:618",
+    "b4Kwame": "VariableID:619",
+    "b4Inactive": "VariableID:620",
+    "b4DriverName": "VariableID:621",
+    "b4DriverID": "VariableID:622",
+    "b4DriverContact": "VariableID:623",
+    "b4AccessLabel": "VariableID:624",
+    "b4Assignable": "VariableID:625",
+    "b4NotAssignable": "VariableID:626",
+    "b4Availability": "VariableID:627",
+    "b4Route": "VariableID:628",
+    "b4Vehicle": "VariableID:629",
+    "b4Unfinished": "VariableID:630",
+    "b4MultiArea": "VariableID:631",
+    "b4Coverage": "VariableID:632",
+    "b4Dirty": "VariableID:633",
+    "b4Error": "VariableID:634",
+    "b4ErrorText": "VariableID:635",
+    "b4DraftContact": "VariableID:636",
+    "b4DraftAddress": "VariableID:637",
+    "b4Reason": "VariableID:638",
+    "b4ReasonError": "VariableID:639",
+    "b4Stage": "VariableID:640",
+    "b4Review": "VariableID:641",
+    "b4Pending": "VariableID:642",
+    "b4Failed": "VariableID:643",
+    "b4Saved": "VariableID:644",
+    "b4FailSave": "VariableID:645",
+    "b4Action": "VariableID:646",
+    "b4ActionResult": "VariableID:647",
+    "b4AccountType": "VariableID:648",
+    "b4DraftName": "VariableID:649",
+    "b4DraftEmail": "VariableID:650",
+    "b4InviteName": "VariableID:651",
+    "b4InviteEmail": "VariableID:652",
+    "b4InviteState": "VariableID:653",
+    "b4AutoDialog": "VariableID:654",
+    "b4TableEnd": "VariableID:655",
+    "b4TableStart": "VariableID:656",
+    "b4Renewal": "VariableID:657",
+    "b4Missed": "VariableID:658",
+    "b4NormalLedger": "VariableID:659",
+    "b4Extra": "VariableID:660",
+    "b4NoPlan": "VariableID:661",
+    "b4LongName": "VariableID:662",
+    "b4ShowAma": "bqvb4ShowAma",
+    "b4ShowKofi": "bqvb4ShowKofi",
+    "b4ShowBusiness": "bqvb4ShowBusiness",
+    "b4ShowKojo": "bqvb4ShowKojo",
+    "b4ShowActiveDriver": "bqvb4ShowActiveDriver",
+    "b4ShowInactiveDriver": "bqvb4ShowInactiveDriver",
+    "b4ShowInvite": "bqvb4ShowInvite",
+    "b4VisitRef": "bqvb4VisitRef",
+    "b4VisitDate": "bqvb4VisitDate",
+    "b4VisitState": "bqvb4VisitState",
+    "b4VisitEnt": "bqvb4VisitEnt",
+    "b4VisitFunding": "bqvb4VisitFunding",
+    "b4CanSchedule": "bqvb4CanSchedule",
+    "b4CanMove": "bqvb4CanMove",
+    "b4CanInspectPayment": "bqvb4CanInspectPayment",
+    "b4PaymentRef": "bqvb4PaymentRef",
+    "b4PaymentSnapshot": "bqvb4PaymentSnapshot",
+    "b4SavedAmaContact": "bqvb4SavedAmaContact",
+    "b4SavedAmaAddress": "bqvb4SavedAmaAddress",
+    "b4SavedKofiContact": "bqvb4SavedKofiContact",
+    "b4SavedKofiAddress": "bqvb4SavedKofiAddress",
+    "b4SavedBusinessContact": "bqvb4SavedBusinessContact",
+    "b4SavedBusinessAddress": "bqvb4SavedBusinessAddress",
+    "b4SubStatus": "bqvb4SubStatus",
+    "b4SubTitle": "bqvb4SubTitle",
+    "b4RemainingBreakdown": "bqvb4RemainingBreakdown",
+    "b4VisitImmutable": "bqvb4VisitImmutable",
+    "b4AssignedRef": "bqvb4AssignedRef",
+    "b4AssignedDate": "bqvb4AssignedDate",
+    "b4AssignedAddress": "bqvb4AssignedAddress",
+    "b4AssignedCustody": "bqvb4AssignedCustody",
+    "b4ProposalSaved": "bqvb4ProposalSaved",
+    "b4AccessSaved": "bqvb4AccessSaved"
+  },
+  "defaults": {
+    "b4ShowAma": true,
+    "b4ShowKofi": true,
+    "b4ShowBusiness": true,
+    "b4ShowKojo": true,
+    "b4ShowActiveDriver": true,
+    "b4ShowInactiveDriver": true,
+    "b4ShowInvite": true,
+    "b4VisitRef": "COL-SUB-AMA03",
+    "b4VisitDate": "19 Feb · 09:00–12:00",
+    "b4VisitState": "Scheduled · Not completed",
+    "b4VisitEnt": "ENT-03 · Reserved · Not consumed",
+    "b4VisitFunding": "Included collection · PP-FEB-AMA",
+    "b4CanSchedule": false,
+    "b4CanMove": true,
+    "b4CanInspectPayment": true,
+    "b4PaymentRef": "PAY-SUB-FEB-AMA · Verified synthetic receipt",
+    "b4PaymentSnapshot": "PP-FEB-AMA · 4 reviewed entitlements",
+    "b4SavedAmaContact": "ama.mensah@example.com",
+    "b4SavedAmaAddress": "22 Baatsona Road",
+    "b4SavedKofiContact": "kofi.owusu@example.com",
+    "b4SavedKofiAddress": "18 Baatsona Road",
+    "b4SavedBusinessContact": "office@mensahstores.example",
+    "b4SavedBusinessAddress": "8 Market Lane · Primary site",
+    "b4SubStatus": "Active · Paid fixture",
+    "b4SubTitle": "Ama Mensah · Monthly · Active",
+    "b4RemainingBreakdown": "1 reserved + 1 available · Friday",
+    "b4VisitImmutable": true,
+    "b4AssignedRef": "DEL-M5-01 · Mensah Stores",
+    "b4AssignedDate": "15 Feb · 12:00–15:00",
+    "b4AssignedAddress": "8 Market Lane · Spintex / Baatsona",
+    "b4AssignedCustody": "DMP-L01 · Planned delivery · No handover recorded",
+    "b4ProposalSaved": false,
+    "b4AccessSaved": false
+  },
+  "sync": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowAma"
+      },
+      "expression": "b4FilterKind == 0 || b4FilterKind == 1 || b4FilterKind == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowKofi"
+      },
+      "expression": "b4FilterKind == 0 || b4FilterKind == 2 || b4FilterKind == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowBusiness"
+      },
+      "expression": "b4FilterKind == 0 || b4FilterKind == 2 || b4FilterKind == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowKojo"
+      },
+      "expression": "b4FilterKind == 0 || b4FilterKind == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowActiveDriver"
+      },
+      "expression": "b4FilterKind == 0 || b4FilterKind == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowInactiveDriver"
+      },
+      "expression": "b4FilterKind == 0 || b4FilterKind == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4ShowInvite"
+      },
+      "expression": "b4FilterKind == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4RemainingBreakdown"
+      },
+      "expression": "\"1 reserved + 1 available · Friday\""
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b4Missed",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqvb4RemainingBreakdown"
+              },
+              "value": "0 reserved + 2 available · Alternative 19 Feb snapshot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqvb4SubTitle"
+      },
+      "expression": "\"Ama Mensah · Monthly · \" + b4SubStatus"
+    }
+  ],
+  "task": "bqn1",
+  "extraPanel": "bqn22"
+}

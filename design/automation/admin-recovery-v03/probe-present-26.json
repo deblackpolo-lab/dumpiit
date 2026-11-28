@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-26T10:53:49.409Z",
+  "request": {
+    "name": "run_command",
+    "arguments": {
+      "command": "proto.present",
+      "params": {
+        "start": 2
+      }
+    }
+  },
+  "result": {
+    "content": [
+      {
+        "text": "{\n  \"start\": 2\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

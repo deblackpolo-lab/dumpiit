@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-26",
+  "result": "PASS at generic control-fixture scope only",
+  "file": "design/checkpoints/admin-recovery-v03/probe-source-readonly.figcraft",
+  "source": "Existing integration-method probe; no new business screen designed",
+  "visibleObservations": ["Probe A visibly displayed", "Click Increment / Next opened Probe B with count1", "Click Back returned to Probe A", "Click Increment / Next reopened Probe B with count2"],
+  "stateRetention": true,
+  "corroboratingNativeUi": "probe-ui-26.json",
+  "screenshots": "probe-playback/observations.json",
+  "maximumObservedFrameMs": 111.1997,
+  "completedAdminBusinessJourneys": 0,
+  "limitation": "This positive control shows basic navigation, variable update and native Back work. It does not prove any navigation or custody/financial journey in the full acceptance assembly."
+}

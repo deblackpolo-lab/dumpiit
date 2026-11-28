@@ -1,0 +1,17 @@
+[
+  {
+    "name": "open_file",
+    "arguments": {
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "reload": true
+    }
+  },
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "allPages": true,
+      "depth": 1,
+      "maxBytes": 20000
+    }
+  }
+]

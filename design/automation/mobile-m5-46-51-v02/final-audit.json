@@ -1,0 +1,1717 @@
+{
+  "native": "design/DumpIt-mobile-M5-46-51-v0.2.figcraft",
+  "bytes": 45267407,
+  "sha256": "9d710b6d5633bcbd554880fda8a20a3d70f34695858981a47ff50ac52decdf3d",
+  "pages": 63,
+  "images": 14,
+  "imageIndexUnchanged": true,
+  "stylesUnchanged": true,
+  "preM5NodesUnchanged": true,
+  "changedPreM5": [],
+  "customer": [
+    {
+      "number": 1,
+      "root": 441,
+      "unchanged": true
+    },
+    {
+      "number": 2,
+      "root": 456,
+      "unchanged": true
+    },
+    {
+      "number": 3,
+      "root": 482,
+      "unchanged": true
+    },
+    {
+      "number": 4,
+      "root": 509,
+      "unchanged": true
+    },
+    {
+      "number": 5,
+      "root": 551,
+      "unchanged": true
+    },
+    {
+      "number": 6,
+      "root": 572,
+      "unchanged": true
+    },
+    {
+      "number": 7,
+      "root": 1553,
+      "unchanged": true
+    },
+    {
+      "number": 8,
+      "root": 1577,
+      "unchanged": true
+    },
+    {
+      "number": 9,
+      "root": 1602,
+      "unchanged": true
+    },
+    {
+      "number": 10,
+      "root": 1635,
+      "unchanged": true
+    },
+    {
+      "number": 11,
+      "root": 1678,
+      "unchanged": true
+    },
+    {
+      "number": 12,
+      "root": 1728,
+      "unchanged": true
+    },
+    {
+      "number": 13,
+      "root": 4882,
+      "unchanged": true
+    },
+    {
+      "number": 14,
+      "root": 4945,
+      "unchanged": true
+    },
+    {
+      "number": 15,
+      "root": 4992,
+      "unchanged": true
+    },
+    {
+      "number": 16,
+      "root": 5033,
+      "unchanged": true
+    },
+    {
+      "number": 17,
+      "root": 5078,
+      "unchanged": true
+    },
+    {
+      "number": 18,
+      "root": 5144,
+      "unchanged": true
+    },
+    {
+      "number": 19,
+      "root": 8701,
+      "unchanged": true
+    },
+    {
+      "number": 20,
+      "root": 8751,
+      "unchanged": true
+    },
+    {
+      "number": 21,
+      "root": 8832,
+      "unchanged": true
+    },
+    {
+      "number": 22,
+      "root": 8860,
+      "unchanged": true
+    },
+    {
+      "number": 23,
+      "root": 8892,
+      "unchanged": true
+    },
+    {
+      "number": 24,
+      "root": 8998,
+      "unchanged": true
+    },
+    {
+      "number": 25,
+      "root": 14924,
+      "unchanged": true
+    },
+    {
+      "number": 26,
+      "root": 14990,
+      "unchanged": true
+    },
+    {
+      "number": 27,
+      "root": 15059,
+      "unchanged": true
+    },
+    {
+      "number": 28,
+      "root": 15114,
+      "unchanged": true
+    },
+    {
+      "number": 29,
+      "root": 15186,
+      "unchanged": true
+    },
+    {
+      "number": 30,
+      "root": 15280,
+      "unchanged": true
+    },
+    {
+      "number": 31,
+      "root": 21523,
+      "unchanged": true
+    },
+    {
+      "number": 32,
+      "root": 21594,
+      "unchanged": true
+    },
+    {
+      "number": 33,
+      "root": 21636,
+      "unchanged": true
+    },
+    {
+      "number": 34,
+      "root": 21688,
+      "unchanged": true
+    },
+    {
+      "number": 35,
+      "root": 21737,
+      "unchanged": true
+    },
+    {
+      "number": 36,
+      "root": 21785,
+      "unchanged": true
+    },
+    {
+      "number": 37,
+      "root": 29834,
+      "unchanged": true
+    },
+    {
+      "number": 38,
+      "root": 29960,
+      "unchanged": true
+    },
+    {
+      "number": 39,
+      "root": 30042,
+      "unchanged": true
+    },
+    {
+      "number": 40,
+      "root": 30129,
+      "unchanged": true
+    },
+    {
+      "number": 41,
+      "root": 30168,
+      "unchanged": true
+    },
+    {
+      "number": 42,
+      "root": 30233,
+      "unchanged": true
+    },
+    {
+      "number": 43,
+      "root": 37503,
+      "unchanged": true
+    },
+    {
+      "number": 44,
+      "root": 37578,
+      "unchanged": true
+    },
+    {
+      "number": 45,
+      "root": 37626,
+      "unchanged": true
+    }
+  ],
+  "held": [
+    {
+      "root": 66,
+      "unchanged": true
+    },
+    {
+      "root": 97,
+      "unchanged": true
+    }
+  ],
+  "oldVariableDefinitionsUnchanged": true,
+  "oldVariables": 791,
+  "changedVariables": [],
+  "preserved": [
+    {
+      "path": "design/DumpIt-mobile-M1-v0.2.figcraft",
+      "expected": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172",
+      "actual": "b0739e51f1e7337a1fa605054dfb7d8bb34f6c251c35846308d0eec5d40d9172",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.3.figcraft",
+      "expected": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435",
+      "actual": "3a72d5fa658709f01560d87f401ab0d10498e1549da5c3705eee19d83e109435",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M1-v0.4.figcraft",
+      "expected": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea",
+      "actual": "06fe134c0af8c9db226c2f63124026c01338e30cfd70c07ae4b997fb099ddbea",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.1.figcraft",
+      "expected": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d",
+      "actual": "ff65cfe043e38a44cb6a31ca25fb9cdc91bcd347d59765353b4320dd9ee22e9d",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-07-12-v0.2.figcraft",
+      "expected": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e",
+      "actual": "bf5be625689995d47612aa5aba503f2c5d272d5f0f86b7fa8fcda5fd16991e7e",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.1.figcraft",
+      "expected": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63",
+      "actual": "15025465213f0472057f5983bba63be2db95993c742d7498192edaa158b89f63",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.2.figcraft",
+      "expected": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10",
+      "actual": "615b5d52a67f7f40853d2d51f9eed5362a954ef854ff18d7c614ce199c00ce10",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+      "expected": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69",
+      "actual": "8569ae37fd891c74373257598f52744fd06aede7955e2c3be93587cef682ac69",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-13-18-v0.4.figcraft",
+      "expected": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d",
+      "actual": "360129915708dc85b9b2030992add4261edb417b68a03b766175986898fa653d",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.1.figcraft",
+      "expected": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1",
+      "actual": "11393c0fa3140c4fb1128d0a4674cf42966c3ae519ae6bfa83e3370c2b9728b1",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.2.figcraft",
+      "expected": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621",
+      "actual": "3e2621750a92c13f75bfaeae2db7a1c76970b7b4a0fe3f89b1c914578a4d5621",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M2-19-24-v0.3.figcraft",
+      "expected": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637",
+      "actual": "18de05ae080baad0804bebdf605e99d86e0493c89f1d4f20c69298ab9c4b3637",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.1.figcraft",
+      "expected": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd",
+      "actual": "3688797b8c18080db11e2b0cc5c5a01b0c20312481c314df126dd3db3c926cdd",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-25-30-v0.2.figcraft",
+      "expected": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5",
+      "actual": "76c089027e3da5c6752194d7ff7003e3f36f4c62fc17109956df77d9595f0ae5",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.1.figcraft",
+      "expected": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190",
+      "actual": "3eca175488898c863c0b3bee616e9a2a63dd54e932ef6c4c8f044e3053583190",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M3-31-36-v0.2.figcraft",
+      "expected": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754",
+      "actual": "b61cd3d71ee19c2e571cb524f4d9c7bbe42c2b426f95992a845aaf3a36850754",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.1.figcraft",
+      "expected": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9",
+      "actual": "5ba7522a662981306ba07fca006466449d53a2a92b551f84e9ece5ed28a4f9e9",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-37-42-v0.2.figcraft",
+      "expected": "32993398d8e9f9f3b47c18d8ed785b95c36804d27337ea506af687d84f35271f",
+      "actual": "32993398d8e9f9f3b47c18d8ed785b95c36804d27337ea506af687d84f35271f",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.1.figcraft",
+      "expected": "91368042d11c29d2304008f7801629b3cde33ae647ce14c368f4d99003327fe5",
+      "actual": "91368042d11c29d2304008f7801629b3cde33ae647ce14c368f4d99003327fe5",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-representative-v0.1.figcraft",
+      "expected": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425",
+      "actual": "1733805bb029ffe931400817228de7d199e2532ec08c83a604144fba589e8425",
+      "pass": true
+    },
+    {
+      "path": "design/assets/collection-worker.svg",
+      "expected": "8919e4beb87e562cd1058c37794f80452335e2661272c9f39b62520323b85a4c",
+      "actual": "8919e4beb87e562cd1058c37794f80452335e2661272c9f39b62520323b85a4c",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpiit-official-logo-source.png",
+      "expected": "f1cd4ccbcfd1552309b0f44ef08042f56acc99d070c24b8b3de4939904dc03c9",
+      "actual": "f1cd4ccbcfd1552309b0f44ef08042f56acc99d070c24b8b3de4939904dc03c9",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-unbranded-v1.png",
+      "expected": "5247c883f9816dc2b87e7b3d1aea894b7dc50239be0230d82eee91d3d60e03e1",
+      "actual": "5247c883f9816dc2b87e7b3d1aea894b7dc50239be0230d82eee91d3d60e03e1",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-unbranded-v1.prompt.md",
+      "expected": "60ebe2a152518aad65c3086eb1b16f7b93e21a8a6c3cd957bc6cc406f76063f9",
+      "actual": "60ebe2a152518aad65c3086eb1b16f7b93e21a8a6c3cd957bc6cc406f76063f9",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-v2.png",
+      "expected": "6e5a9f0928f86b75f4f93e7b8fa22a259b21895853ac43a80e982df4785880b0",
+      "actual": "6e5a9f0928f86b75f4f93e7b8fa22a259b21895853ac43a80e982df4785880b0",
+      "pass": true
+    },
+    {
+      "path": "design/assets/dumpit-verification-character-v2.prompt.md",
+      "expected": "2c1af03980b12360fa057b4df5a304b4146f0a7fb776c785544b032550ffcca2",
+      "actual": "2c1af03980b12360fa057b4df5a304b4146f0a7fb776c785544b032550ffcca2",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.2.figcraft",
+      "expected": "c1d25aacd86ee8c23533121db213661567a24ec1404a341a386da61f9d230743",
+      "actual": "c1d25aacd86ee8c23533121db213661567a24ec1404a341a386da61f9d230743",
+      "pass": true
+    },
+    {
+      "path": "docs/DumpIt-Customer-Prototype-Acceptance-v0.1.md",
+      "expected": "ce4f6eae3c7d17f90b600b668a26d403b80cfb6b81918ccd8327a5088bccedbe",
+      "actual": "ce4f6eae3c7d17f90b600b668a26d403b80cfb6b81918ccd8327a5088bccedbe",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M4-43-45-v0.3.figcraft",
+      "expected": "11dfa67b069888fe2dfe6686ec902c698fd28a6bd5df15ec2210b96abe025366",
+      "actual": "11dfa67b069888fe2dfe6686ec902c698fd28a6bd5df15ec2210b96abe025366",
+      "pass": true
+    },
+    {
+      "path": "design/DumpIt-mobile-M5-46-51-v0.1.figcraft",
+      "expected": "244276ca2ca1705c04c12ee7ce18f0f6978e9cb12eaef2ca7f5918f5757a5c07",
+      "actual": "244276ca2ca1705c04c12ee7ce18f0f6978e9cb12eaef2ca7f5918f5757a5c07",
+      "pass": true
+    }
+  ],
+  "exports": [
+    {
+      "key": "46-primary",
+      "root": 45963,
+      "path": "design/exports/mobile-M5-46-51-v0.2/46-primary.png",
+      "bytes": 183126,
+      "width": 780,
+      "height": 1688,
+      "sha256": "e31af5f1b8b94e8d98299c82fa1cdb6d7174374106e5f6264cfe56404de71e01"
+    },
+    {
+      "key": "47-primary",
+      "root": 45975,
+      "path": "design/exports/mobile-M5-46-51-v0.2/47-primary.png",
+      "bytes": 200251,
+      "width": 780,
+      "height": 1688,
+      "sha256": "b08a7e5c6e622a9ce4b6df5b1fb3e9a85aa017573cfb4679c9bcec9ff4300732"
+    },
+    {
+      "key": "48-primary",
+      "root": 45987,
+      "path": "design/exports/mobile-M5-46-51-v0.2/48-primary.png",
+      "bytes": 128023,
+      "width": 780,
+      "height": 1688,
+      "sha256": "d18031205f5f8f6ca2edf0d891723a663ecb5c53ca755cb28e0e681cf83fcb6a"
+    },
+    {
+      "key": "49-primary",
+      "root": 46005,
+      "path": "design/exports/mobile-M5-46-51-v0.2/49-primary.png",
+      "bytes": 214064,
+      "width": 780,
+      "height": 1688,
+      "sha256": "1b749c75d678bda47381ace026e36fc85fb0b86433990aef234b2ef4a6c3b37e"
+    },
+    {
+      "key": "50-primary",
+      "root": 46023,
+      "path": "design/exports/mobile-M5-46-51-v0.2/50-primary.png",
+      "bytes": 90979,
+      "width": 780,
+      "height": 1688,
+      "sha256": "ad70e5ac85cc218d21cb5ae1b5a3b1801a08f925db2d192e46f013ce4e6e3e2a"
+    },
+    {
+      "key": "51-primary",
+      "root": 46041,
+      "path": "design/exports/mobile-M5-46-51-v0.2/51-primary.png",
+      "bytes": 165983,
+      "width": 780,
+      "height": 1688,
+      "sha256": "80507a5ee9289874024088edfccf3a95cbed82ade44e891be6cd9f1113238a9c"
+    },
+    {
+      "key": "state/46-empty",
+      "root": 46443,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/46-empty.png",
+      "bytes": 85111,
+      "width": 780,
+      "height": 1688,
+      "sha256": "41bf0288ee1a44899b196a1fc5da98a09a359f6d365ccfbd4765941c3ee50df3"
+    },
+    {
+      "key": "state/46-unavailable",
+      "root": 46455,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/46-unavailable.png",
+      "bytes": 83471,
+      "width": 780,
+      "height": 1688,
+      "sha256": "81c51759528c8dd3cbc9e0bd6966b0b647ae3566642bad9a57f4450542968572"
+    },
+    {
+      "key": "state/46-offline-stale",
+      "root": 46467,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/46-offline-stale.png",
+      "bytes": 207038,
+      "width": 780,
+      "height": 1688,
+      "sha256": "8d3c2fb4892dad7ea1eecadf5d90fe7f6c2d0fb94168548750f674fc6dfc4142"
+    },
+    {
+      "key": "state/46-revoked",
+      "root": 46479,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/46-revoked.png",
+      "bytes": 74936,
+      "width": 780,
+      "height": 1688,
+      "sha256": "0870f84c2081a029e01a53552b4db7eb4b183d75ccc2bef08c39a61f9ec7122b"
+    },
+    {
+      "key": "state/46-loading",
+      "root": 46491,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/46-loading.png",
+      "bytes": 76324,
+      "width": 780,
+      "height": 1688,
+      "sha256": "82e28927136af4d3c6c0fa671603374f8da40f983d0bf46b3a34a3dca660ea73"
+    },
+    {
+      "key": "state/46-vehicle-unavailable",
+      "root": 46503,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/46-vehicle-unavailable.png",
+      "bytes": 192998,
+      "width": 780,
+      "height": 1688,
+      "sha256": "407b6d9b62798276905b2ee9cc7219b1ef290458682b20602e1239afe17f9bd8"
+    },
+    {
+      "key": "state/47-empty",
+      "root": 46515,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-empty.png",
+      "bytes": 85202,
+      "width": 780,
+      "height": 1688,
+      "sha256": "13554662ed4a35664f266c62ebf03f268407c459bf1f581c793461fb55844687"
+    },
+    {
+      "key": "state/47-loading",
+      "root": 46527,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-loading.png",
+      "bytes": 82192,
+      "width": 780,
+      "height": 1688,
+      "sha256": "2884861087cc19a2748d11b887eb2fe15ee05e1b121d7b56156144e5d2acb520"
+    },
+    {
+      "key": "state/47-failure",
+      "root": 46539,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-failure.png",
+      "bytes": 84351,
+      "width": 780,
+      "height": 1688,
+      "sha256": "bcfa88b053b943e7acb74a9bf4abb6787aecda4d5a00e2a7347da06b390d75ca"
+    },
+    {
+      "key": "state/47-offline-stale",
+      "root": 46551,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-offline-stale.png",
+      "bytes": 199560,
+      "width": 780,
+      "height": 1688,
+      "sha256": "832633b2504aec74cf8fcb4cc4d4aac113d61cc1bd80f07cb218e31085d5f72b"
+    },
+    {
+      "key": "state/47-collections",
+      "root": 46563,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-collections.png",
+      "bytes": 174180,
+      "width": 780,
+      "height": 1688,
+      "sha256": "97b4cb58ffa8b52cc3b09a7922342fa9a7dc95ef3e57adc3d24ae894d9cf86bd"
+    },
+    {
+      "key": "state/47-bin-movements",
+      "root": 46575,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-bin-movements.png",
+      "bytes": 188829,
+      "width": 780,
+      "height": 1688,
+      "sha256": "5ba3ec2cb8aa8e2eddb1092fdb1ca385d4826f07713d9221e3b209db3b98373b"
+    },
+    {
+      "key": "state/47-completed",
+      "root": 46587,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/47-completed.png",
+      "bytes": 165578,
+      "width": 780,
+      "height": 1688,
+      "sha256": "f09aa0ce6ef9d1a46fab6d0bc902c61089d59a8ee54b28a24988ef1b0a9aa699"
+    },
+    {
+      "key": "state/48-loading",
+      "root": 46599,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/48-loading.png",
+      "bytes": 104213,
+      "width": 780,
+      "height": 1688,
+      "sha256": "bd56f84dee895cd9c27feb21344c964a2d9512231d3551ba46cab16b96650dcd"
+    },
+    {
+      "key": "state/48-failure",
+      "root": 46617,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/48-failure.png",
+      "bytes": 104674,
+      "width": 780,
+      "height": 1688,
+      "sha256": "2edcfcca001079cbb8aaa741c14611d065df84039624ff6d888a2dc1404409a9"
+    },
+    {
+      "key": "state/48-location-denied",
+      "root": 46635,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/48-location-denied.png",
+      "bytes": 146579,
+      "width": 780,
+      "height": 1688,
+      "sha256": "9080ee338592afbdbc86dc88587a042724ce9cb6ac0da3b62dca46d058bcf720"
+    },
+    {
+      "key": "state/48-location-unavailable",
+      "root": 46653,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/48-location-unavailable.png",
+      "bytes": 145171,
+      "width": 780,
+      "height": 1688,
+      "sha256": "275ee737e97de3e81dcc5e85044922d6ca9f2b2c911695a19ffb2bff01f8361b"
+    },
+    {
+      "key": "state/48-offline-stale",
+      "root": 46671,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/48-offline-stale.png",
+      "bytes": 133758,
+      "width": 780,
+      "height": 1688,
+      "sha256": "3735ad800112102fcaa15b94b0ea1ec923ed106e73a08ca9fc856cf5310bd4a1"
+    },
+    {
+      "key": "state/49-washing-no-temporary",
+      "root": 46689,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-washing-no-temporary.png",
+      "bytes": 214064,
+      "width": 780,
+      "height": 1688,
+      "sha256": "1b749c75d678bda47381ace026e36fc85fb0b86433990aef234b2ef4a6c3b37e"
+    },
+    {
+      "key": "state/49-no-washing",
+      "root": 46707,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-no-washing.png",
+      "bytes": 199235,
+      "width": 780,
+      "height": 1688,
+      "sha256": "96ce06325b3f7137e0e0168a7789910b74aa745b334ebc3ec147ac0d201f6465"
+    },
+    {
+      "key": "state/49-original-return",
+      "root": 46725,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-original-return.png",
+      "bytes": 196159,
+      "width": 780,
+      "height": 1688,
+      "sha256": "be004f155e4197805fd5626453a622ca018de4e1951b5517a77d6a1ebc1c5827"
+    },
+    {
+      "key": "state/49-temporary-retrieval",
+      "root": 46743,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-temporary-retrieval.png",
+      "bytes": 211555,
+      "width": 780,
+      "height": 1688,
+      "sha256": "af97e241a23148f6ff19848cbfa0bea9519c880ae4945b22529ecbd3422f2c15"
+    },
+    {
+      "key": "state/49-delivery",
+      "root": 46761,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-delivery.png",
+      "bytes": 197421,
+      "width": 780,
+      "height": 1688,
+      "sha256": "7067e522b5894cfc59b49822bad7dddc12316aa3ad535f41a550176e49d78f28"
+    },
+    {
+      "key": "state/49-combined-stop",
+      "root": 46779,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-combined-stop.png",
+      "bytes": 201243,
+      "width": 780,
+      "height": 1688,
+      "sha256": "7253b1018009223f4ce47c3103893f2090f9a9086d2e34405ed1834785d4559d"
+    },
+    {
+      "key": "state/49-completed-media-unavailable",
+      "root": 46797,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-completed-media-unavailable.png",
+      "bytes": 201468,
+      "width": 780,
+      "height": 1688,
+      "sha256": "0e46be89c304ab5a3afe50fdce85f4393d855d1582118740a4bfe5389452e543"
+    },
+    {
+      "key": "state/49-assignment-removed",
+      "root": 46815,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/49-assignment-removed.png",
+      "bytes": 71365,
+      "width": 780,
+      "height": 1688,
+      "sha256": "110f30b759c752520a22d3cb5171a40f2bd06fb3fd8eebf443064e1eb451831c"
+    },
+    {
+      "key": "state/50-manual-empty",
+      "root": 46833,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-manual-empty.png",
+      "bytes": 74360,
+      "width": 780,
+      "height": 1688,
+      "sha256": "e92d7e5e1379d11f960f8df20617bbfb04d729f8ca618adc6b09f39919ffaac6"
+    },
+    {
+      "key": "state/50-manual-entered",
+      "root": 46851,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-manual-entered.png",
+      "bytes": 75878,
+      "width": 780,
+      "height": 1688,
+      "sha256": "17d287662f777e874358937cb806b000c9a0f4326ac733641c2e95f9f0fb6e06"
+    },
+    {
+      "key": "state/50-matched",
+      "root": 46869,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-matched.png",
+      "bytes": 109153,
+      "width": 780,
+      "height": 1688,
+      "sha256": "57cd32e5a1e3e23694ad6153a8d377004eb8298509fb7ac4adc5b5f0bcf5e4e6"
+    },
+    {
+      "key": "state/50-wrong-bin",
+      "root": 46887,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-wrong-bin.png",
+      "bytes": 98497,
+      "width": 780,
+      "height": 1688,
+      "sha256": "b83e507702f1b359ef25d9bfdf977dc19ed50264b0a1ced278ed660d08d499e6"
+    },
+    {
+      "key": "state/50-unknown-bin",
+      "root": 46905,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-unknown-bin.png",
+      "bytes": 92457,
+      "width": 780,
+      "height": 1688,
+      "sha256": "837f9fdee8c90af27a26e5c8b244418e230cfbbf77a87ba23f9ac34409991fc1"
+    },
+    {
+      "key": "state/50-duplicate",
+      "root": 46923,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-duplicate.png",
+      "bytes": 108752,
+      "width": 780,
+      "height": 1688,
+      "sha256": "4454d5f0c514c6446d394d2352733a64761199c5e1ce5ef1ef12f2cb4459bc23"
+    },
+    {
+      "key": "state/50-permission-denied",
+      "root": 46941,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-permission-denied.png",
+      "bytes": 98901,
+      "width": 780,
+      "height": 1688,
+      "sha256": "4af535a69dcb4a9d4eee2893e7e622864fb2d2c470b494e0187f87ff42f8cbf3"
+    },
+    {
+      "key": "state/50-scanner-failure",
+      "root": 46959,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-scanner-failure.png",
+      "bytes": 92873,
+      "width": 780,
+      "height": 1688,
+      "sha256": "5738153e086d24be2b1553a1c595d7bcf540d30737dacf1077b49744c41a19a2"
+    },
+    {
+      "key": "state/51-all-recorded",
+      "root": 46977,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-all-recorded.png",
+      "bytes": 176566,
+      "width": 780,
+      "height": 1688,
+      "sha256": "c17f5b98ed588a028a5d66fa6ed6dbee41c5d165a2568239972e883513d55e81"
+    },
+    {
+      "key": "state/51-partial",
+      "root": 46995,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-partial.png",
+      "bytes": 173597,
+      "width": 780,
+      "height": 1688,
+      "sha256": "cf3dc4e7b919f1d71c336fc6b591ee04748dc070ba13d47121e463f15b3fc18f"
+    },
+    {
+      "key": "state/51-incorrect-quantity",
+      "root": 47013,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-incorrect-quantity.png",
+      "bytes": 173597,
+      "width": 780,
+      "height": 1688,
+      "sha256": "cf3dc4e7b919f1d71c336fc6b591ee04748dc070ba13d47121e463f15b3fc18f"
+    },
+    {
+      "key": "state/51-changed-contents",
+      "root": 47031,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-changed-contents.png",
+      "bytes": 185664,
+      "width": 780,
+      "height": 1688,
+      "sha256": "695d9a56b392384ef0d366d0dabcbf14132e21741b95f68f087d3610f56fdc69"
+    },
+    {
+      "key": "state/51-unsafe-load",
+      "root": 47049,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-unsafe-load.png",
+      "bytes": 173456,
+      "width": 780,
+      "height": 1688,
+      "sha256": "84dcff6ebd8ce2debf7fc999e379a06b0335f492445920ca61a50b8a6fe55f15"
+    },
+    {
+      "key": "state/51-access-problem",
+      "root": 47067,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-access-problem.png",
+      "bytes": 176198,
+      "width": 780,
+      "height": 1688,
+      "sha256": "968997b092b3feb9344ddc3ea8d4898e4a9e3fbc3e84b88dec0652991708ddf4"
+    },
+    {
+      "key": "state/51-saved",
+      "root": 47085,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-saved.png",
+      "bytes": 173532,
+      "width": 780,
+      "height": 1688,
+      "sha256": "ec30038b69b694a9b30b350563e0f071978a03ed60c361620e10c6fe3388f431"
+    },
+    {
+      "key": "state/51-offline-saved",
+      "root": 47103,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-offline-saved.png",
+      "bytes": 183402,
+      "width": 780,
+      "height": 1688,
+      "sha256": "6a74d2f7655a54c95d2ea1a1fa003b5ac2309bb22cee2f58bddefd4800862da0"
+    },
+    {
+      "key": "state/51-save-failure",
+      "root": 47121,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-save-failure.png",
+      "bytes": 172895,
+      "width": 780,
+      "height": 1688,
+      "sha256": "2a442216f74dc7e23801174395f5e23edcaf8bb2ab6049f242d09db62dce844e"
+    },
+    {
+      "key": "state/51-validation",
+      "root": 47139,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/51-validation.png",
+      "bytes": 177397,
+      "width": 780,
+      "height": 1688,
+      "sha256": "96c9ac860422f0bc8e80fbbd2609d9cf4c5e01316c438009651965e9bced3b39"
+    },
+    {
+      "key": "state/50-scanning",
+      "root": 51890,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-scanning.png",
+      "bytes": 74852,
+      "width": 780,
+      "height": 1688,
+      "sha256": "5c07873734bfa39548a2f8813cde37c6680a1f4370f1acb3bb3b11f19350c932"
+    },
+    {
+      "key": "state/50-manual-confirmed",
+      "root": 51908,
+      "path": "design/exports/mobile-M5-46-51-v0.2/state/50-manual-confirmed.png",
+      "bytes": 86078,
+      "width": 780,
+      "height": 1688,
+      "sha256": "699c62d27db4d675e658f3ccb6e3fa2e62aed63dfd0d3d0c9c92deb4c67734eb"
+    },
+    {
+      "key": "layout/46-compact",
+      "root": 46059,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/46-compact.png",
+      "bytes": 146275,
+      "width": 750,
+      "height": 1334,
+      "sha256": "7e9e134906f10282968001b948391995acf065be7de3134f879fc2587f8882cb"
+    },
+    {
+      "key": "layout/47-compact",
+      "root": 46071,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/47-compact.png",
+      "bytes": 149993,
+      "width": 750,
+      "height": 1334,
+      "sha256": "71869d50060b526e8aaf6433e15bac150479951503162d61972a25c6189ec171"
+    },
+    {
+      "key": "layout/48-compact",
+      "root": 46083,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/48-compact.png",
+      "bytes": 98489,
+      "width": 750,
+      "height": 1334,
+      "sha256": "b054b21546232b1901bb74dfdbca5ebd0b2269a7c5ccf3bf2d3c796b60ae6f21"
+    },
+    {
+      "key": "layout/49-compact",
+      "root": 46101,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/49-compact.png",
+      "bytes": 160590,
+      "width": 750,
+      "height": 1334,
+      "sha256": "87f5220352fb9be2084d7278e5c1a44c1b7ea63416412fab4b366298bd3abde5"
+    },
+    {
+      "key": "layout/50-compact",
+      "root": 46119,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/50-compact.png",
+      "bytes": 74735,
+      "width": 750,
+      "height": 1334,
+      "sha256": "4c79ca7e3456b5114938214e49279d150f3fcdfec7254ba3969962db39b4990e"
+    },
+    {
+      "key": "layout/51-compact",
+      "root": 46137,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/51-compact.png",
+      "bytes": 120009,
+      "width": 750,
+      "height": 1334,
+      "sha256": "6d88f5b292c8257b1e4db32e8f716e2b577965055d86ec3a7a42c805e26bdb39"
+    },
+    {
+      "key": "layout/46-large",
+      "root": 46155,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/46-large.png",
+      "bytes": 176932,
+      "width": 780,
+      "height": 1688,
+      "sha256": "a837ac36c75289e41478b9a9a2a2af3106265974a3cf7a409e4ce45b4944d27a"
+    },
+    {
+      "key": "layout/47-large",
+      "root": 46167,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/47-large.png",
+      "bytes": 195904,
+      "width": 780,
+      "height": 1688,
+      "sha256": "7ddc514203616fe2bcf416a8353c1e191367268c0f4a2b6c4eb17907b68fefbf"
+    },
+    {
+      "key": "layout/48-large",
+      "root": 46179,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/48-large.png",
+      "bytes": 131562,
+      "width": 780,
+      "height": 1688,
+      "sha256": "e17924d70b0dfd101c09ae89b988e367383e807be4824cf937025d6230f457f7"
+    },
+    {
+      "key": "layout/49-large",
+      "root": 46197,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/49-large.png",
+      "bytes": 195344,
+      "width": 780,
+      "height": 1688,
+      "sha256": "921ed2a97d4c26b4db1a546242237832c5c6fb72aad86d498375c8ec5745a8ed"
+    },
+    {
+      "key": "layout/50-large",
+      "root": 46215,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/50-large.png",
+      "bytes": 94329,
+      "width": 780,
+      "height": 1688,
+      "sha256": "8fbd08955ae573f36005d5eba6ffd3f850eb34f09ac4af748d391c1f6969859e"
+    },
+    {
+      "key": "layout/51-large",
+      "root": 46233,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/51-large.png",
+      "bytes": 164774,
+      "width": 780,
+      "height": 1688,
+      "sha256": "b03c1134824db901135128f90769337b2079292a671c97208b274abfc6cb05bf"
+    },
+    {
+      "key": "layout/46-android",
+      "root": 46251,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/46-android.png",
+      "bytes": 187141,
+      "width": 824,
+      "height": 1830,
+      "sha256": "8a851572629b691c139ffeff5b32b2af00b606179b6308688b7995707c9d228e"
+    },
+    {
+      "key": "layout/47-android",
+      "root": 46263,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/47-android.png",
+      "bytes": 224581,
+      "width": 824,
+      "height": 1830,
+      "sha256": "2a845dd96cd3cac12f7b0c2cfe0eb53f78de059d92636f812c2d22d519e0ee9f"
+    },
+    {
+      "key": "layout/48-android",
+      "root": 46275,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/48-android.png",
+      "bytes": 131814,
+      "width": 824,
+      "height": 1830,
+      "sha256": "271d693ca1fc35e64cba362b376bc57a2baf03aa5579200470383e269271340a"
+    },
+    {
+      "key": "layout/49-android",
+      "root": 46293,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/49-android.png",
+      "bytes": 225227,
+      "width": 824,
+      "height": 1830,
+      "sha256": "bc2ab3caed61d1ee6d999e97ea232b6a823c12c0fbd0a80537127af16d62613f"
+    },
+    {
+      "key": "layout/50-android",
+      "root": 46311,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/50-android.png",
+      "bytes": 94700,
+      "width": 824,
+      "height": 1830,
+      "sha256": "83dd28ed8ee254f988f25b50f95f78ffdf5526d7c405828ca42b5cf549a1de3e"
+    },
+    {
+      "key": "layout/51-android",
+      "root": 46329,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/51-android.png",
+      "bytes": 185037,
+      "width": 824,
+      "height": 1830,
+      "sha256": "3a7185d77ce3598bb81312c776bb9cdb05eea00dcf4a49e8d1642d9e0dc1e13f"
+    },
+    {
+      "key": "layout/46-compact-large",
+      "root": 46347,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/46-compact-large.png",
+      "bytes": 127920,
+      "width": 750,
+      "height": 1334,
+      "sha256": "79157833d1f9bd91681abd08717a3f630af6f7d980244b251d03c34262643323"
+    },
+    {
+      "key": "layout/47-compact-large",
+      "root": 46359,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/47-compact-large.png",
+      "bytes": 141745,
+      "width": 750,
+      "height": 1334,
+      "sha256": "5dde087dfec763baa6dfa7325c2f358bfa4ddf564e43650096be4f9f48f891e9"
+    },
+    {
+      "key": "layout/48-compact-large",
+      "root": 46371,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/48-compact-large.png",
+      "bytes": 99680,
+      "width": 750,
+      "height": 1334,
+      "sha256": "ce5e9b27862f39ccc892efa521d04f8a87c4a04bbec8a463f70ca95ad2f72e7c"
+    },
+    {
+      "key": "layout/49-compact-large",
+      "root": 46389,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/49-compact-large.png",
+      "bytes": 143153,
+      "width": 750,
+      "height": 1334,
+      "sha256": "c0db88d05ff83fea48dc8a5fecf0ed5e7a2655efe3be04d84b9838a6e1c29c57"
+    },
+    {
+      "key": "layout/50-compact-large",
+      "root": 46407,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/50-compact-large.png",
+      "bytes": 72364,
+      "width": 750,
+      "height": 1334,
+      "sha256": "38b6d69f7fdbab1441bbd301416014b1f371f6b133c96367a47e8fbd2d0df796"
+    },
+    {
+      "key": "layout/51-compact-large",
+      "root": 46425,
+      "path": "design/exports/mobile-M5-46-51-v0.2/layout/51-compact-large.png",
+      "bytes": 127430,
+      "width": 750,
+      "height": 1334,
+      "sha256": "08e3ca7c4f92d1cffd03bdc99936b820bfab641891f6b0917fc90f1583d40739"
+    },
+    {
+      "key": "sheets/Navigate",
+      "root": 47157,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Navigate.png",
+      "bytes": 71902,
+      "width": 780,
+      "height": 772,
+      "sha256": "012549c90ee9465101af384f493daac568d38f59555e06abc70f3e0aadb3c474"
+    },
+    {
+      "key": "sheets/Contact-customer",
+      "root": 47159,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Contact-customer.png",
+      "bytes": 63309,
+      "width": 780,
+      "height": 708,
+      "sha256": "8103f81a7877e4a6d1e4e9e0305787191fd9e9788f68a337246934627c20e5c2"
+    },
+    {
+      "key": "sheets/Arrival",
+      "root": 47161,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Arrival.png",
+      "bytes": 71252,
+      "width": 780,
+      "height": 820,
+      "sha256": "42815a12a8fd5b895e820de530e02c078043c58bd999c109be3cda2c5639a354"
+    },
+    {
+      "key": "sheets/Access-problem",
+      "root": 47163,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Access-problem.png",
+      "bytes": 74252,
+      "width": 780,
+      "height": 596,
+      "sha256": "36d71621cefb9676ec4e8f3dd2f3e128b5447d6102e160c7b17d2f4f9e163f40"
+    },
+    {
+      "key": "sheets/Record-a-difference",
+      "root": 47165,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Record-a-difference.png",
+      "bytes": 127617,
+      "width": 780,
+      "height": 1220,
+      "sha256": "ed4f4520eeb3f6694ad825b2351c9e45058b9c2950b96a3cb67bc1757a11c80d"
+    },
+    {
+      "key": "sheets/Manual-bin-ID",
+      "root": 47167,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Manual-bin-ID.png",
+      "bytes": 39872,
+      "width": 780,
+      "height": 548,
+      "sha256": "b6b7ea67d710a9db583969cbcbcf35e8ce7fe96e06e5e2e67e07dc373951d88d"
+    },
+    {
+      "key": "sheets/Camera-access",
+      "root": 47169,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Camera-access.png",
+      "bytes": 62155,
+      "width": 780,
+      "height": 596,
+      "sha256": "4092836588eb1986456b41296c70bde56ffe5c74e2a5ba8159d6672a933b1d48"
+    },
+    {
+      "key": "sheets/Pickup-media",
+      "root": 47171,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Pickup-media.png",
+      "bytes": 798496,
+      "width": 780,
+      "height": 1004,
+      "sha256": "0905f4f522e79372b4c87207914e30e488e754f34568d86d4c173ac2ccdedb54"
+    },
+    {
+      "key": "sheets/Save-progress",
+      "root": 47173,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Save-progress.png",
+      "bytes": 64301,
+      "width": 780,
+      "height": 452,
+      "sha256": "65b3df496f8c550418397b369c4d897b18d75e0df833f1d5b9fb4ecf97037b13"
+    },
+    {
+      "key": "sheets/Assignment-changed",
+      "root": 47175,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Assignment-changed.png",
+      "bytes": 67917,
+      "width": 780,
+      "height": 500,
+      "sha256": "adb61e43d54af9e48a0baacd34ce60161976f12f942ac234bde8f9a18fe486d9"
+    },
+    {
+      "key": "sheets/Bin-exception",
+      "root": 51939,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Bin-exception.png",
+      "bytes": 79554,
+      "width": 780,
+      "height": 1156,
+      "sha256": "13ed837bfd63e77b66e3dd6a08e9489c0554cd15faf4896a67e6cedd65e68229"
+    },
+    {
+      "key": "sheets/Confirm-bin-exception",
+      "root": 51941,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Confirm-bin-exception.png",
+      "bytes": 85531,
+      "width": 780,
+      "height": 804,
+      "sha256": "722960d838e0099d6de0fc649426c889fdb90825f269da495ba72de419be041b"
+    },
+    {
+      "key": "sheets/Assigned-work-filter",
+      "root": 47201,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Assigned-work-filter.png",
+      "bytes": 64765,
+      "width": 780,
+      "height": 914,
+      "sha256": "33d4350b449175f4546bba6cb3f9f655afa67918570cf8d4761d7b4e14787782"
+    },
+    {
+      "key": "sheets/Location-access",
+      "root": 50122,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Location-access.png",
+      "bytes": 84808,
+      "width": 780,
+      "height": 644,
+      "sha256": "ce03a86c0f600d3bc5b4cc3316f10d3d3186da1a18e4a44852c4fa7f27e91343"
+    },
+    {
+      "key": "sheets/Contact-office",
+      "root": 50129,
+      "path": "design/exports/mobile-M5-46-51-v0.2/sheets/Contact-office.png",
+      "bytes": 63525,
+      "width": 780,
+      "height": 500,
+      "sha256": "d73d089d44906580da31beb5212176065108414697c90055d077573ca48fbe7d"
+    },
+    {
+      "key": "M5-46-51-six-screen-overview",
+      "root": 52693,
+      "path": "design/exports/mobile-M5-46-51-v0.2/M5-46-51-six-screen-overview.png",
+      "bytes": 483173,
+      "width": 1370,
+      "height": 1910,
+      "sha256": "4d258d22e98dc31f0bf7f4523f127d4ea02aaf8ea3a0e153bc3b815171d9127e"
+    },
+    {
+      "key": "focused/M5-compact-enlarged-overview",
+      "root": 53056,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/M5-compact-enlarged-overview.png",
+      "bytes": 363895,
+      "width": 1370,
+      "height": 1530,
+      "sha256": "7ff3cde2103a4644fdf50b92cd486f1a64c2755c998269a689764acbc401c7a1"
+    },
+    {
+      "key": "focused/M5-enlarged-overview",
+      "root": 53419,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/M5-enlarged-overview.png",
+      "bytes": 475901,
+      "width": 1370,
+      "height": 1910,
+      "sha256": "fe4df052c20561b74981ad6133fc5ff0b93563b217edc8bea3c42491ba58b06b"
+    },
+    {
+      "key": "focused/M5-android-overview",
+      "root": 53782,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/M5-android-overview.png",
+      "bytes": 510824,
+      "width": 1450,
+      "height": 2060,
+      "sha256": "263cc1b619765c6b0424dc546bc2923d7075da9e0baf0fe7a5ccb58ed2e3e664"
+    },
+    {
+      "key": "focused/49-job-details-full",
+      "root": 54145,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/49-job-details-full.png",
+      "bytes": 122098,
+      "width": 390,
+      "height": 1174,
+      "sha256": "5f0749ef62616d79706fbf4927ba0cd1a21c1d26743b1576679b3a023b3c679a"
+    },
+    {
+      "key": "focused/51-all-recorded-full",
+      "root": 54205,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/51-all-recorded-full.png",
+      "bytes": 77298,
+      "width": 390,
+      "height": 888,
+      "sha256": "cacff7fac77baf507b302004a2e76ebe856aaf3f6627e504cd0abe607e9092a1"
+    },
+    {
+      "key": "focused/51-partial-full",
+      "root": 54265,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/51-partial-full.png",
+      "bytes": 84478,
+      "width": 390,
+      "height": 980,
+      "sha256": "96100093740153c1a4e0a5bd6626f99ba105f015dcaf972f8b1037bcbeeee5e8"
+    },
+    {
+      "key": "focused/47-compact-list-full",
+      "root": 54325,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/47-compact-list-full.png",
+      "bytes": 149777,
+      "width": 375,
+      "height": 1458,
+      "sha256": "578c5c8e16b5b59ee94456766806e198d2f0815150ec4e11202b8a67532b45e5"
+    },
+    {
+      "key": "focused/51-checklist-both-bins-full",
+      "root": 54424,
+      "path": "design/exports/mobile-M5-46-51-v0.2/focused/51-checklist-both-bins-full.png",
+      "bytes": 85625,
+      "width": 390,
+      "height": 1016,
+      "sha256": "6a5318eada66da435dec6073d7453725a28fa8e01cd85b195e2f93af53f39d74"
+    }
+  ],
+  "playback": [
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/01-today-assignment-counts.jpg",
+      "sha256": "02b47d0f969e8573b5c16911f0684d5dd57ad0a74c7bf3e10d9cc1729ee74a62",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/02-compact-whole-entry-list.jpg",
+      "sha256": "519ba1ba3921d9bab809524bfd01a7e44e72c2cb5f7bcdd2599b035c242a78ac",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/03-kofi-requirements-first.jpg",
+      "sha256": "01824361fc33da295a926559508693072d9392ee721bfadd32ce8faccfc1a048",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/04-location-route-contact.jpg",
+      "sha256": "56c23b8f997b28c67dde95afa04d82311a57a7a0102a1f00021c0f1df61510b3",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/05-job-details-scrolled.jpg",
+      "sha256": "9c5e81e777c80153ae1da83eeb2c97ea746f3621bb46f97f50700f4db30ce29d",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/06-arrival-precheck.jpg",
+      "sha256": "b9dca5bdee6ecf4190d1d86c0874d7649c385d0e144d4a08fedf4b79e4dd07a5",
+      "use": "precheck/transition; not final pass evidence"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/07-kofi-assigned-route.jpg",
+      "sha256": "f9fa6eac4890918dad80ba6535b234f6a22819bb470521f57dc963decb3a5a50",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/08-navigation-selected-address.jpg",
+      "sha256": "b95e0c15b215f337c2e41f803fd7811ecff4b2710a21b0b7657257cd04a2d437",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/09-google-maps-link-boundary.jpg",
+      "sha256": "5503c4bf17d219d7b0c9c488f4b97499bf5766e02ad81c70c771cd8b458c4f21",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/10-confirm-arrival.jpg",
+      "sha256": "80b81c766603f0aeaa2eb706f9040eb743f5c803cf81c9a177a77893992df149",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/11-arrived-start-collection.jpg",
+      "sha256": "9f30fc58b8d8c2c631e39190b1402899927813776adec30ac3131676ebca2221",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/12-checklist-zero-explicit-counts.jpg",
+      "sha256": "e49b1236b986d5b40ad2dacd2766c45d7351610028c58ace7454905d35dc5ae5",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/13-scanner-ready.jpg",
+      "sha256": "42f3da9298853faeb17fc8f975eea83453691ee847dd3247db4a9f62790cb6ea",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/14-m02-identified-not-recorded.jpg",
+      "sha256": "0fccb7bc9a5d30d91c33389025a9a3e0c50fb7b7ccbd032a3e3140d34d6257e6",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/15-m02-confirm-empty-action.jpg",
+      "sha256": "c27b085ecc3e63d91bc6a93128bc3b4c261d5c51e53b6eb19cd17aff0cc3fa5b",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/16-only-m02-emptied.jpg",
+      "sha256": "d289aeb548dab0457e351ebcd0e6b94d43b257b579b25306ff41e6619d02bef7",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/17-m03-matched-independent.jpg",
+      "sha256": "6699289b74ae01b1058e9fc431b8dcb5ec7e92ff2ea8be27e780f6caaafdea1e",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/18-two-identified-one-emptied.jpg",
+      "sha256": "afded5499dfaef57e4c45a557f17a432724e8707bc1fcf6354d43f928ba8510a",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/19-two-bins-emptied-washing-pending.jpg",
+      "sha256": "50f85003d22db79931c09bc47a421b5e93ebf62803c32d901ac217f9ec7915a2",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/20-progress-saved-job-not-completed.jpg",
+      "sha256": "2928fbee47b8edb48b2a05dd91d72f2ed32de32a82c38d7b75b622a736cf6c66",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/21-back-retained-job.jpg",
+      "sha256": "9f1caf3a38f4223d6543b6e9ddb3d33cbf764c9c199f7f9b98099ed9e853241f",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/22-reopened-checklist-retains-both.jpg",
+      "sha256": "52ff175bd419c11999d2d880b2c6f023c9cb5b4e9093e95e7d160e6ffd97cc24",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/23-no-assigned-work.jpg",
+      "sha256": "1825b883ba85eb2d9d8dd6e9d88e57208c9fd5b89c0ac55d3673b8137cb1f9ca",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/24-offline-stale-work.jpg",
+      "sha256": "3c155621c91f0a5189aa3e654f4f0c4aab366ac63c4c1f7a18c1ae98f6aed693",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/25-offline-context-retained-list.jpg",
+      "sha256": "c14948dd46f892ded680416ebba02e19105c1a88de59feda80df27e2348031d6",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/26-map-failure.jpg",
+      "sha256": "7c07ead257a21f17e96cf7a9a7652d382b2b74b7be0ed666027a11bf10ffa860",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/27-map-retry-recovered.jpg",
+      "sha256": "ba5153f70102cfc29ec1f29f10f20a50e67c7939b1877a2a7aa7f136cab41648",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/28-review-launcher-precheck.jpg",
+      "sha256": "5008f51f579fe6bcdfaeee020c8e53060ffed66c0a74ea9814e80d3835e7feb3",
+      "use": "precheck/transition; not final pass evidence"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/29-camera-denied.jpg",
+      "sha256": "a3790fe11cc6d3fe10c7e0022fc49112567ef75a56dd6f2cfe0ca6565aaeafcd",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/30-manual-entry-empty-disabled.jpg",
+      "sha256": "cc350dcdb01776e00fff59569f1c6372c264fa454b05bced5cf8790837b9adbc",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/31-manual-assigned-id-fixture.jpg",
+      "sha256": "da5086101e1736dd06224c19d48cc5e18d4c92549401bf55229f3f9de3bc832e",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/32-manual-id-confirmed.jpg",
+      "sha256": "ddd710f53a5e4f1e1dfd67769e9ca57abee242ea97db20b45005cb85f6135013",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/33-wrong-bin-no-substitution.jpg",
+      "sha256": "1c717fc6635f84c62164fbdd5ab058bdb6f2bfe1a501f87da2f2564b0ef36468",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/34-entry-transition.jpg",
+      "sha256": "6aa99a2d8c5e108938af530ad2918e5c442044d69878ee9b31e8b0af07b3a5f5",
+      "use": "precheck/transition; not final pass evidence"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/35-partial-one-emptied-one-missing.jpg",
+      "sha256": "4d6f6564d9a245b5380741533576243e722a3134973a18c3b81dd1430fd87a67",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/36-bin-specific-exception-options.jpg",
+      "sha256": "2ad0a1bb3790b0ebf8472ffd964e007928c38a1a0852227abe225101079fa369",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/37-confirm-assigned-bin-exception.jpg",
+      "sha256": "30e9e8715d26c0c8f19845a78a31f7befb0212924eda44750f4a709d0e1127b5",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/38-partial-exception-recorded-for-m03.jpg",
+      "sha256": "00099a68f0214023daba2283a259547393af792479f2a9615b206662c25793b8",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/39-partial-progress-saved.jpg",
+      "sha256": "d1c8a90e5d947f4949356ece3e466c65a243b729d48dc6ba490686b2bccddcf0",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/40-compact-enlarged-initial.jpg",
+      "sha256": "4930c625d46697c302f14e476664b9766a28efaf315bbdc91e22d7c2aca2bad5",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/41-compact-enlarged-second-bin-footer-clear.jpg",
+      "sha256": "c7286ffe0b31f0973b67eda32f5c6379f4444deeab18b3e4dba53e9e32525c84",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/42-compact-exception-sheet-clearance.jpg",
+      "sha256": "1a95b21a89b538474e64401ddef9325400d82daa5789ff0f3b9e570041750e1c",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/43-compact-lower-exceptions-cancel-reachable.jpg",
+      "sha256": "7bfdee5fb06820a97299e67227b6d7c1a7df96ccd9b4ea5a5c6d107904934ce5",
+      "use": "actual FigCraft UI capture"
+    },
+    {
+      "path": "design/automation/mobile-m5-46-51-v02/playback/44-compact-second-bin-restored.jpg",
+      "sha256": "54a5ff8e29c0133ee3f84f7c1f13ad6f8de3f725c8bc41e27e6f2cf19683d4e6",
+      "use": "actual FigCraft UI capture"
+    }
+  ],
+  "staticChecks": {
+    "method": "Read-only evaluation of saved native action AST and layout properties; not FigCraft UI playback, native device, OS keyboard, screen-reader, GPS, real camera or backend testing.",
+    "results": [
+      {
+        "name": "Exactly six Driver mains46–51,45 Customer roots; new scanner states are non-primary",
+        "result": "PASS",
+        "detail": {
+          "customer": 45,
+          "driver": 6,
+          "states": 46
+        }
+      },
+      {
+        "name": "Today enters only its five ordered assigned stops with whole-entry targets",
+        "result": "PASS",
+        "detail": [
+          {
+            "name": "Stop 1 · Kofi Owusu",
+            "height": 194
+          },
+          {
+            "name": "Stop 2 · Ama Mensah",
+            "height": 194
+          },
+          {
+            "name": "Stop 3 · Mensah Stores",
+            "height": 194
+          },
+          {
+            "name": "Stop 4 · Baatsona Clinic",
+            "height": 194
+          },
+          {
+            "name": "Stop 5 · Esi Addo",
+            "height": 194
+          }
+        ]
+      },
+      {
+        "name": "Needs attention opens the actual Ama return assignment, not unrelated work",
+        "result": "PASS",
+        "detail": "22 Baatsona Road"
+      },
+      {
+        "name": "List filters preserve internal order and assigned counts",
+        "result": "PASS",
+        "detail": "2 collection /3 movement records; completed included only in relevant filters"
+      },
+      {
+        "name": "Job details exposes per-bin collection/custody requirements before the location group",
+        "result": "PASS",
+        "detail": "Existing category, quantity, access, media and vehicle preserved; no replacement invented"
+      },
+      {
+        "name": "Job -> route -> navigation carries Kofi address; Back returns to correct source",
+        "result": "PASS",
+        "detail": "COL-M5-01"
+      },
+      {
+        "name": "Map opened from list returns to list, not stale Job Details",
+        "result": "PASS",
+        "detail": 45975
+      },
+      {
+        "name": "Arrival and start are required before bin-work actions",
+        "result": "PASS",
+        "detail": "Arrived -> Start collection -> checklist"
+      },
+      {
+        "name": "Scanning has a distinct simulated state and does not identify or empty without confirmation",
+        "result": "PASS",
+        "detail": "1 of 2 bins identified"
+      },
+      {
+        "name": "Identify second bin first targets DMP-M03 independently",
+        "result": "PASS",
+        "detail": "1 of 2 bins identified"
+      },
+      {
+        "name": "Full connected two-bin journey saves draft without Customer or completion effects",
+        "result": "PASS",
+        "detail": "Both empty outcomes saved; completion and M02 washing handover remain outstanding"
+      },
+      {
+        "name": "Back/reopen retains both identified and emptied bin selections",
+        "result": "PASS",
+        "detail": "1 of 2 bins emptied"
+      },
+      {
+        "name": "Manual matching confirms identity separately from QR and service",
+        "result": "PASS",
+        "detail": "Manual"
+      },
+      {
+        "name": "Wrong, unknown and duplicate manual identities cannot add service or substitute bins",
+        "result": "PASS",
+        "detail": "All three guards preserved"
+      },
+      {
+        "name": "Each exception requires explicit assigned-bin confirmation and affects only that bin",
+        "result": "PASS",
+        "detail": "7 reasons; no implicit identity, emptying, new price or completion"
+      },
+      {
+        "name": "Partial outcome retains one emptied bin and one explicit missing-bin exception",
+        "result": "PASS",
+        "detail": "1 of 2 bins emptied"
+      },
+      {
+        "name": "Offline Save Progress is local/unsubmitted and does not mutate Customer state",
+        "result": "PASS",
+        "detail": "Not submitted; job still open"
+      },
+      {
+        "name": "Save failure Retry keeps the bin outcome and recovers",
+        "result": "PASS",
+        "detail": "No lost draft or automatic completion"
+      },
+      {
+        "name": "Camera denied has manual fallback; empty manual field stays disabled",
+        "result": "PASS",
+        "detail": "No OS camera or keyboard tested"
+      },
+      {
+        "name": "No-work, map-failure Retry and location-denied address navigation remain available",
+        "result": "PASS",
+        "detail": "Assigned destination remains usable without current GPS"
+      },
+      {
+        "name": "All checklist viewports end above fixed controls at normal/compact/enlarged/Android sizes",
+        "result": "PASS",
+        "detail": 15
+      },
+      {
+        "name": "Next step remains held52 authoring boundary, not completed work",
+        "result": "PASS",
+        "detail": "No52 main or completion shortcut"
+      },
+      {
+        "name": "Welcome role selection cannot grant Driver permission; revoked access denies work",
+        "result": "PASS",
+        "detail": "Prototype guard; no real authorisation claim"
+      },
+      {
+        "name": "All prototype destination IDs remain valid",
+        "result": "PASS",
+        "detail": 0
+      }
+    ]
+  },
+  "reopened": {
+    "method": "FigCraft file.open reload followed by inspect_document",
+    "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M5-46-51-v0.2.figcraft",
+    "documentId": 4,
+    "dirty": false,
+    "pages": 63,
+    "images": 14,
+    "variables": 816,
+    "attachedPort": 7979
+  }
+}

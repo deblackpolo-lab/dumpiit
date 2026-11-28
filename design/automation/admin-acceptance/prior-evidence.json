@@ -1,0 +1,256 @@
+[
+  {
+    "batch": "B01",
+    "native": "design/DumpIt-Admin-B01-A01-06-v0.2.figcraft",
+    "nativeSHA256": "2db69ba8f361432036e63e9a43aaf2887ddd1fe82b9c16a952b2e3bfa9586e1a",
+    "manifest": [
+      "design/automation/admin-b01-v02/final-evidence.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 11,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B01-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b01/model-checks.json"
+    ]
+  },
+  {
+    "batch": "B02",
+    "native": "design/DumpIt-Admin-B02-A07-11-v0.1.figcraft",
+    "nativeSHA256": "7e7ea49b3c8e4f2002d39e35f73fae3dc87206bec6f886e21d70daa3a42386ab",
+    "manifest": [
+      "design/automation/admin-b02/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 22,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B02-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b02/finish-correction-checks.json",
+      "design/automation/admin-b02/flow-checks.json",
+      "design/automation/admin-b02/playback-checks.json",
+      "design/automation/admin-b02/reopen-check.json"
+    ]
+  },
+  {
+    "batch": "B03",
+    "native": "design/DumpIt-Admin-B03-A12-17-v0.1.figcraft",
+    "nativeSHA256": "ec9194d4c7bc39763bc0fe561fef33f23958a7bb25c759c41e8f871067f3a666",
+    "manifest": [
+      "design/automation/admin-b03/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 23,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B03-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b03/flow-checks.json",
+      "design/automation/admin-b03/playback-checks.json",
+      "design/automation/admin-b03/reopen-check.json",
+      "design/automation/admin-b03/reopen-pixels-after.json",
+      "design/automation/admin-b03/reopen-pixels-before.json"
+    ]
+  },
+  {
+    "batch": "B04",
+    "native": "design/DumpIt-Admin-B04-A18-23-v0.1.figcraft",
+    "nativeSHA256": "008673963062040e97a6dbde5ad0862b0676ba8c6d8d772af53d928e9b657355",
+    "manifest": [
+      "design/automation/admin-b04/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 45,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B04-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b04/check-results.json",
+      "design/automation/admin-b04/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B05",
+    "native": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+    "nativeSHA256": "0aada341fcda4c170b152e002ab6c67bf6fdff65c6fa2d2f850c16e1b152a511",
+    "manifest": [
+      "design/automation/admin-b05/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 33,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B05-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b05/check-results.json",
+      "design/automation/admin-b05/playback.md",
+      "design/automation/admin-b05/reopen-evidence.json",
+      "design/automation/admin-b05/reopen-job.json"
+    ]
+  },
+  {
+    "batch": "B06",
+    "native": "design/DumpIt-Admin-B06-A28-33-v0.1.figcraft",
+    "nativeSHA256": "89bf23ec4a162606a75aee9419e5ca76ed8064bdb663e611b33016af3f0fba75",
+    "manifest": [
+      "design/automation/admin-b06/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 42,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B06-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b06/check-results.json",
+      "design/automation/admin-b06/playback.md",
+      "design/automation/admin-b06/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B07",
+    "native": "design/DumpIt-Admin-B07-A34-39-v0.1.figcraft",
+    "nativeSHA256": "e6d975d1c12bdab64e133c0629f9c8831b8e9c3a739d9650f0969d963044fccb",
+    "manifest": [
+      "design/automation/admin-b07/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 43,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B07-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b07/carry-forward-checks.json",
+      "design/automation/admin-b07/check-results.json",
+      "design/automation/admin-b07/playback.md",
+      "design/automation/admin-b07/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B08",
+    "native": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+    "nativeSHA256": "05255b727c14c54c4b9ff6cfa629f63e7b5f57e16fbd3485ade03e543efa42c7",
+    "manifest": [
+      "design/automation/admin-b08/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 52,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B08-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b08/carry-forward-checks.json",
+      "design/automation/admin-b08/check-results.json",
+      "design/automation/admin-b08/collect-checkpoint.json",
+      "design/automation/admin-b08/extra-check-results.json",
+      "design/automation/admin-b08/playback.md",
+      "design/automation/admin-b08/reopen-evidence.json",
+      "design/automation/admin-b08/return-check-results.json",
+      "design/automation/admin-b08/return-checks-before.json"
+    ]
+  },
+  {
+    "batch": "B09",
+    "native": "design/DumpIt-Admin-B09-A46-49-v0.1.figcraft",
+    "nativeSHA256": "5fb294f1112e612fc5c9ebde7bdbf110b01047f45239b9e9d4fdcfc64bdf6f05",
+    "manifest": [
+      "design/automation/admin-b09/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 40,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B09-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b09/check-results.json",
+      "design/automation/admin-b09/native-playback.json",
+      "design/automation/admin-b09/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B10",
+    "native": "design/DumpIt-Admin-B10-A50-55-v0.1.figcraft",
+    "nativeSHA256": "e0176a2242ff0b5713d08a1467e44c91c32517ae37fd9cafe914a217a98eee82",
+    "manifest": [
+      "design/automation/admin-b10/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 47,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B10-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b10/check-results.json",
+      "design/automation/admin-b10/native-playback.json",
+      "design/automation/admin-b10/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B11",
+    "native": "design/DumpIt-Admin-B11-A56-59-v0.1.figcraft",
+    "nativeSHA256": "fffa8c30a240c4b0190c897526482950fcaa29b9b1411839a1d2f83885028175",
+    "manifest": [
+      "design/automation/admin-b11/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 34,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B11-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b11/check-results.json",
+      "design/automation/admin-b11/native-playback.json",
+      "design/automation/admin-b11/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B12",
+    "native": "design/DumpIt-Admin-B12-A60-64-v0.1.figcraft",
+    "nativeSHA256": "efa91da1f0278e77240708aaa656ce5c277532a045fee103f198ebf386479f55",
+    "manifest": [
+      "design/automation/admin-b12/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 60,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B12-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b12/additional-checks.json",
+      "design/automation/admin-b12/binding-checks.json",
+      "design/automation/admin-b12/checks.json",
+      "design/automation/admin-b12/layout-checks.json",
+      "design/automation/admin-b12/native-playback.json",
+      "design/automation/admin-b12/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B13",
+    "native": "design/DumpIt-Admin-B13-A65-69-v0.1.figcraft",
+    "nativeSHA256": "b7e32f734e82c891276f75cdf5d40a9e781be318c3b8829d602125ef91f7edda",
+    "manifest": [
+      "design/automation/admin-b13/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 44,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B13-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b13/additional-checks.json",
+      "design/automation/admin-b13/checks.json",
+      "design/automation/admin-b13/coverage-checks.json",
+      "design/automation/admin-b13/layout-checks.json",
+      "design/automation/admin-b13/native-playback.json",
+      "design/automation/admin-b13/reopen-evidence.json"
+    ]
+  },
+  {
+    "batch": "B14",
+    "native": "design/DumpIt-Admin-B14-A70-75-v0.1.figcraft",
+    "nativeSHA256": "7883c8fe1684f876359569b1e08997bdc7f82dc6a0ddd51f50506ddad125e1ba",
+    "manifest": [
+      "design/automation/admin-b14/delivery-manifest.json"
+    ],
+    "nativeHashFoundInPriorManifest": true,
+    "previewHashesChecked": 38,
+    "previewHashMismatches": [],
+    "review": "design/DumpIt-Admin-B14-review.md",
+    "evidenceFiles": [
+      "design/automation/admin-b14/additional-checks.json",
+      "design/automation/admin-b14/checks.json",
+      "design/automation/admin-b14/coverage-checks.json",
+      "design/automation/admin-b14/layout-checks.json",
+      "design/automation/admin-b14/native-playback.json",
+      "design/automation/admin-b14/reopen-evidence.json"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const p='design/automation/mobile-m5-46-51-v02/';let s=fs.readFileSync('design/automation/mobile-m5-46-51/export-prep.mjs','utf8').replaceAll('design/automation/mobile-m5-46-51/','design/automation/mobile-m5-46-51-v02/').replaceAll('mobile-M5-46-51-v0.1','mobile-M5-46-51-v0.2');
+s=s.replace("t=JSON.parse(fs.readFileSync(dir+'tail-resolved.json')),pr=JSON.parse(fs.readFileSync(dir+'refine-resolved.json'))","t=JSON.parse(fs.readFileSync('design/automation/mobile-m5-46-51/tail-resolved.json')),pr=JSON.parse(fs.readFileSync('design/automation/mobile-m5-46-51/refine-resolved.json'))");
+s=s.replace("scenario=key=>new Sim(t.idx.root).press(key).v","scenario=key=>key==='50-scanning'?new Sim(m.main[46].root).tick().v:key==='50-manual-confirmed'?new Sim(m.states[key].root,{m5ScanMethod:'Manual',m5ScannedId:'DMP-M02'}).tick().v:new Sim(t.idx.root).press(key).v");
+s=s.split('\n').filter(line=>!line.startsWith("for(const[n,id]of [['05-release'")).join('\n');
+s=s.replace("page('M5 · Numbered overview and focused exports'","page('M5 v0.2 · Numbered overview and focused exports'");
+s=s.replace("['51-partial-full',m.main[51],scenario('51-partial')]]","['51-partial-full',m.main[51],scenario('51-partial')],['47-compact-list-full',m.sizes['47-compact'],base],['51-checklist-both-bins-full',m.main[51],base]]");
+s=s.replace('bodyHeight=d.nodes[s.body].height+256','bodyHeight=d.nodes[s.body].height+24');
+s=s.replace("run('node.set',{ids:[f.mapped(s.footer)],props:{y:newH-112}});","if(s.footer)run('node.set',{ids:[f.mapped(s.footer)],props:{y:newH-112}});else{const tabs=walk(s.root).find(x=>x.name==='Driver navigation');if(tabs)run('node.set',{ids:[f.mapped(tabs.id)],props:{y:newH-116}});}");
+s=s.replace("return'z5exports'+x.slice(2)","return'z5v02exports'+x.slice(2)");
+fs.writeFileSync(p+'export-prep.mjs',s);console.log('Prepared current native export plan generator');

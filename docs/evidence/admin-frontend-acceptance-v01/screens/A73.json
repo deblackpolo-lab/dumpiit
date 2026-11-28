@@ -1,0 +1,57 @@
+{
+  "id": "A73",
+  "route": "/imports",
+  "heading": "Imports and opening balances",
+  "text": "Imports and opening balances19 Feb · Spintex / Baatsona · Updated 10:40AccessAuditSettingsImportsRecoveryMedia cleanupSynthetic administration fixtures · 19 February 2027. Client mock controls; server enforcement remains later work.Synthetic local CSV sourceImport categoryCustomersService addressesEmployeesDriversVehiclesCompany binsSuppliersConsumable stockReusable equipmentOpening balancesImport batch referenceChoose synthetic CSV fileUTF-8 CSV · at most 64 KiB, 100 rows, 24 columns. Browser-local parsing only. No file is uploaded. Fuel/gallon conversion and live imports are unavailable.Load synthetic CSV sampleCSV source textCSV source filenameRequired field mappingMap idChoose source headerMap sizeChoose source headerMap unitChoose source headerValidate CSV dry runImport historyNo accepted local imports.Opening-balance boundaryOpening worksheets are unposted source observations, distinct from sales, expenses, invoices or goods receipts. Real opening amounts, O7 basis and posting authority remain unresolved. Existing account balances, payables, stock and provisional profit are preserved.Inspect canonical accountsInspect reporting sources",
+  "buttons": [
+    {
+      "text": "Load synthetic CSV sample",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Validate CSV dry run",
+      "label": null,
+      "disabled": true
+    }
+  ],
+  "links": [
+    {
+      "text": "Access",
+      "href": "/roles"
+    },
+    {
+      "text": "Audit",
+      "href": "/audit"
+    },
+    {
+      "text": "Settings",
+      "href": "/settings"
+    },
+    {
+      "text": "Imports",
+      "href": "/imports"
+    },
+    {
+      "text": "Recovery",
+      "href": "/system-recovery"
+    },
+    {
+      "text": "Media cleanup",
+      "href": "/media-cleanup"
+    },
+    {
+      "text": "Inspect canonical accounts",
+      "href": "/money-accounts"
+    },
+    {
+      "text": "Inspect reporting sources",
+      "href": "/financial-overview"
+    }
+  ],
+  "inputs": 8,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

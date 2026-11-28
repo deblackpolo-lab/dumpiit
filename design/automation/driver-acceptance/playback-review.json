@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-20",
+  "application": "Installed attached FigCraft0.18.1 on Windows",
+  "native": "design/DumpIt-mobile-M5-58-60-v0.2.figcraft",
+  "method": "Observed actual FigCraft prototype window, not native mobile runtime",
+  "sessions": [
+    {
+      "range": "01–11",
+      "start": "Existing52–57 recorded-collection review seed",
+      "observed": "Accept pickup; validate/recover depot; reopen Kofi with unavailable media; Account; Ama physical partial, history absent, retained return, independent temporary/rubbish, accepted history and whole-row detail."
+    },
+    {
+      "range": "12–19",
+      "start": "Explicit synthetic already-accepted collection/return seed",
+      "observed": "Current counts/labels; completed primary action; configured delivery identified then physically recorded; totals; simulated revocation."
+    },
+    {
+      "range": "20",
+      "start": "Already-received-depot snapshot after custody-label correction",
+      "observed": "Correct depot custody and outstanding washing/original return."
+    }
+  ],
+  "files": [
+    {
+      "path": "playback/01-pickup-accepted-obligations-open.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/02-depot-location-required.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/03-depot-recovered-received-washing-open.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/04-completed-job-media-remains-unavailable.jpg",
+      "note": "Media-access evidence only; status label superseded by14."
+    },
+    {
+      "path": "playback/05-account-from-assigned-jobs.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/06-history-before-return-acceptance.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/07-original-returned-temporary-still-owed.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/08-history-excludes-partial-return.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/09-return-submission-pending.jpg",
+      "note": "Pending submission, not accepted completion."
+    },
+    {
+      "path": "playback/10-history-after-all-return-handovers-accepted.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/11-whole-row-opens-readonly-return-record.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/12-today-counts-after-pickup-and-return-fixture.jpg",
+      "note": "Explicit already-accepted Kofi/Ama seed, not a repeated end-to-end completion."
+    },
+    {
+      "path": "playback/13-assigned-rows-show-current-completion.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/14-completed-pickup-action-label.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/15-completed-action-returns-to-accepted-pickup.jpg",
+      "note": "Completed action destination verified; depot custody wording superseded by20."
+    },
+    {
+      "path": "playback/16-delivery-identified-not-recorded.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/17-delivery-accepted-after-physical-handover.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/18-today-after-all-three-current-jobs.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/19-revoked-driver-access.jpg",
+      "note": "Scoped observed state/transition; see consolidated audit."
+    },
+    {
+      "path": "playback/20-depot-custody-corrected-washing-return-open.jpg",
+      "note": "Final corrected depot custody; synthetic already-received snapshot."
+    }
+  ],
+  "limits": "No Android/iOS runtime, OS keyboard, screen reader, camera/GPS, real permission/revocation, offline persistence, media deletion, provider or backend tests."
+}

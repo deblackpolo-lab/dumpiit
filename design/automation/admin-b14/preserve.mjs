@@ -1,0 +1,3 @@
+import fs from'node:fs';import crypto from'node:crypto';const d='design/automation/admin-b14/',before=JSON.parse(fs.readFileSync(d+'preservation-before.json')),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),checks=before.map(x=>({path:x.path,identical:fs.existsSync(x.path)&&hash(x.path)===x.sha256})),result={checked:checks.length,unchanged:checks.filter(x=>x.identical).length,changed:checks.filter(x=>!x.identical)};fs.writeFileSync(d+'preservation-after.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));if(result.changed.length)process.exitCode=1;
+
+

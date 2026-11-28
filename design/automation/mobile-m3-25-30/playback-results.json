@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-18",
+  "environment": "Native Windows; installed FigCraft 0.18.1 attached on port 7979",
+  "evidence": "playback/01 through 35, 35 captured JPG observations",
+  "observed": [
+    "Existing booking details -> receipt42 -> external share boundary -> same receipt -> Back",
+    "Collection completed with washing in progress; scroll reaches original return appointment and unavailable pickup media",
+    "Original ready for return remains at washing location; return not started, appointment visible",
+    "Amendment medium2 ->1 ->2 updates revised62/difference20 ->42/0 ->62/20",
+    "Mock provider success first awaits confirmation; Check payment then View result accepts amendment; original receipt42 retained, updated booking twoMedium62",
+    "Weekly unpublished feedback returns to paygo/monthly catalogue; monthly opens separate plan draft",
+    "Scrolled bin list: Small+1 gives128; Large+1 gives208; Medium2 gives160; removals restore80",
+    "Optional Garden choice raises total120; restored General-only80",
+    "Washing one collection raises87 with no temporary replacement active; explicit replacement8 raises95",
+    "Plan review shows exactly4/11/18/25Dec2026, original return for washed visit,80+7+8=95 and replacement-rubbish inclusion",
+    "Back retains95; Shop switch retains selections and Spintex/Baatsona/address context; Friday chooser and Shop review correct",
+    "Separate plan purpose opens fresh95 checkout, not prior accepted amendment state; pending return/check stays unconfirmed",
+    "O1 fifth-Friday alternative leads to unresolved-policy boundary without payment"
+  ],
+  "staticOrSourceOnly": [
+    "Compact and enlarged authored reflow studies",
+    "Ineligible/decrease amendment variants, receipt refund variants and other exception states",
+    "Payment-count and accepted-state guards inspected in native source; repeated application not independently exhaustively clicked",
+    "Rolling mid-period O1 alternative and existing paygo frame12 link"
+  ],
+  "notTested": ["Android/iOS runtime", "OS keyboard", "OS Back/swipe", "OS permission/share integration", "screen reader", "real provider", "backend idempotency", "actual media deletion or custody movement"],
+  "outcome": "Requested seven connected journeys demonstrated in FigCraft; owner visual approval pending;31+ held"
+}

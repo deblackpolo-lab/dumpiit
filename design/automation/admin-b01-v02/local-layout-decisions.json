@@ -1,0 +1,118 @@
+{
+  "kpi": [
+    {
+      "root": 161,
+      "kpiWidth": 176,
+      "kpiHeight": 128
+    },
+    {
+      "root": 173,
+      "kpiWidth": 163.66666666666666,
+      "kpiHeight": 128
+    },
+    {
+      "root": 185,
+      "kpiWidth": 134.66666666666666,
+      "kpiHeight": 128
+    }
+  ],
+  "header": 72,
+  "pageTitle": "32/40 Bold",
+  "tableRows": 72,
+  "tableHeader": 44,
+  "sectionGap": 20,
+  "financial": {
+    "receipts": [
+      42,
+      20,
+      20
+    ],
+    "received": 82,
+    "expense": {
+      "reference": "EXP-B01-01",
+      "amount": 12,
+      "purpose": "Office cleaning supplies"
+    },
+    "basis": "Selected synthetic records; no profit or earned-revenue total"
+  },
+  "originalFrames": {
+    "1": {
+      "num": 1,
+      "w": 1440,
+      "root": 161,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 521,
+      "body": 522
+    },
+    "2": {
+      "num": 2,
+      "w": 1440,
+      "root": 163,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 602,
+      "body": 603,
+      "table": {
+        "root": 3552,
+        "rows": [
+          3573,
+          3601,
+          3629,
+          3657,
+          3685,
+          3713
+        ],
+        "inner": 3553,
+        "tw": 1036
+      }
+    },
+    "3": {
+      "num": 3,
+      "w": 1440,
+      "root": 165,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 683,
+      "body": 684
+    },
+    "4": {
+      "num": 4,
+      "w": 1440,
+      "root": 167,
+      "state": "main",
+      "actions": {
+        "Select Adjoa Asare": 3879,
+        "Select Abena Addo": 3888,
+        "review": 3916
+      },
+      "c": 1136,
+      "view": 764,
+      "body": 765
+    },
+    "5": {
+      "num": 5,
+      "w": 1440,
+      "root": 169,
+      "state": "main",
+      "actions": {},
+      "c": 1136,
+      "view": 845,
+      "body": 846
+    },
+    "6": {
+      "num": 6,
+      "w": 1440,
+      "root": 171,
+      "state": "main",
+      "actions": {
+        "email": 4086,
+        "code": 4094,
+        "verify": 4096
+      }
+    }
+  }
+}

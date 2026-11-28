@@ -1,0 +1,539 @@
+{
+  "name": "batch",
+  "arguments": {
+    "document": 4,
+    "label": "M2 preserve Shop manual edit and neutral progress context",
+    "commands": [
+      {
+        "command": "edit.duplicate",
+        "as": "shopManual",
+        "params": {
+          "ids": [
+            2555
+          ],
+          "dx": 0,
+          "dy": 0,
+          "map": true
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "11 · CU-04 · Shop manual edit",
+            "x": 454,
+            "y": 11328,
+            "pluginData": {
+              "dumpit.number": "11",
+              "dumpit.canonicalId": "CU-04",
+              "dumpit.primary": "false",
+              "dumpit.variant": "Shop manual edit"
+            }
+          }
+        }
+      },
+      {
+        "command": "instance.setProperties",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2577"
+            }
+          ],
+          "properties": {
+            "Label": "Street address",
+            "Value": "8 Market Lane"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            4368
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4368,
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            4369
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4369,
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopManual",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            4370
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 4370,
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2575"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopManual",
+            "field": "map/2575"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 4349
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2576"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopManual",
+            "field": "map/2576"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopManual",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2577"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopManual",
+            "field": "map/2577"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": {
+                "$ref": "shopManual",
+                "field": "ids/0"
+              }
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2565"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopManual",
+            "field": "map/2565"
+          },
+          "actions": [
+            {
+              "type": "navigate",
+              "dest": 2434
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2586"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopManual",
+            "field": "map/2586"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 4398,
+              "position": "center",
+              "background": "#00000099",
+              "close_on_outside": true
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            {
+              "$ref": "shopManual",
+              "field": "map/2590"
+            }
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": {
+            "$ref": "shopManual",
+            "field": "map/2590"
+          },
+          "actions": [
+            {
+              "type": "openOverlay",
+              "dest": 3777,
+              "position": "center",
+              "background": "#00000099",
+              "close_on_outside": true
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3711
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3711,
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 4349
+                    }
+                  ]
+                },
+                {
+                  "expression": "m2AccessComplete",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 2633
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "proto.interaction.clear",
+        "params": {
+          "ids": [
+            3969
+          ]
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 3969,
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "m2Location == 2",
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 4349
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "navigate",
+                      "dest": 1678
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "transition": {
+            "type": "dissolve"
+          },
+          "durationMs": 160
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3008
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3015
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3019
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3020
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3021
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3036
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3038
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3039
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3043
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3046
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            3047
+          ],
+          "props": {
+            "y": 280
+          }
+        }
+      }
+    ]
+  }
+}

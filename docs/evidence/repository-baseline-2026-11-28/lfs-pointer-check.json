@@ -1,0 +1,7 @@
+{
+  "time": "2026-11-28T05:19:47.129Z",
+  "stagedNativePointers": 80,
+  "uniqueObjectIds": 68,
+  "problems": [],
+  "hashEvidence": "Each working native hash matches staged LFS oid; object presence and exact size checked. Full object fsck follows initial commit because HEAD is unborn."
+}

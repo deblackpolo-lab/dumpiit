@@ -1,0 +1,9 @@
+import fs from 'node:fs';import{C,cs,links,V,components,run,set,frame,bind,variable,on,a,when,ref}from'./core.mjs';const m=JSON.parse(fs.readFileSync('design/automation/admin-b01/model.json','utf8')),d=JSON.parse(fs.readFileSync('design/automation/admin-b01/saved.json','utf8')),n=d.nodes;Object.assign(V,m.V);Object.assign(components,m.components);variable('adSortLabel','Sort A–Z');
+for(const z of Object.values(n)){
+ if(z.characters==='Confirmed collections · selected day'||z.characters==='Load and compatibility')set(z.id,{visible:false});
+ if(z.characters==='PAY-B01-03 · Sample price snapshot')set(z.id,{characters:'SAMPLE-PRICE-01 · PAY-B01-03'});
+ if(['Record tabs','Route view controls'].includes(z.name)){const flags=z.name==='Record tabs'?['adServiceTab','adPaymentTab','adHistoryTab']:['adStopsView','adBinsView','adMapView'];const width=z.name==='Record tabs'?120:136;for(let i=0;i<3;i++){const f=frame(z.id,'Selected tab indicator',width,2,{fill:C.text,absolute:true},i*(width+12),39);bind(f,'visible',flags[i])}}
+ if(z.name==='Sort A–Z'&&z.interactions?.length){bind(z.id,'componentProperties/Label','adSortLabel');run('proto.action.add',{id:z.id,index:0,action:when('adSorted',[a('adSortLabel','Original order')],[a('adSortLabel','Sort A–Z')])})}
+}
+function walk(id){return[n[id],...(n[id].children||[]).flatMap(walk)]}for(const root of[7931,8417]){const toolbar=walk(root).find(x=>x.name==='Search and filters');for(const id of toolbar.children){const z=n[id];if(z.name==='Clear')continue;if(z.type==='instance'){run('instance.swap',{ids:[id],component:m.components.disabled});run('instance.setProperties',{ids:[id],properties:{Label:z.props?.Label||z.name}})}else set(id,{opacity:.5})}}
+cs.push(...links);fs.writeFileSync('design/automation/admin-b01/final-layout.json',JSON.stringify(cs));console.log(cs.length);

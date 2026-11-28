@@ -1,0 +1,48 @@
+{
+  "id": "A53",
+  "route": "/stock-counts",
+  "heading": "Physical stock count",
+  "text": "Physical stock count18 Feb · Spintex / Baatsona · Updated 10:40StockMovementsStock countAssetsLosses & damageCount scopeCount referenceStock count dateCount locationOffice storesWash depotCompany-bin identity intakeCount itemsWashing detergent · DET-001 · containersBin liners · LIN-001 · rollsDisposable work gloves · PPE-002 · pairsCleaning cloths · CLN-003 · packsCapture recorded snapshotAll count recordsMovement sourcesNo saved stock counts.",
+  "buttons": [
+    {
+      "text": "Capture recorded snapshot",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Stock",
+      "href": "/stock"
+    },
+    {
+      "text": "Movements",
+      "href": "/stock-movements"
+    },
+    {
+      "text": "Stock count",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Assets",
+      "href": "/assets"
+    },
+    {
+      "text": "Losses & damage",
+      "href": "/incidents"
+    },
+    {
+      "text": "All count records",
+      "href": "/stock-counts"
+    },
+    {
+      "text": "Movement sources",
+      "href": "/stock-movements"
+    }
+  ],
+  "inputs": 7,
+  "rows": 0,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

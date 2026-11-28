@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+let s=fs.readFileSync('design/automation/mobile-m3-25-30/core.mjs','utf8');
+s=s.replaceAll('mobile-m3-25-30/','mobile-m3-31-36/').replaceAll('m6','m7').replaceAll('25–30','31–36').replaceAll('31+','37+');
+s=s.replace("JSON.parse(fs.readFileSync(base+'previous-register.json'))","JSON.parse(fs.readFileSync('design/automation/mobile-m3-25-30-v02/screen-ids.json'))").replace("JSON.parse(fs.readFileSync(base+'native-before.json'))","JSON.parse(fs.readFileSync('design/automation/mobile-m3-25-30-v02/native-final.json'))");
+s=s.replace(/const info=\{.*?\};/,"const info={31:['PL-04','My subscription'],32:['PL-06','Renew subscription'],33:['BN-01','My bins'],34:['BN-02','Bin details'],35:['BN-03','Bin return'],36:['CU-02','Notifications']};");
+s=s.replace('previous.components[kind]','previous.previous.components[kind]');
+s=s.replace("column(s.viewport,'Content',c,24,[0,0,32,0])","column(s.viewport,'Content',c,24,[0,0,large?80:64,0])");
+s=s.replace(/number===26\?'Later service-state fixture; pickup media is unavailable\.':[\s\S]*?':'Synthetic records only; no provider connection\.'/,'"Synthetic snapshot · 15 Feb 2027. O1–O8 remain unresolved."');
+s=s.replace('return{previous,lib,C,pages','return{previousPath:"design/automation/mobile-m3-25-30-v02/screen-ids.json",lib,C,pages');
+fs.writeFileSync('design/automation/mobile-m3-31-36/core.mjs',s);

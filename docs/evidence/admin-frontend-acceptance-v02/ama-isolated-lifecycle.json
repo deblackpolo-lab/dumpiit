@@ -1,0 +1,272 @@
+{
+  "precondition": "Isolated earlier lifecycle study; original seed/history preserved; return 22 February follows collection19 February",
+  "movements": [
+    {
+      "id": "BASE-DMP-M01",
+      "binId": "DMP-M01",
+      "kind": "Imported baseline",
+      "time": "Imported accepted snapshot · source time unverified",
+      "actor": "Synthetic source import",
+      "note": "ISOLATED AUDIT PRECONDITION: original still with Ama before COL-SUB-AMA03; not evidence of historical stage dates",
+      "after": {
+        "place": "Customer",
+        "holderId": "CUS-AMA",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "With customer",
+        "condition": "Serviceable",
+        "rubbishHandled": false
+      }
+    },
+    {
+      "id": "BASE-TMP-M01",
+      "binId": "TMP-M01",
+      "kind": "Imported baseline",
+      "time": "Imported accepted snapshot · source time unverified",
+      "actor": "Synthetic source import",
+      "note": "Imported accepted temporary-bin outcome; retrieval is not proof of depot intake.",
+      "after": {
+        "place": "Customer",
+        "holderId": "CUS-AMA",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "With customer",
+        "condition": "Serviceable",
+        "rubbishHandled": false
+      }
+    },
+    {
+      "id": "936fe078-9b0f-4851-9efc-73d3d9115902:taken:DMP-M01",
+      "binId": "DMP-M01",
+      "kind": "Original taken",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:04.000Z",
+      "note": "Accepted collection completion checklist explicitly confirmed original taken for washing.",
+      "after": {
+        "place": "Driver",
+        "holderId": "DRV-007",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Taken",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": "GA-2418-24"
+      }
+    },
+    {
+      "id": "d3c240d1-ec81-4ac3-996b-aa360b0ee0eb",
+      "binId": "DMP-M01",
+      "kind": "Depot intake",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:05.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Depot",
+        "holderId": null,
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Awaiting wash",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": null
+      }
+    },
+    {
+      "id": "0adfa7ec-7cf6-4dea-8e33-beccd9420709",
+      "binId": "DMP-M01",
+      "kind": "Washing started",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:06.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Depot",
+        "holderId": null,
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Washing",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": null
+      }
+    },
+    {
+      "id": "272368d9-5234-4327-a6e1-4c4e73a1d53b",
+      "binId": "DMP-M01",
+      "kind": "Washing completed",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:07.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Depot",
+        "holderId": null,
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Washed",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": null
+      }
+    },
+    {
+      "id": "d70c17f8-9d90-4935-a7f7-cb2efb43c917",
+      "binId": "DMP-M01",
+      "kind": "Inspection accepted",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:08.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Depot",
+        "holderId": null,
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Ready",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": null
+      }
+    },
+    {
+      "id": "28072f63-e526-4e88-8421-0efedd3f3736",
+      "binId": "DMP-M01",
+      "kind": "Depot released",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:09.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Driver",
+        "holderId": "DRV-007",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Released",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": "GA-2418-24"
+      }
+    },
+    {
+      "id": "647e0969-24c0-43f4-98a3-609879c53ebe",
+      "binId": "DMP-M01",
+      "kind": "Original handed back",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:10.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Customer",
+        "holderId": "CUS-AMA",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Returned",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": null
+      }
+    },
+    {
+      "id": "433cc3f2-6f59-4743-b062-06a0471a9f05",
+      "binId": "TMP-M01",
+      "kind": "Temporary collected",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:11.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Driver",
+        "holderId": "DRV-007",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Retrieved",
+        "condition": "Serviceable",
+        "rubbishHandled": false,
+        "carrierVehicleId": "GA-2418-24"
+      }
+    },
+    {
+      "id": "433cc3f2-6f59-4743-b062-06a0471a9f05:rubbish",
+      "binId": "TMP-M01",
+      "kind": "Included rubbish handled",
+      "actor": "staff@example.test",
+      "time": "2027-02-15T10:40:11.000Z",
+      "note": "Accepted synthetic physical action, same bin identity verified.",
+      "after": {
+        "place": "Driver",
+        "holderId": "DRV-007",
+        "customerId": "CUS-AMA",
+        "obligationId": "RET-FEB-02",
+        "stage": "Retrieved",
+        "condition": "Serviceable",
+        "rubbishHandled": true,
+        "carrierVehicleId": "GA-2418-24"
+      }
+    }
+  ],
+  "obligation": {
+    "id": "RET-FEB-02",
+    "customerId": "CUS-AMA",
+    "sourceId": "COL-SUB-AMA03",
+    "binId": "DMP-M01",
+    "originalTaken": true,
+    "washing": "Washed",
+    "originalReturned": true,
+    "temporaryId": "TMP-M01",
+    "temporaryRetrieved": true,
+    "includedRubbishHandled": true,
+    "due": "22 Feb · 09:00–12:00",
+    "returnDate": "2027-02-22",
+    "returnWindow": "09:00–12:00",
+    "owner": "staff@example.test",
+    "nextAction": "Receive and wash original; return remains owed",
+    "areaId": "SUB-BA01",
+    "addressId": "ADDR-CUS-AMA-01",
+    "locationSnapshot": {
+      "address": "22 Baatsona Road",
+      "community": "Spintex",
+      "subarea": "Baatsona"
+    },
+    "assignedDriverId": "DRV-007",
+    "bookingId": "COL-SUB-AMA03"
+  },
+  "entitlements": [
+    {
+      "id": "ENT-AMA-1",
+      "periodId": "PP-FEB-AMA",
+      "slot": 1,
+      "date": "2027-02-05",
+      "bookingId": "COL-SUB-AMA01",
+      "allocation": "Reserved"
+    },
+    {
+      "id": "ENT-AMA-2",
+      "periodId": "PP-FEB-AMA",
+      "slot": 2,
+      "date": "2027-02-12",
+      "bookingId": "COL-SUB-AMA02",
+      "allocation": "Reserved"
+    },
+    {
+      "id": "ENT-AMA-3",
+      "periodId": "PP-FEB-AMA",
+      "slot": 3,
+      "date": "2027-02-19",
+      "bookingId": "COL-SUB-AMA03",
+      "allocation": "Reserved"
+    },
+    {
+      "id": "ENT-AMA-4",
+      "periodId": "PP-FEB-AMA",
+      "slot": 4,
+      "date": "2027-02-26",
+      "bookingId": null,
+      "allocation": "Available"
+    }
+  ],
+  "events": [
+    {
+      "id": "936fe078-9b0f-4851-9efc-73d3d9115902:fulfillment",
+      "entitlementId": "ENT-AMA-3",
+      "bookingId": "COL-SUB-AMA03",
+      "type": "Collection fulfilled",
+      "time": "2027-02-15T10:40:04.000Z",
+      "source": "Accepted collection completion; commercial consumption/release remains O1"
+    }
+  ],
+  "noNewMoneyEffect": true
+}

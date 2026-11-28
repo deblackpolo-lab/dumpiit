@@ -1,0 +1,46 @@
+{
+  "note": "Same initial values, materialised through installed variable.import; no actions or business-state outcome replaced",
+  "log": [
+    {
+      "name": "run_command",
+      "arguments": {
+        "document": 5,
+        "command": "variable.import",
+        "params": {
+          "variables": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/automation/admin-recovery-v03/values-A66-saved-corrected-1440.json"
+        }
+      },
+      "result": {
+        "content": [
+          {
+            "text": "{\n  \"collections\": 0,\n  \"updated\": 3063,\n  \"variables\": 0,\n  \"warnings\": []\n}",
+            "type": "text"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "name": "get_node",
+      "arguments": {
+        "document": 5,
+        "id": 61330,
+        "depth": 0,
+        "fields": [
+          "name",
+          "visible",
+          "boundVariables"
+        ]
+      },
+      "result": {
+        "content": [
+          {
+            "text": "{\n  \"boundVariables\": {\n    \"visible\": \"VariableID:2648\"\n  },\n  \"childCount\": 5,\n  \"id\": 61330,\n  \"name\": \"Loaded workspace\",\n  \"visible\": false\n}",
+            "type": "text"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "scope": "116 distinct cases; full run plus final18 focused rerun, not a single clean116 run",
+  "passed": 116,
+  "unresolved": 0,
+  "fullRun": {
+    "startTime": "2026-11-27T10:05:45.522Z",
+    "duration": 701472.8160000001,
+    "expected": 112,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "finalRun": {
+    "startTime": "2026-11-27T10:18:07.721Z",
+    "duration": 87787.428,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "results": [
+    {
+      "file": "admin.spec.ts",
+      "title": "status columns remain readable through scrolling at 1024px",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "status columns remain readable through scrolling at 390px",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "compact navigation opens the real Bookings view",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "connected booking journey retains filters, selected record and table position",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "filters, empty state, live dialog keyboard and global search work",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "session and permission simulations retain current detail and back destination",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "loading and refresh error keep records; retry and render error recovery work",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "detail tabs, saved location dialog and unimplemented modules have honest behaviour",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 1440px",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 1366px",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 1024px",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "admin.spec.ts",
+      "title": "renders A01–A03 without page overflow at 390px",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "Journey A: coverage configuration survives reopening and browser refresh",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "Journey B/C/E: calendar derives reservations and blocks invalid capacity or closure",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "Journey D: area/calendar context connects to dispatch and all accepted state persists",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "Journey F: explicit reset discards accepted area changes only after confirmation",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "area editing uses stable IDs, validates duplicates, and keeps new locations unpublished",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "incompatible and corrupted storage need explicit recovery without silent replacement",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "save failure, read-only permission and session recovery preserve the configuration draft",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "areas.spec.ts",
+      "title": "A09–A11 remain usable at 1024px with keyboard-accessible forms and bounded calendar scrolling",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "A: register/edit a company bin, reject duplicate registration and double reservation, retain allocation through refresh",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "B: actual pickup creates taken custody; intake, start, completion and inspection each advance only their own stage",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "B no replacement: Kofi washing can finish without future paid collection or automatic original return",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "C/H: Ama original release and handover agree across customer, register, timeline, planner, Routes and Handover",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "D: temporary retrieval, included rubbish and depot intake remain distinct without another charge or credit debit",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "E: typed identity lookup alone cannot move custody; wrong original, duplicate handover and repeated stage are rejected",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "F: failed and pending observations preserve released custody and survive navigation/refresh with a partial return",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "G: conflicting/unconfigured proposals retain existing appointment and eligible confirmation respects shared calendar",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "H: accepted movements survive refresh; confirmed reset restores coherent originals and independent temporary custody",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "schema4 accepted history migrates once without hydration writes and later saves schema6",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "read-only and failed saves reject bin movements; reviewed retry records one accepted release",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "damaged and missing company bins connect Attention to their actual physical record",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "bins.spec.ts",
+      "title": "six primaries at 1024px and compact browser layouts preserve readable actions without page overflow",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "A: verified42 receipt, booking and customer use one accepted amount/reference; duplicate provider evidence creates no new receipt",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "B: redirect, missing reference and amount mismatch stay unverified with no paid receipt or confirmed booking",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "C/H:7 refund processes with zero effect, confirms once to35 retained and keeps completed collection/bin-return obligations after refresh",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "C: failed and uncertain processing preserve money, prohibit unsafe resend and allow one supported confirmation",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "refund request validates amount, reason and duplicate intent; a new request grants no policy or money effect",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "full100 test refund retains receipt and leaves the82 operating receipts and real bookings intact",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "D:142 gross minus3 fees equals139 historical transfer; repeated match adds no sale or credit",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "E/H:19.50 versus18.50 stays unresolved; valid alternative matches once while original differing evidence remains",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "explicit1000+950 split matches1950; unrelated bank evidence is rejected",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "F: a new draft rate leaves accepted42 payment and original booking snapshots intact",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "G: subscription-covered collection links its paid-period source without anotherPAYG receipt or credit debit",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "H: schema5 accepted custody migrates without hydration writes; finance acceptance writes6 and confirmed reset restores coherent fixtures",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "mock capability loss and failed save preserve refund state; reviewed retry confirms once",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "finance.spec.ts",
+      "title": "matching verification fixture changes only its commercial study; six primaries remain usable at1024 and390 with contained tables",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "an interrupted collection stays unfinished through investigation and handover",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "source inspection and recovery retain notes with the correct record",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "Journey A: assignment updates details, list, dashboard and history",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "Journey B: accepted collection progress updates all projections and keeps bin work owed",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "Journey C: unresolved paid booking cannot be assigned and its source stays unchanged",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "Journey D: sign-in recovery preserves the dispatch destination and resource draft",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "Journey E: daily review retains owed originals, temporary retrieval and pending actions",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "conflicts and failed saves retain the draft and accepted assignments",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "investigation updates shared history without resolving payment, capacity or custody",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "mock sign-out denies unknown staff and restores the exact record with read-only permissions",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "operations.spec.ts",
+      "title": "reset is explicit and representative new screens remain operable at 1024px",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "A/H: create two-address account, edit stable identity, refresh and confirmed reset",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "B/H: four-slot monthly ledger rejects fifth proposal, keeps terms, and saves a no-payment draft",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "C: covered booking links to its entitlement and failed/retried completion fulfils once without PAYG charge",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "D: newer pricing draft preserves customer accepted GH₵42 and monthly snapshots",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "E: Ama original-return event updates customer and Routes; temporary bin stays owed after refresh and handover",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "F: Yaw access revocation retains shared identity, unfinished and historical work, and blocks dispatch",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "G: known conflicting assignment and availability changes are rejected; dated restriction persists",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "safe v2 migration retains saved assignment/pricing draft and writes v6 only after accepted change",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "failed saves, read-only profile and session recovery guard new customer/driver routes",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "people.spec.ts",
+      "title": "all six primaries are usable at 1024px with working lists and no page overflow",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "Journey A: catalogue draft validation, persistence and original usage",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "Journey B: monthly draft remains four and original subscriptions stay intact",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "Journey C/G: pricing successor comparison preserves source version and GH₵42 booking",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "Journey D/E: exact components, quantities, washing and temporary rubbish inclusion",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "Journey F: invalid quantities, unknown waste/vehicle, unconfigured fees and duplicate rules block totals",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "included collection and separate loose-load branches preserve explicit fixture eligibility",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "Journey H: new pricing persistence survives reload and confirmed reset restores original fixtures",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "v1 migration preserves an accepted assignment, area change and price through refresh",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "save failure and read-only permission retain price drafts without committing them",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "pricing.spec.ts",
+      "title": "A12–A17 remain usable at 1024px and preserve local artwork",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "A/G: expense input validation, saved draft, vehicle/employee connection and refresh retain sources without payment",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "B: supplier creation, duplicate validation, contact identity and inactive obligations retained",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "C: multi-line draft calculates 237.50, submits without invented approval or expense",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "D: inspected partial receipt is 60 delivered,5 rejected,55 accepted,40 undelivered; duplicate and overreceipt rejected",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "E: 7200 invoice less confirmed2000 leaves5200 and duplicate2000 cannot reduce it again",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "H: failed and uncertain supplier payments retain payable; supported confirmation reduces it once",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "F: correction keeps450 original and430 current without changing invoice or paid150",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "H: failed receipt save keeps quantities; same reviewed draft retries safely",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "new supplier invoice remains unverified; source duplication and inconsistent supplier prevented",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "fuel receipt uses measured litres without issuing or consuming fuel or making usable stock",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "read-only and capability loss cannot accept purchasing actions",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "I: schema6 retains accepted refund and custody without hydration write; action writes7 and reset is confirmed",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "purchasing.spec.ts",
+      "title": "screens, filters, navigation and compact tables render at1024 and390 without page overflow or exceptions",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "A: create uncalculated period draft, retain it after refresh and reject overlapping employee periods",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "B/G: Yaw1500+100+50 yields1650,500 confirmation leaves1150 once and shares employee/cashbook sources",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "C: proposed correction preserves original1700/current1650, original correction cannot run twice",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "D: advance300, pending recovery then separately confirmed100 gives200 without salary deduction",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "E/I: float200 with uncertain spend then supported120 and return50 leaves30 without duplicate cost or money outflow",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "F:500 MoMo-to-bank transfer has paired legs and conserves aggregate; repeat creates no second move",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "G/H: supplier2000 and settlement139 cashbook links retain payable,fees and customer sales without reposting",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "I: failed salary and pending/failed transfer preserve confirmed balances; reviewed retry succeeds",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "account-only access masks payroll identities and cannot open payroll or accept actions",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "unmatched source account allocation has one money effect and no repeated expense payment",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "cash proposals remain pending until explicit owner-funding case confirmation; not customer revenue",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "J: schema7 migration retains all earlier accepted sources without hydration writes, saves8 and confirmed reset restores coherent fixtures",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "unconfigured account opening stays unknown and blocks outgoing transfer without inventing zero money",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "treasury.spec.ts",
+      "title": "four primaries and compact scrolled data tables render at1024 and390; filters retain source context",
+      "passed": true,
+      "source": "browser-final-focused-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "A: employee/Driver identity and contact edits stay connected without rewriting pay or assigned work",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "B/H: new employee validates fields/contact, persists, grants no Driver access, and confirmed reset restores relationships",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "C/D: maintenance restriction blocks Dispatch; recovery requires completed maintenance and retains all customer work",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "E: accepted booking assignment resolves identically in Booking, Dispatch, Routes, Driver and Vehicle details",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "F: duplicate registration and invalid/unconfigured vehicle assignments are blocked",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "G: B05 20L issue is not consumption and unknown vehicle fuel types remain unknown",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "employment status separately blocks new Driver work and retains explicit authorisation and history",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "schema3 accepted customer/custody/pricing data migrates without hydration writes and later saves schema6",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "restricted personnel/pay/fuel, failed save and session recovery preserve accepted data and destination",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "dated restrictions block the selected booking window; switching back to all dates ignores hidden blank times",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    },
+    {
+      "file": "workforce.spec.ts",
+      "title": "all four primaries have readable controls at 1024px without page overflow",
+      "passed": true,
+      "source": "browser-full-regression-results.json"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "scope": [
+    {
+      "batch": "B01",
+      "primaries": 6,
+      "primaryNodes": 1338,
+      "dialogs": 16,
+      "currentMainPage": 2
+    },
+    {
+      "batch": "B02",
+      "primaries": 5,
+      "primaryNodes": 1425,
+      "dialogs": 15,
+      "currentMainPage": 9256
+    },
+    {
+      "batch": "B03",
+      "primaries": 6,
+      "primaryNodes": 1530,
+      "dialogs": 12,
+      "currentMainPage": 14283
+    },
+    {
+      "batch": "B04",
+      "primaries": 6,
+      "primaryNodes": 1640,
+      "dialogs": 17,
+      "currentMainPage": 19185
+    },
+    {
+      "batch": "B05",
+      "primaries": 4,
+      "primaryNodes": 1074,
+      "dialogs": 15,
+      "currentMainPage": 24485
+    },
+    {
+      "batch": "B06",
+      "primaries": 6,
+      "primaryNodes": 1307,
+      "dialogs": 13,
+      "currentMainPage": 28052
+    },
+    {
+      "batch": "B07",
+      "primaries": 6,
+      "primaryNodes": 1625,
+      "dialogs": 16,
+      "currentMainPage": 32230
+    },
+    {
+      "batch": "B08",
+      "primaries": 6,
+      "primaryNodes": 1423,
+      "dialogs": 24,
+      "currentMainPage": 37489
+    },
+    {
+      "batch": "B09",
+      "primaries": 4,
+      "primaryNodes": 1098,
+      "dialogs": 21,
+      "currentMainPage": 42569
+    },
+    {
+      "batch": "B10",
+      "primaries": 6,
+      "primaryNodes": 1722,
+      "dialogs": 22,
+      "currentMainPage": 46923
+    },
+    {
+      "batch": "B11",
+      "primaries": 4,
+      "primaryNodes": 1033,
+      "dialogs": 16,
+      "currentMainPage": 53130
+    },
+    {
+      "batch": "B12",
+      "primaries": 5,
+      "primaryNodes": 1332,
+      "dialogs": 15,
+      "currentMainPage": 56914
+    },
+    {
+      "batch": "B13",
+      "primaries": 5,
+      "primaryNodes": 1129,
+      "dialogs": 19,
+      "currentMainPage": 61540
+    },
+    {
+      "batch": "B14",
+      "primaries": 6,
+      "primaryNodes": 1492,
+      "dialogs": 22,
+      "currentMainPage": 65919
+    }
+  ],
+  "primaryNodeCollisions": [],
+  "variableProblems": [],
+  "canonicalVariables": 3011,
+  "canonicalComponents": 38,
+  "sourcePrimaries": 75,
+  "method": "One scoped native payload; import once so remapping has one complete node/variable graph. Shared-state fixes follow through MCP. No approved source mutation.",
+  "smallerAssemblyDecision": "Shared sidebar destinations and existing local module tabs connect all75 registered tasks. Omitting tasks would retain broken controls or require inert/manual cross-file navigation. Keep one primary per task; exclude historical montages and redundant width copies except representative affected layouts."
+}

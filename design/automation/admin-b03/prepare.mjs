@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const dir='design/automation/admin-b03/';
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const paths=[];function walk(p){for(const e of fs.readdirSync(p,{withFileTypes:true})){const f=path.join(p,e.name);if(e.isDirectory())walk(f);else paths.push(f);}}
+for(const p of ['design/assets','design/references','design/exports'])walk(p);
+for(const f of fs.readdirSync('design'))if(f.endsWith('.figcraft'))paths.push('design/'+f);
+paths.push('DESIGN.md','.impeccable/design.json');
+fs.writeFileSync(dir+'preservation-before.json',JSON.stringify(paths.map(p=>({path:p,sha256:hash(p)})),null,2));
+const source='design/DumpIt-Admin-B02-A07-11-v0.1.figcraft',target='design/DumpIt-Admin-B03-A12-17-v0.1.figcraft';
+if(fs.existsSync(target))throw Error('B03 already exists; inspect before continuing');
+fs.copyFileSync(source,target,fs.constants.COPYFILE_EXCL);
+const status='Owner authorisation (21 November 2026; attachment 8d43963a-42f0-42ae-9948-589a1ec648ff): B01 A01–A06 v0.2 and B02 A07–A11 v0.1 visual direction are OWNER APPROVED. Active design is exactly B03 A12–A17 (catalogue, plan definitions/editor, pricing versions/editor and automatic price preview) per the authoritative Admin register. B03 requires owner visual approval. Preserve Customer01–45 / Driver46–60 acceptance and all previous documents/assets. A18 onward, public companion construction, frontend coding and backend/provider integration remain held. O1–O8, legal/identity/retention, staff capability scope and final Admin-logo treatment remain unresolved. All prototypes approved → all frontends accepted with mock data → backend integration.';
+for(const p of ['AGENTS.md','PRODUCT.md','docs/DumpIt-decisions.md','docs/DumpIt-mobile-design-order.md']){let s=fs.readFileSync(p,'utf8');s=s.replace(/^Owner authorisation[^\r\n]*/m,status);s=s.replace('## Current owner acceptance and Admin B02 authorisation','## Current owner acceptance and Admin B03 authorisation').replace('B01 v0.2 is owner approved. Execute exactly A07–A11 per the Admin register and `DumpIt-Admin-B02-brief.md`; stop before A12. Prior B01 review gates below are historical.','B01 v0.2 and B02 v0.1 visual direction are owner approved. Execute exactly A12–A17 per the Admin register and the B03 owner attachment; stop before A18. Prior batch gates below are historical.');fs.writeFileSync(p,s);}
+let s=fs.readFileSync('docs/DumpIt-Admin-Screen-Register-v0.1.md','utf8');s=s.replace('B02 A07–A11 built and pending owner visual approval; A12 onward held.','B02 A07–A11 v0.1 visual direction OWNER APPROVED. Exactly B03 A12–A17 authorised; A18 onward held.');s=s.replace(/Latest owner decision:[^\r\n]*/, 'Latest owner decision: attachment `8d43963a-42f0-42ae-9948-589a1ec648ff/Pasted text.txt` approves B02 v0.1 visual direction and authorises exactly B03 A12–A17. The primary definitions below remain authoritative; older drawing/acceptance gates are historical.');fs.writeFileSync('docs/DumpIt-Admin-Screen-Register-v0.1.md',s);
+s=fs.readFileSync('design/DumpIt-Admin-B02-review.md','utf8');s=s.replace('21 November 2026 · **PENDING OWNER VISUAL APPROVAL**','21 November 2026 · **OWNER APPROVED — visual direction, v0.1**\n\nOwner source: `8d43963a-42f0-42ae-9948-589a1ec648ff/Pasted text.txt` approves this batch and authorises B03 A12–A17. Inspection evidence below remains the original delivery record; earlier pending/hold statements are historical.');fs.writeFileSync('design/DumpIt-Admin-B02-review.md',s);
+console.log(JSON.stringify({preserved:paths.length,copied:target,updated:6}));

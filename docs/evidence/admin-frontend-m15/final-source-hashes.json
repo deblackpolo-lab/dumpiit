@@ -1,0 +1,410 @@
+{
+  "capturedAt": "2026-11-28T02:41:22.0185687Z",
+  "files": [
+    {
+      "sha256": "42835d2b6b1b25cb5ebc51b301c3c5545307652f2066978874c5c01cb0df2fdf",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\App.tsx"
+    },
+    {
+      "sha256": "001b9d72fbc4dff85a8f388924dcf62e66f055c2b43b99b0171ad6b8684f8bee",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\main.tsx"
+    },
+    {
+      "sha256": "2a00301ce0194ed0b08610f118b6b18c7e1913c0d4bc7e6894abbc445ca9a3c7",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\styles.css"
+    },
+    {
+      "sha256": "dbd0f816d44d70c4a2e6b53a4261f30700643c9391237aeb5e5b112d6073ecc1",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\AreaEditor.tsx"
+    },
+    {
+      "sha256": "e02f777a7520ad060824db38737fe2fc863752db28910ba0395839ac53bb736e",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\BinOperations.tsx"
+    },
+    {
+      "sha256": "355ed2021eb2a21207c70858b99602215aa055a9521f22047d70c63f8db0982e",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\Commerce.tsx"
+    },
+    {
+      "sha256": "d6144fa1185f4ca4abd087e62ffc03394654b59f42d0b6634203486407d0fe1a",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\Layout.tsx"
+    },
+    {
+      "sha256": "1dc11787c8d79a994c74f288c8f9021d4a2d6a4d9a2dbbaadf5d3ca0445127ff",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\operations.tsx"
+    },
+    {
+      "sha256": "5f85139d1a388c8f48a597c2d71e0f495dbdf5ca59bb88d27a2d801239763772",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\People.tsx"
+    },
+    {
+      "sha256": "9e8fa96842bbd78e0b8ff43838e6a44dd80ca985a1ebd5ee84b1709a098905c6",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\ui.tsx"
+    },
+    {
+      "sha256": "f26bacdbe653ebaf8d7f99d38932d52e4bbd0f06d025e5e5fc9ca6e3cc2a9181",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\components\\Workforce.tsx"
+    },
+    {
+      "sha256": "ebd40419b981f7fc02b2992d20a03e42f3dad08ff10f2b6adf4b6da27c667c00",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\commands.ts"
+    },
+    {
+      "sha256": "1ee1fd01f4cbe3897e7f2793a5165718348a399dbc43ff041bbc1f98cd430386",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\commerceDraft.ts"
+    },
+    {
+      "sha256": "d6252e7ff169b23582d6e905e42fe28b885993083bff5fa37a41d7e5e449991f",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\fixtures.ts"
+    },
+    {
+      "sha256": "ff4fe567d59ba815aff0a071dfc76af64f32936f5eee75c65c3107f71e3abbc8",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\MockWorkspace.tsx"
+    },
+    {
+      "sha256": "92f7a67c6dc85d079f02f7b153ed1ee6817e10135c95c7ab8a169d7a6a9e6cea",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\persistence.ts"
+    },
+    {
+      "sha256": "fa7ab8308a713829b814a7342b624bc2a25ecc3c557edab0c449bd022e227cab",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\seed.ts"
+    },
+    {
+      "sha256": "3ac6f1c18bd230a0dc6ca75ee11d659574cd947565c73ce72be256fe51ddb569",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\selectors.ts"
+    },
+    {
+      "sha256": "402a18bcc4781bb6aa7f04e92d54663618f5e896bca12dfd64dc3a5d09dc233e",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\data\\store.ts"
+    },
+    {
+      "sha256": "3c36393bcf871d33152116f151f0b7ef52a92e8a561c80dbe6c653c2286c112f",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Access.tsx"
+    },
+    {
+      "sha256": "9887213960c3f844451e9195369a7bc64f8d7bef786ceabae0cd99ca40670a19",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Administration.tsx"
+    },
+    {
+      "sha256": "d138029374aebcaf41fcdd7a9ccecec9063e1b32c33cd66ebb6e1ae0d7bfa414",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Areas.tsx"
+    },
+    {
+      "sha256": "43a0fc6e0717f9c2c4d774de533ea119a85e4310f2642a92ba2b287e9f0c797b",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Bins.tsx"
+    },
+    {
+      "sha256": "61e7d921f1c588cd2cf72d3ed8e92d1b6ccbcf292540de53be4c1e8b57442090",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\BookingDetails.tsx"
+    },
+    {
+      "sha256": "96156ebf2abf1acc45d93d491471d79efee49cf9512b95f2b78f6605caf86a4a",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Bookings.tsx"
+    },
+    {
+      "sha256": "12e73cec06777a7cf5645cab2e7f0133043c2d6c2a65051fc6216368179ac928",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Catalogue.tsx"
+    },
+    {
+      "sha256": "a93ed794bf8f0bd83b850efb5fce9e1cf60e0cfa35afd3e81098e44e00da8446",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Customers.tsx"
+    },
+    {
+      "sha256": "263f52d47d583fdfa0acfc2ea590b88787349c875f7af52e34c2796ea12b07c7",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Dashboard.tsx"
+    },
+    {
+      "sha256": "0447b8fd1a28468274c23ee068f1c2f1fc13e692b11a179ccbaf1ca066f5b1bb",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Dispatch.tsx"
+    },
+    {
+      "sha256": "a8cae6998ebfaac479a118e655688508c25a0c1d035a0deab1f49400e1574835",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Drivers.tsx"
+    },
+    {
+      "sha256": "2b9c63706d3417cb0056956215da096fdcb7414855d383498782b9c9f2d18176",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Employees.tsx"
+    },
+    {
+      "sha256": "4e82853ae5f7ee2c1e6d4abab3de25ebcf375fbfb14f718b7d634b3b8302a2bd",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Finance.tsx"
+    },
+    {
+      "sha256": "2125667060d62147a0c8485ca6c38dc66cb3d958d9fe2ffbd93ab99fdae65f9d",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Fuel.tsx"
+    },
+    {
+      "sha256": "267650b53d5de7b7b50be7f83fadeca8f2fb57f9f40e3bea48f34e15073f6ef5",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Inventory.tsx"
+    },
+    {
+      "sha256": "f565514a3ea90000077d60e46d3b5c14d8f08c9a00f2b066c4370d2e61c9264d",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Operations.tsx"
+    },
+    {
+      "sha256": "db46fd8cf77179318b07cbef80be561b912a3bfe2d94bbb416063940652e8692",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Plans.tsx"
+    },
+    {
+      "sha256": "386d1dcaae12457bf5b5d3422c7a253062de787f6c89087cb837c979a33c8102",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\PricePreview.tsx"
+    },
+    {
+      "sha256": "cedf86ca3986e950c2002513b62c85d927f778bd437a28b3a21502f4d6ae57b0",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Pricing.tsx"
+    },
+    {
+      "sha256": "c4820be195f795084f4300770f661d90f875cd6ba65da0e354620420f9e78312",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Purchasing.tsx"
+    },
+    {
+      "sha256": "555fb51b42d12bbeea65e8758fc08c575216022969460e9994d4ecf24b35d45a",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Reporting.tsx"
+    },
+    {
+      "sha256": "b5847118ff0af15734ce660e59e858cfc9a157d9784d74dacbf1231f51fe8627",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Routes.tsx"
+    },
+    {
+      "sha256": "91180400a000c3a8a03b29dfa9cbc7ed14563b891622a7f18f0868b0636c25ec",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Subscriptions.tsx"
+    },
+    {
+      "sha256": "f01068cec913664bd6a07b1ad23bb9a691b465398e56f483cdafbb37bd814072",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Support.tsx"
+    },
+    {
+      "sha256": "dbf8d4af87f2fddee1cae570eb8a42fd737240c17dab733ea1f00ad591c25c4d",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Treasury.tsx"
+    },
+    {
+      "sha256": "438f4b5c63d857fbedb2003eaeb7a01704a798d452a0011613318164e09958bf",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\pages\\Vehicles.tsx"
+    },
+    {
+      "sha256": "962d054b06eee807f0776796578875d65ebe27c96894f7bfee2e8804365dde98",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\administration.test.ts"
+    },
+    {
+      "sha256": "a1f48159fb4fb54eae7beecffd2ee2178c14e870f7a963c2a51eba27c22aabb8",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\administrationFixtures.ts"
+    },
+    {
+      "sha256": "81f89be6092c3c1683cc48aa30e493799e702f06ec23d8d55017751b744b2dd0",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\App.test.tsx"
+    },
+    {
+      "sha256": "7cbae1672d6d68f48d68f8f715c7bf6f6ae1268a1cfba3b62478c9f47b391146",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\areas.test.ts"
+    },
+    {
+      "sha256": "46be0f061713f620bde4db41beaebcd39807f369124f963e1347ff400d5f4445",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\bins.test.ts"
+    },
+    {
+      "sha256": "a4cc842642bfe6b1402b9c72f8fb689e26e32477d0bdf1702624972c33800676",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\business.test.ts"
+    },
+    {
+      "sha256": "c6dcf5196c60a92761c47f306de70974e40ca2e2fa98d3a80c732d9f51884ec4",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\domain.test.ts"
+    },
+    {
+      "sha256": "455da3ebd5a25eba6261e4264b0a1907650a6e5d68b90b960f81da76e2028298",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\finance.test.ts"
+    },
+    {
+      "sha256": "cdf147a8675f4890c311dfa89605d450b8cf65630bd4b518dfaf1b29e5ed6f57",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\fuel.test.ts"
+    },
+    {
+      "sha256": "e4b87fdc5cd470c16e2783af5d24eefdb4de600688d92dd54a9c55ac6a3ebdf5",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\inventory.test.ts"
+    },
+    {
+      "sha256": "09161b6ecdc22b40acca98f5b55bdfd310e042cde16b82e48ab5342632dfba77",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\legacy.ts"
+    },
+    {
+      "sha256": "2c1758826ccf068ed30d5b613093f75ababdbfab1e8e88ab2f3680027141f719",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\people.test.ts"
+    },
+    {
+      "sha256": "29859d08596d0f89166d080aaf33eaf5f400a7ad8f8497f093f4c7975cc5c30d",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\pricing.test.ts"
+    },
+    {
+      "sha256": "a661e8af5eeb80a99eacdcab7249847cb779543b9e95461ce0bc82f63cccc9e3",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\purchasing.test.ts"
+    },
+    {
+      "sha256": "acdb5e199d00af05ce0824e285750a43c68aa77b4c7b633f9417ed595ad69c83",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\reporting.test.ts"
+    },
+    {
+      "sha256": "88091d49ed50d57515a22757a436aedef5e22148ae8683fca15b9ceb76cafc1a",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\reportingFixtures.ts"
+    },
+    {
+      "sha256": "22343efc04cc7c8575dc8c1ea71369de5f7b5c3f233adff5ac6986567079ec17",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\setup.ts"
+    },
+    {
+      "sha256": "99e8952b006e265db3ef2bf6d1a89fb780bedea6a9276db87831c419d66a34a2",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\support.test.ts"
+    },
+    {
+      "sha256": "936fc3accf2d5572a65dbd33041318c5fbf56799caa8fe7e24f90ac895054e0f",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\supportFixtures.ts"
+    },
+    {
+      "sha256": "ca6a0511c934f5f3cc29d2b3aa7c2755431c2cf68cfe6bf40ec3dd8fca3814c3",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\treasury.test.ts"
+    },
+    {
+      "sha256": "15c9431ecc2b4e21068f1ef58225b15ede4e8618cd1f1e83b609941f1e778407",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\src\\test\\workforce.test.ts"
+    },
+    {
+      "sha256": "cf45ef28fccf91298470bdc5de9e34b0011d1eb119db488a65bb36e91e97dc8c",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\admin.spec.ts"
+    },
+    {
+      "sha256": "7c1354cd9d5646bdb9b37482047f42d7d74a38ca161b0abf52deccab6028eaf9",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\administration.spec.ts"
+    },
+    {
+      "sha256": "d1ce5f0d2277502528b0f7a70c5c73277ae0b75958e1bec18aa228387be926ed",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\areas.spec.ts"
+    },
+    {
+      "sha256": "7be036ed3a4ffa99f33710e8db085939b8a01018431c1bcc3c605335b2a4a05f",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\bin-helpers.ts"
+    },
+    {
+      "sha256": "3bcf7f3d0dc5adb591cd561d1014f3e2aad08a95b28a1d77464a09e0ceff40ba",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\bins.spec.ts"
+    },
+    {
+      "sha256": "cba0f39b80a5e8dfea3cfc666715b150f7ab5a3f2a77f07522b2fd4398030206",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\finance.spec.ts"
+    },
+    {
+      "sha256": "e996f611e0639e223aed219c749d82c3db26b1099a68931d30238a67c61f29cb",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\fuel.spec.ts"
+    },
+    {
+      "sha256": "7fa2b439eb1016c33075e28cc97adca6aaf8fb7fb75cd41b6e52e2979b3223f6",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\inventory.spec.ts"
+    },
+    {
+      "sha256": "5f6321325980fdae2441af799369898f1c3537cb30b28e5d851486f90ff149a0",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\operations.spec.ts"
+    },
+    {
+      "sha256": "cacbceca940b3088f3b568f54e438cfae222180a918035e349d08b160ca06932",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\people.spec.ts"
+    },
+    {
+      "sha256": "3ff0b014b18290daf74f778366df84714c932a4f2f1c4ca5c06fd0d866c8e07e",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\pricing.spec.ts"
+    },
+    {
+      "sha256": "bf1c407334f7930846c000158fd32f6abb390b0e85c1e7225013b37ecd175789",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\purchasing.spec.ts"
+    },
+    {
+      "sha256": "e2bee8a1bf74a22ee59e2449797e99a09b3f225c4173d3e9765747545d6b3555",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\reporting.spec.ts"
+    },
+    {
+      "sha256": "aadf0130e2b452f73408eec10d06235c72b6dc1d7396d19663c68b17f510c592",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\support.spec.ts"
+    },
+    {
+      "sha256": "481a168cec9a36be7f5a432f08dc85bcd9dadf0b8087948dd7f8296f083f8b95",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\treasury.spec.ts"
+    },
+    {
+      "sha256": "771acec6769fdb4c7b36b305370bebeb7fc7a6bab65d8cf430c2d725dea42641",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\apps\\admin\\e2e\\workforce.spec.ts"
+    },
+    {
+      "sha256": "75f02f473d8a349e7eda715a6542114a0957b4852f6d39827f9ceb8a3fabc9cc",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\access.ts"
+    },
+    {
+      "sha256": "b6bc523982aa16c02c323fc29e60f26f510d12281bc900410b30a0420a711114",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\adminImports.ts"
+    },
+    {
+      "sha256": "28ad414b53cc5478518f971f2d40b948af49820036d61595b10276a35101c22f",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\administration.ts"
+    },
+    {
+      "sha256": "53a5935b64373af859a8bd6008fa0e72159af6e8494bf1021103e8f6bfd8da6c",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\adminUtil.ts"
+    },
+    {
+      "sha256": "166d9c6965e9c9076146c9be93a0fff90dc2ca45c4ca2885d17239e4026815cb",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\areas.ts"
+    },
+    {
+      "sha256": "419d8ea555edc7474844feb1190231fb8b2f227ddb319778ea205a70ee34452b",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\bins.ts"
+    },
+    {
+      "sha256": "75ad78265b80e2ec11819ca3b14db0d226076567eeadd55188e7d88b78ddecb3",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\business.ts"
+    },
+    {
+      "sha256": "71d9045704d4d904e59180967d03493d4fb75a79d796ea2392d75fc67f62b3d6",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\finance.ts"
+    },
+    {
+      "sha256": "97f1b9edd1138d0f7d8914572fba828a5c337c86d70e262139b10c61a71464e0",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\fuel.ts"
+    },
+    {
+      "sha256": "61568c1f77e26861a2022739cf4311166bc3fc46b5de77ce57754728717fbc2e",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\fuelSources.ts"
+    },
+    {
+      "sha256": "b400fd8db9632d212dc7cd580d737ffdad21b302ac0e96713c2fbcf6fd5b2e1a",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\index.ts"
+    },
+    {
+      "sha256": "e57ffa1389b071a7ea5aee6db3acd096cff6d0ae51e50fda87961edbee0d0985",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\inventory.ts"
+    },
+    {
+      "sha256": "6e38433e04cae8a6aacc4795ad09852413987c511d08cf75b5eb2a06214617db",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\people.ts"
+    },
+    {
+      "sha256": "cf19e9269200ffdd3d582789ff0b8f4ae90a4e7647b227b63282acc646e9591f",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\pricing.ts"
+    },
+    {
+      "sha256": "75def5b332ce74b687098774d20173546f707f60355f8bc14dc7d05b69e4fb45",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\purchasing.ts"
+    },
+    {
+      "sha256": "3812df4bf1655d85293e7adc26fc20bd419d0341997ab3877e1a1c67430949c7",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\reporting.ts"
+    },
+    {
+      "sha256": "fee78d88bdc4a0c19f1c1f5e2c84d85f48381df93dd0611a50fe0a683bf9973c",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\support.ts"
+    },
+    {
+      "sha256": "95cb86faf8a87023e43d0e71ec825fa7ba843b1df736d4f5ce8f08e85d4b7e28",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\treasury.ts"
+    },
+    {
+      "sha256": "08213c4777bcc53b9bbf38d9fbfb4b302f4dee84a863ba580a350d6ac92bb95e",
+      "path": "C:\\Users\\Nana Kwadwo\\Documents\\DumpiiT\\packages\\domain\\src\\workforce.ts"
+    }
+  ],
+  "description": "Source and test files held fixed during final complete Chrome run; only two legacy browser tests changed since full204/206, no application change"
+}

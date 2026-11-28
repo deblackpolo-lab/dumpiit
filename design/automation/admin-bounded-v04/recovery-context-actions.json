@@ -1,0 +1,1403 @@
+{
+  "variable": "VariableID:3013",
+  "meaning": "acReturnRoot",
+  "targets": [
+    {
+      "id": 95,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 159,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 231,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 241,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 303,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 313,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 375,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 385,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 595,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 602,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 720,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 730,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 783,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "setReturnRoot": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 793,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "setReturnRoot": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 963,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "setReturnRoot": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 973,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "setReturnRoot": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 2109,
+      "name": "Verify and sign in",
+      "actions": [
+        [
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 1444
+          },
+          {
+            "type": "navigate",
+            "dest": 1649
+          },
+          {
+            "type": "navigate",
+            "dest": 1791
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          },
+          {
+            "type": "navigate",
+            "dest": 9700
+          },
+          {
+            "type": "navigate",
+            "dest": 9958
+          },
+          {
+            "type": "navigate",
+            "dest": 10279
+          },
+          {
+            "type": "navigate",
+            "dest": 10539
+          },
+          {
+            "type": "navigate",
+            "dest": 10773
+          },
+          {
+            "type": "navigate",
+            "dest": 14494
+          },
+          {
+            "type": "navigate",
+            "dest": 14844
+          },
+          {
+            "type": "navigate",
+            "dest": 15041
+          },
+          {
+            "type": "navigate",
+            "dest": 15244
+          },
+          {
+            "type": "navigate",
+            "dest": 15451
+          },
+          {
+            "type": "navigate",
+            "dest": 15710
+          },
+          {
+            "type": "navigate",
+            "dest": 19377
+          },
+          {
+            "type": "navigate",
+            "dest": 19591
+          },
+          {
+            "type": "navigate",
+            "dest": 19914
+          },
+          {
+            "type": "navigate",
+            "dest": 20130
+          },
+          {
+            "type": "navigate",
+            "dest": 20574
+          },
+          {
+            "type": "navigate",
+            "dest": 20790
+          },
+          {
+            "type": "navigate",
+            "dest": 24658
+          },
+          {
+            "type": "navigate",
+            "dest": 24930
+          },
+          {
+            "type": "navigate",
+            "dest": 25220
+          },
+          {
+            "type": "navigate",
+            "dest": 25445
+          },
+          {
+            "type": "navigate",
+            "dest": 28138
+          },
+          {
+            "type": "navigate",
+            "dest": 28408
+          },
+          {
+            "type": "navigate",
+            "dest": 28657
+          },
+          {
+            "type": "navigate",
+            "dest": 28857
+          },
+          {
+            "type": "navigate",
+            "dest": 29041
+          },
+          {
+            "type": "navigate",
+            "dest": 29246
+          },
+          {
+            "type": "navigate",
+            "dest": 32225
+          },
+          {
+            "type": "navigate",
+            "dest": 32569
+          },
+          {
+            "type": "navigate",
+            "dest": 32791
+          },
+          {
+            "type": "navigate",
+            "dest": 32989
+          },
+          {
+            "type": "navigate",
+            "dest": 33264
+          },
+          {
+            "type": "navigate",
+            "dest": 33565
+          },
+          {
+            "type": "navigate",
+            "dest": 37321
+          },
+          {
+            "type": "navigate",
+            "dest": 37557
+          },
+          {
+            "type": "navigate",
+            "dest": 37773
+          },
+          {
+            "type": "navigate",
+            "dest": 38003
+          },
+          {
+            "type": "navigate",
+            "dest": 38273
+          },
+          {
+            "type": "navigate",
+            "dest": 38493
+          },
+          {
+            "type": "navigate",
+            "dest": 42300
+          },
+          {
+            "type": "navigate",
+            "dest": 42531
+          },
+          {
+            "type": "navigate",
+            "dest": 42794
+          },
+          {
+            "type": "navigate",
+            "dest": 43026
+          },
+          {
+            "type": "navigate",
+            "dest": 46561
+          },
+          {
+            "type": "navigate",
+            "dest": 46854
+          },
+          {
+            "type": "navigate",
+            "dest": 47194
+          },
+          {
+            "type": "navigate",
+            "dest": 47561
+          },
+          {
+            "type": "navigate",
+            "dest": 47798
+          },
+          {
+            "type": "navigate",
+            "dest": 48054
+          },
+          {
+            "type": "navigate",
+            "dest": 52669
+          },
+          {
+            "type": "navigate",
+            "dest": 53025
+          },
+          {
+            "type": "navigate",
+            "dest": 53250
+          },
+          {
+            "type": "navigate",
+            "dest": 53481
+          },
+          {
+            "type": "navigate",
+            "dest": 56434
+          },
+          {
+            "type": "navigate",
+            "dest": 56649
+          },
+          {
+            "type": "navigate",
+            "dest": 56892
+          },
+          {
+            "type": "navigate",
+            "dest": 57126
+          },
+          {
+            "type": "navigate",
+            "dest": 57395
+          },
+          {
+            "type": "navigate",
+            "dest": 60961
+          },
+          {
+            "type": "navigate",
+            "dest": 61185
+          },
+          {
+            "type": "navigate",
+            "dest": 61434
+          },
+          {
+            "type": "navigate",
+            "dest": 61663
+          },
+          {
+            "type": "navigate",
+            "dest": 61883
+          },
+          {
+            "type": "navigate",
+            "dest": 65305
+          },
+          {
+            "type": "navigate",
+            "dest": 65528
+          },
+          {
+            "type": "navigate",
+            "dest": 65830
+          },
+          {
+            "type": "navigate",
+            "dest": 66046
+          },
+          {
+            "type": "navigate",
+            "dest": 66349
+          },
+          {
+            "type": "navigate",
+            "dest": 66591
+          },
+          {
+            "type": "navigate",
+            "dest": 6877
+          },
+          {
+            "type": "navigate",
+            "dest": 7057
+          },
+          {
+            "type": "navigate",
+            "dest": 7542
+          },
+          {
+            "type": "navigate",
+            "dest": 7747
+          },
+          {
+            "type": "navigate",
+            "dest": 7889
+          },
+          {
+            "type": "navigate",
+            "dest": 8189
+          },
+          {
+            "type": "navigate",
+            "dest": 8215
+          },
+          {
+            "type": "navigate",
+            "dest": 8364
+          },
+          {
+            "type": "navigate",
+            "dest": 8818
+          },
+          {
+            "type": "navigate",
+            "dest": 8992
+          },
+          {
+            "type": "navigate",
+            "dest": 9103
+          },
+          {
+            "type": "navigate",
+            "dest": 9372
+          },
+          {
+            "type": "navigate",
+            "dest": 11125
+          },
+          {
+            "type": "navigate",
+            "dest": 11383
+          },
+          {
+            "type": "navigate",
+            "dest": 11705
+          },
+          {
+            "type": "navigate",
+            "dest": 11965
+          },
+          {
+            "type": "navigate",
+            "dest": 12199
+          },
+          {
+            "type": "navigate",
+            "dest": 12551
+          },
+          {
+            "type": "navigate",
+            "dest": 12778
+          },
+          {
+            "type": "navigate",
+            "dest": 13068
+          },
+          {
+            "type": "navigate",
+            "dest": 13298
+          },
+          {
+            "type": "navigate",
+            "dest": 13501
+          },
+          {
+            "type": "navigate",
+            "dest": 16024
+          },
+          {
+            "type": "navigate",
+            "dest": 16374
+          },
+          {
+            "type": "navigate",
+            "dest": 16571
+          },
+          {
+            "type": "navigate",
+            "dest": 16774
+          },
+          {
+            "type": "navigate",
+            "dest": 16981
+          },
+          {
+            "type": "navigate",
+            "dest": 17240
+          },
+          {
+            "type": "navigate",
+            "dest": 17554
+          },
+          {
+            "type": "navigate",
+            "dest": 17891
+          },
+          {
+            "type": "navigate",
+            "dest": 18063
+          },
+          {
+            "type": "navigate",
+            "dest": 18235
+          },
+          {
+            "type": "navigate",
+            "dest": 18417
+          },
+          {
+            "type": "navigate",
+            "dest": 18651
+          },
+          {
+            "type": "navigate",
+            "dest": 21017
+          },
+          {
+            "type": "navigate",
+            "dest": 21231
+          },
+          {
+            "type": "navigate",
+            "dest": 21554
+          },
+          {
+            "type": "navigate",
+            "dest": 21770
+          },
+          {
+            "type": "navigate",
+            "dest": 22214
+          },
+          {
+            "type": "navigate",
+            "dest": 22430
+          },
+          {
+            "type": "navigate",
+            "dest": 22657
+          },
+          {
+            "type": "navigate",
+            "dest": 22847
+          },
+          {
+            "type": "navigate",
+            "dest": 23153
+          },
+          {
+            "type": "navigate",
+            "dest": 23345
+          },
+          {
+            "type": "navigate",
+            "dest": 23793
+          },
+          {
+            "type": "navigate",
+            "dest": 23985
+          },
+          {
+            "type": "navigate",
+            "dest": 25732
+          },
+          {
+            "type": "navigate",
+            "dest": 26004
+          },
+          {
+            "type": "navigate",
+            "dest": 26294
+          },
+          {
+            "type": "navigate",
+            "dest": 26519
+          },
+          {
+            "type": "navigate",
+            "dest": 26806
+          },
+          {
+            "type": "navigate",
+            "dest": 27046
+          },
+          {
+            "type": "navigate",
+            "dest": 27304
+          },
+          {
+            "type": "navigate",
+            "dest": 27497
+          },
+          {
+            "type": "navigate",
+            "dest": 29445
+          },
+          {
+            "type": "navigate",
+            "dest": 29715
+          },
+          {
+            "type": "navigate",
+            "dest": 29964
+          },
+          {
+            "type": "navigate",
+            "dest": 30164
+          },
+          {
+            "type": "navigate",
+            "dest": 30348
+          },
+          {
+            "type": "navigate",
+            "dest": 30553
+          },
+          {
+            "type": "navigate",
+            "dest": 30752
+          },
+          {
+            "type": "navigate",
+            "dest": 30990
+          },
+          {
+            "type": "navigate",
+            "dest": 31200
+          },
+          {
+            "type": "navigate",
+            "dest": 31368
+          },
+          {
+            "type": "navigate",
+            "dest": 31513
+          },
+          {
+            "type": "navigate",
+            "dest": 31686
+          },
+          {
+            "type": "navigate",
+            "dest": 33850
+          },
+          {
+            "type": "navigate",
+            "dest": 34194
+          },
+          {
+            "type": "navigate",
+            "dest": 34416
+          },
+          {
+            "type": "navigate",
+            "dest": 34614
+          },
+          {
+            "type": "navigate",
+            "dest": 34889
+          },
+          {
+            "type": "navigate",
+            "dest": 35190
+          },
+          {
+            "type": "navigate",
+            "dest": 35475
+          },
+          {
+            "type": "navigate",
+            "dest": 35787
+          },
+          {
+            "type": "navigate",
+            "dest": 35970
+          },
+          {
+            "type": "navigate",
+            "dest": 36136
+          },
+          {
+            "type": "navigate",
+            "dest": 36372
+          },
+          {
+            "type": "navigate",
+            "dest": 36641
+          },
+          {
+            "type": "navigate",
+            "dest": 38744
+          },
+          {
+            "type": "navigate",
+            "dest": 38980
+          },
+          {
+            "type": "navigate",
+            "dest": 39196
+          },
+          {
+            "type": "navigate",
+            "dest": 39426
+          },
+          {
+            "type": "navigate",
+            "dest": 39696
+          },
+          {
+            "type": "navigate",
+            "dest": 39916
+          },
+          {
+            "type": "navigate",
+            "dest": 40167
+          },
+          {
+            "type": "navigate",
+            "dest": 40371
+          },
+          {
+            "type": "navigate",
+            "dest": 40548
+          },
+          {
+            "type": "navigate",
+            "dest": 40746
+          },
+          {
+            "type": "navigate",
+            "dest": 40984
+          },
+          {
+            "type": "navigate",
+            "dest": 41172
+          },
+          {
+            "type": "navigate",
+            "dest": 43398
+          },
+          {
+            "type": "navigate",
+            "dest": 43629
+          },
+          {
+            "type": "navigate",
+            "dest": 43892
+          },
+          {
+            "type": "navigate",
+            "dest": 44124
+          },
+          {
+            "type": "navigate",
+            "dest": 44496
+          },
+          {
+            "type": "navigate",
+            "dest": 44695
+          },
+          {
+            "type": "navigate",
+            "dest": 44926
+          },
+          {
+            "type": "navigate",
+            "dest": 45135
+          },
+          {
+            "type": "navigate",
+            "dest": 48283
+          },
+          {
+            "type": "navigate",
+            "dest": 48576
+          },
+          {
+            "type": "navigate",
+            "dest": 48916
+          },
+          {
+            "type": "navigate",
+            "dest": 49283
+          },
+          {
+            "type": "navigate",
+            "dest": 49520
+          },
+          {
+            "type": "navigate",
+            "dest": 49776
+          },
+          {
+            "type": "navigate",
+            "dest": 50005
+          },
+          {
+            "type": "navigate",
+            "dest": 50266
+          },
+          {
+            "type": "navigate",
+            "dest": 50574
+          },
+          {
+            "type": "navigate",
+            "dest": 50918
+          },
+          {
+            "type": "navigate",
+            "dest": 51123
+          },
+          {
+            "type": "navigate",
+            "dest": 51347
+          },
+          {
+            "type": "navigate",
+            "dest": 53702
+          },
+          {
+            "type": "navigate",
+            "dest": 54058
+          },
+          {
+            "type": "navigate",
+            "dest": 54283
+          },
+          {
+            "type": "navigate",
+            "dest": 54514
+          },
+          {
+            "type": "navigate",
+            "dest": 54735
+          },
+          {
+            "type": "navigate",
+            "dest": 55068
+          },
+          {
+            "type": "navigate",
+            "dest": 55261
+          },
+          {
+            "type": "navigate",
+            "dest": 55460
+          },
+          {
+            "type": "navigate",
+            "dest": 57766
+          },
+          {
+            "type": "navigate",
+            "dest": 57981
+          },
+          {
+            "type": "navigate",
+            "dest": 58224
+          },
+          {
+            "type": "navigate",
+            "dest": 58458
+          },
+          {
+            "type": "navigate",
+            "dest": 58727
+          },
+          {
+            "type": "navigate",
+            "dest": 59098
+          },
+          {
+            "type": "navigate",
+            "dest": 59274
+          },
+          {
+            "type": "navigate",
+            "dest": 59487
+          },
+          {
+            "type": "navigate",
+            "dest": 59691
+          },
+          {
+            "type": "navigate",
+            "dest": 59930
+          },
+          {
+            "type": "navigate",
+            "dest": 62090
+          },
+          {
+            "type": "navigate",
+            "dest": 62314
+          },
+          {
+            "type": "navigate",
+            "dest": 62563
+          },
+          {
+            "type": "navigate",
+            "dest": 62792
+          },
+          {
+            "type": "navigate",
+            "dest": 63012
+          },
+          {
+            "type": "navigate",
+            "dest": 63219
+          },
+          {
+            "type": "navigate",
+            "dest": 63421
+          },
+          {
+            "type": "navigate",
+            "dest": 63637
+          },
+          {
+            "type": "navigate",
+            "dest": 63844
+          },
+          {
+            "type": "navigate",
+            "dest": 64042
+          },
+          {
+            "type": "navigate",
+            "dest": 66797
+          },
+          {
+            "type": "navigate",
+            "dest": 67020
+          },
+          {
+            "type": "navigate",
+            "dest": 67322
+          },
+          {
+            "type": "navigate",
+            "dest": 67538
+          },
+          {
+            "type": "navigate",
+            "dest": 67841
+          },
+          {
+            "type": "navigate",
+            "dest": 68083
+          },
+          {
+            "type": "navigate",
+            "dest": 68289
+          },
+          {
+            "type": "navigate",
+            "dest": 68490
+          },
+          {
+            "type": "navigate",
+            "dest": 68770
+          },
+          {
+            "type": "navigate",
+            "dest": 68955
+          },
+          {
+            "type": "navigate",
+            "dest": 69245
+          },
+          {
+            "type": "navigate",
+            "dest": 69465
+          },
+          {
+            "type": "navigate",
+            "dest": 779
+          }
+        ]
+      ]
+    },
+    {
+      "id": 9441,
+      "name": "Sign out",
+      "actions": [
+        [
+          {
+            "type": "closeOverlay"
+          },
+          {
+            "type": "openOverlay",
+            "dest": 9610
+          }
+        ]
+      ]
+    },
+    {
+      "id": 9616,
+      "name": "Sign out",
+      "actions": [
+        [
+          {
+            "type": "closeOverlay"
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 65309,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "setReturnRoot": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 65319,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "setReturnRoot": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 71886,
+      "name": "Dashboard",
+      "actions": [
+        [
+          {
+            "type": "closeOverlay"
+          },
+          {
+            "setReturnRoot": 8215
+          },
+          {
+            "type": "navigate",
+            "dest": 8215
+          },
+          {
+            "type": "navigate",
+            "dest": 9372
+          },
+          {
+            "setReturnRoot": 6877
+          },
+          {
+            "type": "navigate",
+            "dest": 6877
+          },
+          {
+            "type": "navigate",
+            "dest": 8189
+          },
+          {
+            "setReturnRoot": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 779
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 71888,
+      "name": "Bookings",
+      "actions": [
+        [
+          {
+            "type": "closeOverlay"
+          },
+          {
+            "setReturnRoot": 8364
+          },
+          {
+            "type": "navigate",
+            "dest": 8364
+          },
+          {
+            "type": "navigate",
+            "dest": 9372
+          },
+          {
+            "setReturnRoot": 7057
+          },
+          {
+            "type": "navigate",
+            "dest": 7057
+          },
+          {
+            "type": "navigate",
+            "dest": 8189
+          },
+          {
+            "setReturnRoot": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 959
+          },
+          {
+            "type": "navigate",
+            "dest": 2091
+          }
+        ]
+      ]
+    },
+    {
+      "id": 71910,
+      "name": "Back to source",
+      "actions": [
+        [
+          {
+            "type": "closeOverlay"
+          },
+          {
+            "type": "back"
+          }
+        ]
+      ]
+    },
+    {
+      "id": 71914,
+      "name": "Back to source",
+      "actions": [
+        [
+          {
+            "type": "closeOverlay"
+          },
+          {
+            "type": "back"
+          }
+        ]
+      ]
+    }
+  ],
+  "observation": "A02 forward navigation sets959; native Back control carries no corresponding current-root setter. Reauthentication resumed959 after visible Back to779. This supports a stale-return-context prototype defect, separate from the full-assembly hang."
+}

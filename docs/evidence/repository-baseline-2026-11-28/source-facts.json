@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-28T05:13:05.133Z",
+  "platform": "win32",
+  "node": "v24.16.0",
+  "versions": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "8.5.3",
+    "typescript": "6.0.3",
+    "vite": "8.4.0",
+    "vitest": "5.1.2",
+    "@playwright/test": "1.65.1"
+  },
+  "schema14": true,
+  "stableKey": true,
+  "primaryCoverage": 75,
+  "distinctPrimaryIds": 75,
+  "unit": {
+    "total": 352,
+    "passed": 352,
+    "failed": 0,
+    "success": true
+  },
+  "fixtureSources": [
+    "apps/admin/src/data/fixtures.ts",
+    "apps/admin/src/data/seed.ts",
+    "packages/domain/src/"
+  ],
+  "authority": "Owner decisions establish policy; package/source/evidence establish implementation facts.",
+  "discrepancies": [
+    "Old planning and stage notices superseded by later explicit authority; full files preserved with continuity signposts.",
+    "Stable storage key ends v1 while encoded browser schema is14.",
+    "READY is a recommendation; final owner functional acceptance remains pending.",
+    "Historical full FigCraft assembly remains BLOCKED; coded Option B verification does not revise it.",
+    "Chrome config is machine-specific and default evidence paths require preservation before reruns."
+  ]
+}

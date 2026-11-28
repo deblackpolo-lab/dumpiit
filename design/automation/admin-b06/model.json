@@ -1,0 +1,1342 @@
+{
+  "pages": {
+    "main": 28052,
+    "layouts": 28053,
+    "dialogs": 28054,
+    "review": 28055
+  },
+  "main": {
+    "28": {
+      "num": 28,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28056,
+      "sidebar": 28134,
+      "view": 28217,
+      "body": 28218,
+      "content": 28268,
+      "table": {
+        "root": 28282,
+        "inner": 28283,
+        "rows": [
+          28293,
+          28306,
+          28319,
+          28332,
+          28345,
+          28358,
+          28371,
+          28384
+        ]
+      }
+    },
+    "29": {
+      "num": 29,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28057,
+      "sidebar": 28403,
+      "view": 28486,
+      "body": 28487,
+      "content": 28537
+    },
+    "30": {
+      "num": 30,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28058,
+      "sidebar": 28651,
+      "view": 28734,
+      "body": 28735,
+      "content": 28785,
+      "table": {
+        "root": 28799,
+        "inner": 28800,
+        "rows": [
+          28810,
+          28823,
+          28836
+        ]
+      }
+    },
+    "31": {
+      "num": 31,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28059,
+      "sidebar": 28850,
+      "view": 28933,
+      "body": 28934,
+      "content": 28984
+    },
+    "32": {
+      "num": 32,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28060,
+      "sidebar": 29031,
+      "view": 29114,
+      "body": 29115,
+      "content": 29165,
+      "table": {
+        "root": 29184,
+        "inner": 29185,
+        "rows": [
+          29195,
+          29208,
+          29221
+        ]
+      }
+    },
+    "33": {
+      "num": 33,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28061,
+      "sidebar": 29235,
+      "view": 29318,
+      "body": 29319,
+      "content": 29369
+    }
+  },
+  "layouts": {
+    "28-1366": {
+      "num": 28,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28062,
+      "sidebar": 29433,
+      "view": 29516,
+      "body": 29517,
+      "content": 29567,
+      "table": {
+        "root": 29581,
+        "inner": 29582,
+        "rows": [
+          29592,
+          29605,
+          29618,
+          29631,
+          29644,
+          29657,
+          29670,
+          29683
+        ]
+      }
+    },
+    "29-1366": {
+      "num": 29,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28063,
+      "sidebar": 29702,
+      "view": 29785,
+      "body": 29786,
+      "content": 29836
+    },
+    "30-1366": {
+      "num": 30,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28064,
+      "sidebar": 29950,
+      "view": 30033,
+      "body": 30034,
+      "content": 30084,
+      "table": {
+        "root": 30098,
+        "inner": 30099,
+        "rows": [
+          30109,
+          30122,
+          30135
+        ]
+      }
+    },
+    "31-1366": {
+      "num": 31,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28065,
+      "sidebar": 30149,
+      "view": 30232,
+      "body": 30233,
+      "content": 30283
+    },
+    "32-1366": {
+      "num": 32,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28066,
+      "sidebar": 30330,
+      "view": 30413,
+      "body": 30414,
+      "content": 30464,
+      "table": {
+        "root": 30483,
+        "inner": 30484,
+        "rows": [
+          30494,
+          30507,
+          30520
+        ]
+      }
+    },
+    "33-1366": {
+      "num": 33,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28067,
+      "sidebar": 30534,
+      "view": 30617,
+      "body": 30618,
+      "content": 30668
+    },
+    "28-1024": {
+      "num": 28,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28068,
+      "sidebar": 30732,
+      "view": 30776,
+      "body": 30777,
+      "content": 30827,
+      "table": {
+        "root": 30847,
+        "inner": 30848,
+        "rows": [
+          30858,
+          30871,
+          30884,
+          30897,
+          30910,
+          30923,
+          30936,
+          30949
+        ]
+      }
+    },
+    "29-1024": {
+      "num": 29,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28069,
+      "sidebar": 30969,
+      "view": 31013,
+      "body": 31014,
+      "content": 31064
+    },
+    "30-1024": {
+      "num": 30,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28070,
+      "sidebar": 31178,
+      "view": 31222,
+      "body": 31223,
+      "content": 31273,
+      "table": {
+        "root": 31293,
+        "inner": 31294,
+        "rows": [
+          31304,
+          31317,
+          31330
+        ]
+      }
+    },
+    "31-1024": {
+      "num": 31,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28071,
+      "sidebar": 31345,
+      "view": 31389,
+      "body": 31390,
+      "content": 31440
+    },
+    "32-1024": {
+      "num": 32,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28072,
+      "sidebar": 31487,
+      "view": 31531,
+      "body": 31532,
+      "content": 31582,
+      "table": {
+        "root": 31607,
+        "inner": 31608,
+        "rows": [
+          31618,
+          31631,
+          31644
+        ]
+      }
+    },
+    "33-1024": {
+      "num": 33,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28073,
+      "sidebar": 31659,
+      "view": 31703,
+      "body": 31704,
+      "content": 31754
+    }
+  },
+  "screens": [
+    {
+      "num": 28,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28056,
+      "sidebar": 28134,
+      "view": 28217,
+      "body": 28218,
+      "content": 28268,
+      "table": {
+        "root": 28282,
+        "inner": 28283,
+        "rows": [
+          28293,
+          28306,
+          28319,
+          28332,
+          28345,
+          28358,
+          28371,
+          28384
+        ]
+      }
+    },
+    {
+      "num": 29,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28057,
+      "sidebar": 28403,
+      "view": 28486,
+      "body": 28487,
+      "content": 28537
+    },
+    {
+      "num": 30,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28058,
+      "sidebar": 28651,
+      "view": 28734,
+      "body": 28735,
+      "content": 28785,
+      "table": {
+        "root": 28799,
+        "inner": 28800,
+        "rows": [
+          28810,
+          28823,
+          28836
+        ]
+      }
+    },
+    {
+      "num": 31,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28059,
+      "sidebar": 28850,
+      "view": 28933,
+      "body": 28934,
+      "content": 28984
+    },
+    {
+      "num": 32,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28060,
+      "sidebar": 29031,
+      "view": 29114,
+      "body": 29115,
+      "content": 29165,
+      "table": {
+        "root": 29184,
+        "inner": 29185,
+        "rows": [
+          29195,
+          29208,
+          29221
+        ]
+      }
+    },
+    {
+      "num": 33,
+      "w": 1440,
+      "side": 240,
+      "c": 1136,
+      "root": 28061,
+      "sidebar": 29235,
+      "view": 29318,
+      "body": 29319,
+      "content": 29369
+    },
+    {
+      "num": 28,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28062,
+      "sidebar": 29433,
+      "view": 29516,
+      "body": 29517,
+      "content": 29567,
+      "table": {
+        "root": 29581,
+        "inner": 29582,
+        "rows": [
+          29592,
+          29605,
+          29618,
+          29631,
+          29644,
+          29657,
+          29670,
+          29683
+        ]
+      }
+    },
+    {
+      "num": 29,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28063,
+      "sidebar": 29702,
+      "view": 29785,
+      "body": 29786,
+      "content": 29836
+    },
+    {
+      "num": 30,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28064,
+      "sidebar": 29950,
+      "view": 30033,
+      "body": 30034,
+      "content": 30084,
+      "table": {
+        "root": 30098,
+        "inner": 30099,
+        "rows": [
+          30109,
+          30122,
+          30135
+        ]
+      }
+    },
+    {
+      "num": 31,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28065,
+      "sidebar": 30149,
+      "view": 30232,
+      "body": 30233,
+      "content": 30283
+    },
+    {
+      "num": 32,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28066,
+      "sidebar": 30330,
+      "view": 30413,
+      "body": 30414,
+      "content": 30464,
+      "table": {
+        "root": 30483,
+        "inner": 30484,
+        "rows": [
+          30494,
+          30507,
+          30520
+        ]
+      }
+    },
+    {
+      "num": 33,
+      "w": 1366,
+      "side": 240,
+      "c": 1062,
+      "root": 28067,
+      "sidebar": 30534,
+      "view": 30617,
+      "body": 30618,
+      "content": 30668
+    },
+    {
+      "num": 28,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28068,
+      "sidebar": 30732,
+      "view": 30776,
+      "body": 30777,
+      "content": 30827,
+      "table": {
+        "root": 30847,
+        "inner": 30848,
+        "rows": [
+          30858,
+          30871,
+          30884,
+          30897,
+          30910,
+          30923,
+          30936,
+          30949
+        ]
+      }
+    },
+    {
+      "num": 29,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28069,
+      "sidebar": 30969,
+      "view": 31013,
+      "body": 31014,
+      "content": 31064
+    },
+    {
+      "num": 30,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28070,
+      "sidebar": 31178,
+      "view": 31222,
+      "body": 31223,
+      "content": 31273,
+      "table": {
+        "root": 31293,
+        "inner": 31294,
+        "rows": [
+          31304,
+          31317,
+          31330
+        ]
+      }
+    },
+    {
+      "num": 31,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28071,
+      "sidebar": 31345,
+      "view": 31389,
+      "body": 31390,
+      "content": 31440
+    },
+    {
+      "num": 32,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28072,
+      "sidebar": 31487,
+      "view": 31531,
+      "body": 31532,
+      "content": 31582,
+      "table": {
+        "root": 31607,
+        "inner": 31608,
+        "rows": [
+          31618,
+          31631,
+          31644
+        ]
+      }
+    },
+    {
+      "num": 33,
+      "w": 1024,
+      "side": 72,
+      "c": 888,
+      "root": 28073,
+      "sidebar": 31659,
+      "view": 31703,
+      "body": 31704,
+      "content": 31754
+    }
+  ],
+  "dialogs": {
+    "Physical handover": {
+      "root": 28074,
+      "w": 672,
+      "close": 28077,
+      "title": 28076
+    },
+    "Washing stage review": {
+      "root": 28079,
+      "w": 632,
+      "close": 28082,
+      "title": 28081
+    },
+    "Label and identity": {
+      "root": 28084,
+      "w": 512,
+      "close": 28087,
+      "title": 28086
+    },
+    "Incident and correction": {
+      "root": 28089,
+      "w": 632,
+      "close": 28092,
+      "title": 28091
+    },
+    "Replacement eligibility": {
+      "root": 28094,
+      "w": 632,
+      "close": 28097,
+      "title": 28096
+    },
+    "Appointment proposal": {
+      "root": 28099,
+      "w": 632,
+      "close": 28102,
+      "title": 28101
+    },
+    "Route review": {
+      "root": 28104,
+      "w": 632,
+      "close": 28107,
+      "title": 28106
+    },
+    "Access unavailable": {
+      "root": 28109,
+      "w": 512,
+      "close": 28112,
+      "title": 28111
+    },
+    "Discard draft?": {
+      "root": 28114,
+      "w": 432,
+      "close": 28117,
+      "title": 28116
+    },
+    "Filter records": {
+      "root": 28119,
+      "w": 432,
+      "close": 28122,
+      "title": 28121
+    },
+    "B06 scenarios": {
+      "root": 28124,
+      "w": 692,
+      "close": 28127,
+      "title": 28126
+    },
+    "Exception review": {
+      "root": 28129,
+      "w": 632,
+      "close": 28132,
+      "title": 28131
+    },
+    "Collection source": {
+      "root": 32128,
+      "w": 632
+    }
+  },
+  "V": {
+    "b6Read": "VariableID:890",
+    "b6Write": "VariableID:891",
+    "b6WashWrite": "VariableID:892",
+    "b6Plan": "VariableID:893",
+    "b6Dispatch": "VariableID:894",
+    "b6Correction": "VariableID:895",
+    "b6Load": "VariableID:896",
+    "b6Ready": "VariableID:897",
+    "b6Loading": "VariableID:898",
+    "b6Empty": "VariableID:899",
+    "b6Failure": "VariableID:900",
+    "b6Denied": "VariableID:901",
+    "b6Stale": "VariableID:902",
+    "b6NoResults": "VariableID:903",
+    "b6Screen": "VariableID:904",
+    "b6Bin": "VariableID:905",
+    "b6BinID": "VariableID:906",
+    "b6Size": "VariableID:907",
+    "b6Purpose": "VariableID:908",
+    "b6Customer": "VariableID:909",
+    "b6Address": "VariableID:910",
+    "b6Custody": "VariableID:911",
+    "b6Condition": "VariableID:912",
+    "b6WashLabel": "VariableID:913",
+    "b6BinTab": "VariableID:914",
+    "b6Timeline": "VariableID:915",
+    "b6Links": "VariableID:916",
+    "b6Info": "VariableID:917",
+    "b6InfoShow": "VariableID:918",
+    "b6Query": "VariableID:919",
+    "b6Filter": "VariableID:920",
+    "b6FilterLabel": "VariableID:921",
+    "b6OriginalCustody": "VariableID:922",
+    "b6Original4Custody": "VariableID:923",
+    "b6TempCustody": "VariableID:924",
+    "b6Wash0": "VariableID:925",
+    "b6Wash2": "VariableID:926",
+    "b6Wash3": "VariableID:927",
+    "b6CurrentWash": "VariableID:928",
+    "b6Taken": "VariableID:929",
+    "b6Received": "VariableID:930",
+    "b6Washed": "VariableID:931",
+    "b6ReadyReturn": "VariableID:932",
+    "b6NeedIntake": "VariableID:933",
+    "b6OriginalReturned": "VariableID:934",
+    "b6Original4Returned": "VariableID:935",
+    "b6TempRetrieved": "VariableID:936",
+    "b6Rubbish": "VariableID:937",
+    "b6DepotReleased": "VariableID:938",
+    "b6Depot4Released": "VariableID:939",
+    "b6TempAtDepot": "VariableID:940",
+    "b6Multi": "VariableID:941",
+    "b6NoTemp": "VariableID:942",
+    "b6OwedOriginal": "VariableID:943",
+    "b6OwedTemp": "VariableID:944",
+    "b6RubbishState": "VariableID:945",
+    "b6TaskState": "VariableID:946",
+    "b6TaskComplete": "VariableID:947",
+    "b6TaskPartial": "VariableID:948",
+    "b6TaskPending": "VariableID:949",
+    "b6Window": "VariableID:950",
+    "b6AppointmentDraft": "VariableID:951",
+    "b6AppointmentSaved": "VariableID:952",
+    "b6Access": "VariableID:953",
+    "b6Inaccessible": "VariableID:954",
+    "b6Kind": "VariableID:955",
+    "b6ActionTitle": "VariableID:956",
+    "b6Expected": "VariableID:957",
+    "b6From": "VariableID:958",
+    "b6To": "VariableID:959",
+    "b6Scan": "VariableID:960",
+    "b6Qty": "VariableID:961",
+    "b6Physical": "VariableID:962",
+    "b6Error": "VariableID:963",
+    "b6ErrorText": "VariableID:964",
+    "b6Stage": "VariableID:965",
+    "b6Review": "VariableID:966",
+    "b6Pending": "VariableID:967",
+    "b6Failed": "VariableID:968",
+    "b6Accepted": "VariableID:969",
+    "b6Fail": "VariableID:970",
+    "b6HoldPending": "VariableID:971",
+    "b6Conflict": "VariableID:972",
+    "b6Result": "VariableID:973",
+    "b6EventCount": "VariableID:974",
+    "b6Dirty": "VariableID:975",
+    "b6Reason": "VariableID:976",
+    "b6Incident": "VariableID:977",
+    "b6IncidentSaved": "VariableID:978",
+    "b6IncidentDraft": "VariableID:979",
+    "b6PaidTemp": "VariableID:980",
+    "b6ExistingTemp": "VariableID:981",
+    "b6Reserved3": "VariableID:982",
+    "b6Availability3": "VariableID:983",
+    "b6ReplacementRequest": "VariableID:984",
+    "b6RouteProposal": "VariableID:985",
+    "b6PolicyBlocked": "VariableID:986",
+    "b6AutoDialog": "VariableID:987",
+    "b6WashStatus2": "VariableID:988",
+    "b6WashStatus3": "VariableID:989",
+    "b6ShowAll": "VariableID:990",
+    "b6ShowOriginal": "VariableID:991",
+    "b6ShowTemporary": "VariableID:992",
+    "b6ShowUnavailable": "VariableID:993",
+    "b6WashQueueReady": "VariableID:994",
+    "b6WashQueueTaken": "VariableID:995",
+    "b6WashQueueInProgress": "VariableID:996",
+    "b6HistoryMode": "VariableID:997",
+    "b6ShowBin0": "VariableID:998",
+    "b6Custody0": "VariableID:999",
+    "b6History0": "VariableID:1000",
+    "b6ShowBin1": "VariableID:1001",
+    "b6Custody1": "VariableID:1002",
+    "b6History1": "VariableID:1003",
+    "b6ShowBin2": "VariableID:1004",
+    "b6Custody2": "VariableID:1005",
+    "b6History2": "VariableID:1006",
+    "b6ShowBin3": "VariableID:1007",
+    "b6Custody3": "VariableID:1008",
+    "b6History3": "VariableID:1009",
+    "b6ShowBin4": "VariableID:1010",
+    "b6Custody4": "VariableID:1011",
+    "b6History4": "VariableID:1012",
+    "b6ShowBin5": "VariableID:1013",
+    "b6Custody5": "VariableID:1014",
+    "b6History5": "VariableID:1015",
+    "b6ShowBin6": "VariableID:1016",
+    "b6Custody6": "VariableID:1017",
+    "b6History6": "VariableID:1018",
+    "b6ShowBin7": "VariableID:1019",
+    "b6Custody7": "VariableID:1020",
+    "b6History7": "VariableID:1021",
+    "b6WithTemp": "VariableID:1022",
+    "b6HasWash": "VariableID:1023",
+    "b6LinkedPair": "VariableID:1024",
+    "b6HasReturn": "VariableID:1025",
+    "b6QtyLabel": "VariableID:1026",
+    "b6PhysicalLabel": "VariableID:1027",
+    "b6WashPhysical": "VariableID:1028",
+    "b6WashPhysicalLabel": "VariableID:1029",
+    "b6OutcomeCount": "VariableID:1030",
+    "b6AccessIssueSaved": "VariableID:1031",
+    "b6WashAppointment": "VariableID:1032",
+    "b6ReplacementLabel": "VariableID:1033",
+    "b6Search": "VariableID:1034",
+    "b6WashFilter": "VariableID:1035",
+    "b6PlanFilter": "VariableID:1036",
+    "b6Queue0": "VariableID:1037",
+    "b6Queue2": "VariableID:1038",
+    "b6Queue3": "VariableID:1039",
+    "b6PlanAma": "VariableID:1040",
+    "b6PlanKofi": "VariableID:1041",
+    "b6PlanMulti": "VariableID:1042",
+    "b6Choice0": "VariableID:1043",
+    "b6Choice1": "VariableID:1044",
+    "b6Choice2": "VariableID:1045",
+    "b6Choice3": "VariableID:1046",
+    "b6SourceRef": "VariableID:1047",
+    "b6OriginalPlanner": "VariableID:1048",
+    "b6TempPlanner": "VariableID:1049"
+  },
+  "defaults": {
+    "b6Read": true,
+    "b6Write": true,
+    "b6WashWrite": true,
+    "b6Plan": true,
+    "b6Dispatch": true,
+    "b6Correction": false,
+    "b6Load": 0,
+    "b6Ready": true,
+    "b6Loading": false,
+    "b6Empty": false,
+    "b6Failure": false,
+    "b6Denied": false,
+    "b6Stale": false,
+    "b6NoResults": false,
+    "b6Screen": 28,
+    "b6Bin": 0,
+    "b6BinID": "DMP-M01",
+    "b6Size": "Medium",
+    "b6Purpose": "Original · Ama Mensah",
+    "b6Customer": "Ama Mensah",
+    "b6Address": "22 Baatsona Road",
+    "b6Custody": "Office wash depot",
+    "b6Condition": "Serviceable",
+    "b6WashLabel": "Ready for return",
+    "b6BinTab": 0,
+    "b6Timeline": true,
+    "b6Links": false,
+    "b6Info": "",
+    "b6InfoShow": false,
+    "b6Query": "Search bin ID or customer",
+    "b6Filter": 0,
+    "b6FilterLabel": "All custody fixtures",
+    "b6OriginalCustody": "Office wash depot",
+    "b6Original4Custody": "With Yaw · Taken for washing",
+    "b6TempCustody": "With Ama · Customer premises",
+    "b6Wash0": 5,
+    "b6Wash2": 3,
+    "b6Wash3": 1,
+    "b6CurrentWash": 5,
+    "b6Taken": true,
+    "b6Received": true,
+    "b6Washed": true,
+    "b6ReadyReturn": true,
+    "b6NeedIntake": false,
+    "b6OriginalReturned": false,
+    "b6Original4Returned": false,
+    "b6TempRetrieved": false,
+    "b6Rubbish": false,
+    "b6DepotReleased": false,
+    "b6Depot4Released": false,
+    "b6TempAtDepot": false,
+    "b6Multi": false,
+    "b6NoTemp": false,
+    "b6OwedOriginal": "Owed · Ready at depot",
+    "b6OwedTemp": "Owed · With Ama",
+    "b6RubbishState": "Included · Not recorded",
+    "b6TaskState": "2 handovers + included rubbish outstanding",
+    "b6TaskComplete": false,
+    "b6TaskPartial": false,
+    "b6TaskPending": false,
+    "b6Window": "15 Feb 2027 · 09:00–12:00",
+    "b6AppointmentDraft": "",
+    "b6AppointmentSaved": false,
+    "b6Access": "Customer access agreed",
+    "b6Inaccessible": false,
+    "b6Kind": 0,
+    "b6ActionTitle": "Depot release",
+    "b6Expected": "DMP-M01",
+    "b6From": "Office wash depot",
+    "b6To": "Yaw Owusu / GA-2418-24",
+    "b6Scan": "",
+    "b6Qty": 1,
+    "b6Physical": false,
+    "b6Error": false,
+    "b6ErrorText": "Identify the expected bin and confirm the physical action.",
+    "b6Stage": 0,
+    "b6Review": true,
+    "b6Pending": false,
+    "b6Failed": false,
+    "b6Accepted": false,
+    "b6Fail": false,
+    "b6HoldPending": false,
+    "b6Conflict": false,
+    "b6Result": "",
+    "b6EventCount": 0,
+    "b6Dirty": false,
+    "b6Reason": "",
+    "b6Incident": "Damaged",
+    "b6IncidentSaved": false,
+    "b6IncidentDraft": false,
+    "b6PaidTemp": false,
+    "b6ExistingTemp": false,
+    "b6Reserved3": false,
+    "b6Availability3": "Available · Depot",
+    "b6ReplacementRequest": "No purchased replacement selected",
+    "b6RouteProposal": false,
+    "b6PolicyBlocked": false,
+    "b6AutoDialog": 0,
+    "b6WashStatus2": "Washing in progress",
+    "b6WashStatus3": "Taken · Not received",
+    "b6ShowAll": true,
+    "b6ShowOriginal": true,
+    "b6ShowTemporary": true,
+    "b6ShowUnavailable": true,
+    "b6WashQueueReady": false,
+    "b6WashQueueTaken": true,
+    "b6WashQueueInProgress": true,
+    "b6HistoryMode": 0,
+    "b6ShowBin0": true,
+    "b6Custody0": "Office wash depot",
+    "b6History0": true,
+    "b6ShowBin1": true,
+    "b6Custody1": "With Ama · Customer premises",
+    "b6History1": false,
+    "b6ShowBin2": true,
+    "b6Custody2": "Office wash depot",
+    "b6History2": false,
+    "b6ShowBin3": true,
+    "b6Custody3": "With Yaw · Taken for washing",
+    "b6History3": false,
+    "b6ShowBin4": true,
+    "b6Custody4": "Depot · Reserved, not issued",
+    "b6History4": false,
+    "b6ShowBin5": true,
+    "b6Custody5": "Office depot",
+    "b6History5": false,
+    "b6ShowBin6": true,
+    "b6Custody6": "Depot · Quarantined",
+    "b6History6": false,
+    "b6ShowBin7": true,
+    "b6Custody7": "Not confirmed · Missing report",
+    "b6History7": false,
+    "b6WithTemp": true,
+    "b6HasWash": true,
+    "b6LinkedPair": true,
+    "b6HasReturn": true,
+    "b6QtyLabel": "1",
+    "b6PhysicalLabel": "Confirm physical action",
+    "b6WashPhysical": false,
+    "b6WashPhysicalLabel": "Confirm stage actually performed",
+    "b6OutcomeCount": 0,
+    "b6AccessIssueSaved": false,
+    "b6WashAppointment": "15 Feb2027 ·09:00–12:00",
+    "b6ReplacementLabel": "TMP-M01 · With Ama",
+    "b6Search": 0,
+    "b6WashFilter": 0,
+    "b6PlanFilter": 0,
+    "b6Queue0": true,
+    "b6Queue2": true,
+    "b6Queue3": true,
+    "b6PlanAma": true,
+    "b6PlanKofi": true,
+    "b6PlanMulti": false,
+    "b6Choice0": "All custody fixtures",
+    "b6Choice1": "Original bins",
+    "b6Choice2": "Temporary bins",
+    "b6Choice3": "Missing / damaged",
+    "b6SourceRef": "Not loaded · Accepted source pickup",
+    "b6OriginalPlanner": "DMP-M01 · Ready for return",
+    "b6TempPlanner": "TMP-M01 · With Ama"
+  },
+  "components": {
+    "primary": 129,
+    "secondary": 131,
+    "quiet": 133,
+    "disabled": 135,
+    "focus": 137,
+    "loading": 139,
+    "field": 141,
+    "status": 143,
+    "KPI": 145,
+    "kpi": 145,
+    "Table header": 148,
+    "th": 148,
+    "Table cell": 150,
+    "tc": 150,
+    "Separator": 153,
+    "separator": 153,
+    "Nav item": 154,
+    "nav": 154,
+    "Sidebar": 335,
+    "sidebar": 335,
+    "Navigation rail": 403,
+    "rail": 403,
+    "Top navigation": 436,
+    "topbar": 436,
+    "b05Sidebar": 27899,
+    "b06Sidebar": 32143
+  },
+  "launcher": 32062,
+  "names": {
+    "28": "Company bin register",
+    "29": "Bin identity and custody timeline",
+    "30": "Washing queue",
+    "31": "Per-bin wash details",
+    "32": "Return and retrieval planner",
+    "33": "Return task details"
+  },
+  "regs": {
+    "28": "AW-11.01",
+    "29": "AW-11.02",
+    "30": "AW-12.01",
+    "31": "AW-12.02",
+    "32": "AW-12.03",
+    "33": "AW-12.04"
+  },
+  "bins": [
+    {
+      "id": "DMP-M01",
+      "size": "Medium",
+      "purpose": "Original · Ama Mensah",
+      "customer": "Ama Mensah",
+      "address": "22 Baatsona Road",
+      "cust": "Office wash depot",
+      "condition": "Serviceable",
+      "wash": "Ready for return",
+      "link": 1
+    },
+    {
+      "id": "TMP-M01",
+      "size": "Medium",
+      "purpose": "Temporary · Ama Mensah",
+      "customer": "Ama Mensah",
+      "address": "22 Baatsona Road",
+      "cust": "With Ama · Customer premises",
+      "condition": "No new issue reported",
+      "wash": "Retrieval + rubbish owed",
+      "link": 0
+    },
+    {
+      "id": "DMP-M02",
+      "size": "Medium",
+      "purpose": "Original · Kofi Asare",
+      "customer": "Kofi Asare",
+      "address": "14 Community Road · Fixture",
+      "cust": "Office wash depot",
+      "condition": "Serviceable at intake",
+      "wash": "Washing in progress",
+      "link": -1
+    },
+    {
+      "id": "DMP-M04",
+      "size": "Medium · Additional fixture",
+      "purpose": "Original · Ama · Multi-bin study",
+      "customer": "Ama Mensah",
+      "address": "22 Baatsona Road",
+      "cust": "With Yaw · Taken for washing",
+      "condition": "Intake not yet recorded",
+      "wash": "Taken · Not received",
+      "link": -1
+    },
+    {
+      "id": "TMP-M02",
+      "size": "Medium · Fixture",
+      "purpose": "Temporary · Reserved",
+      "customer": "Adom Preparatory School and Community Learning Centre",
+      "address": "40 Community Road · Fixture",
+      "cust": "Depot · Reserved, not issued",
+      "condition": "Checked at depot",
+      "wash": "Delivery proposal only",
+      "link": -1
+    },
+    {
+      "id": "TMP-M03",
+      "size": "Medium · Fixture",
+      "purpose": "Temporary · Available",
+      "customer": "Unassigned",
+      "address": "Office depot",
+      "cust": "Office depot",
+      "condition": "Checked at depot",
+      "wash": "No wash record",
+      "link": -1
+    },
+    {
+      "id": "DMP-DEMO-03",
+      "size": "Large · Fixture",
+      "purpose": "Original · Unavailable",
+      "customer": "No active placement",
+      "address": "Office depot",
+      "cust": "Depot · Quarantined",
+      "condition": "Damaged · Review required",
+      "wash": "Unavailable",
+      "link": -1
+    },
+    {
+      "id": "DMP-DEMO-04",
+      "size": "Small · Fixture",
+      "purpose": "Original · Unavailable",
+      "customer": "Last assignment retained",
+      "address": "Last recorded location retained",
+      "cust": "Not confirmed · Missing report",
+      "condition": "Missing · Review required",
+      "wash": "Unavailable",
+      "link": -1
+    }
+  ],
+  "scenarios": [
+    [
+      "Ama original ready at depot",
+      29,
+      {
+        "b6Bin": 0
+      }
+    ],
+    [
+      "Kofi washing / no replacement",
+      31,
+      {
+        "b6Bin": 2,
+        "b6NoTemp": true
+      }
+    ],
+    [
+      "Taken, not received",
+      31,
+      {
+        "b6Bin": 3
+      }
+    ],
+    [
+      "Multiple originals / partial readiness",
+      33,
+      {
+        "b6Multi": true
+      }
+    ],
+    [
+      "Original returned / temporary owed",
+      33,
+      {
+        "b6DepotReleased": true,
+        "b6OriginalReturned": true,
+        "b6OriginalCustody": "With Ama · Customer premises"
+      }
+    ],
+    [
+      "Temporary retrieved / original owed",
+      33,
+      {
+        "b6TempRetrieved": true,
+        "b6TempCustody": "With Yaw · Retrieved",
+        "b6Rubbish": true
+      }
+    ],
+    [
+      "Driver update pending confirmation",
+      33,
+      {
+        "b6Kind": 1,
+        "b6DepotReleased": true,
+        "b6OriginalCustody": "With Yaw · Return transit",
+        "b6Scan": "DMP-M01",
+        "b6Physical": true,
+        "b6HoldPending": true,
+        "b6Stage": 1,
+        "b6AutoDialog": 1
+      }
+    ],
+    [
+      "Failed handover / retry",
+      33,
+      {
+        "b6Kind": 1,
+        "b6DepotReleased": true,
+        "b6OriginalCustody": "With Yaw · Return transit",
+        "b6Scan": "DMP-M01",
+        "b6Physical": true,
+        "b6Fail": true,
+        "b6Stage": 2,
+        "b6AutoDialog": 1
+      }
+    ],
+    [
+      "Conflicting custody / review",
+      33,
+      {
+        "b6Conflict": true,
+        "b6AutoDialog": 12
+      }
+    ],
+    [
+      "Customer inaccessible",
+      33,
+      {
+        "b6Inaccessible": true,
+        "b6Access": "Customer inaccessible · Recovery review"
+      }
+    ],
+    [
+      "Eligible replacement reservation",
+      28,
+      {
+        "b6PaidTemp": true,
+        "b6ReplacementRequest": "TEMP-DEMO-03 · Purchased replacement fixture · Amount not loaded",
+        "b6AutoDialog": 5
+      }
+    ],
+    [
+      "Temporary not purchased",
+      28,
+      {
+        "b6PaidTemp": false,
+        "b6ReplacementRequest": "Kofi · No temporary purchased",
+        "b6AutoDialog": 5
+      }
+    ],
+    [
+      "Replacement already reserved",
+      28,
+      {
+        "b6Reserved3": true,
+        "b6PaidTemp": true,
+        "b6ReplacementRequest": "TEMP-DEMO-03 · Existing reservation",
+        "b6AutoDialog": 5
+      }
+    ],
+    [
+      "Long business name / reserved bin",
+      29,
+      {
+        "b6Bin": 4
+      }
+    ],
+    [
+      "Damaged bin",
+      29,
+      {
+        "b6Bin": 6
+      }
+    ],
+    [
+      "Missing bin",
+      29,
+      {
+        "b6Bin": 7
+      }
+    ],
+    [
+      "Read-only custody actions",
+      33,
+      {
+        "b6Write": false,
+        "b6WashWrite": false
+      }
+    ],
+    [
+      "Washing permission restricted",
+      31,
+      {
+        "b6Bin": 2,
+        "b6WashWrite": false
+      }
+    ],
+    [
+      "Planning permission restricted",
+      32,
+      {
+        "b6Plan": false,
+        "b6Dispatch": false
+      }
+    ],
+    [
+      "Loading",
+      28,
+      {
+        "b6Load": 1
+      }
+    ],
+    [
+      "Empty",
+      30,
+      {
+        "b6Load": 2
+      }
+    ],
+    [
+      "Load failed",
+      28,
+      {
+        "b6Load": 4
+      }
+    ],
+    [
+      "Stale history",
+      29,
+      {
+        "b6Load": 6
+      }
+    ],
+    [
+      "Read denied",
+      28,
+      {
+        "b6Read": false
+      }
+    ]
+  ],
+  "document": 5,
+  "overview": 32215
+}

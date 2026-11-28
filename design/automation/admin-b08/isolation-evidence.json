@@ -1,0 +1,28 @@
+{
+  "reason": "Reduce cumulative editor load while preserving the full-history checkpoint and approved original documents.",
+  "original": {
+    "path": "design/DumpIt-Admin-B08-A40-45-v0.1.figcraft",
+    "bytes": 118018026,
+    "sha256": "0978c0488b846292d950e64114454228a0573433aa399c69ccaed3ed0a3e4492",
+    "expectedSha256": "0978c0488b846292d950e64114454228a0573433aa399c69ccaed3ed0a3e4492",
+    "preserved": true,
+    "pages": 34
+  },
+  "revision": {
+    "path": "design/DumpIt-Admin-B08-A40-45-v0.2.figcraft",
+    "bytes": 72515871,
+    "sha256": "05255b727c14c54c4b9ff6cfa629f63e7b5f57e16fbd3485ade03e543efa42c7",
+    "pages": 5,
+    "retained": [
+      "All34 shared component masters",
+      "B08 main screens",
+      "B08 size studies",
+      "B08 dialogs",
+      "B08 review scenarios"
+    ]
+  },
+  "copiedHistoricalPagesRemovedFromNewRevisionOnly": 29,
+  "originalDocumentsAndAssetsDeleted": false,
+  "ownerSeparateWindowClosed": false,
+  "connection": "Same installed FigCraft0.18.1; attached port7979; no Codex settings changes."
+}

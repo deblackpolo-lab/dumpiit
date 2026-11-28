@@ -1,0 +1,102 @@
+{
+  "id": "A75",
+  "route": "/media-cleanup",
+  "heading": "Pickup-media deletion monitor",
+  "text": "Pickup-media deletion monitor19 Feb · Spintex / Baatsona · Updated 10:40AccessAuditSettingsImportsRecoveryMedia cleanupSynthetic administration fixtures · 19 February 2027. Client mock controls; server enforcement remains later work.Find cleanup task or bookingCleanup state filterAll cleanup statesQueuedProcessingCompleted with evidenceFailedRetry pendingConflict requiring reviewClear cleanup filtersAccepted initial collection completion triggers cleanup independently of washing and bin return. Only reference metadata is shown; no gallery or usable media URL exists.Scroll horizontally for more columns.Booking / completionStorage acknowledgementsDevice / late uploadDerived cleanup stateActionCOL-M5-01IMPORTED-COMPLETION:COL-M5-01Canonical completed-pickup sourceOriginal: PendingDerivative: PendingCache: Pending0 unresolved quarantinesQueuedIncomplete; requested is not deletedInspect cleanup CLEANUP:COL-M5-01COL-M5-04IMPORTED-COMPLETION:COL-M5-04Canonical completed-pickup sourceOriginal: PendingDerivative: PendingCache: Pending0 unresolved quarantinesQueuedIncomplete; requested is not deletedInspect cleanup CLEANUP:COL-M5-04COL-SUB-AMA01IMPORTED-COMPLETION:COL-SUB-AMA01Canonical completed-pickup sourceOriginal: PendingDerivative: PendingCache: Pending0 unresolved quarantinesQueuedIncomplete; requested is not deletedInspect cleanup CLEANUP:COL-SUB-AMA01COL-SUB-AMA02IMPORTED-COMPLETION:COL-SUB-AMA02Canonical completed-pickup sourceOriginal: PendingDerivative: PendingCache: Pending0 unresolved quarantinesQueuedIncomplete; requested is not deletedInspect cleanup CLEANUP:COL-SUB-AMA02Cleanup details · CLEANUP:COL-M5-01BookingCOL-M5-01Completion eventIMPORTED-COMPLETION:COL-M5-01Completion timeSource timestamp unverifiedReference onlyPICKUP-REF:COL-M5-01Customer media accessRevoked after accepted collection completion; no media preview or restoreRequired test targetsOriginal storage, derivative copies, device cache. Actual device applicability/O8 remain unresolved.Derived stateQueuedStudyMain source cleanup recordQueued · 0/3 synthetic acknowledgements · cleanup incompleteCollection remains completed. DMP-M02: washing/return remains independently owed. Temporary retrieval is separate. Open customer sourceCleanup attempt referenceCleanup action reasonCleanup acknowledgement evidenceCleanup acknowledgement targetOriginal storage · PendingDerivative copies · PendingDevice cache · PendingReview start cleanupReview cleanup retryReview Acknowledged acknowledgementReview Failed acknowledgementLoad isolated all-acknowledgements studyLate upload and reappearance controlLate media reference onlyLate upload dispositionRejectedQuarantinedReview synthetic late uploadRejected uploads create no asset. Quarantined references keep cleanup incomplete until separate synthetic disposition evidence; they never expose a preview.Administration historyNo accepted administration changes for this source.",
+  "buttons": [
+    {
+      "text": "Clear cleanup filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect cleanup CLEANUP:COL-M5-01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect cleanup CLEANUP:COL-M5-04",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect cleanup CLEANUP:COL-SUB-AMA01",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Inspect cleanup CLEANUP:COL-SUB-AMA02",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review start cleanup",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review cleanup retry",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review Acknowledged acknowledgement",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review Failed acknowledgement",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Load isolated all-acknowledgements study",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review synthetic late upload",
+      "label": null,
+      "disabled": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Access",
+      "href": "/roles"
+    },
+    {
+      "text": "Audit",
+      "href": "/audit"
+    },
+    {
+      "text": "Settings",
+      "href": "/settings"
+    },
+    {
+      "text": "Imports",
+      "href": "/imports"
+    },
+    {
+      "text": "Recovery",
+      "href": "/system-recovery"
+    },
+    {
+      "text": "Media cleanup",
+      "href": "/media-cleanup"
+    },
+    {
+      "text": "COL-M5-01",
+      "href": "/bookings/COL-M5-01"
+    },
+    {
+      "text": "Open customer source",
+      "href": "/customers/CUS-B01-1"
+    }
+  ],
+  "inputs": 8,
+  "rows": 4,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

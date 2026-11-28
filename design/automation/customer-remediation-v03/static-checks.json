@@ -1,0 +1,356 @@
+{
+  "kind": "Read-only native action/AST assertions, not UI playback",
+  "checks": [
+    {
+      "name": "All 45 canonical primary roots preserved",
+      "result": "PASS",
+      "details": 45
+    },
+    {
+      "name": "Fresh picker cannot expose seeded records",
+      "result": "PASS",
+      "details": {
+        "root": 30129,
+        "name": "40 / AC-05 · Report an issue",
+        "overlay": 33786,
+        "buttons": [
+          {
+            "id": 45037,
+            "name": "Change issue type"
+          },
+          {
+            "id": 45048,
+            "name": "Cancel"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Owned bin selection and typed eligibility",
+      "result": "PASS",
+      "details": "original"
+    },
+    {
+      "name": "Stale bin cannot submit in Shop context",
+      "result": "PASS",
+      "details": "That record is unavailable in this context. Choose an eligible record."
+    },
+    {
+      "name": "Unavailable record blocks submit",
+      "result": "PASS",
+      "details": "That record is unavailable in this context. Choose an eligible record."
+    },
+    {
+      "name": "Fixture Owned bins",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "DMP-M01 · Original bin",
+          "TMP-M01 · Temporary bin",
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Owned booking",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "COL-FEB-02 · Collected",
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Owned payment",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "DEMO-PLAN-PAY-01 · Payment",
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Owned plan",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "Monthly · Four collections",
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Fresh account · empty",
+      "result": "PASS",
+      "details": {
+        "empty": true,
+        "rows": [
+          "Change issue type",
+          "Cancel"
+        ],
+        "scope": "new-account"
+      }
+    },
+    {
+      "name": "Fixture Authorised Shop · empty bins",
+      "result": "PASS",
+      "details": {
+        "empty": true,
+        "rows": [
+          "Change issue type",
+          "Cancel"
+        ],
+        "scope": "business-shop"
+      }
+    },
+    {
+      "name": "Fixture Loading",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Load failure",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "Try again",
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Unavailable record",
+      "result": "PASS",
+      "details": {
+        "empty": false,
+        "rows": [
+          "Refresh records",
+          "Cancel"
+        ],
+        "scope": "household-home"
+      }
+    },
+    {
+      "name": "Fixture Stale Home bin in Shop",
+      "result": "PASS",
+      "details": {
+        "empty": true,
+        "rows": [
+          "Change issue type",
+          "Cancel"
+        ],
+        "scope": "business-shop"
+      }
+    },
+    {
+      "name": "Wrong code stays wrong until corrected",
+      "result": "PASS",
+      "details": {
+        "root": 44912,
+        "name": "05 / SH-05 · static success · compact-large",
+        "buttons": [
+          {
+            "id": 44935,
+            "name": "Open Home"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Empty code has no Verify action",
+      "result": "PASS",
+      "details": 44415
+    },
+    {
+      "name": "Home route plan",
+      "result": "PASS",
+      "details": {
+        "root": 43217,
+        "plan": true,
+        "progress": "2 completed · 2 remaining",
+        "bin": 3,
+        "return": "Washing completed"
+      }
+    },
+    {
+      "name": "Home route washing",
+      "result": "PASS",
+      "details": {
+        "root": 43382,
+        "plan": true,
+        "progress": "2 completed · 2 remaining",
+        "bin": 0,
+        "return": "Washing in progress"
+      }
+    },
+    {
+      "name": "Home route return",
+      "result": "PASS",
+      "details": {
+        "root": 43550,
+        "plan": true,
+        "progress": "2 completed · 2 remaining",
+        "bin": 1,
+        "return": "Washing completed"
+      }
+    },
+    {
+      "name": "Home route temporary",
+      "result": "PASS",
+      "details": {
+        "root": 43721,
+        "plan": true,
+        "progress": "2 completed · 2 remaining",
+        "bin": 2,
+        "return": "Washing completed"
+      }
+    },
+    {
+      "name": "Home route noUpcomingReturn",
+      "result": "PASS",
+      "details": {
+        "root": 43889,
+        "plan": false,
+        "progress": "0 completed · 4 remaining",
+        "bin": 1,
+        "return": "Washing completed"
+      }
+    },
+    {
+      "name": "Home route none",
+      "result": "PASS",
+      "details": {
+        "root": 44051,
+        "plan": true,
+        "progress": "4 completed · 0 remaining",
+        "bin": 3,
+        "return": "Washing completed"
+      }
+    },
+    {
+      "name": "Home route payment",
+      "result": "PASS",
+      "details": {
+        "root": 44195,
+        "plan": true,
+        "progress": "2 completed · 2 remaining",
+        "bin": 3,
+        "return": "Washing completed"
+      }
+    },
+    {
+      "name": "C1 correct Shop literal remains",
+      "result": "PASS",
+      "details": "8 Market Lane"
+    },
+    {
+      "name": "C2 report selected booking retained",
+      "result": "PASS",
+      "details": "DEMO-0042"
+    },
+    {
+      "name": "C3 booking/washing Back stays selected booking",
+      "result": "PASS",
+      "details": "DEMO-0042"
+    },
+    {
+      "name": "C4 first-use still has no paid or physical fixture",
+      "result": "PASS",
+      "details": {
+        "plan": false,
+        "bins": false
+      }
+    },
+    {
+      "name": "C5 paid plan handoff does not assign bin stages",
+      "result": "PASS",
+      "details": "Plan-only handoff retained"
+    },
+    {
+      "name": "C6 support notice matches issue",
+      "result": "PASS",
+      "details": "  Support issue updated  ISS-021 · Update available 15 Feb · 12:20 "
+    },
+    {
+      "name": "No dangling prototype destinations",
+      "result": "PASS",
+      "details": 0
+    },
+    {
+      "name": "Completed package Home never reuses its last completed date",
+      "result": "PASS",
+      "details": {
+        "root": 44051,
+        "name": "06 / CU-01 · none · normal",
+        "buttons": [
+          {
+            "id": 44070,
+            "name": "View bookings"
+          },
+          {
+            "id": 44072,
+            "name": "Book a pickup"
+          },
+          {
+            "id": 44066,
+            "name": "Open notifications"
+          },
+          {
+            "id": 44075,
+            "name": "Tab Home"
+          },
+          {
+            "id": 44081,
+            "name": "Tab Bookings"
+          },
+          {
+            "id": 44088,
+            "name": "Tab Plans"
+          },
+          {
+            "id": 44094,
+            "name": "Tab Account"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Category mismatch cannot submit an otherwise eligible bin",
+      "result": "PASS",
+      "details": "Choose an issue category for the selected issue type."
+    },
+    {
+      "name": "Typed record identity survives Subscription",
+      "result": "PASS",
+      "details": "Monthly · Four collections"
+    },
+    {
+      "name": "Typed record identity survives Payment",
+      "result": "PASS",
+      "details": "DEMO-PLAN-PAY-01 · Monthly package"
+    },
+    {
+      "name": "Typed record identity survives Booking",
+      "result": "PASS",
+      "details": "COL-FEB-02 · Home"
+    }
+  ]
+}

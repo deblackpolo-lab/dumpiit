@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const b='design/automation/mobile-m3-25-30/',meta=JSON.parse(fs.readFileSync(b+'render-corrections-chunks.json')),aliases={};
+for(let i=0;i<meta.length;i++){const q=JSON.parse(fs.readFileSync(b+meta[i].file)),z=JSON.parse(fs.readFileSync(b+'render-corrections-chunk-'+i+'-results.json'));if(z.isError)throw Error('Correction chunk failed '+i);const v=JSON.parse(z.content[0].text);q.commands.forEach((c,k)=>{if(c.as)aliases[c.as]=v[k];});}
+function resolve(x){if(Array.isArray(x))return x.map(resolve);if(x&&typeof x==='object'){if(x.$ref){let v=aliases[x.$ref];if(x.field)for(const k of x.field.split('/'))v=v[k];else v=v.id;return v;}return Object.fromEntries(Object.entries(x).map(([k,v])=>[k,resolve(v)]));}return x;}
+const r=resolve(JSON.parse(fs.readFileSync(b+'correction-ids-pending.json')));for(const s of r.focused)if(s.as==='m6ConfigureFull')s.map=aliases[s.as].map;fs.writeFileSync(b+'screen-ids.json',JSON.stringify(r,null,2));console.log({newVariables:['NoPlanTemporary','TemporaryOptionLabel','ShowPayStatus'].map(k=>r.vars[k]),focused:r.focused.length});

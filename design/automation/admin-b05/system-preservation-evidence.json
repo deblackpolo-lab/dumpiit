@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-22T18:05:26.986Z",
+  "scope": "Ordinary, precisely specified native FigCraft Admin extension B05 A24-A27; preservation-only documenter pass; no new world or approved system change.",
+  "agent": {
+    "definition": "C:/Users/Nana Kwadwo/.agents/skills/impeccable/agents/impeccable_documenter.toml",
+    "reference": "C:/Users/Nana Kwadwo/.agents/skills/impeccable/reference/document.md",
+    "skill": "impeccable",
+    "installedVersion": "4.10.0",
+    "definitionAndReferenceReadInFull": true
+  },
+  "decision": {
+    "rewriteSystemFiles": false,
+    "choiceOwed": false,
+    "reason": "Ordinary extension preserves incumbent system; no refresh, overwrite or merge requested.",
+    "newTokens": [],
+    "newCSS": [],
+    "outputs": [
+      "design/automation/admin-b05/system-preservation.md",
+      "design/automation/admin-b05/system-preservation-evidence.json"
+    ]
+  },
+  "artifact": {
+    "path": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+    "bytes": 83413345,
+    "sha256": "0aada341fcda4c170b152e002ab6c67bf6fdff65c6fa2d2f850c16e1b152a511",
+    "currentDocument": 15,
+    "reopenEvidence": {
+      "path": "design/DumpIt-Admin-B05-A24-27-v0.1.figcraft",
+      "documentAfterReload": 15,
+      "cleanReload": true,
+      "currentPages": 22,
+      "b05Pages": 4,
+      "primaryFrames": 4,
+      "separateSizeStudies": 8,
+      "dialogFamilies": 15,
+      "variables": 889,
+      "warningsReported": [],
+      "pixelDataIdentical": true,
+      "main": "design/exports/admin-B05-v0.1/A24.png",
+      "reopened": ".impeccable/review/admin-b05/reopened-A24.png"
+    },
+    "reopenExecutedByDocumenter": false
+  },
+  "preservation": {
+    "source": "design/automation/admin-b05/preservation-after.json",
+    "reported": {
+      "checked": 2414,
+      "unchanged": 2414,
+      "changed": []
+    },
+    "baselineEntries": 2414,
+    "fullManifestScanExecutedByDocumenter": false,
+    "systemFilesIndependentlyHashed": true,
+    "systemFiles": [
+      {
+        "path": "DESIGN.md",
+        "baselineSha256": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f",
+        "currentSha256": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f",
+        "unchanged": true
+      },
+      {
+        "path": ".impeccable/design.json",
+        "baselineSha256": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4",
+        "currentSha256": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4",
+        "unchanged": true
+      }
+    ]
+  },
+  "masters": {
+    "method": "Independent JSON equality of each queried inherited component tree, including children, against same-ID current tree.",
+    "fields": [
+      "name",
+      "type",
+      "width",
+      "height",
+      "fills",
+      "strokes",
+      "strokeWeight",
+      "cornerRadius",
+      "layout",
+      "sizing",
+      "fontFamily",
+      "fontSize",
+      "fontStyle",
+      "lineHeight",
+      "textAlign",
+      "componentProperties",
+      "componentPropertyDefinitions",
+      "mainComponent"
+    ],
+    "scope": "Authored queried visual/component properties only; not a claim of identical prototype destinations.",
+    "baseline": 30,
+    "current": 31,
+    "identical": 30,
+    "results": [
+      {
+        "id": 7,
+        "name": "B01/Icon/home",
+        "identical": true
+      },
+      {
+        "id": 18,
+        "name": "B01/Icon/calendar",
+        "identical": true
+      },
+      {
+        "id": 32,
+        "name": "B01/Icon/stack",
+        "identical": true
+      },
+      {
+        "id": 43,
+        "name": "B01/Icon/user",
+        "identical": true
+      },
+      {
+        "id": 51,
+        "name": "B01/Icon/bell",
+        "identical": true
+      },
+      {
+        "id": 59,
+        "name": "B01/Icon/back",
+        "identical": true
+      },
+      {
+        "id": 70,
+        "name": "B01/Icon/forward",
+        "identical": true
+      },
+      {
+        "id": 81,
+        "name": "B01/Icon/shield",
+        "identical": true
+      },
+      {
+        "id": 92,
+        "name": "B01/Icon/check",
+        "identical": true
+      },
+      {
+        "id": 97,
+        "name": "B01/Icon/alert",
+        "identical": true
+      },
+      {
+        "id": 108,
+        "name": "B01/Icon/close",
+        "identical": true
+      },
+      {
+        "id": 116,
+        "name": "B01/Icon/pin",
+        "identical": true
+      },
+      {
+        "id": 124,
+        "name": "B01/Icon/chevron",
+        "identical": true
+      },
+      {
+        "id": 129,
+        "name": "B01/Button/primary",
+        "identical": true
+      },
+      {
+        "id": 131,
+        "name": "B01/Button/secondary",
+        "identical": true
+      },
+      {
+        "id": 133,
+        "name": "B01/Button/quiet",
+        "identical": true
+      },
+      {
+        "id": 135,
+        "name": "B01/Button/disabled",
+        "identical": true
+      },
+      {
+        "id": 137,
+        "name": "B01/Button/focus",
+        "identical": true
+      },
+      {
+        "id": 139,
+        "name": "B01/Button/loading",
+        "identical": true
+      },
+      {
+        "id": 141,
+        "name": "B01/field",
+        "identical": true
+      },
+      {
+        "id": 143,
+        "name": "B01/status",
+        "identical": true
+      },
+      {
+        "id": 145,
+        "name": "B01/KPI",
+        "identical": true
+      },
+      {
+        "id": 148,
+        "name": "B01/Table header",
+        "identical": true
+      },
+      {
+        "id": 150,
+        "name": "B01/Table cell",
+        "identical": true
+      },
+      {
+        "id": 153,
+        "name": "B01/Separator",
+        "identical": true
+      },
+      {
+        "id": 154,
+        "name": "B01/Nav item",
+        "identical": true
+      },
+      {
+        "id": 335,
+        "name": "B01/Sidebar",
+        "identical": true
+      },
+      {
+        "id": 403,
+        "name": "B01/Navigation rail",
+        "identical": true
+      },
+      {
+        "id": 436,
+        "name": "B01/Top navigation",
+        "identical": true
+      },
+      {
+        "id": 11457,
+        "name": "B02/Calendar day",
+        "identical": true
+      }
+    ],
+    "additional": [
+      {
+        "id": 27899,
+        "name": "B05/Sidebar/People and fleet",
+        "width": 240,
+        "height": 900
+      }
+    ],
+    "tableCell": {
+      "id": 150,
+      "height": 72,
+      "preserved": true
+    },
+    "B04Local80pxRows": "Preserved existing sources; not changed to B05 density."
+  },
+  "nativeObservation": {
+    "source": "design/automation/admin-b05/native-trees.json",
+    "rootCount": 12,
+    "uniqueSurfaceNodes": 3094,
+    "allEvidenceUniqueNodes": 3744,
+    "fonts": [
+      "Segoe UI"
+    ],
+    "textRoles": [
+      "Segoe UI/12/Regular/18",
+      "Segoe UI/12/Semibold/18",
+      "Segoe UI/13/Semibold/18",
+      "Segoe UI/14/Regular/20",
+      "Segoe UI/14/Semibold/20",
+      "Segoe UI/16/Regular/24",
+      "Segoe UI/20/Semibold/28",
+      "Segoe UI/24/Semibold/32",
+      "Segoe UI/28/Bold/40"
+    ],
+    "headings": [
+      {
+        "id": 24649,
+        "text": "Employees",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 24912,
+        "text": "Employee profile and pay history",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 25193,
+        "text": "Vehicles",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 25409,
+        "text": "Vehicle details, maintenance and fuel history",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 25687,
+        "text": "Employees",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 25950,
+        "text": "Employee profile and pay history",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 26231,
+        "text": "Vehicles",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 26447,
+        "text": "Vehicle details, maintenance and fuel history",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 26694,
+        "text": "Employees",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 26933,
+        "text": "Employee profile and pay history",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 27190,
+        "text": "Vehicles",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      },
+      {
+        "id": 27382,
+        "text": "Vehicle details, maintenance and fuel history",
+        "font": "Segoe UI",
+        "size": 28,
+        "style": "Bold",
+        "lineHeight": "40"
+      }
+    ],
+    "rowCount": 48,
+    "rowHeights": [
+      72
+    ],
+    "underlinedEmployeeNames": [
+      {
+        "id": 24721,
+        "text": "Yaw Owusu"
+      },
+      {
+        "id": 24737,
+        "text": "Abena Ofori"
+      },
+      {
+        "id": 24753,
+        "text": "Kwesi Asare"
+      },
+      {
+        "id": 24769,
+        "text": "Esi Boateng"
+      },
+      {
+        "id": 24785,
+        "text": "Akosua Nyarko Mensah-Adjei"
+      },
+      {
+        "id": 24801,
+        "text": "Kojo Opoku"
+      },
+      {
+        "id": 24817,
+        "text": "Kwame Adu"
+      },
+      {
+        "id": 25759,
+        "text": "Yaw Owusu"
+      },
+      {
+        "id": 25775,
+        "text": "Abena Ofori"
+      },
+      {
+        "id": 25791,
+        "text": "Kwesi Asare"
+      },
+      {
+        "id": 25807,
+        "text": "Esi Boateng"
+      },
+      {
+        "id": 25823,
+        "text": "Akosua Nyarko Mensah-Adjei"
+      },
+      {
+        "id": 25839,
+        "text": "Kojo Opoku"
+      },
+      {
+        "id": 25855,
+        "text": "Kwame Adu"
+      },
+      {
+        "id": 26766,
+        "text": "Yaw Owusu"
+      },
+      {
+        "id": 26782,
+        "text": "Abena Ofori"
+      },
+      {
+        "id": 26798,
+        "text": "Kwesi Asare"
+      },
+      {
+        "id": 26814,
+        "text": "Esi Boateng"
+      },
+      {
+        "id": 26830,
+        "text": "Akosua Nyarko Mensah-Adjei"
+      },
+      {
+        "id": 26846,
+        "text": "Kojo Opoku"
+      },
+      {
+        "id": 26862,
+        "text": "Kwame Adu"
+      }
+    ],
+    "newGraphFillPalette": [
+      "#080808",
+      "#121212",
+      "#141414",
+      "#1C1C1C",
+      "#303030",
+      "#3D3D3D",
+      "#969696",
+      "#B8B8B8",
+      "#F5F5F5"
+    ],
+    "newGraphFillStrokePalette": [
+      "#080808",
+      "#121212",
+      "#141414",
+      "#1C1C1C",
+      "#303030",
+      "#3D3D3D",
+      "#414141",
+      "#737373",
+      "#969696",
+      "#B8B8B8",
+      "#F5F5F5",
+      "#F6F6F6",
+      "#FFFFFF"
+    ],
+    "paletteInterpretation": "Neutral inherited UI and icon/focus values; no new accent or global palette change.",
+    "workspaces": [
+      {
+        "key": "24-1440",
+        "root": 24489,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "25-1440",
+        "root": 24490,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "26-1440",
+        "root": 24491,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "27-1440",
+        "root": 24492,
+        "frame": [
+          1440,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1136,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "24-1366",
+        "root": 24493,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "25-1366",
+        "root": 24494,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "26-1366",
+        "root": 24495,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "27-1366",
+        "root": 24496,
+        "frame": [
+          1366,
+          900
+        ],
+        "sidebar": 240,
+        "workspace": [
+          272,
+          96,
+          1062,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "24-1024",
+        "root": 24497,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "25-1024",
+        "root": 24498,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "26-1024",
+        "root": 24499,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      },
+      {
+        "key": "27-1024",
+        "root": 24500,
+        "frame": [
+          1024,
+          900
+        ],
+        "sidebar": 72,
+        "workspace": [
+          104,
+          96,
+          888,
+          780
+        ],
+        "clip": true,
+        "gap": 20,
+        "bottomPadding": 48
+      }
+    ],
+    "variables": {
+      "count": 889,
+      "B05Count": 170,
+      "collections": [
+        "B01 synthetic workspace",
+        "B02 synthetic workspace",
+        "B03 synthetic configuration",
+        "B04 synthetic people and entitlements",
+        "B05 synthetic employees and fleet"
+      ],
+      "types": [
+        "boolean",
+        "number",
+        "string"
+      ],
+      "interpretation": "Synthetic prototype state/record variables, not visual tokens."
+    }
+  },
+  "visibleEvidence": {
+    "method": "Each listed actual local PNG opened through view_image; representative current B05 comparison only.",
+    "count": 9,
+    "files": [
+      {
+        "path": "design/exports/admin-B05-v0.1/A24.png",
+        "sha256": "5d9220aef243a2afbbc471ce52a9ad50510de64d4efbb468f2ed52f302676e1f"
+      },
+      {
+        "path": "design/exports/admin-B05-v0.1/A25.png",
+        "sha256": "8c1b4819df3b8076de2d8b1cf4d86e6c7cf27cc552429c3443bb28842af158af"
+      },
+      {
+        "path": "design/exports/admin-B05-v0.1/A26.png",
+        "sha256": "14eeb73dc30eca8f5d00a84d08810a67140ad059bf3691ead496eb39cbdd4165"
+      },
+      {
+        "path": "design/exports/admin-B05-v0.1/A27.png",
+        "sha256": "d6db64e6b174789f8565f85185d3d3057115873cbb4116c1ad88972528a908ef"
+      },
+      {
+        "path": "design/exports/admin-B05-v0.1/A24-pay-availability-restricted.png",
+        "sha256": "78970fba1852bed86e314427100bcbfa788496097607027a692e6aac2e498681"
+      },
+      {
+        "path": "design/exports/admin-B05-v0.1/A24-narrow-1024.png",
+        "sha256": "84b3f7f2f998eff6cee6755faac79e76218ec1e6320c28cc2bcd86b84d7209d6"
+      },
+      {
+        "path": ".impeccable/review/admin-b05/A25-1024.png",
+        "sha256": "f269e477445e8072217f697f6e824e2c918bb7f00a14fec49ffcafe3eebdbe76"
+      },
+      {
+        "path": ".impeccable/review/admin-b05/A26-1024.png",
+        "sha256": "8a9cb3b16079029f28bef8e8142aad41c8c8ed01d65ab559cd6ca047cc9c56b4"
+      },
+      {
+        "path": "design/exports/admin-B05-v0.1/A27-narrow-1024.png",
+        "sha256": "e2e22b3034e1aa57eb51f3ffd0b44d174d67db3ba57e1ace6b8cadbb24604cc3"
+      }
+    ],
+    "observations": [
+      "All four main surfaces retain monochrome task hierarchy, shell geometry, outlined controls and neutral panels.",
+      "Corrected A24 shows Pay on file / Pay not loaded; restricted capture replaces these with Pay restricted without amounts or availability disclosure.",
+      "Underlined employee names remain visible in the initial 1024 directory viewport, including the long-name row.",
+      "1024 A25/A27 detail panels stack; A26 uses bounded table clipping and visible First columns / Show actions controls.",
+      "No scrolling, keyboard or screen-reader behavior is inferred from static captures."
+    ]
+  },
+  "finish": {
+    "source": ".impeccable/review/admin-b05/finish-review.md",
+    "originalDisposition": "fix",
+    "finalDisposition": "ship",
+    "scope": "Reviewer scored exactly the two material fixes resolved; ship is limited to those fixes and is not a fresh whole-surface verdict or owner approval.",
+    "materialFixes": [
+      {
+        "name": "Safe permission-scoped pay-record availability on A24",
+        "result": "resolved"
+      },
+      {
+        "name": "Visible employee-opening affordance in initial 1024 A24 viewport",
+        "result": "resolved"
+      }
+    ],
+    "graphCheckSource": "design/automation/admin-b05/check-results.json",
+    "checks": 29,
+    "passed": 29,
+    "graphChecksExecutedByDocumenter": false,
+    "ownerVisualApproval": "pending"
+  },
+  "driftNotCanonized": [
+    "DESIGN.md mobile frontmatter and historical stage text remain; Admin section still labels its foundation planning/proposed.",
+    "DESIGN.md proposed28/36 Semibold heading and proposed table minima do not replace observed inherited B04/B05 28/40Bold heading or unchanged TC15072px cell; B04local80px row sizing stays scoped.",
+    "PRODUCT.md current B05 authority precedes older B01-pending/A07-held wording.",
+    ".impeccable/design.json remains mobile metadata generated2026-11-18T19:46:47.463Z with earlier held-stage context; no doctor/path/build metadata repair performed.",
+    "Inherited monochrome text identifier is not final Admin-logo approval; O1-O8 and staff/employment/legal/identity/retention policies remain unresolved."
+  ],
+  "notRun": [
+    "FigCraft mutation, graph execution or presenter playback by documenter",
+    "Browser/DOM/product-runtime checker",
+    "Frontend scaffolding or code implementation",
+    "OS keyboard, device or screen-reader tests",
+    "Live permission enforcement or accessibility certification",
+    "Backend/provider effects",
+    "Doctor, system metadata repair or sidecar refresh",
+    "Earlier-batch re-audit"
+  ],
+  "correctionsByDocumenter": [],
+  "sourceHashes": [
+    {
+      "path": "PRODUCT.md",
+      "sha256": "743854d64bcf298e25a2f344e71a4140d596755df5117bc3c26a39ab82ef295a"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "5d29a88d99ab601bec02a8c66ab29303cee656d7ff4b5446febfdbc6ef9fa08f"
+    },
+    {
+      "path": ".impeccable/design.json",
+      "sha256": "394cec5e580123a142af7bb74b4d9414278a117b83717b80c73f32ca93f69fd4"
+    },
+    {
+      "path": "design/automation/admin-b05/surface-brief.md",
+      "sha256": "5ea868eeaccfcecb1a1ee22bf58a90b6ec3af7c0b6c2a62f47ba25a8fbaf085f"
+    },
+    {
+      "path": "design/automation/admin-b05/review-packet.md",
+      "sha256": "7e492b11fa3ec57815a666ee16fbffbe8652787d844cbbb9e677e3e052fd754d"
+    },
+    {
+      "path": "design/DumpIt-Admin-B05-review.md",
+      "sha256": "556cb59a127c026be990c09de45fdf189baa4398df3233e4187ecbfaa62712d0"
+    },
+    {
+      "path": "design/automation/admin-b05/master-comparison.json",
+      "sha256": "0c8143116856294a2912d8d310e04b5e6302c3ffc0bec8ee2a4b73316527e4e1"
+    },
+    {
+      "path": "design/automation/admin-b05/masters-approvedB04.json",
+      "sha256": "043ad18d9e1df630f45d26fc2dc5ac12a6bd77cff1bd3087d01315f5ea27c0b6"
+    },
+    {
+      "path": "design/automation/admin-b05/masters-currentB05.json",
+      "sha256": "5fc60c7b388405765d818b41f0cc59d9dfdde5ab0caa98177abad148f92945d2"
+    },
+    {
+      "path": "design/automation/admin-b05/native-trees.json",
+      "sha256": "cee063a6f370a351945856fb8035bfc3f9e50102143624ffe5508ed54449c014"
+    },
+    {
+      "path": "design/automation/admin-b05/native-vars.json",
+      "sha256": "c56f7b8196fed7cbb2b1fd5254b55157d7cfe185978b47cf067925a0a887a98a"
+    },
+    {
+      "path": "design/automation/admin-b05/model.json",
+      "sha256": "4c5ca705e4f386fe9fcdfbe49a75f4d54b65ad5ee4ec9819766e309540080b58"
+    },
+    {
+      "path": "design/automation/admin-b05/preservation-before.json",
+      "sha256": "32ffff1c51ee18653eaab434078346b04e72063c053e518f6001e6274a5d78f2"
+    },
+    {
+      "path": "design/automation/admin-b05/preservation-after.json",
+      "sha256": "4e5751c1fb8daecb95b1e1030a83479ec078a176cd2e93404d6941fb0dc70827"
+    },
+    {
+      "path": "design/automation/admin-b05/check-results.json",
+      "sha256": "bad487aef03c1206e05f371317e606b5bf246c9280a51ed144bc25519cd55adf"
+    },
+    {
+      "path": "design/automation/admin-b05/reopen-evidence.json",
+      "sha256": "a45b772090be44056fd943aca224074edbc6f662c1fd42d53fe164a16046c74e"
+    },
+    {
+      "path": ".impeccable/review/admin-b05/finish-review.md",
+      "sha256": "5054bf8518d7bb671525bf7d9aa9625669890533cd1b970d1898a99cec5323e3"
+    },
+    {
+      "path": "design/automation/admin-b05/save-result.json",
+      "sha256": "9dcbb60ad63e2ef1c3e5f2b262e4e5b57587469a31acd29f6f5e915a8617ca0b"
+    },
+    {
+      "path": "design/automation/admin-b05/playback.md",
+      "sha256": "6bf8809311cad5f28688a71f01fc135c931f23f117c8b3550f5080b983815bb2"
+    }
+  ]
+}

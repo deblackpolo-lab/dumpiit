@@ -1,0 +1,105 @@
+{
+  "id": "A69",
+  "route": "/deletion-requests",
+  "heading": "Account deletion requests",
+  "text": "Account deletion requests19 Feb · Spintex / Baatsona · Updated 10:40CasesRecoveryNotificationsDeletion requestsSynthetic fixture clock: 19 February 2027 · 13:30 UTC. Communications and coordination are mock records.Find deletion request or customerDeletion request state filterAll request statesRequest receivedUnder reviewService coordination pendingData-processing coordination pendingUnable to completeProcessing failedClear deletion filtersRecord deletion requestScroll horizontally for more columns.Request / customerIdentity / scopeProcessing stateActionDEL-027Ama Mensah2027-02-19T13:00:00ZVerification requiredCustomer account coordinationRequest receivedNo completed deletion claimedOpen request DEL-027Request DEL-027CustomerAma MensahStatusRequest receivedIdentityVerification requiredLatest evidenceB13 prototype context only; not an identity verificationCoordinationRetained synthetic request context; actual identity and data-processing decisions remain pending.Legal/retention decisionUnresolved; no deadline or complete-erasure promise configuredRequests are accepted with outstanding services. Recording coordination neither cancels paid services nor erases financial/custody history.Customer services and company propertyOpen customer Ama MensahBookingsCOL-SUB-AMA01 · 2027-02-05 · 09:00–12:00 · Confirmed · Completed · accepted price Covered entitlement; no additional chargeCOL-SUB-AMA02 · 2027-02-12 · 09:00–12:00 · Confirmed · Completed · accepted price Covered entitlement; no additional chargeCOL-SUB-AMA03 · 2027-02-19 · 09:00–12:00 · Confirmed · Not started · accepted price Covered entitlement; no additional chargeSubscriptionsSUB-FEB-AMA · Active sample · Exactly four monthly collectionsCompany binsRET-FEB-02 · DMP-M01 · Ready at depot · return owed · original return OwedTMP-M01 · With Ama Mensah · retrieval Owed · included rubbish Owed; no extra chargePayments and refundsPAY-SUB-AMA01 · Verified / paid · Amount not recorded · confirmed refunds GH₵0.00PAY-REN-AMA01 · Pending verification · Amount not recorded · confirmed refunds GH₵0.00These source records remain intact after a support or deletion-coordination update.Deletion coordination stepCoordination stateUnder reviewService coordination pendingData-processing coordination pendingUnable to completeProcessing failedCoordination evidenceDeletion coordination reasonReview coordination stepRecord synthetic identity evidencePermanent deletion unavailableIdentity verification, final retention/closure decisions and actual processing remain pending. Synthetic evidence is not actual identity verification.Coordination historyNo accepted coordination event yet.",
+  "buttons": [
+    {
+      "text": "Clear deletion filters",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record deletion request",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Open request DEL-027",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Review coordination step",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Record synthetic identity evidence",
+      "label": null,
+      "disabled": false
+    },
+    {
+      "text": "Permanent deletion unavailable",
+      "label": null,
+      "disabled": true
+    }
+  ],
+  "links": [
+    {
+      "text": "Cases",
+      "href": "/support"
+    },
+    {
+      "text": "Recovery",
+      "href": "/service-recovery"
+    },
+    {
+      "text": "Notifications",
+      "href": "/notifications"
+    },
+    {
+      "text": "Deletion requests",
+      "href": "/deletion-requests"
+    },
+    {
+      "text": "Ama Mensah",
+      "href": "/customers/CUS-AMA"
+    },
+    {
+      "text": "Open customer Ama Mensah",
+      "href": "/customers/CUS-AMA"
+    },
+    {
+      "text": "COL-SUB-AMA01",
+      "href": "/bookings/COL-SUB-AMA01"
+    },
+    {
+      "text": "COL-SUB-AMA02",
+      "href": "/bookings/COL-SUB-AMA02"
+    },
+    {
+      "text": "COL-SUB-AMA03",
+      "href": "/bookings/COL-SUB-AMA03"
+    },
+    {
+      "text": "SUB-FEB-AMA",
+      "href": "/subscriptions/SUB-FEB-AMA"
+    },
+    {
+      "text": "RET-FEB-02",
+      "href": "/returns/RET-FEB-02"
+    },
+    {
+      "text": "DMP-M01",
+      "href": "/bins/DMP-M01"
+    },
+    {
+      "text": "TMP-M01",
+      "href": "/bins/TMP-M01"
+    },
+    {
+      "text": "PAY-SUB-AMA01",
+      "href": "/payments/PAY-SUB-AMA01"
+    },
+    {
+      "text": "PAY-REN-AMA01",
+      "href": "/payments/PAY-REN-AMA01"
+    }
+  ],
+  "inputs": 5,
+  "rows": 1,
+  "directLoad": "PASS",
+  "refresh": "PASS",
+  "readDoesNotWrite": "PASS"
+}

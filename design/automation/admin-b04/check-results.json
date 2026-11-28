@@ -1,0 +1,143 @@
+{
+  "kind": "Compiled native FigCraft graph inspection; not a UI/native/browser test",
+  "checks": 34,
+  "passed": 34,
+  "results": [
+    {
+      "name": "Linked Ama subscription → ledger → return → customer bins → driver",
+      "pass": true
+    },
+    {
+      "name": "Each reviewed entitlement opens its own visit state",
+      "pass": true
+    },
+    {
+      "name": "Paid period and pending renewal create no extra entitlements",
+      "pass": true
+    },
+    {
+      "name": "Paid period export",
+      "pass": true
+    },
+    {
+      "name": "Pay-as-you-go account remains without a plan",
+      "pass": true
+    },
+    {
+      "name": "Business keeps account identity separate from two sites",
+      "pass": true
+    },
+    {
+      "name": "Business filter actually changes rows and survives record Back",
+      "pass": true
+    },
+    {
+      "name": "Switching module clears incompatible filters",
+      "pass": true
+    },
+    {
+      "name": "Financial detail requires separate FIN capability",
+      "pass": true
+    },
+    {
+      "name": "PAYG financial context is not a subscription receipt",
+      "pass": true
+    },
+    {
+      "name": "Payment Back retains Kofi owner and returns to his account",
+      "pass": true
+    },
+    {
+      "name": "Pending payment action selects pending renewal rather than verified receipt",
+      "pass": true
+    },
+    {
+      "name": "Reason validation, failed save and retry retain a subscription proposal",
+      "pass": true
+    },
+    {
+      "name": "Commercial action requires separate capability",
+      "pass": true
+    },
+    {
+      "name": "Contact validation and persistence on record navigation",
+      "pass": true
+    },
+    {
+      "name": "Location edit retains accepted booking address",
+      "pass": true
+    },
+    {
+      "name": "Dirty contact Close offers discard and preserves editing",
+      "pass": true
+    },
+    {
+      "name": "Account draft required fields and duplicate recovery",
+      "pass": true
+    },
+    {
+      "name": "Company invitation cannot grant operational authority",
+      "pass": true
+    },
+    {
+      "name": "Inactive driver cannot receive assignments",
+      "pass": true
+    },
+    {
+      "name": "Driver deactivation previews work; failure and retry preserve tasks",
+      "pass": true
+    },
+    {
+      "name": "SEC denial does not revoke authorised driver access",
+      "pass": true
+    },
+    {
+      "name": "Availability editing is draft until Save; Close does not apply it",
+      "pass": true
+    },
+    {
+      "name": "Multi-area driver keeps the second area unpublished",
+      "pass": true
+    },
+    {
+      "name": "Delivery task opens delivery details rather than Ama return",
+      "pass": true
+    },
+    {
+      "name": "Busy driver retains in-progress collection and occupied window",
+      "pass": true
+    },
+    {
+      "name": "Revoked driver remains inactive after returning through the list",
+      "pass": true
+    },
+    {
+      "name": "Yaw revocation does not revoke another authorised company driver",
+      "pass": true
+    },
+    {
+      "name": "Kwame deactivation reports his one collection and persists through the list",
+      "pass": true
+    },
+    {
+      "name": "Missed visit releases reservation without adding or consuming entitlement",
+      "pass": true
+    },
+    {
+      "name": "Expired service retains independent bin-return obligation",
+      "pass": true
+    },
+    {
+      "name": "Loading, empty, no results, failure, denied and stale states recover",
+      "pass": true
+    },
+    {
+      "name": "Only one onClick handler per B04 control",
+      "pass": true
+    },
+    {
+      "name": "Exactly six registered primary screen numbers",
+      "pass": true
+    }
+  ]
+}

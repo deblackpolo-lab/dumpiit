@@ -1,0 +1,160 @@
+[
+  {
+    "name": "inspect_document",
+    "arguments": {
+      "document": 2,
+      "depth": 9,
+      "allPages": true,
+      "fields": [
+        "id",
+        "name",
+        "type",
+        "x",
+        "y",
+        "width",
+        "height",
+        "characters",
+        "visible",
+        "fontSize",
+        "lineHeight",
+        "fills",
+        "interactions",
+        "mainComponent"
+      ],
+      "maxBytes": 4000000
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        441,
+        442,
+        456,
+        457,
+        482,
+        483,
+        509,
+        510,
+        551,
+        552,
+        572,
+        573
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/M1-six-screen-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        1221,
+        1236,
+        1262,
+        1289,
+        1331,
+        1352
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/M1-compact-layout-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        1403,
+        1430
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/M1-enlarged-text-overview.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        624,
+        639,
+        666,
+        697
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/states/M1-state-row-1.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        728,
+        759,
+        786,
+        828
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/states/M1-state-row-2.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        874,
+        920,
+        966,
+        1008
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/states/M1-state-row-3.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        1050,
+        1092,
+        1110,
+        1128
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/states/M1-state-row-4.png"
+    }
+  },
+  {
+    "name": "export",
+    "arguments": {
+      "document": 2,
+      "ids": [
+        1150,
+        1192
+      ],
+      "format": "png",
+      "scale": 1,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/exports/mobile-M1-v0.3/states/M1-state-row-5.png"
+    }
+  },
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 2,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M1-v0.3.figcraft"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "content": [
+      {
+        "text": "[\n  \"Thin\",\n  \"Thin Italic\",\n  \"ExtraLight\",\n  \"ExtraLight Italic\",\n  \"Light\",\n  \"Light Italic\",\n  \"Regular\",\n  \"Italic\",\n  \"Medium\",\n  \"Medium Italic\",\n  \"SemiBold\",\n  \"SemiBold Italic\",\n  \"Bold\",\n  \"Bold Italic\",\n  \"ExtraBold\",\n  \"ExtraBold Italic\",\n  \"Black\",\n  \"Black Italic\"\n]",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "2 commands (id — label [menu] (shortcut) params; * = undoable):\nfile.exportLayers — Export layers {ids? (default the selection, else every layer on the page with export settings), assets? (true: the Inspect tab's assets in and under them instead: layers with export settings, icons as SVG, images as PNG), dir? (folder to write into; else each file comes back as base64 `data`), zip? (no dir: the files come back together as one base64 zip `data` instead), bleed? (PDF: points, or with a unit: \"3mm\", \"0.125in\", \"9pt\"), cropMarks?, bleedMarks?, cmyk? (PDF print options): for every PDF instead of each setting's own, vdCompat? (bestEffort|exact|ignore: for every XML instead of each setting's own), colorProfile? (sameAsFile|srgb|displayP3: for every PNG, JPG and WebP instead of each setting's own)}  every layer once per export setting, named `<layer><suffix>.<format>` (\"@2x\" when a scaled export has no suffix; repeats get \" 2\"; slashes in a layer name make folders). Returns {files: [{name, id, bytes, path | data, warnings (XML only)}], skipped (layers without settings), data? (zip)}\ninspect.assets — Inspect assets {ids? (default the selection)} → {assets: [{id, name, kind: export|icon|image, exports}]}  the layers in and under them to hand over as files: those with export settings, icons (small, vector shapes only; SVG) and images (PNG). Export them with `file.exportLayers {assets: true}`\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "2 commands (id — label [menu] (shortcut) params; * = undoable):\ncomponent.create* — Create component [Object] (Alt+Cmd+K) {ids?}  (one frame/group becomes a component; several layers are wrapped in one)\ncomponent.createMultiple* — Create multiple components [Object] {ids?}\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "no command matches `component.instance`",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  },
+  {
+    "content": [
+      {
+        "text": "5 commands (id — label [menu] (shortcut) params; * = undoable):\nproto.interaction.add* — Add interaction {id?, trigger? {type: onClick|onHover|onPress|onDrag|mouseEnter|mouseLeave|mouseDown|mouseUp|afterDelay {ms}|keyPress {key (a key or a combination: Shift+K, Ctrl+Alt+Delete; or a controller button: Gamepad A|B|X|Y|LB|RB|LT|RT|View|Menu|LS|RS|Up|Down|Left|Right|Home)}}, action {type: navigate {preserveScroll?}|back|scrollTo {offset? [x, y] (where the layer ends up from the top-left)}|openOverlay {position?, anchor? screen|triggerInside|triggerOutside (default screen; the trigger ones measure the position preset on the layer that opens the overlay: outside puts top presets above it and bottom presets below it, edges lined up), offset? [x, y] (position manual: the overlay's top-left from the top-left of the layer that opens it; without it, right below that layer), close_on_outside? (default true), background?}|swapOverlay|closeOverlay|openUrl {url, openInNewTab? (default true; false opens it in place of the prototype where the viewer's tab can go there: the web build)}|changeTo|setVariable {variable, value | expression (text, e.g. \"count + 1\")}|setVariableMode {collection, mode}|conditional {blocks [{condition? | expression? (text, e.g. \"count >= 3\"), actions}]}, dest?}, actions? [..], dest? (without action: a click-navigate to it), transition? {type: instant|dissolve|smartAnimate|moveIn|moveOut|push|slideIn|slideOut, direction?: left|right|top|bottom}, durationMs? | duration_ms?, easing? linear|easeIn|easeOut|easeInOut|easeInBack|easeOutBack|easeInOutBack|gentle|quick|bouncy|slow|{customBezier {x1, y1, x2, y2}}|{customSpring {mass, stiffness, damping}}, delayMs? | delay_ms? (mouse enter, leave, down and up: how long after the gesture the actions run, up to 600000)} — or {id, dest} for a click-navigate. Returns {index}\nproto.interaction.clear* — Remove all interactions {ids?}\nproto.interaction.remove* — Remove interaction {id?, index}\nproto.interaction.set* — Edit interaction {id?, index, interaction? {..} (replaces it whole), trigger?, action? (first action), actions?, transition?, durationMs? | duration_ms?, easing?, delayMs? | delay_ms?}  patch fields on top of the current interaction (or of interaction)\nproto.action.add* — Add prototype action {id?, index (interaction), path? (where it goes: [n] appends to an interaction with n actions, [i, b, j] inside block b of the conditional i; default: after the last action), action {type: …, as proto.interaction.add; setVariable takes `expression` text, conditional blocks take `expression` or `condition`}} → {path}\n",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+]

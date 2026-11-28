@@ -1,0 +1,293 @@
+{
+  "name": "batch",
+  "arguments": {
+    "label": "Refine icons and link internal assignment outcome",
+    "commands": [
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            8,
+            54
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Customer/Notification bell icon",
+          "parent": 7,
+          "path": "M13 5 C8 5 6 9 6 14 L6 19 L3 22 L23 22 L20 19 L20 14 C20 9 18 5 13 5 Z M10 26 Q13 29 16 26 M12 1 L14 1",
+          "x": 11,
+          "y": 10,
+          "props": {
+            "fill": "none",
+            "stroke": "#F4F4F4",
+            "strokeWeight": 1.6,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          }
+        },
+        "as": "bell"
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "vector",
+          "name": "Customer/Company bin icon",
+          "parent": 2,
+          "path": "M2 8 L29 8 M7 8 L9 31 L24 31 L26 8 M10 8 L10 4 L22 4 L22 8 M12 13 L13 25 M20 13 L19 25",
+          "x": 43,
+          "y": 652,
+          "props": {
+            "fill": "none",
+            "stroke": "#F4F4F4",
+            "strokeWeight": 1.6,
+            "strokeCap": "round",
+            "strokeJoin": "round"
+          }
+        },
+        "as": "bin_icon"
+      },
+      {
+        "command": "edit.duplicate",
+        "params": {
+          "ids": [
+            97
+          ],
+          "dx": 102,
+          "dy": 1080,
+          "map": true
+        },
+        "as": "assigned"
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "assigned",
+              "field": "ids/0"
+            }
+          ],
+          "props": {
+            "name": "AW-04 · Assignment saved — sample state"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "assigned",
+              "field": "map/158"
+            }
+          ],
+          "props": {
+            "characters": "Kojo Asare",
+            "fontStyle": "Bold",
+            "fill": "#F4F4F4"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "assigned",
+              "field": "map/168"
+            }
+          ],
+          "props": {
+            "visible": false
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            {
+              "$ref": "assigned",
+              "field": "map/123"
+            }
+          ],
+          "props": {
+            "characters": "0"
+          }
+        }
+      },
+      {
+        "command": "node.create",
+        "params": {
+          "type": "text",
+          "name": "Admin/Assigned vehicle 1",
+          "parent": {
+            "$ref": "assigned",
+            "field": "ids/0"
+          },
+          "x": 1130,
+          "y": 588,
+          "width": 240,
+          "text": "DT-02 · assigned in prototype",
+          "props": {
+            "fontFamily": "Inter",
+            "fontStyle": "Regular",
+            "fontSize": 12,
+            "lineHeight": 18,
+            "fill": "#BDBDBD"
+          }
+        }
+      },
+      {
+        "command": "proto.interaction.add",
+        "params": {
+          "id": 207,
+          "dest": {
+            "$ref": "assigned",
+            "field": "ids/0"
+          },
+          "transition": {
+            "type": "instant"
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            40
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Accessible action: Book pickup. Sample prototype only."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            179
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Accessible action: Back. Sample prototype only."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            168
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Accessible action: Assign button. Sample prototype only."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            205
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Accessible action: Cancel. Sample prototype only."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            207
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Accessible action: Confirm. Sample prototype only."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            87
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Opens external navigation in the later frontend; static entry in this representative check."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            2
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "CU-01. Synthetic paid subscriber scenario, not a newly verified account. Exactly four monthly entitlements. Internal driver allocation is never customer-facing. Android/iOS, enlarged text and full interaction coverage remain later prototype work."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            66
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "DR-04. Authorised company driver. DI-1042 is the same synthetic booking as the customer home. Onsite emptying without washing; ordinary bin remains. Driver finalisation/offline policy O8 remains unresolved."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            194
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "AW-04. Preselected synthetic company driver and vehicle; dropdown alternatives are not part of this small check. Confirm navigates to an assigned-table sample state; no service is actually dispatched."
+            }
+          }
+        }
+      },
+      {
+        "command": "node.set",
+        "params": {
+          "ids": [
+            209
+          ],
+          "props": {
+            "pluginData": {
+              "dumpit.handoff": "Proposed foundational measurements for review. Named native paint and typography styles are linked to screen layers. Green is reserved for success. Full scalable components, device variants and verification animation/reduced-motion states follow in all-prototype work."
+            }
+          }
+        }
+      }
+    ]
+  }
+}

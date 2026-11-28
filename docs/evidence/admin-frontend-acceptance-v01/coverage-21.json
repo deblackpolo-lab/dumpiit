@@ -1,0 +1,245 @@
+[
+  {
+    "id": "AW-01",
+    "title": "Access",
+    "screens": [
+      "A06"
+    ],
+    "dataSource": "business / access / administration",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-02",
+    "title": "Dashboard, exceptions, handover",
+    "screens": [
+      "A01",
+      "A07",
+      "A08"
+    ],
+    "dataSource": "business projections / investigations / handovers",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-03",
+    "title": "Bookings",
+    "screens": [
+      "A02",
+      "A03"
+    ],
+    "dataSource": "bookings / finance / pricing / progress / bins",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-04",
+    "title": "Dispatch and routes",
+    "screens": [
+      "A04",
+      "A05"
+    ],
+    "dataSource": "assignments / compatibility / calendar / personnel / fleet / progress",
+    "status": "BLOCKED: MAJ-A01/MAJ-A02"
+  },
+  {
+    "id": "AW-05",
+    "title": "Service areas and calendar",
+    "screens": [
+      "A09",
+      "A10",
+      "A11"
+    ],
+    "dataSource": "areas / communities / calendar reservations",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-06",
+    "title": "Customer accounts",
+    "screens": [
+      "A20",
+      "A21"
+    ],
+    "dataSource": "customers / addresses / subscriptions / finance / physical bins",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-07",
+    "title": "Drivers",
+    "screens": [
+      "A22",
+      "A23"
+    ],
+    "dataSource": "persons / employees / drivers / access / availability",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-08",
+    "title": "Vehicles",
+    "screens": [
+      "A26",
+      "A27"
+    ],
+    "dataSource": "vehicles / maintenance / restrictions / assignments / fuel",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-09",
+    "title": "Catalogue, plans, pricing",
+    "screens": [
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17"
+    ],
+    "dataSource": "services / plan definitions / pricing versions / integer-pesewa quote engine",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-10",
+    "title": "Subscriptions",
+    "screens": [
+      "A18",
+      "A19"
+    ],
+    "dataSource": "subscriptions / periods / four entitlement slots / fulfillment observations",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-11",
+    "title": "Company bins",
+    "screens": [
+      "A28",
+      "A29"
+    ],
+    "dataSource": "physicalBins / accepted binMovements / binAttempts",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-12",
+    "title": "Washing and returns",
+    "screens": [
+      "A30",
+      "A31",
+      "A32",
+      "A33"
+    ],
+    "dataSource": "canonical binMovements / obligations / returnPlans / custody projections",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-13",
+    "title": "Payments and refunds",
+    "screens": [
+      "A34",
+      "A35",
+      "A36",
+      "A37"
+    ],
+    "dataSource": "financePayments / refund records / accepted financeEvents",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-14",
+    "title": "Reconciliation",
+    "screens": [
+      "A38",
+      "A39"
+    ],
+    "dataSource": "statements / splits / settlements / accepted financeEvents",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-15",
+    "title": "Expenses, suppliers, purchasing",
+    "screens": [
+      "A40",
+      "A41",
+      "A42",
+      "A43",
+      "A44",
+      "A45"
+    ],
+    "dataSource": "purchasing source records / invoices / receipts / accepted purchasingEvents",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-16",
+    "title": "Employees and payroll",
+    "screens": [
+      "A24",
+      "A25",
+      "A46",
+      "A47",
+      "A48"
+    ],
+    "dataSource": "persons / employees / pay references / salary obligations / treasury events / cash custody",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-17",
+    "title": "Inventory and assets",
+    "screens": [
+      "A50",
+      "A51",
+      "A52",
+      "A53",
+      "A54",
+      "A55"
+    ],
+    "dataSource": "inventory source events / exact-unit stock / counts / canonical physical bins and fleet",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-18",
+    "title": "Office fuel",
+    "screens": [
+      "A56",
+      "A57",
+      "A58",
+      "A59"
+    ],
+    "dataSource": "fuel source purchases / measured movements / issues / counts / explicit compatibility",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-19",
+    "title": "Cashbook and reports",
+    "screens": [
+      "A49",
+      "A60",
+      "A61",
+      "A62",
+      "A63",
+      "A64"
+    ],
+    "dataSource": "canonical finance / purchasing / treasury / inventory / fuel / reporting adjustments; no copied report totals",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-20",
+    "title": "Support and privacy coordination",
+    "screens": [
+      "A65",
+      "A66",
+      "A67",
+      "A68",
+      "A69"
+    ],
+    "dataSource": "support events / recipient snapshots / immutable template versions / source obligations",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  },
+  {
+    "id": "AW-21",
+    "title": "Administration and recovery",
+    "screens": [
+      "A70",
+      "A71",
+      "A72",
+      "A73",
+      "A74",
+      "A75"
+    ],
+    "dataSource": "canonical grants / accepted source audit snapshots / administration events / import rows / job attempts / media acknowledgements",
+    "status": "Audited bounded mock scope; see policy/provider limits and module cases"
+  }
+]

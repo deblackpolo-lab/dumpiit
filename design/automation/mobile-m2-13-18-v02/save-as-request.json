@@ -1,0 +1,21 @@
+[
+  {
+    "name": "save_file",
+    "arguments": {
+      "document": 8,
+      "path": "C:/Users/Nana Kwadwo/Documents/DumpiiT/design/DumpIt-mobile-M2-13-18-v0.2.figcraft"
+    }
+  },
+  {
+    "name": "list_commands",
+    "arguments": {
+      "filter": "proto"
+    }
+  },
+  {
+    "name": "list_commands",
+    "arguments": {
+      "filter": "node.reparent"
+    }
+  }
+]

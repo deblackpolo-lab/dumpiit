@@ -1,0 +1,1326 @@
+{
+  "V": {
+    "adAuthorised": "VariableID:1",
+    "adStaffAllowed": "VariableID:2",
+    "adFinanceAllowed": "VariableID:3",
+    "adPage": "VariableID:4",
+    "adAssigned": "VariableID:5",
+    "adOtherAssigned": "VariableID:6",
+    "adSel1": "VariableID:7",
+    "adSel2": "VariableID:8",
+    "adDriver": "VariableID:9",
+    "adVehicle": "VariableID:10",
+    "adVehicleAvailable": "VariableID:11",
+    "adStale": "VariableID:12",
+    "adFailAssign": "VariableID:13",
+    "adPartial": "VariableID:14",
+    "adGrouped": "VariableID:15",
+    "adAssignError": "VariableID:16",
+    "adAssignMessage": "VariableID:17",
+    "adDriverLabel": "VariableID:18",
+    "adVehicleLabel": "VariableID:19",
+    "adSelectedLabel": "VariableID:20",
+    "adUnassignedLabel": "VariableID:21",
+    "adRouteLabel": "VariableID:22",
+    "adAssignmentLabel": "VariableID:23",
+    "adOtherLabel": "VariableID:24",
+    "adPlate": "VariableID:25",
+    "adOtherPlate": "VariableID:26",
+    "adOutcome": "VariableID:27",
+    "adShowOutcome": "VariableID:28",
+    "adFilter": "VariableID:29",
+    "adFilterLabel": "VariableID:30",
+    "adQuery": "VariableID:31",
+    "adSearchLabel": "VariableID:32",
+    "adShow1": "VariableID:33",
+    "adShow2": "VariableID:34",
+    "adShow3": "VariableID:35",
+    "adShow4": "VariableID:36",
+    "adShow5": "VariableID:37",
+    "adShow6": "VariableID:38",
+    "adNoResults": "VariableID:39",
+    "adTab": "VariableID:40",
+    "adServiceTab": "VariableID:41",
+    "adPaymentTab": "VariableID:42",
+    "adHistoryTab": "VariableID:43",
+    "adRouteView": "VariableID:44",
+    "adStopsView": "VariableID:45",
+    "adBinsView": "VariableID:46",
+    "adMapView": "VariableID:47",
+    "adMoved": "VariableID:48",
+    "adNotMoved": "VariableID:49",
+    "adAmendDraft": "VariableID:50",
+    "adAmendError": "VariableID:51",
+    "adAuthStep": "VariableID:52",
+    "adEmail": "VariableID:53",
+    "adCode": "VariableID:54",
+    "adCodeLabel": "VariableID:55",
+    "adAdjoaPending": "VariableID:56",
+    "adAbenaPending": "VariableID:57",
+    "adAdjoaOrder": "VariableID:58",
+    "adEsiOrder": "VariableID:59",
+    "adStopTitle": "VariableID:60",
+    "adStopAddress": "VariableID:61",
+    "adStopOriginal": "VariableID:62",
+    "adStopTemporary": "VariableID:63",
+    "adStopOutcome": "VariableID:64",
+    "adEmailLabel": "VariableID:65",
+    "adEmailStep": "VariableID:66",
+    "adCodeStep": "VariableID:67",
+    "adAuthError": "VariableID:68",
+    "adReturnTo": "VariableID:69",
+    "adKeyboardFocus": "VariableID:70",
+    "adNav1": "VariableID:71",
+    "adNav2": "VariableID:72",
+    "adNav4": "VariableID:73",
+    "adNav5": "VariableID:74",
+    "adRowChecked1": "VariableID:75",
+    "adRowChecked2": "VariableID:76",
+    "adSorted": "VariableID:77",
+    "adNotSorted": "VariableID:78",
+    "adServiceHeader": "VariableID:79",
+    "adChangeReason": "VariableID:80",
+    "adChangeReasonText": "VariableID:81",
+    "adReassignReason": "VariableID:82",
+    "adReassignText": "VariableID:83",
+    "adReassignError": "VariableID:84",
+    "adReassignDraft": "VariableID:85",
+    "adCellP0": "VariableID:86",
+    "adCellS0": "VariableID:87",
+    "adCellP1": "VariableID:88",
+    "adCellS1": "VariableID:89",
+    "adCellP2": "VariableID:90",
+    "adCellS2": "VariableID:91",
+    "adCellP3": "VariableID:92",
+    "adCellS3": "VariableID:93",
+    "adCellP4": "VariableID:94",
+    "adCellS4": "VariableID:95",
+    "adCellP5": "VariableID:96",
+    "adCellS5": "VariableID:97",
+    "adMapAdjoa": "VariableID:98",
+    "adDateContext": "VariableID:99",
+    "adDriverEligible": "VariableID:100",
+    "adSortLabel": "VariableID:101",
+    "v02AbenaStop": "VariableID:102",
+    "b2Page": "VariableID:103",
+    "b2Load": "VariableID:104",
+    "b2Loaded": "VariableID:105",
+    "b2ShowLoading": "VariableID:106",
+    "b2ShowEmpty": "VariableID:107",
+    "b2ShowFailure": "VariableID:108",
+    "b2ShowDenied": "VariableID:109",
+    "b2ShowStale": "VariableID:110",
+    "b2Read": "VariableID:111",
+    "b2Write": "VariableID:112",
+    "b2Close": "VariableID:113",
+    "b2Areas": "VariableID:114",
+    "b2Calendar": "VariableID:115",
+    "b2SystemRead": "VariableID:116",
+    "b2ReadOnly": "VariableID:117",
+    "b2Scope": "VariableID:118",
+    "b2ScopeLabel": "VariableID:119",
+    "b2Query": "VariableID:120",
+    "b2QueryLabel": "VariableID:121",
+    "b2AreaQueryLabel": "VariableID:122",
+    "b2ShowException": "VariableID:123",
+    "b2ShowCustody": "VariableID:124",
+    "b2Case": "VariableID:125",
+    "b2CaseRef": "VariableID:126",
+    "b2CaseTitle": "VariableID:127",
+    "b2SourceRef": "VariableID:128",
+    "b2Customer": "VariableID:129",
+    "b2Address": "VariableID:130",
+    "b2Category": "VariableID:131",
+    "b2CaseState": "VariableID:132",
+    "b2Deadline": "VariableID:133",
+    "b2Recorded": "VariableID:134",
+    "b2Obligation": "VariableID:135",
+    "b2SourceMedia": "VariableID:136",
+    "b2IsPayment": "VariableID:137",
+    "b2IsSystem": "VariableID:138",
+    "b2SourceMissing": "VariableID:139",
+    "b2SourceReady": "VariableID:140",
+    "b2SourceBlocked": "VariableID:141",
+    "b2Owner0": "VariableID:142",
+    "b2Next0": "VariableID:143",
+    "b2Owner10": "VariableID:144",
+    "b2Next10": "VariableID:145",
+    "b2Owner11": "VariableID:146",
+    "b2Next11": "VariableID:147",
+    "b2SelectedOwner": "VariableID:148",
+    "b2SelectedNext": "VariableID:149",
+    "b2DraftOwner": "VariableID:150",
+    "b2OwnerReady": "VariableID:151",
+    "b2DraftNext": "VariableID:152",
+    "b2NextReady": "VariableID:153",
+    "b2DraftReason": "VariableID:154",
+    "b2ReasonReady": "VariableID:155",
+    "b2FollowUpSaved": "VariableID:156",
+    "b2DraftDirty": "VariableID:157",
+    "b2DiscardDepth": "VariableID:158",
+    "b2EditorKind": "VariableID:159",
+    "b2Error": "VariableID:160",
+    "b2ErrorText": "VariableID:161",
+    "b2Fail": "VariableID:162",
+    "b2Conflict": "VariableID:163",
+    "b2Info": "VariableID:164",
+    "b2InfoText": "VariableID:165",
+    "b2Notes": "VariableID:166",
+    "b2NotesReady": "VariableID:167",
+    "b2HandoverSaved": "VariableID:168",
+    "b2HandoverState": "VariableID:169",
+    "b2PendingSync": "VariableID:170",
+    "b2PendingCount": "VariableID:171",
+    "b2CommunityDraft": "VariableID:172",
+    "b2SubareaDraft": "VariableID:173",
+    "b2HierarchySaved": "VariableID:174",
+    "b2AreaName": "VariableID:175",
+    "b2AreaNameReady": "VariableID:176",
+    "b2AreaDuplicate": "VariableID:177",
+    "b2AreaKind": "VariableID:178",
+    "b2AreaTitle": "VariableID:179",
+    "b2AreaParent": "VariableID:180",
+    "b2AreaID": "VariableID:181",
+    "b2AreaNote": "VariableID:182",
+    "b2AreaNoteReady": "VariableID:183",
+    "b2MapReady": "VariableID:184",
+    "b2MapFailure": "VariableID:185",
+    "b2CoverageMissing": "VariableID:186",
+    "b2ClassConflict": "VariableID:187",
+    "b2PublishedAreaStatus": "VariableID:188",
+    "b2DraftAreaStatus": "VariableID:189",
+    "b2CoverageValid": "VariableID:190",
+    "b2BoundaryLabel": "VariableID:191",
+    "b2CoverageState": "VariableID:192",
+    "b2AreaPublished": "VariableID:193",
+    "b2SelectedDate": "VariableID:194",
+    "b2SelectedDateLabel": "VariableID:195",
+    "b2DayState": "VariableID:196",
+    "b2DayDescription": "VariableID:197",
+    "b2Capacity": "VariableID:198",
+    "b2CapacityLabel": "VariableID:199",
+    "b2DraftCapacity": "VariableID:200",
+    "b2DraftCapacityLabel": "VariableID:201",
+    "b2DraftDayState": "VariableID:202",
+    "b2DraftDayStateLabel": "VariableID:203",
+    "b2DraftDateLabel": "VariableID:204",
+    "b2DraftDate": "VariableID:205",
+    "b2ScheduleVersion": "VariableID:206",
+    "b2Published": "VariableID:207",
+    "b2CalendarConfigured": "VariableID:208",
+    "b2UnsetCapacity": "VariableID:209",
+    "b2SpecialUnavailable": "VariableID:210",
+    "b2HasImpact": "VariableID:211",
+    "b2ImpactKind": "VariableID:212",
+    "b2ImpactTitle": "VariableID:213",
+    "b2NewCapacityLabel": "VariableID:214",
+    "b2CalendarFull": "VariableID:215",
+    "b2CalendarAvailable": "VariableID:216",
+    "b2Date15State": "VariableID:217",
+    "b2Date15Capacity": "VariableID:218",
+    "b2MonthlyCount": "VariableID:219",
+    "b2NoResultTitle": "VariableID:220",
+    "b2HasNotes": "VariableID:221",
+    "b2AutoDialog": "VariableID:222",
+    "b2Scenario": "VariableID:223",
+    "b2QueueRef": "VariableID:224",
+    "b2QueueSource": "VariableID:225",
+    "b2QueueCustomer": "VariableID:226",
+    "b2QueueAddress": "VariableID:227",
+    "b2QueueCategory": "VariableID:228",
+    "b2QueueState": "VariableID:229",
+    "b2QueueDeadline": "VariableID:230",
+    "b2QueueOwner": "VariableID:231",
+    "b2QueueNext": "VariableID:232",
+    "b2AltOwner": "VariableID:233",
+    "b2AltNext": "VariableID:234",
+    "b2ShowNoResults": "VariableID:235",
+    "b2ShowPayment": "VariableID:236",
+    "b2RestrictedPayment": "VariableID:237",
+    "b2Cap16": "VariableID:238",
+    "b2Cap19": "VariableID:239",
+    "b2Avail15": "VariableID:240",
+    "b2Avail16": "VariableID:241",
+    "b2Avail19": "VariableID:242",
+    "b2DraftAcceptNew": "VariableID:243",
+    "b2DraftReserved": "VariableID:244",
+    "b2DayCollection": "VariableID:245",
+    "b2DayWashing": "VariableID:246",
+    "b2DayReturns": "VariableID:247",
+    "b2Date16State": "VariableID:248",
+    "b2Date16Capacity": "VariableID:249",
+    "b2Date19State": "VariableID:250",
+    "b2Date19Capacity": "VariableID:251",
+    "b2ImpactOn15": "VariableID:252",
+    "b2ImpactOn19": "VariableID:253",
+    "b2ImpactNoRecords": "VariableID:254",
+    "b2HasProposal": "VariableID:255",
+    "b2NoProposal": "VariableID:256",
+    "b2IsCalendarImpact": "VariableID:257",
+    "b2IsAreaImpact": "VariableID:258",
+    "b2ImpactDateLabel": "VariableID:259",
+    "b2DateEditable": "VariableID:260",
+    "b2CanWrite": "VariableID:261",
+    "b2NoWrite": "VariableID:262",
+    "b2CanClose": "VariableID:263",
+    "b2NoClose": "VariableID:264",
+    "b2CanAreas": "VariableID:265",
+    "b2NoAreas": "VariableID:266",
+    "b2CanCalendar": "VariableID:267",
+    "b2NoCalendar": "VariableID:268",
+    "b2AttentionRowHeight": "bqpostvb2AttentionRowHeight",
+    "b2QueueSummary": "bqpostvb2QueueSummary",
+    "b2CustodySource": "bqpostvb2CustodySource",
+    "b2SelectedDay1": "bqpostvb2SelectedDay1",
+    "b2SelectedDay2": "bqpostvb2SelectedDay2",
+    "b2SelectedDay3": "bqpostvb2SelectedDay3",
+    "b2SelectedDay4": "bqpostvb2SelectedDay4",
+    "b2SelectedDay5": "bqpostvb2SelectedDay5",
+    "b2SelectedDay6": "bqpostvb2SelectedDay6",
+    "b2SelectedDay7": "bqpostvb2SelectedDay7",
+    "b2SelectedDay8": "bqpostvb2SelectedDay8",
+    "b2SelectedDay9": "bqpostvb2SelectedDay9",
+    "b2SelectedDay10": "bqpostvb2SelectedDay10",
+    "b2SelectedDay11": "bqpostvb2SelectedDay11",
+    "b2SelectedDay12": "bqpostvb2SelectedDay12",
+    "b2SelectedDay13": "bqpostvb2SelectedDay13",
+    "b2SelectedDay14": "bqpostvb2SelectedDay14",
+    "b2SelectedDay15": "bqpostvb2SelectedDay15",
+    "b2SelectedDay16": "bqpostvb2SelectedDay16",
+    "b2SelectedDay17": "bqpostvb2SelectedDay17",
+    "b2SelectedDay18": "bqpostvb2SelectedDay18",
+    "b2SelectedDay19": "bqpostvb2SelectedDay19",
+    "b2SelectedDay20": "bqpostvb2SelectedDay20",
+    "b2SelectedDay21": "bqpostvb2SelectedDay21",
+    "b2SelectedDay22": "bqpostvb2SelectedDay22",
+    "b2SelectedDay23": "bqpostvb2SelectedDay23",
+    "b2SelectedDay24": "bqpostvb2SelectedDay24",
+    "b2SelectedDay25": "bqpostvb2SelectedDay25",
+    "b2SelectedDay26": "bqpostvb2SelectedDay26",
+    "b2SelectedDay27": "bqpostvb2SelectedDay27",
+    "b2SelectedDay28": "bqpostvb2SelectedDay28"
+  },
+  "added": {
+    "communityDialog": "bqn15",
+    "sourceLink": "bqn25"
+  },
+  "extraCalc": [
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2CustodySource"
+      },
+      "expression": "b2Case == 10 || b2Case == 11"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay1"
+      },
+      "expression": "b2SelectedDate == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay2"
+      },
+      "expression": "b2SelectedDate == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay3"
+      },
+      "expression": "b2SelectedDate == 3"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay4"
+      },
+      "expression": "b2SelectedDate == 4"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay5"
+      },
+      "expression": "b2SelectedDate == 5"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay6"
+      },
+      "expression": "b2SelectedDate == 6"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay7"
+      },
+      "expression": "b2SelectedDate == 7"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay8"
+      },
+      "expression": "b2SelectedDate == 8"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay9"
+      },
+      "expression": "b2SelectedDate == 9"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay10"
+      },
+      "expression": "b2SelectedDate == 10"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay11"
+      },
+      "expression": "b2SelectedDate == 11"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay12"
+      },
+      "expression": "b2SelectedDate == 12"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay13"
+      },
+      "expression": "b2SelectedDate == 13"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay14"
+      },
+      "expression": "b2SelectedDate == 14"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay15"
+      },
+      "expression": "b2SelectedDate == 15"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay16"
+      },
+      "expression": "b2SelectedDate == 16"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay17"
+      },
+      "expression": "b2SelectedDate == 17"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay18"
+      },
+      "expression": "b2SelectedDate == 18"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay19"
+      },
+      "expression": "b2SelectedDate == 19"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay20"
+      },
+      "expression": "b2SelectedDate == 20"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay21"
+      },
+      "expression": "b2SelectedDate == 21"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay22"
+      },
+      "expression": "b2SelectedDate == 22"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay23"
+      },
+      "expression": "b2SelectedDate == 23"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay24"
+      },
+      "expression": "b2SelectedDate == 24"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay25"
+      },
+      "expression": "b2SelectedDate == 25"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay26"
+      },
+      "expression": "b2SelectedDate == 26"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay27"
+      },
+      "expression": "b2SelectedDate == 27"
+    },
+    {
+      "type": "setVariable",
+      "variable": {
+        "$ref": "bqpostvb2SelectedDay28"
+      },
+      "expression": "b2SelectedDate == 28"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 0",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqpostvb2AttentionRowHeight"
+              },
+              "value": 72
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqpostvb2QueueSummary"
+              },
+              "value": "1 active payment exception · 2 separate custody follow-ups"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-B01-06"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "PAY-B01-06"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Kojo Addy"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "3 Market Lane"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Payment"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Needs resolution"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Not set"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:231",
+              "expression": "b2Owner0"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:232",
+              "expression": "b2Next0"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqpostvb2AttentionRowHeight"
+              },
+              "value": 112
+            },
+            {
+              "type": "setVariable",
+              "variable": {
+                "$ref": "bqpostvb2QueueSummary"
+              },
+              "value": "Alternate recorded-problem scenario · Not part of the primary-day counts"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:231",
+              "expression": "b2AltOwner"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:232",
+              "expression": "b2AltNext"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 1",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-01"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "COL-B01-03"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Adjoa Asare"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "16 Community Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Access"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Collection not completed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-02"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "COL-B01-04"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Kwesi Appiah"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "6 Community Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Waste"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Collection not completed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 3",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-03"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "DRV-008 · SPF-02"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Kwame Adu"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "Spintex / Baatsona"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Driver"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Availability review"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 4",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-04"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "GA-3260-24 · SPF-02"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Company fleet"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "Spintex / Baatsona"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Vehicle"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Availability review"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 5",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-05"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "COL-B01-05"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Abena Addo"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "10 Baatsona Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Missed pickup"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Recovery required"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 6",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-06"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "COL-M5-01 · DMP-M02"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Kofi Owusu"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "18 Baatsona Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Original return"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Original still owed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 7",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-07"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "RET-FEB-02 · TMP-M01"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Ama Mensah"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "22 Baatsona Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Temporary bin"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Retrieval outstanding"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 8",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-08"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "RET-FEB-02"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Ama Mensah"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "22 Baatsona Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "Handover"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Attempt failed"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2Scenario == 9",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:224",
+              "value": "EXC-SCN-09"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:225",
+              "value": "COL-M5-01"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:226",
+              "value": "Kofi Owusu"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:227",
+              "value": "18 Baatsona Road"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:228",
+              "value": "System"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:229",
+              "value": "Cleanup retry"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:230",
+              "value": "Review required"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2DraftCapacity == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:201",
+              "value": "2"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:214",
+              "value": "2 collection slots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:255",
+      "expression": "b2ImpactKind > 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:256",
+      "expression": "b2ImpactKind == 0"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:257",
+      "expression": "b2ImpactKind == 1"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:258",
+      "expression": "b2ImpactKind == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:252",
+      "expression": "b2DraftDate == 15 || b2ImpactKind == 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:253",
+      "expression": "b2DraftDate == 19 && b2ImpactKind != 2"
+    },
+    {
+      "type": "setVariable",
+      "variable": "VariableID:254",
+      "expression": "b2DraftDate != 15 && b2DraftDate != 19 && b2ImpactKind != 2"
+    },
+    {
+      "type": "conditional",
+      "blocks": [
+        {
+          "expression": "b2ImpactKind == 2",
+          "actions": [
+            {
+              "type": "setVariable",
+              "variable": "VariableID:213",
+              "value": "Review coverage change"
+            },
+            {
+              "type": "setVariable",
+              "variable": "VariableID:259",
+              "value": "Existing accepted work"
+            }
+          ]
+        },
+        {
+          "actions": [
+            {
+              "type": "conditional",
+              "blocks": [
+                {
+                  "expression": "b2ImpactKind == 1",
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:213",
+                      "value": "Review calendar change"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:259",
+                      "expression": "b2DraftDateLabel"
+                    }
+                  ]
+                },
+                {
+                  "actions": [
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:213",
+                      "value": "Affected accepted work"
+                    },
+                    {
+                      "type": "setVariable",
+                      "variable": "VariableID:259",
+                      "expression": "b2DraftDateLabel"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "defaults": {
+    "b2Page": 7,
+    "b2Load": 0,
+    "b2Loaded": true,
+    "b2ShowLoading": false,
+    "b2ShowEmpty": false,
+    "b2ShowFailure": false,
+    "b2ShowDenied": false,
+    "b2ShowStale": false,
+    "b2Read": true,
+    "b2Write": true,
+    "b2Close": true,
+    "b2Areas": true,
+    "b2Calendar": true,
+    "b2SystemRead": false,
+    "b2ReadOnly": false,
+    "b2Scope": 0,
+    "b2ScopeLabel": "All attention",
+    "b2Query": false,
+    "b2QueryLabel": "Search issue, customer or source",
+    "b2AreaQueryLabel": "Search community or subarea",
+    "b2ShowException": true,
+    "b2ShowCustody": true,
+    "b2Case": 0,
+    "b2CaseRef": "EXC-B01-06",
+    "b2CaseTitle": "Payment needs service review",
+    "b2SourceRef": "PAY-B01-06",
+    "b2Customer": "Kojo Addy",
+    "b2Address": "3 Market Lane · Spintex / Baatsona",
+    "b2Category": "Payment",
+    "b2CaseState": "Needs resolution",
+    "b2Deadline": "Not set",
+    "b2Recorded": "15 Feb 2027 · 10:35",
+    "b2Obligation": "Unconfirmed collection · Capacity unresolved",
+    "b2SourceMedia": "No completed-pickup media is available",
+    "b2IsPayment": true,
+    "b2IsSystem": false,
+    "b2SourceMissing": false,
+    "b2SourceReady": true,
+    "b2SourceBlocked": false,
+    "b2Owner0": "Unassigned",
+    "b2Next0": "Revalidate capacity",
+    "b2Owner10": "Office operations",
+    "b2Next10": "Review washing",
+    "b2Owner11": "Yaw Owusu",
+    "b2Next11": "Return and retrieve",
+    "b2SelectedOwner": "Unassigned",
+    "b2SelectedNext": "Revalidate capacity",
+    "b2DraftOwner": "Select follow-up owner",
+    "b2OwnerReady": false,
+    "b2DraftNext": "Revalidate capacity",
+    "b2NextReady": true,
+    "b2DraftReason": "Enter a reason",
+    "b2ReasonReady": false,
+    "b2FollowUpSaved": false,
+    "b2DraftDirty": false,
+    "b2DiscardDepth": 2,
+    "b2EditorKind": 0,
+    "b2Error": false,
+    "b2ErrorText": "",
+    "b2Fail": false,
+    "b2Conflict": false,
+    "b2Info": false,
+    "b2InfoText": "",
+    "b2Notes": "Add a handover note",
+    "b2NotesReady": false,
+    "b2HandoverSaved": false,
+    "b2HandoverState": "Review not recorded",
+    "b2PendingSync": false,
+    "b2PendingCount": "0",
+    "b2CommunityDraft": false,
+    "b2SubareaDraft": false,
+    "b2HierarchySaved": false,
+    "b2AreaName": "Enter a name",
+    "b2AreaNameReady": false,
+    "b2AreaDuplicate": false,
+    "b2AreaKind": 0,
+    "b2AreaTitle": "Add community",
+    "b2AreaParent": "None · Community level",
+    "b2AreaID": "Assigned when draft is saved",
+    "b2AreaNote": "Add an office note",
+    "b2AreaNoteReady": false,
+    "b2MapReady": true,
+    "b2MapFailure": false,
+    "b2CoverageMissing": false,
+    "b2ClassConflict": false,
+    "b2PublishedAreaStatus": "Active",
+    "b2DraftAreaStatus": "Active",
+    "b2CoverageValid": true,
+    "b2BoundaryLabel": "Keep current coverage",
+    "b2CoverageState": "Configured sample boundary",
+    "b2AreaPublished": false,
+    "b2SelectedDate": 15,
+    "b2SelectedDateLabel": "15 February 2027",
+    "b2DayState": "Full",
+    "b2DayDescription": "5 accepted collection reservations",
+    "b2Capacity": 5,
+    "b2CapacityLabel": "5 / 5 slots reserved",
+    "b2DraftCapacity": 5,
+    "b2DraftCapacityLabel": "5",
+    "b2DraftDayState": "Available",
+    "b2DraftDayStateLabel": "Available for new bookings",
+    "b2DraftDateLabel": "15 February 2027",
+    "b2DraftDate": 15,
+    "b2ScheduleVersion": "SCHED-SAMPLE-01",
+    "b2Published": false,
+    "b2CalendarConfigured": true,
+    "b2UnsetCapacity": false,
+    "b2SpecialUnavailable": false,
+    "b2HasImpact": true,
+    "b2ImpactKind": 0,
+    "b2ImpactTitle": "Review calendar change",
+    "b2NewCapacityLabel": "6 collection slots",
+    "b2CalendarFull": true,
+    "b2CalendarAvailable": false,
+    "b2Date15State": "Full",
+    "b2Date15Capacity": "5 / 5 slots",
+    "b2MonthlyCount": "4 · Unchanged",
+    "b2NoResultTitle": "No matching records",
+    "b2HasNotes": false,
+    "b2AutoDialog": 0,
+    "b2Scenario": 0,
+    "b2QueueRef": "EXC-B01-06",
+    "b2QueueSource": "PAY-B01-06",
+    "b2QueueCustomer": "Kojo Addy",
+    "b2QueueAddress": "3 Market Lane",
+    "b2QueueCategory": "Payment",
+    "b2QueueState": "Needs resolution",
+    "b2QueueDeadline": "Not set",
+    "b2QueueOwner": "Unassigned",
+    "b2QueueNext": "Revalidate capacity",
+    "b2AltOwner": "Office operations",
+    "b2AltNext": "Review recorded facts",
+    "b2ShowNoResults": false,
+    "b2ShowPayment": true,
+    "b2RestrictedPayment": false,
+    "b2Cap16": 2,
+    "b2Cap19": 2,
+    "b2Avail15": true,
+    "b2Avail16": true,
+    "b2Avail19": true,
+    "b2DraftAcceptNew": true,
+    "b2DraftReserved": 5,
+    "b2DayCollection": "5 / 5 slots reserved",
+    "b2DayWashing": "2 / 2 bins reserved",
+    "b2DayReturns": "1 / 2 visits reserved",
+    "b2Date16State": "Special date",
+    "b2Date16Capacity": "0 / 2 slots",
+    "b2Date19State": "Available",
+    "b2Date19Capacity": "0 / 2 slots",
+    "b2ImpactOn15": true,
+    "b2ImpactOn19": false,
+    "b2ImpactNoRecords": false,
+    "b2HasProposal": false,
+    "b2NoProposal": true,
+    "b2IsCalendarImpact": false,
+    "b2IsAreaImpact": false,
+    "b2ImpactDateLabel": "15 February 2027",
+    "b2DateEditable": true,
+    "b2CanWrite": true,
+    "b2NoWrite": false,
+    "b2CanClose": true,
+    "b2NoClose": false,
+    "b2CanAreas": true,
+    "b2NoAreas": false,
+    "b2CanCalendar": true,
+    "b2NoCalendar": false,
+    "b2AttentionRowHeight": 72,
+    "b2QueueSummary": "1 active payment exception · 2 separate custody follow-ups",
+    "b2CustodySource": false,
+    "b2SelectedDay1": false,
+    "b2SelectedDay2": false,
+    "b2SelectedDay3": false,
+    "b2SelectedDay4": false,
+    "b2SelectedDay5": false,
+    "b2SelectedDay6": false,
+    "b2SelectedDay7": false,
+    "b2SelectedDay8": false,
+    "b2SelectedDay9": false,
+    "b2SelectedDay10": false,
+    "b2SelectedDay11": false,
+    "b2SelectedDay12": false,
+    "b2SelectedDay13": false,
+    "b2SelectedDay14": false,
+    "b2SelectedDay15": true,
+    "b2SelectedDay16": false,
+    "b2SelectedDay17": false,
+    "b2SelectedDay18": false,
+    "b2SelectedDay19": false,
+    "b2SelectedDay20": false,
+    "b2SelectedDay21": false,
+    "b2SelectedDay22": false,
+    "b2SelectedDay23": false,
+    "b2SelectedDay24": false,
+    "b2SelectedDay25": false,
+    "b2SelectedDay26": false,
+    "b2SelectedDay27": false,
+    "b2SelectedDay28": false
+  }
+}

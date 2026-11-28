@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 3,
+  "generatedAt": "2026-11-17",
+  "title": "Design System: DumpIt mobile — 13–18 extension",
+  "artifactKind": "FigCraft native static prototype",
+  "source": {
+    "artifact": "design/DumpIt-mobile-M2-13-18-v0.3.figcraft",
+    "inspection": "design/automation/mobile-m2-13-18-v03/native-inspection.json",
+    "register": "design/automation/mobile-m2-13-18-v03/screen-ids.json",
+    "finalAudit": "design/automation/mobile-m2-13-18-v03/final-audit.json",
+    "playback": "design/automation/mobile-m2-13-18-v03/playback-observations.json",
+    "tokens": "DESIGN.md YAML frontmatter",
+    "incumbent": "design/automation/mobile-m2-v02/observed-system.json",
+    "approval": "M1 v0.4 and M2 07–12 v0.2 visible directions approved; 13–18 owner visual review pending",
+    "finishReview": "v0.3 bounded static refinement and actual targeted FigCraft playback; no new independent-agent review claimed; owner approval pending"
+  },
+  "nativeAdapter": {
+    "reason": "The authorised artifact is native FigCraft; HTML/CSS component samples, application scaffolding and a web detector are outside scope.",
+    "primitiveOwnership": "DESIGN.md frontmatter owns recurring primitives. This sidecar carries native IDs, behaviour evidence and limits without duplicating token values.",
+    "noSyntheticTonalRamps": "No additional tonal scale is established; generated ramps would invent system values.",
+    "runtime": "No application runtime exists in this batch."
+  },
+  "extensions": {
+    "elevation": {
+      "strategy": "Charcoal tonal panels with quiet grey boundaries and white selection geometry. No new reusable shadow system.",
+      "sourceNodes": [
+        4910,
+        5016,
+        5023,
+        7413
+      ]
+    },
+    "layoutStudies": {
+      "standard": "390×844; quiet retained context, clipped scrolling choices, contained subtotal and fixed Continue",
+      "compact": "375 × 667 logical design units with 20-unit side gutters; six primary studies plus three lower-scroll studies",
+      "enlarged": "390 × 844 explicit reflow studies; six primary studies plus three lower-scroll studies; quantity controls grow rather than shrink text",
+      "lowerScrollFrames": [
+        8121,
+        8183,
+        8229,
+        8295,
+        8357,
+        8403,
+        8625
+      ],
+      "sheets": "BK-07 standard/enlarged 390 × 720 and compact 375 × 620; scrolling quantities with fixed fee, inclusion and actions",
+      "safeAreas": "Status/gesture regions are reserved visually. OS insets and keyboard avoidance remain future implementation tests.",
+      "counts": {
+        "main": 6,
+        "state": 33,
+        "compact": 9,
+        "enlarged": 9,
+        "bk07Variants": 7,
+        "frozenOverviewCopies": 6,
+        "outsidePhoneBoundary": 1,
+        "additionalNormalLowerStudy": 1
+      }
+    },
+    "previewStaging": {
+      "livePrimaryIds": [
+        4882,
+        4945,
+        4992,
+        5033,
+        5078,
+        5144
+      ],
+      "frozenCopyIds": [
+        7816,
+        7879,
+        7926,
+        7967,
+        8012,
+        8081
+      ],
+      "reason": "Editable overview copies remove bindings/interactions so later washing/return state cannot alter earlier previews; live roots retain prototype interactions.",
+      "stage17": "One Medium wash explicitly selected after the custom date; no replacement;42",
+      "stage18": "Same Medium DMP-M01 original return after washing; no replacement;42"
+    },
+    "interaction": {
+      "selection": "Checkbox rows for contents; radio rows for vehicle and date/return choice; availability also expressed in text",
+      "quantities": "Separate decrease/count/increase regions with editable native Count text; enlarged sibling has taller controls",
+      "looseMeasurementEntry": "Simulated two-value toggle: 60 cm moving boxes / 180 cm sofa. Not a native keyboard measurement input.",
+      "vehicleRecovery": "One footer message; redundant body feedback hidden consistently across nine scenes/copies; no-compatible Continue stays disabled",
+      "scrollViewports": [
+        4899,
+        4962,
+        5009,
+        5050,
+        5095,
+        5161,
+        7416
+      ],
+      "conditionalSteps": "Ordinary binned collection skips vehicle; pure loose skips washing/return; no washing skips original-bin return",
+      "retainedContext": "Home/Shop, Spintex / Baatsona, service type, bins and loose-load details remain across dependent choices",
+      "revalidation": "Load changes revalidate compatibility/pricing; bins constrain washing/replacement; date changes revalidate returns; removing washing clears dependent selections and fees",
+      "prototypeOnly": "Bindings, synthetic calculation and presenter transitions are not a production reservation, entitlement or payment service",
+      "motion": "No new platform motion token inferred from prototype transitions",
+      "nativeRequirements": "Implement iOS edge-swipe/44pt targets and Android system Back/48dp targets, native insets, screen-reader semantics and system text scaling later; none is certified here"
+    },
+    "catalogueArtwork": {
+      "source": "design/assets/booking-catalogue-color-v1/PROMPTS.md",
+      "assets": [
+        "small.png",
+        "medium.png",
+        "large.png",
+        "open-bed-truck.png",
+        "box-truck.png"
+      ],
+      "strategy": "Owner-requested controlled pigment on product objects only, unbranded shaded transparent derivatives; dark chrome retained",
+      "originals": "design/assets/booking-catalogue-v1/ preserved",
+      "nativeMasters": {
+        "small": 8489,
+        "medium": 8491,
+        "large": 8493,
+        "pickup": 8495,
+        "van": 8497
+      },
+      "copySeparation": "Labels, prices, quantities, dates and controls remain native editable layers",
+      "branding": "Full official logo remains Splash-only"
+    },
+    "businessEvidence": {
+      "mockConfig": "design/automation/mobile-m2-13-18/mock-config.json",
+      "flowCalculation": "design/automation/mobile-m2-13-18/flow-plan.json",
+      "policy": "O1–O8 unresolved; prices, quantities, materials/score compatibility and appointment dates are synthetic proposed configuration",
+      "longLooseLoadFixture": "Longest item over 120 cm adds GH₵20 and 4 compatibility-score points, as recorded in mock-config.json; no approved physical capacity or commercial rule",
+      "confirmed": "Company bin ownership; return same originals; temporary-bin fee includes new rubbish at retrieval; no second rubbish charge or new paid collection required for return",
+      "boundary": "Frame 12 enters 13; 19 is a wide outside-phone annotation, not a designed screen or booking/payment confirmation"
+    },
+    "verificationEvidence": {
+      "saveReopen": "Succeeded after final copy correction; reopened document 8, dirty false; 10,191,082 bytes, 16 pages, 8,394 nodes, 8 embedded images",
+      "freshExport": "Six-screen overview re-exported and inspected after reopen",
+      "preservation": "All 28 original manifest file hashes unchanged; all 4,816 pre-existing nodes present. Only nine authorised frame-12 Choose bins interaction fields changed; no unexpected old-node changes.",
+      "graph": "Exactly six new primary frames 13–18; no new-phone branding matches; exact inclusion found in all seven BK-07 scenes; 68 required unique export paths exist; 1,401 checked destinations valid",
+      "clickReplayed": [
+        "Ordinary binned collection from frame12 through empty13, medium20, vehicle skip, regular date, default no washing and return skip to boundary",
+        "Washing without replacement retains same original DMP-M01 and subtotal27, chooses return and reaches boundary",
+        "Optional replacement sheet zero/disabled then medium8; subtotal35 retained into same-original return; separate Back/no-washing pass clears dependent charges to20 and skips return",
+        "Multi-bin subset washing59; actual scrolling with fixed actions; unavailable custom preserves selection, available custom adds15 once to74, regular27Nov clears invalid Dec2 return and removes custom fee; valid Nov30 reaches boundary",
+        "Pure loose six-box load retains No bins and60; vehicle upgrade84 then included60; custom75; skips washing/return to boundary"
+      ],
+      "notReplayed": "Not every stored error, stock, included-plan, Shop or changed-load branch clicked; these have separate static/graph coverage only",
+      "finalReviewCorrection": "Existing reviewer independently confirmed all five vehicle-state recaptures show recovery once in footer and no-compatible Continue disabled; final disposition SHIP, remaining Clear",
+      "fixtureBoundary": "Reviewer scenario launchers seed simulated context outside customer UI; no booking, payment, capacity reservation or entitlement deduction occurred"
+    },
+    "focusedRevision": {
+      "overview": "Coherent binned13/14/16/17/18;15 separate loose-load branch",
+      "subtotalLabel": "Subtotal",
+      "scenarioTotals": {
+        "A": 35,
+        "B": 42,
+        "C": 50
+      },
+      "dateOrder": [
+        20,
+        21,
+        24,
+        27
+      ],
+      "vehicleLabels": [
+        "Open-bed truck",
+        "Box truck"
+      ],
+      "paidAddonDefaults": "Unselected",
+      "conditionalRetrievalNodes": [
+        8480,
+        8481,
+        8482,
+        8483,
+        8484,
+        8485,
+        8486,
+        8487,
+        8488
+      ],
+      "nativeReopenedClean": true,
+      "nativeDocument": 12
+    },
+    "layoutRevision": {
+      "normalRowHeight": 148,
+      "enlargedRowHeight": 172,
+      "normalPriceToStepperGap": 18,
+      "enlargedPriceToStepperGap": 22,
+      "contextTypeNormal": "12/16",
+      "contextTypeLarge": "14/20",
+      "summaryHeight": 60,
+      "summaryToContinueGap": 12,
+      "summaryBars": 63,
+      "displayVariables": [
+        "VariableID:118",
+        "VariableID:119",
+        "VariableID:120"
+      ],
+      "dateEcho": "Hidden consistently in11 date scenes; cards and guards retained"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "nativeId": 394,
+      "nativeName": "M1/Button/Primary",
+      "use": "Reused fixed Continue action on active booking frames"
+    },
+    {
+      "name": "Quantity stepper",
+      "kind": "custom",
+      "refersTo": "quantity-stepper",
+      "nativeId": 4868,
+      "nativeName": "Booking/Quantity stepper",
+      "property": "Count",
+      "sibling": {
+        "enlarged": 7784
+      }
+    },
+    {
+      "name": "Enlarged quantity stepper",
+      "kind": "custom",
+      "refersTo": "quantity-stepper-enlarged",
+      "nativeId": 7784,
+      "nativeName": "Booking/Quantity stepper · enlarged",
+      "property": "Count"
+    },
+    {
+      "name": "Bin catalogue artwork",
+      "kind": "custom",
+      "nativeIds": {
+        "small": 8489,
+        "medium": 8491,
+        "large": 8493
+      },
+      "nativeNamePrefix": "Booking/Artwork/",
+      "use": "Pictured collection capacity, washing and replacement rows; native text remains separate"
+    },
+    {
+      "name": "Vehicle catalogue artwork",
+      "kind": "custom",
+      "nativeIds": {
+        "pickup": 8495,
+        "van": 8497
+      },
+      "nativeNamePrefix": "Booking/Artwork/",
+      "use": "Compatible transport choice, not driver selection"
+    },
+    {
+      "name": "Vehicle selection row pattern",
+      "kind": "card",
+      "refersTo": "selection-row",
+      "nativeIds": [
+        5016,
+        5023
+      ],
+      "description": "Charcoal row, independent subtly coloured artwork and editable labels, right-side radio, included/upgrade fee context",
+      "notReusableComponent": true
+    },
+    {
+      "name": "Temporary-bin sheet",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "nativeId": 7413,
+      "scrollViewportId": 7416,
+      "states": {
+        "selected": 7458,
+        "declined": 7503,
+        "unavailable": 7548,
+        "partialAvailability": 7593,
+        "compact": 7638,
+        "enlarged": 7683
+      },
+      "description": "Optional paid replacement quantities, visible fee and new-rubbish inclusion; both replacement and decline decisions retain washing/return"
+    },
+    {
+      "name": "Retained load summary",
+      "kind": "custom",
+      "nativeId": 8469,
+      "binding": "VariableID:65 / BinsText",
+      "description": "Vehicle scenes retain bin context as well as loose-load details; pure loose uses No bins",
+      "reviewCorrection": "One finish-review material finding resolved across all frame-15 scenes/copies; nine retained-bin text nodes 8469–8477"
+    },
+    {
+      "name": "Subtotal summary bar",
+      "kind": "native frame pattern",
+      "nativeIds": [
+        8499,
+        8501,
+        8503,
+        8505,
+        8507,
+        8509,
+        8511,
+        8513,
+        8515,
+        8517,
+        8519,
+        8521,
+        8523,
+        8525,
+        8527,
+        8529,
+        8531,
+        8533,
+        8535,
+        8537,
+        8539,
+        8541,
+        8543,
+        8545,
+        8547,
+        8549,
+        8551,
+        8553,
+        8555,
+        8557,
+        8559,
+        8561,
+        8563,
+        8565,
+        8567,
+        8569,
+        8571,
+        8573,
+        8575,
+        8577,
+        8579,
+        8581,
+        8583,
+        8585,
+        8587,
+        8589,
+        8591,
+        8593,
+        8595,
+        8597,
+        8599,
+        8601,
+        8603,
+        8605,
+        8607,
+        8609,
+        8611,
+        8613,
+        8615,
+        8617,
+        8619,
+        8621,
+        8623
+      ],
+      "liveAmountBindings": "VariableID:119",
+      "liveLabelBinding": "VariableID:118",
+      "description": "Contained label/amount beside fixed action area; original numeric pricing/actions unchanged"
+    }
+  ],
+  "narrative": {
+    "keyCharacteristics": [
+      "One Poppins family and an ordered hierarchy.",
+      "Tonal panels and restrained grey outlines.",
+      "Visible field labels, recoverable feedback and spacious actions.",
+      "A character-led verification moment with a static alternative."
+    ],
+    "rules": [
+      {
+        "name": "The Meaningful Accent Rule",
+        "body": "Green communicates success; it does not decorate every action. Errors combine readable copy and an alert icon, so recovery does not depend on hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Visible Label Rule",
+        "body": "Email, code, profile and address labels remain visible before and after entry; necessary recovery copy stays close to the affected field.",
+        "section": "typography"
+      },
+      {
+        "name": "The Reflow Before Shrink Rule",
+        "body": "Compact layouts preserve readable body text. Enlarged-text layouts reflow and increase relevant bounds rather than squeezing labels into the original rectangles.",
+        "section": "layout"
+      },
+      {
+        "name": "The Retained Context Rule",
+        "body": "Keep Home/Shop, Spintex / Baatsona, service type and the selected load visible across dependent choices; show invalidation beside the choice that needs attention. The prototype revalidates dependent vehicle, washing, replacement, date and return fixtures rather than carrying stale charges. These bindings are design evidence, not a production calculation service.",
+        "section": "components"
+      }
+    ]
+  },
+  "notCanonized": [
+    "Sample catalogue prices, quantity/measurement limits, load scores and return dates are proposed fixture data, not visual tokens or approved service policy.",
+    "Phone clipping and frozen overview geometry are presentation artifacts, not native application components.",
+    "Prototype transition values are not native platform motion tokens.",
+    "Preserved legacy styles and held Driver/Admin samples do not define the corrected active mobile system."
+  ],
+  "limits": [
+    "Static native artifact/export inspection and only the specifically recorded FigCraft playback paths.",
+    "Playback is limited to the exact paths in playback-observations.json; not every prototype branch was clicked.",
+    "No frontend runtime, real OS keyboard, screen reader, native accessibility, permission/location, authentication/provider, payment, booking or backend tests.",
+    "Static enlarged studies do not establish Dynamic Type/sp scaling or platform conformance.",
+    "13–18 owner approval and complete Customer acceptance remain pending; frame 19 onward and later stages remain held."
+  ]
+}

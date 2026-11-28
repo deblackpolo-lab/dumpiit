@@ -1,0 +1,1 @@
+[{"name":"run_command","arguments":{"command":"doc.list"}},{"name":"list_commands","arguments":{"filter":"scroll"}},{"name":"list_commands","arguments":{"filter":"proto."}},{"name":"inspect_document","arguments":{"depth":2,"allPages":true,"outline":true,"maxBytes":50000}}]
