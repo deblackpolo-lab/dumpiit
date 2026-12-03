@@ -1,8 +1,7 @@
-import {assignmentForBooking} from '@dumpiit/domain';
-import {AssignmentHistory,ReassignCollection} from '../components/Routing';
 import { useState, type KeyboardEvent } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router";
 import {
+  assignmentForBooking,
   area,
   money,
   paidTotal,
@@ -10,10 +9,21 @@ import {
   binView,
   financePaymentForBooking,
   paymentView,
+  mediaCleanupSummary,
 } from "@dumpiit/domain";
+import { AssignmentHistory, ReassignCollection } from "../components/Routing";
 import { PageHeading } from "../components/Layout";
-import { Button, Card, Dialog, Status } from "../components/ui";
+import { Button, Card, Dialog, Icon } from "../components/ui";
+import {
+  BookingAvatar,
+  BookingBadge,
+  BookingPanel,
+  BookingProgress,
+  BookingActivity,
+  BookingReturn,
+} from "../components/BookingPresentation";
 import { useWorkspace } from "../data/MockWorkspace";
+import { workspace } from "../data/fixtures";
 const tabs = ["Service", "Payment", "History"] as const;
 export default function BookingDetails() {
   const { id } = useParams();
@@ -75,10 +85,12 @@ export default function BookingDetails() {
       </>
     );
   return (
-    <>
+    <div className="booking-v3 booking-detail-page">
       <PageHeading
         title="Booking details"
         back={back}
+        date={booking.date}
+        context={`${booking.date === workspace.date ? workspace.dateLabel : serviceDate(booking.date, false)} · ${area(booking.location)} · Updated ${workspace.updated}`}
         backLabel={
           (location.state as { returnLabel?: string } | null)?.returnLabel
         }
@@ -87,49 +99,20 @@ export default function BookingDetails() {
           {serviceDate(booking.date, false)} · {area(booking.location)}
         </div>
       </PageHeading>
-      <div className="detail-summary">
-        {sourceRecord && (
-          <Link to={`/customers/${sourceRecord.customerId}`}>
-            Customer account
-          </Link>
-        )}
-        <h2>
-          {booking.id} · {booking.customer}
-        </h2>
-        <div className="summary-actions">
-          <Status>{booking.booking}</Status>
-          {booking.assignment&&<ReassignCollection bookingId={booking.id}/>}
-          <Link
-            className="button primary"
-            to={`/dispatch?booking=${booking.id}`}
-          >
-            {booking.assignment ? "Inspect dispatch" : "Assign work"}
-          </Link>
+      <section className="booking-identity" aria-label="Booking identity">
+        <BookingAvatar booking={booking} />
+        <div>
+          <h2>
+            {booking.id} · {booking.customer}
+          </h2>
+          <p>{booking.washing ? "Collection + washing" : "Collection"}</p>
         </div>
-      </div>
-      {booking.subscriptionId && (
-        <p>
-          <Link to={`/subscriptions/${booking.subscriptionId}`}>
-            Subscription and entitlement {booking.entitlementId}
-          </Link>{" "}
-          · Covered collection · No new pay-as-you-go charge
-        </p>
-      )}
-      {booking.areaId && (
-        <div className="summary-actions">
-          <Link to={`/areas/${booking.areaId}`}>Area details</Link>
-          <Link to={`/calendar?area=${booking.areaId}&date=${booking.date}`}>
-            Service calendar
-          </Link>
-          {booking.acceptedLocation &&
-            (booking.acceptedLocation.community !==
-              booking.location.community ||
-              booking.acceptedLocation.subarea !==
-                booking.location.subarea) && (
-              <span>Accepted location: {area(booking.acceptedLocation)}</span>
-            )}
+        <div className="booking-identity-status">
+          <BookingBadge value={booking.collection} />
+          <BookingBadge value={booking.booking} />
         </div>
-      )}
+      </section>
+      <BookingProgress booking={booking} />
       <div className="tabs" role="tablist" aria-label="Booking information">
         {tabs.map((value) => (
           <button
@@ -153,153 +136,222 @@ export default function BookingDetails() {
         tabIndex={0}
       >
         {tab === "Service" ? (
-          <div className="details-grid">
-            <div className="detail-column">
-              <Card title="Service and fulfilment">
-                <dl className="detail-list">
+          <div className="booking-detail-columns">
+            <BookingPanel title="Service and fulfilment" icon="layers">
+              <dl className="detail-list">
+                <div>
+                  <dt>Service type</dt>
+                  <dd>Collection</dd>
+                </div>
+                <div>
+                  <dt>Collection</dt>
+                  <dd>{booking.collection}</dd>
+                </div>
+                <div>
+                  <dt>Date / window</dt>
+                  <dd>
+                    {serviceDate(booking.date)} · {booking.window}
+                  </dd>
+                </div>
+                <div>
+                  <dt>Internal assignment</dt>
+                  <dd>
+                    {booking.assignment ? (
+                      <>
+                        {booking.assignment.driver} ·{" "}
+                        <Link
+                          to={`/vehicles/${assignmentForBooking(business, booking.id)?.vehicleId}`}
+                        >
+                          {booking.assignment.vehicle}
+                        </Link>
+                      </>
+                    ) : booking.booking === "Confirmed" ? (
+                      "Unassigned"
+                    ) : (
+                      "Not eligible"
+                    )}
+                  </dd>
+                </div>
+                <div>
+                  <dt>Waste configuration</dt>
+                  <dd>{booking.configuration}</dd>
+                </div>
+                <div>
+                  <dt>Service arrangement</dt>
+                  <dd>{booking.arrangement}</dd>
+                </div>
+                {booking.washing && (
                   <div>
-                    <dt>Collection</dt>
-                    <dd>{booking.collection}</dd>
+                    <dt>Physical bin custody</dt>
+                    <dd>{binView(business, booking.washing.binId)?.custody}</dd>
                   </div>
-                  <div>
-                    <dt>Date / window</dt>
-                    <dd>
-                      {serviceDate(booking.date)} · {booking.window}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Internal assignment</dt>
-                    <dd>
-                      {booking.assignment ? (
-                        <>
-                          {booking.assignment.driver} ·{" "}
-                          <Link
-                            to={`/vehicles/${assignmentForBooking(business,booking.id)?.vehicleId}`}
-                          >
-                            {booking.assignment.vehicle}
-                          </Link>
-                        </>
-                      ) : booking.booking === "Confirmed" ? (
-                        "Unassigned"
-                      ) : (
-                        "Not eligible"
-                      )}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Waste configuration</dt>
-                    <dd>{booking.configuration}</dd>
-                  </div>
-                  <div>
-                    <dt>Service arrangement</dt>
-                    <dd>{booking.arrangement}</dd>
-                  </div>
-                  {booking.washing && (
+                )}
+              </dl>
+              {booking.booking === "Needs resolution" && (
+                <p className="inline-note">
+                  <strong>Service resolution required.</strong> Payment
+                  received; collection is not confirmed.
+                </p>
+              )}
+              {booking.subscriptionId && (
+                <p>
+                  <Link to={`/subscriptions/${booking.subscriptionId}`}>
+                    Subscription and entitlement {booking.entitlementId}
+                  </Link>{" "}
+                  · Covered collection · No new pay-as-you-go charge
+                </p>
+              )}
+            </BookingPanel>
+            <BookingPanel title="Customer and location" icon="users">
+              <h3 className="customer-name">{booking.customer}</h3>
+              <p>{booking.location.address}</p>
+              <p className="secondary">{area(booking.location)}</p>
+              {booking.location.instructions && (
+                <p className="location-instructions">
+                  {booking.location.instructions}
+                </p>
+              )}
+              {sourceRecord && (
+                <Link
+                  className="booking-text-action"
+                  to={`/customers/${sourceRecord.customerId}`}
+                >
+                  Customer account <Icon name="arrow" />
+                </Link>
+              )}
+              <Button
+                className="full-width"
+                onClick={() => setSavedLocation(true)}
+              >
+                <Icon name="pin" />
+                View saved location
+              </Button>
+            </BookingPanel>
+            <BookingPanel title="Washing & bin return" icon="bin">
+              <dl className="detail-list">
+                {booking.washing ? (
+                  <>
                     <div>
-                      <dt>Physical bin custody</dt>
-                      <dd>
-                        {binView(business, booking.washing.binId)?.custody}
-                      </dd>
+                      <dt>Washing job</dt>
                       <dd>
                         <Link to={`/washing/${booking.washing.binId}`}>
-                          Open linked washing job
-                        </Link>{" "}
-                        <Link
-                          to={`/returns/${business.bins.find((b) => b.binId === booking.washing?.binId)?.id}`}
-                        >
-                          Open return obligation
+                          {booking.washing.binId} · {booking.washing.state}
                         </Link>
                       </dd>
                     </div>
-                  )}
-                  {booking.washing && (
-                    <>
-                      <div className="divided">
-                        <dt>{booking.washing.binId}</dt>
-                        <dd>{booking.washing.state}</dd>
-                      </div>
-                      <div>
-                        <dt>Temporary replacement</dt>
-                        <dd>{booking.washing.temporary}</dd>
-                      </div>
-                      <div>
-                        <dt>Original return</dt>
-                        <dd>{booking.washing.originalReturn}</dd>
-                      </div>
-                    </>
-                  )}
+                    <div>
+                      <dt>Original return</dt>
+                      <dd>
+                        <BookingReturn booking={booking} />
+                        <small>
+                          <Link
+                            to={`/returns/${business.bins.find((b) => b.binId === booking.washing?.binId)?.id}`}
+                          >
+                            Open return obligation
+                          </Link>
+                        </small>
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Temporary replacement</dt>
+                      <dd>{booking.washing.temporary}</dd>
+                    </div>
+                  </>
+                ) : (
                   <div>
-                    <dt>Pickup media</dt>
-                    <dd>{booking.media}</dd>
+                    <dt>Washing job</dt>
+                    <dd>Not selected</dd>
                   </div>
-                </dl>
-                {booking.booking === "Needs resolution" && (
-                  <p className="inline-note">
-                    <strong>Service resolution required.</strong> Payment
-                    received; collection is not confirmed.
-                  </p>
                 )}
-              </Card>
-              <Card title="Changes">
-                <div className="change-actions">
-                  <Button
-                    disabled
-                    title="Change review is outside this milestone"
-                  >
-                    Review change · Unavailable
-                  </Button>
-                  <Button
-                    variant="quiet"
-                    disabled
-                    title="Cancellation review is outside this milestone"
-                  >
-                    Review cancellation · Unavailable
-                  </Button>
+                <div>
+                  <dt>Pickup media</dt>
+                  <dd>
+                    {booking.media}
+                    <small>{mediaCleanupSummary(business, booking.id)}</small>
+                  </dd>
                 </div>
-              </Card>
-            </div>
-            <div className="detail-column">
-              <Card title="Customer and location">
-                <h3 className="customer-name">{booking.customer}</h3>
-                <p>{booking.location.address}</p>
-                <p className="secondary">{area(booking.location)}</p>
-                {booking.location.instructions && (
-                  <p className="location-instructions">
-                    {booking.location.instructions}
-                  </p>
-                )}
-                <Button
-                  className="full-width"
-                  onClick={() => setSavedLocation(true)}
+              </dl>
+            </BookingPanel>
+            <Price booking={booking} />
+            <BookingActivity booking={booking} />
+            <BookingPanel title="Actions" icon="truck">
+              <div className="booking-operations">
+                <Link
+                  className="button primary"
+                  to={`/dispatch?booking=${booking.id}`}
                 >
-                  View saved location
-                </Button>
-              </Card>
-              <Price booking={booking} />
-              <Card title="Historical configuration">
-                <p>
-                  Pricing reference:{" "}
-                  {booking.pricingReference ??
-                    "Not recorded in the accepted source"}
-                </p>
-                {booking.pricingReference && (
-                  <Link to={`/pricing/${booking.pricingReference}`}>
-                    Inspect preserved pricing reference
-                  </Link>
-                )}
-                {booking.planDefinitionId && (
-                  <p>
-                    <Link to={`/plans/${booking.planDefinitionId}`}>
-                      Inspect original service definition
+                  <Icon name="truck" />
+                  {booking.assignment ? "Inspect dispatch" : "Assign work"}
+                </Link>
+                {booking.assignment && (
+                  <ReassignCollection bookingId={booking.id} />
+                )}{" "}
+                {booking.areaId && (
+                  <>
+                    <Link
+                      className="button secondary"
+                      to={`/calendar?area=${booking.areaId}&date=${booking.date}`}
+                    >
+                      <Icon name="calendar" />
+                      Service calendar
                     </Link>
-                  </p>
+                    <Link
+                      className="booking-text-action"
+                      to={`/areas/${booking.areaId}`}
+                    >
+                      Area details <Icon name="arrow" />
+                    </Link>
+                  </>
                 )}
-                <p className="small secondary">
-                  The recorded amount, service and dates are accepted snapshots.
-                  New drafts do not recalculate them.
+                {booking.acceptedLocation &&
+                  (booking.acceptedLocation.community !==
+                    booking.location.community ||
+                    booking.acceptedLocation.subarea !==
+                      booking.location.subarea) && (
+                    <p>Accepted location: {area(booking.acceptedLocation)}</p>
+                  )}
+              </div>
+            </BookingPanel>
+            <BookingPanel title="Historical configuration" icon="tag">
+              <p>
+                Pricing reference:{" "}
+                {booking.pricingReference ??
+                  "Not recorded in the accepted source"}
+              </p>
+              {booking.pricingReference && (
+                <Link to={`/pricing/${booking.pricingReference}`}>
+                  Inspect preserved pricing reference
+                </Link>
+              )}
+              {booking.planDefinitionId && (
+                <p>
+                  <Link to={`/plans/${booking.planDefinitionId}`}>
+                    Inspect original service definition
+                  </Link>
                 </p>
-              </Card>
-            </div>
+              )}
+              <p className="small secondary">
+                The recorded amount, service and dates are accepted snapshots.
+                New drafts do not recalculate them.
+              </p>
+            </BookingPanel>
+            <BookingPanel title="Changes" icon="repeat">
+              <div className="change-actions">
+                <Button
+                  disabled
+                  title="Change review is outside this milestone"
+                >
+                  Review change · Unavailable
+                </Button>
+                <Button
+                  variant="quiet"
+                  disabled
+                  title="Cancellation review is outside this milestone"
+                >
+                  Review cancellation · Unavailable
+                </Button>
+              </div>
+            </BookingPanel>
           </div>
         ) : tab === "Payment" ? (
           <div className="details-grid">
@@ -357,7 +409,7 @@ export default function BookingDetails() {
           </div>
         ) : (
           <Card title="Booking history">
-            <AssignmentHistory bookingId={booking.id}/>
+            <AssignmentHistory bookingId={booking.id} />
             <ol className="history-list">
               {booking.history.map((event) => (
                 <li key={event.time}>
@@ -394,7 +446,7 @@ export default function BookingDetails() {
           </dl>
         </Dialog>
       )}
-    </>
+    </div>
   );
 }
 function Price({ booking }: { booking: import("@dumpiit/domain").Booking }) {

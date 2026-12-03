@@ -1,10 +1,12 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { returnAma } from "./bin-helpers";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
 import { legacySnapshot } from "../src/test/legacy";
 const output = path.resolve(
-    "../../docs/evidence/admin-frontend-acceptance-v02",
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+      "../../docs/evidence/admin-frontend-acceptance-v02",
   ),
   key = "dumpiit.admin.synthetic.v1";
 test.use({ storageState: { cookies: [], origins: [] } });
@@ -493,7 +495,7 @@ test("safe v2 migration retains saved assignment/pricing draft and writes v6 onl
     page.getByLabel("collection Medium rate (GHS)", { exact: true }),
   ).toHaveValue("23.00");
   await page.goto("/bookings/COL-B01-03");
-  await expect(page.locator(".detail-list")).toContainText("Yaw Owusu");
+  await expect(page.getByRole("tabpanel")).toContainText("Yaw Owusu");
   await expect(page.getByText("GH₵42.00", { exact: true })).toBeVisible();
   await page.goto("/drivers/DRV-007");
   await page
@@ -601,6 +603,3 @@ test("all six primaries are usable at 1024px with working lists and no page over
   await expect(page.getByRole("row")).toHaveCount(2);
   expect(errors).toEqual([]);
 });
-
-
-

@@ -1,0 +1,132 @@
+/* Shared Admin interaction roles. Layout, data and ordinary inline links stay
+   with their existing owners; only named controls opt out of link underlines. */
+:root {
+  --interaction-duration: 140ms;
+  --interaction-easing: ease-out;
+  --interaction-card-hover: #26272e;
+  --interaction-card-border: #63656c;
+}
+
+a:is(.button, .nav-item, .metric, .open-link),
+.dashboard-reference
+  a:is(
+    .dashboard-source-link,
+    .dashboard-resource,
+    .dashboard-dispatch-action,
+    .dashboard-attention-link,
+    .dashboard-customer
+  ),
+.dashboard-reference
+  :is(.dashboard-context-links, .dashboard-ready-list, .dashboard-activity li)
+  > a,
+.dashboard-source-tile h3 > a {
+  text-decoration: none;
+}
+
+:is(
+  .button,
+  .open-link,
+  .sidebar-brand,
+  .admin-nav-link,
+  .sidebar-account,
+  .catalogue-artwork,
+  a.metric,
+  a.dashboard-resource,
+  .dashboard-context-links a,
+  .dashboard-dispatch-action,
+  .dashboard-ready-list > a,
+  .dashboard-attention-link
+) {
+  transition:
+    background-color var(--interaction-duration) var(--interaction-easing),
+    border-color var(--interaction-duration) var(--interaction-easing),
+    color var(--interaction-duration) var(--interaction-easing);
+}
+
+:is(
+  .dashboard-source-link,
+  .dashboard-customer,
+  .dashboard-activity li > a,
+  .dashboard-source-tile h3 > a
+) {
+  transition: color var(--interaction-duration) var(--interaction-easing);
+}
+
+@media (hover: hover) {
+  a.metric:not(.dashboard-kpi-featured):hover,
+  .dashboard-reference a.dashboard-resource:hover {
+    background: var(--interaction-card-hover);
+    border-color: var(--interaction-card-border);
+  }
+
+  a.button.secondary:not(
+      [aria-current="page"],
+      [aria-pressed="true"],
+      [aria-disabled="true"],
+      [aria-busy="true"]
+    ):hover,
+  button.button.secondary:not(
+      :disabled,
+      [aria-pressed="true"],
+      [aria-busy="true"]
+    ):hover {
+    background: #333942;
+  }
+  .button.quiet:not(
+      :disabled,
+      [aria-disabled="true"],
+      [aria-busy="true"]
+    ):hover {
+    background: var(--hover);
+  }
+  .dashboard-reference .dashboard-dispatch-action:hover {
+    background: #e2f7ae;
+  }
+  .dashboard-reference .dashboard-context-links > a:hover,
+  .dashboard-reference .dashboard-ready-list > a:hover,
+  .dashboard-reference .dashboard-attention-link:hover,
+  .open-link:hover {
+    background: var(--interaction-card-hover);
+  }
+  :is(
+    .dashboard-source-link,
+    .dashboard-customer,
+    .dashboard-activity li > a,
+    .dashboard-source-tile h3 > a,
+    .open-link
+  ):hover {
+    color: var(--focus);
+  }
+}
+
+/* The brand label occupies the clear strip below the topbar, rather than
+   covering Search. Destination/account labels retain their full-size portal. */
+.sidebar-label-tooltip[data-placement="brand"] {
+  transform: none;
+  padding: 2px 10px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    .button,
+    .open-link,
+    .sidebar-brand,
+    .admin-nav-link,
+    .sidebar-account,
+    .catalogue-artwork,
+    a.metric,
+    a.dashboard-resource,
+    .dashboard-context-links a,
+    .dashboard-dispatch-action,
+    .dashboard-ready-list > a,
+    .dashboard-attention-link,
+    .dashboard-source-link,
+    .dashboard-customer,
+    .dashboard-activity li > a,
+    .dashboard-source-tile h3 > a
+  ) {
+    transition: none;
+  }
+}

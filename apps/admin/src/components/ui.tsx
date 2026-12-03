@@ -59,7 +59,11 @@ export function Icon({
     | "wallet"
     | "box"
     | "fuel"
-    | "help";
+    | "help"
+    | "arrow"
+    | "check"
+    | "grid"
+    | "list";
 }) {
   const paths = {
     home: "M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9",
@@ -83,6 +87,10 @@ export function Icon({
     box: "m3 7 9-4 9 4v11l-9 4-9-4V7Zm0 0 9 4 9-4M12 11v11M7 5l9 4",
     fuel: "M3 21V4h10v17M1 21h14M5 7h6v5H5V7ZM13 13h3v5a2 2 0 0 0 4 0V8l-3-3M18 6v4h2",
     help: "M9 8a3 3 0 0 1 6 0c0 3-3 2-3 5M12 17v.01M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0",
+    arrow: "M5 12h14m-6-6 6 6-6 6",
+    check: "m5 12 4 4L19 6",
+    grid: "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z",
+    list: "M8 5h13M8 12h13M8 19h13M3 5h.01M3 12h.01M3 19h.01",
   };
   return (
     <svg
@@ -105,10 +113,12 @@ export function Dialog({
   title,
   children,
   onClose,
+  className = "",
 }: {
   title: string;
   children: ReactNode;
   onClose: () => void;
+  className?: string;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -134,7 +144,25 @@ export function Dialog({
   return createPortal(
     <dialog
       ref={ref}
+      className={className}
       aria-labelledby={id}
+      onKeyDown={(event) => {
+        if (event.key !== "Tab") return;
+        const focusable = [
+          ...event.currentTarget.querySelectorAll<HTMLElement>(
+            'button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex="0"]',
+          ),
+        ].filter((element) => element.getClientRects().length > 0);
+        const first = focusable[0],
+          last = focusable.at(-1);
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first?.focus();
+        }
+      }}
       onCancel={(event) => {
         event.preventDefault();
         onClose();

@@ -1,8 +1,10 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
 const output = path.resolve(
-  "../../docs/evidence/admin-frontend-acceptance-v02",
+  evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+    "../../docs/evidence/admin-frontend-acceptance-v02",
 );
 const key = "dumpiit.admin.synthetic.v1";
 test.use({ storageState: { cookies: [], origins: [] } });
@@ -71,7 +73,7 @@ test("Journey A: coverage configuration survives reopening and browser refresh",
     .getByRole("link", { name: "Open booking COL-B01-03", exact: true })
     .click();
   await expect(page.getByText("GH₵42.00")).toBeVisible();
-  await expect(page.locator(".detail-list")).toContainText(
+  await expect(page.getByRole("tabpanel")).toContainText(
     "15 Feb 2027 · 09:00–12:00",
   );
 });
@@ -120,8 +122,8 @@ test("Journey B/C/E: calendar derives reservations and blocks invalid capacity o
     .getByRole("link", { name: "Open booking COL-B01-03", exact: true })
     .click();
   await expect(page.getByText("GH₵42.00")).toBeVisible();
-  await expect(page.locator(".detail-list")).toContainText("Not started");
-  await expect(page.locator(".detail-list")).toContainText(
+  await expect(page.getByRole("tabpanel")).toContainText("Not started");
+  await expect(page.getByRole("tabpanel")).toContainText(
     "15 Feb 2027 · 09:00–12:00",
   );
   await page
@@ -188,9 +190,9 @@ test("Journey D: area/calendar context connects to dispatch and all accepted sta
   await expect(
     page.locator(".metric").filter({ hasText: "Unassigned" }),
   ).toContainText("1");
-  await expect(page.locator(".table-context")).toContainText(
-    "5 / 5 collection reservations",
-  );
+  await expect(
+    page.getByText("5 / 5 collection reservations", { exact: false }),
+  ).toBeVisible();
   await page
     .getByRole("link", { name: "Service calendar", exact: true })
     .click();
@@ -388,6 +390,3 @@ test("A09–A11 remain usable at 1024px with keyboard-accessible forms and bound
   ).toBeFocused();
   expect(errors).toEqual([]);
 });
-
-
-

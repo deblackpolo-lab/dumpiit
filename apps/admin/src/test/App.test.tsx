@@ -56,11 +56,15 @@ describe("A01–A03 connected frontend", () => {
   });
   it("filters eligible bookings, then exposes recoverable empty search", async () => {
     const user = start("/bookings");
-    await screen.findByRole("table");
+    await screen.findByRole("list", { name: "Bookings worklist" });
     await user.click(
       screen.getByRole("button", { name: "Review eligible work" }),
     );
-    expect(screen.getAllByRole("row")).toHaveLength(3);
+    expect(
+      within(
+        screen.getByRole("list", { name: "Bookings worklist" }),
+      ).getAllByRole("listitem"),
+    ).toHaveLength(2);
     expect(
       screen.queryByRole("link", { name: "Open Kojo Addy booking" }),
     ).not.toBeInTheDocument();
@@ -72,11 +76,15 @@ describe("A01–A03 connected frontend", () => {
       screen.getByRole("heading", { name: "No bookings found" }),
     ).toBeVisible();
     await user.click(screen.getByRole("button", { name: "Clear filters" }));
-    expect(screen.getAllByRole("row")).toHaveLength(7);
+    expect(
+      within(
+        screen.getByRole("list", { name: "Bookings worklist" }),
+      ).getAllByRole("listitem"),
+    ).toHaveLength(6);
   });
   it("resumes the exact detail route and original list context after session expiry", async () => {
     const user = start("/bookings?q=Adjoa");
-    await screen.findByRole("table");
+    await screen.findByRole("list", { name: "Bookings worklist" });
     await user.click(
       screen.getByRole("link", { name: "Open Adjoa Asare booking" }),
     );
@@ -105,7 +113,7 @@ describe("A01–A03 connected frontend", () => {
   });
   it("shows refresh errors without losing accepted rows; retry restores them", async () => {
     const user = start("/bookings");
-    await screen.findByRole("table");
+    await screen.findByRole("list", { name: "Bookings worklist" });
     const dialog = await account(user);
     await user.selectOptions(
       within(dialog).getByLabelText("Preview state"),
@@ -117,12 +125,18 @@ describe("A01–A03 connected frontend", () => {
     expect(screen.getByRole("alert")).toHaveTextContent(
       "last loaded sample records",
     );
-    expect(screen.getAllByRole("row")).toHaveLength(7);
+    expect(
+      within(
+        screen.getByRole("list", { name: "Bookings worklist" }),
+      ).getAllByRole("listitem"),
+    ).toHaveLength(6);
     await user.click(screen.getByRole("button", { name: "Retry" }));
     expect(
       screen.getByRole("status", { name: "Loading sample records" }),
     ).toBeVisible();
-    expect(await screen.findByRole("table")).toBeVisible();
+    expect(
+      await screen.findByRole("list", { name: "Bookings worklist" }),
+    ).toBeVisible();
     expect(screen.queryByRole("alert")).not.toBeInTheDocument();
   });
   it("denies simulated booking access and restores the same route", async () => {
@@ -146,7 +160,7 @@ describe("A01–A03 connected frontend", () => {
   it("contains render failures and retains the fixture on recovery", async () => {
     vi.spyOn(console, "error").mockImplementation(() => {});
     const user = start("/bookings");
-    await screen.findByRole("table");
+    await screen.findByRole("list", { name: "Bookings worklist" });
     const dialog = await account(user);
     await user.selectOptions(
       within(dialog).getByLabelText("Preview state"),
@@ -159,8 +173,14 @@ describe("A01–A03 connected frontend", () => {
       screen.getByRole("heading", { name: "This view could not be displayed" }),
     ).toBeVisible();
     await user.click(screen.getByRole("button", { name: "Reload view" }));
-    expect(await screen.findByRole("table")).toBeVisible();
-    expect(screen.getAllByRole("row")).toHaveLength(7);
+    expect(
+      await screen.findByRole("list", { name: "Bookings worklist" }),
+    ).toBeVisible();
+    expect(
+      within(
+        screen.getByRole("list", { name: "Bookings worklist" }),
+      ).getAllByRole("listitem"),
+    ).toHaveLength(6);
   });
   it("switches details tabs with the keyboard and preserves real selected values", async () => {
     const user = start("/bookings/COL-B01-04");

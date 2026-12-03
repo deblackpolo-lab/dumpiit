@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
@@ -5,7 +6,7 @@ import { seedBusiness } from "../src/data/seed";
 import { legacySnapshot } from "../src/test/legacy";
 import { returnAma } from "./bin-helpers";
 const output = path.resolve(
-    "../../docs/evidence/admin-frontend-acceptance-v02",
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ?? "../../docs/evidence/admin-frontend-acceptance-v02",
   ),
   key = "dumpiit.admin.synthetic.v1";
 test.use({ storageState: { cookies: [], origins: [] } });

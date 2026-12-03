@@ -1,9 +1,11 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
 import { legacySnapshot } from "../src/test/legacy";
 const output = path.resolve(
-    "../../docs/evidence/admin-frontend-acceptance-v02",
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+      "../../docs/evidence/admin-frontend-acceptance-v02",
   ),
   key = "dumpiit.admin.synthetic.v1";
 test.use({ storageState: { cookies: [], origins: [] } });
@@ -45,7 +47,7 @@ test("Journey A: catalogue draft validation, persistence and original usage", as
     .fill("Synthetic proposal only; eligibility unresolved.");
   await save(page, "Review service draft");
   await expect(
-    page.getByRole("row").filter({ hasText: "Test-only service" }),
+    page.getByRole("article", { name: "Test-only service", exact: true }),
   ).toContainText("Draft");
   await page.goto("/");
   await page
@@ -53,7 +55,7 @@ test("Journey A: catalogue draft validation, persistence and original usage", as
     .click();
   await page.reload();
   await expect(
-    page.getByRole("row").filter({ hasText: "Test-only service" }),
+    page.getByRole("article", { name: "Test-only service", exact: true }),
   ).toContainText("Unresolved");
   await page
     .getByRole("button", { name: "Open Test-only service", exact: true })
@@ -75,7 +77,10 @@ test("Journey A: catalogue draft validation, persistence and original usage", as
     .fill("Washing revision fixture");
   await save(page, "Review service draft");
   await expect(
-    page.getByRole("row").filter({ hasText: "Washing revision fixture" }),
+    page.getByRole("article", {
+      name: "Washing revision fixture",
+      exact: true,
+    }),
   ).toContainText("Revision of SVC-WASH");
   await shot(page, "A12-catalogue-drafts.png");
 });
@@ -200,15 +205,9 @@ test("Journey C/G: pricing successor comparison preserves source version and GH�
   await page.goto("/");
   await expect(
     page
-      .locator("section")
-      .filter({
-        has: page.getByRole("heading", {
-          name: "Financial snapshot",
-          exact: true,
-        }),
-      })
-      .getByText("GH₵82.00", { exact: true }),
-  ).toBeVisible();
+      .getByRole("region", { name: "Settlement summary", exact: true })
+      .locator("strong"),
+  ).toHaveText("GH₵82.00");
 });
 test("Journey D/E: exact components, quantities, washing and temporary rubbish inclusion", async ({
   page,
@@ -394,7 +393,7 @@ test("v1 migration preserves an accepted assignment, area change and price throu
     raw,
   );
   await page.goto("/bookings/COL-B01-03");
-  await expect(page.locator(".detail-list")).toContainText("Yaw Owusu");
+  await expect(page.getByRole("tabpanel")).toContainText("Yaw Owusu");
   await expect(page.getByText("GH₵42.00", { exact: true })).toBeVisible();
   await expect(
     page.getByText("Accepted location: Spintex / Baatsona", { exact: true }),
@@ -473,6 +472,3 @@ test("A12–A17 remain usable at 1024px and preserve local artwork", async ({
   }
   expect(errors).toEqual([]);
 });
-
-
-

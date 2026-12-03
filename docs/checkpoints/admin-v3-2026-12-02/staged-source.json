@@ -1,0 +1,973 @@
+{
+  "time": "2026-12-03T00:40:30.709Z",
+  "parent": "6244ececd5a29c5d4fdb849015a12375ae17b1c7",
+  "indexSourceFiles": 155,
+  "files": {
+    "apps/admin/e2e/acceptance-register.ts": {
+      "blob": "53e33f83589df6b71f85c2084f5b07d6c81c711a",
+      "sha256": "3d12a11ad843b0d6253d336ed57d2a59819c150fd39ca460dfc05306387d99df",
+      "bytes": 1659
+    },
+    "apps/admin/e2e/acceptance.spec.ts": {
+      "blob": "d304e60eba7ea90923e4395969743fdeaca816e9",
+      "sha256": "e9bf6417b3642c0c8bd3a37d4fe9f156ff627a2a67758b678043d8fa9370136f",
+      "bytes": 18526
+    },
+    "apps/admin/e2e/admin-v2-pilot.spec.ts": {
+      "blob": "0cca4ff616f50a3d9e34112b276cb439d4677003",
+      "sha256": "6aed1c9799af044c15768f84a72dc2fd54e5585a839416dea7412f8be6cc7027",
+      "bytes": 12816
+    },
+    "apps/admin/e2e/admin.spec.ts": {
+      "blob": "59c1707b09e656c7806e378ab6f3e1b00760eed7",
+      "sha256": "603297063c43593bb2d38f5078fe610329a229f461342df323f10f7cb7a16f39",
+      "bytes": 11844
+    },
+    "apps/admin/e2e/administration.spec.ts": {
+      "blob": "1833d3c71f596f07b42ba4141e98d2dc9362514a",
+      "sha256": "e1ebfc705eaeb6d329c05202fcf9ab53fafa683d9512266f2926307b724c00fb",
+      "bytes": 39769
+    },
+    "apps/admin/e2e/areas.spec.ts": {
+      "blob": "0db9858c1ac4a32b6d20198a8e6957358730af2e",
+      "sha256": "bc45950e1017f956a9ea5a3f8ffc8aa7b3b3605887ef76e016c5096407364984",
+      "bytes": 15151
+    },
+    "apps/admin/e2e/bin-helpers.ts": {
+      "blob": "46d0922f487eb0a4da28f34afbb2c117b85a0168",
+      "sha256": "7be036ed3a4ffa99f33710e8db085939b8a01018431c1bcc3c605335b2a4a05f",
+      "bytes": 1177
+    },
+    "apps/admin/e2e/bins.spec.ts": {
+      "blob": "69a7be08b9dbc735bdd19a9398fc206ef352e62b",
+      "sha256": "7f1f50f7f32d4c56d6d65a5642b92a07c0ce18b750882f753858495cbeb6ec61",
+      "bytes": 28195
+    },
+    "apps/admin/e2e/bookings-v3.spec.ts": {
+      "blob": "1098291e2f2562853f91ec4967909f5a6dd3b1cf",
+      "sha256": "0bca6190af45dd8297c9a6c3a457993005153a34cc034b5434e409cd2e6d133a",
+      "bytes": 10780
+    },
+    "apps/admin/e2e/dashboard-reference.spec.ts": {
+      "blob": "70069f386e9edeff978ae5ccb0868ea6a9906106",
+      "sha256": "5639a52451dbb486f8e5bf78be32d84b57456a1ccf08660931ba40eb05dcee12",
+      "bytes": 15967
+    },
+    "apps/admin/e2e/dispatch-v3-fidelity.spec.ts": {
+      "blob": "1565146c9fb2e140e19bd1d033b86db7642abc94",
+      "sha256": "483137da0ce5bc14619f5e1126bbdb81a7a58d40e62a952537e8d31a55834573",
+      "bytes": 5883
+    },
+    "apps/admin/e2e/dispatch-v3.spec.ts": {
+      "blob": "f25af24230aa0c8e479f64344d6d0e9e2fdce2a3",
+      "sha256": "7da17270278f84dd16b5eb596a75c74ffac71773bcd3e6ceb4e26029f9f15537",
+      "bytes": 8192
+    },
+    "apps/admin/e2e/evidence.ts": {
+      "blob": "bc8992c258f5d4abf10cf0c6094844b75986d531",
+      "sha256": "ed89d3f17a4824469a3be5e11b239f83b770f369320d5d5e2d8f7e1494857566",
+      "bytes": 440
+    },
+    "apps/admin/e2e/finance.spec.ts": {
+      "blob": "73894c4a20e81e587855b70925579f8de03cfe96",
+      "sha256": "34664f9699d16d12cd22d73667782fca7b341ea5ec5bd4703601e7d8159a9285",
+      "bytes": 25883
+    },
+    "apps/admin/e2e/fuel.spec.ts": {
+      "blob": "bd1d4e6b2ff1e9890508a85974bff7f20866d720",
+      "sha256": "5146f2b093cdbddafee3b06dc0dd9ef77a028354736ad6971d053eb96eabe90f",
+      "bytes": 31813
+    },
+    "apps/admin/e2e/interactions.spec.ts": {
+      "blob": "a1730148526cd9cf0b67ad5ab3a904936da587f9",
+      "sha256": "041ef7dbe7e6436aa60f0a79057b8021ee7794d4465a36d04d45ed0a238b3132",
+      "bytes": 9572
+    },
+    "apps/admin/e2e/inventory.spec.ts": {
+      "blob": "f62c656d5d06939499e2ea49044ab41ab61be8cc",
+      "sha256": "98963bab8d2c370f771fe547b78baeadd66c3ab2f712256a38449ad32576b052",
+      "bytes": 29750
+    },
+    "apps/admin/e2e/operations.spec.ts": {
+      "blob": "643716f9d7723a7920e0a9c65e3295a7435fe3dc",
+      "sha256": "1a0ba87291e1671f99b88e16da0ea2bf1987d4f163f3ffc3000ec8d1522a9b9d",
+      "bytes": 20570
+    },
+    "apps/admin/e2e/people.spec.ts": {
+      "blob": "7bdee61468f4628ea9dfc2d7c7d19d33f42a879f",
+      "sha256": "02183a793b859f4002617a195b609c625a598fb96db0821062ba62f03f067bfb",
+      "bytes": 23811
+    },
+    "apps/admin/e2e/pricing.spec.ts": {
+      "blob": "d2b1b5c71f7d3f0a7d371cfc7550e33091ddb60b",
+      "sha256": "a19576893c9505a501053e053dc49b99b9f09c7db3e0125655a593126fc0896f",
+      "bytes": 19301
+    },
+    "apps/admin/e2e/purchasing.spec.ts": {
+      "blob": "759212b55d29d0178c77f90f98a23020e84d5f3b",
+      "sha256": "bc47454685595d421e7789f065b957b2669bfec179213a554e422fa971bf2f8d",
+      "bytes": 28171
+    },
+    "apps/admin/e2e/reporting.spec.ts": {
+      "blob": "a46790e458455f879a192570428ded3b75348605",
+      "sha256": "9bb479a03561fbfee4ed93814100b7076105ebd0449126668d9abb91db196c8f",
+      "bytes": 24738
+    },
+    "apps/admin/e2e/routing-workflows.spec.ts": {
+      "blob": "9a7e01b945b2388e7872fe41703551fc3525454d",
+      "sha256": "9458a4d504ab69dd49ec79ab21252baab0b10a33946d004761ae1e5446efd5a5",
+      "bytes": 26685
+    },
+    "apps/admin/e2e/sidebar.spec.ts": {
+      "blob": "132bc7bd4e1e1ff4d0415094f504e9e056094a7d",
+      "sha256": "3bd060cfd1b0bba481efd4fb203288fc978b9cffb93c4552622c6f9acff394f8",
+      "bytes": 13529
+    },
+    "apps/admin/e2e/support.spec.ts": {
+      "blob": "b9f974e6bb2b7a278a6454d9495b7b9c8f12be3c",
+      "sha256": "ed0dcafdd15d1cb57d350169998798e3bff2acbc68b5ea319c85b1deb9c22f20",
+      "bytes": 39771
+    },
+    "apps/admin/e2e/topbar.spec.ts": {
+      "blob": "c470f8189c8a3832aebfc8f0b8424bdc38fa9ad7",
+      "sha256": "a5d0348172bb3c3531ffd11ba7b53ec2547807d585111640267ce2995aadca0e",
+      "bytes": 11263
+    },
+    "apps/admin/e2e/treasury.spec.ts": {
+      "blob": "334292b1ff5fc03c952b382b20708e0e0e5cdc47",
+      "sha256": "4d3db5aa62b87e2342efea248e792e943276b465a2b2c78f9566c3d21b58aa73",
+      "bytes": 26809
+    },
+    "apps/admin/e2e/workforce.spec.ts": {
+      "blob": "4fb3b73fd8b3e14b00df027b880b9819848ea14d",
+      "sha256": "253e86b0e5343006a48c9098523cd35e24bcb47208c9a7fcec0c86c56a6ec19b",
+      "bytes": 24441
+    },
+    "apps/admin/eslint.config.js": {
+      "blob": "e0cde81ad4c36e1031d6dac35aa5fe00c601d06b",
+      "sha256": "1864198deafb76b8defc3ff17a46bc7f221c202cccb508a0d1eeaf138a56c98c",
+      "bytes": 765
+    },
+    "apps/admin/index.html": {
+      "blob": "2eb43f2d2b542f6959ff42249dd3dd3a17a72a09",
+      "sha256": "eced72aaa81ab1c7c792c7e2d89b538014b6e1c1399a48c36d104e143aa150dd",
+      "bytes": 351
+    },
+    "apps/admin/package.json": {
+      "blob": "ee64372720816e72c4a553390c69c1e2f8324788",
+      "sha256": "27f939cc271f4a70f73173463b1d7946ccdfd735ae02eddc96e08e4a23002351",
+      "bytes": 1119
+    },
+    "apps/admin/playwright.checkpoint.config.ts": {
+      "blob": "50ed218dbbad47973de4bd4e356573abc70ceefc",
+      "sha256": "8404228f6775be91f2d4e9a848320cec865f5a85edd33d0572a1c7a6a20f4bd2",
+      "bytes": 650
+    },
+    "apps/admin/playwright.config.ts": {
+      "blob": "df2d0a5d0f2ab626c4909fe8b7a3042ec63a62f7",
+      "sha256": "a2af0a8448dc8b000b118f89996764f5386201f97888101909eb9255b55a6fc3",
+      "bytes": 780
+    },
+    "apps/admin/public/assets/catalogue/box-truck.png": {
+      "blob": "8fdcea557c806908fe2a0baa706c20eabc10c7c7",
+      "sha256": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9",
+      "bytes": 1717097
+    },
+    "apps/admin/public/assets/catalogue/large.png": {
+      "blob": "f73b0ee17b035905f7f0e0d854cc9fe121b364a6",
+      "sha256": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc",
+      "bytes": 1615280
+    },
+    "apps/admin/public/assets/catalogue/medium.png": {
+      "blob": "7d110a74bb9c338f3560ccd397c313d164135ec2",
+      "sha256": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2",
+      "bytes": 1193978
+    },
+    "apps/admin/public/assets/catalogue/open-bed-truck.png": {
+      "blob": "8ade983d8d65340083d416fee64204021f1880f7",
+      "sha256": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a",
+      "bytes": 1510035
+    },
+    "apps/admin/public/assets/catalogue/small.png": {
+      "blob": "c18c19e2bc3433517d60bfcb164614367a14d0bc",
+      "sha256": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea",
+      "bytes": 982712
+    },
+    "apps/admin/public/fonts/OFL-Inter.txt": {
+      "blob": "21f6aff961064c2e429f570995e446bcdd555422",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "bytes": 4377
+    },
+    "apps/admin/public/fonts/inter-latin-ext.woff2": {
+      "blob": "57da6f8d46e2e42d0fd7d8b1d69d39b3b5fda6d4",
+      "sha256": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2",
+      "bytes": 85272
+    },
+    "apps/admin/public/fonts/inter-latin.woff2": {
+      "blob": "91dc3e8529921cabc74fb1dacf5253260b9c8cca",
+      "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "bytes": 48432
+    },
+    "apps/admin/scripts/acceptance-coverage.mjs": {
+      "blob": "387a02d90f25863ab05df63fa2d8a8e566c3bc1c",
+      "sha256": "8dfd92200309bf7cdc372e4deaf4edbe8bb0606b551a1fa8fcb315c829215bc4",
+      "bytes": 12095
+    },
+    "apps/admin/scripts/check-design-preservation.mjs": {
+      "blob": "0aad5bed1b0bf45e4198e957b65b48f1b5586aca",
+      "sha256": "9d3f4111b85465aba8bccac377d9bcbd3967d7082065fc44056124e712bf0f03",
+      "bytes": 1280
+    },
+    "apps/admin/scripts/prepare-checkpoint-tests.mjs": {
+      "blob": "34bc2a7b44fec3b350a0ea43f00f35e4526b9b74",
+      "sha256": "ead225eb34ecff51d64d4248cdafeea29f3fceb20a5bfcad56112e9f0109a7be",
+      "bytes": 1492
+    },
+    "apps/admin/src/App.tsx": {
+      "blob": "14be2ffd83d911f04dde1644e2462f308c93853f",
+      "sha256": "42835d2b6b1b25cb5ebc51b301c3c5545307652f2066978874c5c01cb0df2fdf",
+      "bytes": 9728
+    },
+    "apps/admin/src/admin-v2.css": {
+      "blob": "96de46ef3a11d7794087ced1f653735e022e32d5",
+      "sha256": "1c5937efa6943b1cab85664fab9d1c48504e9321e970a252bcc67737aba29cc2",
+      "bytes": 23765
+    },
+    "apps/admin/src/bookings-v3.css": {
+      "blob": "65bf99431b69eabc41920ae76fccb23e1e56aef8",
+      "sha256": "4515a5be18cad0e94a32e12fe266a4cce37e3c4a3680b43542eb6f8c174e64aa",
+      "bytes": 14753
+    },
+    "apps/admin/src/components/AreaEditor.tsx": {
+      "blob": "c6c3f2297a4173ef6cd06138254d796893dd3ce3",
+      "sha256": "dbd0f816d44d70c4a2e6b53a4261f30700643c9391237aeb5e5b112d6073ecc1",
+      "bytes": 12270
+    },
+    "apps/admin/src/components/BinOperations.tsx": {
+      "blob": "19464a83a0342018d5037ebc8b1ed544944e6d51",
+      "sha256": "e02f777a7520ad060824db38737fe2fc863752db28910ba0395839ac53bb736e",
+      "bytes": 9763
+    },
+    "apps/admin/src/components/BookingPresentation.tsx": {
+      "blob": "84f67a319fa0e578f4a32571a34309d25cafd6ca",
+      "sha256": "14aae00a6d54dbd4863c17b55a897849b066ca54f0a2c922e8f3c2f99927fd30",
+      "bytes": 6247
+    },
+    "apps/admin/src/components/Commerce.tsx": {
+      "blob": "a46ac0781776229980521443e0dd33b2ea106f19",
+      "sha256": "355ed2021eb2a21207c70858b99602215aa055a9521f22047d70c63f8db0982e",
+      "bytes": 5061
+    },
+    "apps/admin/src/components/DispatchPresentation.tsx": {
+      "blob": "6da9d3b41f1a2b6b267891564dd0f028e7d98893",
+      "sha256": "e41e03f2311cc879fde7f8e52ee052bca8b2cf20953cc40ccdd4dd37a0edbc08",
+      "bytes": 12422
+    },
+    "apps/admin/src/components/GlobalHeader.tsx": {
+      "blob": "2f55705800d4b8d9eb6154de01a52adb2dd28fff",
+      "sha256": "73ff69fa8966cdf666621b2ff40151b0b241af5ca5a5ae87ef190660017e1912",
+      "bytes": 2526
+    },
+    "apps/admin/src/components/Layout.tsx": {
+      "blob": "85494df1013914704b06a3a617818e1cb1720ce4",
+      "sha256": "b1221ea39f81f73800ab8a61e6e39b0c33541d5d8367408bdfc9116107ed4d9b",
+      "bytes": 14340
+    },
+    "apps/admin/src/components/People.tsx": {
+      "blob": "a2143c6f2f4aea7fe7f0f654437fb907c2171611",
+      "sha256": "5f85139d1a388c8f48a597c2d71e0f495dbdf5ca59bb88d27a2d801239763772",
+      "bytes": 5717
+    },
+    "apps/admin/src/components/Routing.tsx": {
+      "blob": "901d9c6cd24abcb9776e3c4ae851daa1f8a62811",
+      "sha256": "43f4c8f5f34095193627c2e7b78e90a416a2f3cfed4d9c2615c6344eb1063a4f",
+      "bytes": 16521
+    },
+    "apps/admin/src/components/Sidebar.tsx": {
+      "blob": "291b84a166d5c812090c9995cb4c08a6aae23f1b",
+      "sha256": "a4c66721e0dae6f01873d37056df35b404aa521d5a437a1c2294944e2bad498f",
+      "bytes": 10321
+    },
+    "apps/admin/src/components/Workforce.tsx": {
+      "blob": "2664d8ebc39dc42359e906e83aa3e6b28637e9f4",
+      "sha256": "f26bacdbe653ebaf8d7f99d38932d52e4bbd0f06d025e5e5fc9ca6e3cc2a9181",
+      "bytes": 6002
+    },
+    "apps/admin/src/components/operations.tsx": {
+      "blob": "c3470debbbe47dbf277ab42deaba0de25d832dbd",
+      "sha256": "1dc11787c8d79a994c74f288c8f9021d4a2d6a4d9a2dbbaadf5d3ca0445127ff",
+      "bytes": 251
+    },
+    "apps/admin/src/components/sidebarPreference.ts": {
+      "blob": "e6c8415ebf64b6b19d69a0a2c2d35428f94fb0e8",
+      "sha256": "8e755d381da08bfcafe83d8ea516baca46f858d0e9758c57ac396361e8db824d",
+      "bytes": 884
+    },
+    "apps/admin/src/components/ui.tsx": {
+      "blob": "7e23544d2df09c2221dd1843df8d427afca4652e",
+      "sha256": "630490410b4348da2ad8f5fe0071d3b5b250edfcf5a0d05fd7300b4bae36b1fa",
+      "bytes": 6182
+    },
+    "apps/admin/src/dashboard-reference.css": {
+      "blob": "34b7df1a02a25ab188d33f6f8cf32661c0c60252",
+      "sha256": "1678aab808e090053c114c8fb96aa88607e7f81c629c8a7096da828af3c50f84",
+      "bytes": 21054
+    },
+    "apps/admin/src/dashboard-v3.css": {
+      "blob": "bb07f12ab7c288b2dc979be4ecdcfd7e35ec3a60",
+      "sha256": "1b85b244deefc4edd83d4a8accaf47453ec0e6d139f639ec0236fd5305bcd045",
+      "bytes": 16889
+    },
+    "apps/admin/src/data/MockWorkspace.tsx": {
+      "blob": "1a83151a914405664534bb56bc7117391cd37a94",
+      "sha256": "ff4fe567d59ba815aff0a071dfc76af64f32936f5eee75c65c3107f71e3abbc8",
+      "bytes": 3313
+    },
+    "apps/admin/src/data/commands.ts": {
+      "blob": "a88bc8c22319dcf7537950da850e8af721f8328b",
+      "sha256": "ebd40419b981f7fc02b2992d20a03e42f3dad08ff10f2b6adf4b6da27c667c00",
+      "bytes": 2244
+    },
+    "apps/admin/src/data/commerceDraft.ts": {
+      "blob": "9736449e6c69ef7abed1777cc974cf0a8a34064d",
+      "sha256": "1ee1fd01f4cbe3897e7f2793a5165718348a399dbc43ff041bbc1f98cd430386",
+      "bytes": 799
+    },
+    "apps/admin/src/data/fixtures.ts": {
+      "blob": "3b3bb5f5edb9e2c03669c2d5d96e1ab738bd5a29",
+      "sha256": "d6252e7ff169b23582d6e905e42fe28b885993083bff5fa37a41d7e5e449991f",
+      "bytes": 4865
+    },
+    "apps/admin/src/data/persistence.ts": {
+      "blob": "98c1baa05d8a5209ec14f503fa7c58402cfde273",
+      "sha256": "a7edb3a44c9f2db24210f749b794ea1db0b99168bf9edaf50d2f93e838ec3044",
+      "bytes": 45639
+    },
+    "apps/admin/src/data/seed.ts": {
+      "blob": "340eadc49a9ce760e05657328705fd87a8b72df6",
+      "sha256": "d38822ce6e837345711ebbe99c59b4297d5961f9c28f2bc9cc391328296ba6c5",
+      "bytes": 13085
+    },
+    "apps/admin/src/data/selectors.ts": {
+      "blob": "67a8e32c0e44c0024289f784757ab99515737b93",
+      "sha256": "3ac6f1c18bd230a0dc6ca75ee11d659574cd947565c73ce72be256fe51ddb569",
+      "bytes": 3307
+    },
+    "apps/admin/src/data/store.ts": {
+      "blob": "39e79fc49479577dd10abdfe73bfc51a39513f36",
+      "sha256": "402a18bcc4781bb6aa7f04e92d54663618f5e896bca12dfd64dc3a5d09dc233e",
+      "bytes": 10368
+    },
+    "apps/admin/src/dispatch-v3.css": {
+      "blob": "807e13c394f29058d9457febe4f03245b06449f9",
+      "sha256": "bf2fcd8285209da328bf637be6782a26de0e5b3d7062c087f5250b9323fe1781",
+      "bytes": 26600
+    },
+    "apps/admin/src/global-header.css": {
+      "blob": "1e179d4f4a2119aad4c146d8550ba3c63dcdf04a",
+      "sha256": "d869ae7c514a0acab7472a19873a390e8ae40425998743cb29ed7848e1a3064a",
+      "bytes": 3942
+    },
+    "apps/admin/src/interactions.css": {
+      "blob": "fffb282a5627476953e14a6a42f5cffdf90153d7",
+      "sha256": "a1b26c3fcddeb96f6995c23cb4f98944c46599844892c3fbb7df2f5069cab7db",
+      "bytes": 3346
+    },
+    "apps/admin/src/main.tsx": {
+      "blob": "674d9f3da9a5c5764d88fbb014bf7e38ea5d2011",
+      "sha256": "103d475c5c32ee16d43a53825a77f19ea80febb68622a0811fd9b82fc178859b",
+      "bytes": 521
+    },
+    "apps/admin/src/pages/Access.tsx": {
+      "blob": "c0a9ecc8af44296e02808ce524100f114c4e7628",
+      "sha256": "d0ec3819bebe5ebddfb38dc5925e79f0cb35e338f4c1e7ae4d6425ce1aedf208",
+      "bytes": 4850
+    },
+    "apps/admin/src/pages/Administration.tsx": {
+      "blob": "f9e77229fff3ee032a9393b3a8a6404e8da7e26c",
+      "sha256": "9887213960c3f844451e9195369a7bc64f8d7bef786ceabae0cd99ca40670a19",
+      "bytes": 73522
+    },
+    "apps/admin/src/pages/Areas.tsx": {
+      "blob": "75ffa1a73d714e2bacec953907766d7dd7a08869",
+      "sha256": "d22a2af7f06919dbd6fd93f113cfca07527dd9afeee034e3b20bd02133ab23f9",
+      "bytes": 22825
+    },
+    "apps/admin/src/pages/Bins.tsx": {
+      "blob": "fce297dbe30ade818fafd545bd387c3913f06d9b",
+      "sha256": "43a0fc6e0717f9c2c4d774de533ea119a85e4310f2642a92ba2b287e9f0c797b",
+      "bytes": 36142
+    },
+    "apps/admin/src/pages/BookingDetails.tsx": {
+      "blob": "3c01705dfd837f80ba071b721071fab446a3f3ca",
+      "sha256": "a704566c6a406456b833eed0fa7a0845b64b69e2ec258e48fce65eb3f1b9e81f",
+      "bytes": 17238
+    },
+    "apps/admin/src/pages/Bookings.tsx": {
+      "blob": "69235a7e8284b68d1ba5dc6fccfb1bcec715d2c6",
+      "sha256": "9debc78da5626d6e6ea92f9b2861f61de49400b98cab5fde2326cf79d4473007",
+      "bytes": 16699
+    },
+    "apps/admin/src/pages/Catalogue.tsx": {
+      "blob": "2a07743e53b729cf7ab37c2a45f302863297d806",
+      "sha256": "1ccd80f58563283eadaa0da89665c7fd5d29ed7838496c8abd9d85da1154e055",
+      "bytes": 15831
+    },
+    "apps/admin/src/pages/Customers.tsx": {
+      "blob": "3518ec0bcdfeab2be3719f90b55b3d68dcc41f00",
+      "sha256": "a93ed794bf8f0bd83b850efb5fce9e1cf60e0cfa35afd3e81098e44e00da8446",
+      "bytes": 20721
+    },
+    "apps/admin/src/pages/Dashboard.tsx": {
+      "blob": "c230c1d4218690579b01baa00e52f8955c0ae05a",
+      "sha256": "82b3a6851148017e7be6770bb071021425a30d5ae06b59bdbf210f9876a81f69",
+      "bytes": 25907
+    },
+    "apps/admin/src/pages/Dispatch.tsx": {
+      "blob": "e4bbe719fae1f73baa5ff742a084475640fceeea",
+      "sha256": "b88d170e5ee9ce189bf2798b212afafec0b2ec4172ac92b068105ce52ec6546d",
+      "bytes": 18665
+    },
+    "apps/admin/src/pages/Drivers.tsx": {
+      "blob": "6d5301a58e5a34bfe0b70af49725c16849ee23a8",
+      "sha256": "8c2db4fc40e60853d09fb2797adce51ba048a3960ba073f5695324b85358996e",
+      "bytes": 16083
+    },
+    "apps/admin/src/pages/Employees.tsx": {
+      "blob": "8c70ed2c48f7353377d81b817c624edd59f8f7c4",
+      "sha256": "2b9c63706d3417cb0056956215da096fdcb7414855d383498782b9c9f2d18176",
+      "bytes": 15743
+    },
+    "apps/admin/src/pages/Finance.tsx": {
+      "blob": "a45477f3ae7b61b51f2da33a31af89d4bcbabd6d",
+      "sha256": "4e82853ae5f7ee2c1e6d4abab3de25ebcf375fbfb14f718b7d634b3b8302a2bd",
+      "bytes": 43120
+    },
+    "apps/admin/src/pages/Fuel.tsx": {
+      "blob": "e6bde8100feffbe891485edd4f36b7722611dbb9",
+      "sha256": "2125667060d62147a0c8485ca6c38dc66cb3d958d9fe2ffbd93ab99fdae65f9d",
+      "bytes": 46285
+    },
+    "apps/admin/src/pages/Inventory.tsx": {
+      "blob": "222380589540aefce8c3b8f4d7cea4ac18e63c3b",
+      "sha256": "267650b53d5de7b7b50be7f83fadeca8f2fb57f9f40e3bea48f34e15073f6ef5",
+      "bytes": 61711
+    },
+    "apps/admin/src/pages/Operations.tsx": {
+      "blob": "07367d534d1f883dc922c7f360655d48725b4dd1",
+      "sha256": "f565514a3ea90000077d60e46d3b5c14d8f08c9a00f2b066c4370d2e61c9264d",
+      "bytes": 17558
+    },
+    "apps/admin/src/pages/Plans.tsx": {
+      "blob": "2e22c3e85a700bf18f3b6c11bdc28c5718c15c5b",
+      "sha256": "db46fd8cf77179318b07cbef80be561b912a3bfe2d94bbb416063940652e8692",
+      "bytes": 13049
+    },
+    "apps/admin/src/pages/PricePreview.tsx": {
+      "blob": "bb59fa97648fd658af2c4c08a0d7205960078644",
+      "sha256": "386d1dcaae12457bf5b5d3422c7a253062de787f6c89087cb837c979a33c8102",
+      "bytes": 15253
+    },
+    "apps/admin/src/pages/Pricing.tsx": {
+      "blob": "808e67a4dcbc408fffd8dd11dc8333090d3b5cab",
+      "sha256": "cedf86ca3986e950c2002513b62c85d927f778bd437a28b3a21502f4d6ae57b0",
+      "bytes": 15451
+    },
+    "apps/admin/src/pages/Purchasing.tsx": {
+      "blob": "dfe1bb78794f5f4ffb1edc9cbd671af35db909ac",
+      "sha256": "c4820be195f795084f4300770f661d90f875cd6ba65da0e354620420f9e78312",
+      "bytes": 55738
+    },
+    "apps/admin/src/pages/Reporting.tsx": {
+      "blob": "345fae236db7f4f9cc782d15f3248318f6f61e4e",
+      "sha256": "555fb51b42d12bbeea65e8758fc08c575216022969460e9994d4ecf24b35d45a",
+      "bytes": 48450
+    },
+    "apps/admin/src/pages/Routes.tsx": {
+      "blob": "73262a90b21056438cf160a861204f4e0b6df397",
+      "sha256": "e745b394b6d683bd82d7c578f0a1e70f211e2522ccc55cb9f0c191c8f3406fd3",
+      "bytes": 16396
+    },
+    "apps/admin/src/pages/Subscriptions.tsx": {
+      "blob": "6f21d49ea079d0b069e2ffc7c0bfd5859428f5f6",
+      "sha256": "91180400a000c3a8a03b29dfa9cbc7ed14563b891622a7f18f0868b0636c25ec",
+      "bytes": 20032
+    },
+    "apps/admin/src/pages/Support.tsx": {
+      "blob": "b993d7911dc5840ada562713f2dcbbd86672bd02",
+      "sha256": "f01068cec913664bd6a07b1ad23bb9a691b465398e56f483cdafbb37bd814072",
+      "bytes": 71718
+    },
+    "apps/admin/src/pages/Treasury.tsx": {
+      "blob": "304fce2fe7135b6546b541f7686fda95f56689ad",
+      "sha256": "dbf8d4af87f2fddee1cae570eb8a42fd737240c17dab733ea1f00ad591c25c4d",
+      "bytes": 55851
+    },
+    "apps/admin/src/pages/Vehicles.tsx": {
+      "blob": "ec82e2d0a3efe69f5d54c6e73ac2aa28d56e9d78",
+      "sha256": "1663e6a749cbe4ae05069ea70f81ca5392b5fae47550f5ee6711bd2973b3cde0",
+      "bytes": 29361
+    },
+    "apps/admin/src/sidebar.css": {
+      "blob": "2e33de6f647d8c527e36656934d7e5f6c8457c6a",
+      "sha256": "2b92105fb51d3d23a1ed2446d2d3ff2d77f9ea9aed44490a34c565dc7a34beb5",
+      "bytes": 6703
+    },
+    "apps/admin/src/styles.css": {
+      "blob": "9f06b1fc5927aa07df1dcf9a1c81c43e55c9e415",
+      "sha256": "437c6c397dd8cc1a69bb3c05f2c6ba90355a589b895ef5b309c0cb0ec6024f86",
+      "bytes": 26925
+    },
+    "apps/admin/src/test/App.test.tsx": {
+      "blob": "ff5403e24570e63a09ff8c04c063eccab9161ef5",
+      "sha256": "cd8bc35a81642b83dbf715aba4373ae5f708b93e26e4c1330c4d8388e44111f1",
+      "bytes": 7811
+    },
+    "apps/admin/src/test/administration.test.ts": {
+      "blob": "c07eb05424e7b86bac85e53bc01e616faf0121cf",
+      "sha256": "62891a37645ea0056be56651ab0728e544fb11ccb6a6a4f998fdf5d79d2b904a",
+      "bytes": 40863
+    },
+    "apps/admin/src/test/administrationFixtures.ts": {
+      "blob": "767e8a0cc16233ac2c020b2210b0781c93b90082",
+      "sha256": "a1f48159fb4fb54eae7beecffd2ee2178c14e870f7a963c2a51eba27c22aabb8",
+      "bytes": 2450
+    },
+    "apps/admin/src/test/areas.test.ts": {
+      "blob": "47d16840173f49c243f894855e4a65f8a5f1807e",
+      "sha256": "f0b069a06bf96b4530b248913ce4ac7d387ac724722db478a17727d3515f4409",
+      "bytes": 12188
+    },
+    "apps/admin/src/test/bins.test.ts": {
+      "blob": "760e50e8161b75a06b5900051429a3005f7c6b64",
+      "sha256": "5c933533c0f5c9ab9fd212b45cbb62a0e31bebba0c96ba45df8ccfb3514cc7c1",
+      "bytes": 24585
+    },
+    "apps/admin/src/test/business.test.ts": {
+      "blob": "84c86b53626c82da8a18a9c8311f816163c05b93",
+      "sha256": "e09012af6ecb7e02612ebb714bd2b35e5d2cb14291909b667b35fae8c6d75327",
+      "bytes": 11747
+    },
+    "apps/admin/src/test/domain.test.ts": {
+      "blob": "cab50a9de6503c389d3a23bfd21beb1d76b98b2d",
+      "sha256": "6b6358bb1cacc2c4b0935ba1668c14b2a258f75b31d1d98704f60dc8005ceabd",
+      "bytes": 2055
+    },
+    "apps/admin/src/test/finance.test.ts": {
+      "blob": "45f9c3a70d2d8eba89e80c50617e9b7a3e5b6d88",
+      "sha256": "f0f888c5b48bd255ec2a7ca34c14821e53177b0a1a8fd3eb9c0690c43a77607a",
+      "bytes": 23768
+    },
+    "apps/admin/src/test/fuel.test.ts": {
+      "blob": "889a1d426a81f83d49df3bbbe75a66ec82f0983b",
+      "sha256": "5536ca0fe30a8689c78277301f3ba0044dc32203cd501d237f25502e024f2a82",
+      "bytes": 23508
+    },
+    "apps/admin/src/test/inventory.test.ts": {
+      "blob": "d9a0610ce24a53307f1c358cb6e1159cec57bec8",
+      "sha256": "a14b8b76a73a86adedbe30d3c9cf88fa553c699647377dda9dc1e0d57b361dc8",
+      "bytes": 27115
+    },
+    "apps/admin/src/test/legacy.ts": {
+      "blob": "5d4d9573d2113a07d27bc9c9027f71229c2c6e2f",
+      "sha256": "ac5d0de8ba6cf83aab82a8404130f1172c437746f5a7e25a83bc7f327a87659c",
+      "bytes": 3878
+    },
+    "apps/admin/src/test/people.test.ts": {
+      "blob": "a08f2e677822a8e0e2125bcc6593649767e44c1d",
+      "sha256": "fb1542e9d131e6f7e8a0664ec1c2d5e67b2ca6a1c6457b8280adb952de4915d0",
+      "bytes": 19925
+    },
+    "apps/admin/src/test/pricing.test.ts": {
+      "blob": "93cde651a086ed925dcdf343764f4b784e1c2adb",
+      "sha256": "4ece1343f0edec5c3bb6e3ec260c09c914453331f9712d0d6498233fb786c4f3",
+      "bytes": 16843
+    },
+    "apps/admin/src/test/purchasing.test.ts": {
+      "blob": "6d21202c41d14e01451ea9c45ca4c305442f89f8",
+      "sha256": "95f0c971e4c87ec5cf58fa1257ee03208260576ce31a7fb7883bd701eeb73856",
+      "bytes": 23679
+    },
+    "apps/admin/src/test/reporting.test.ts": {
+      "blob": "cb882ac8b95f5d571612ad4a01c6d97ac3ea10a3",
+      "sha256": "3dd62be215e9ccae84ff1d1a32432d5737f315ddc38deb9bb3dae4e5c147a441",
+      "bytes": 23224
+    },
+    "apps/admin/src/test/reportingFixtures.ts": {
+      "blob": "9b03fe16ce2cda137355a6e85958d1ae988ec7a7",
+      "sha256": "88091d49ed50d57515a22757a436aedef5e22148ae8683fca15b9ceb76cafc1a",
+      "bytes": 5940
+    },
+    "apps/admin/src/test/routing.test.ts": {
+      "blob": "79f73b77aacf71b708755324563473ae96e8860f",
+      "sha256": "b886febb42c9ba4d4b9b150a64b2cd6777136194dde4968b35aace2c089f9011",
+      "bytes": 12692
+    },
+    "apps/admin/src/test/routingFixtures.ts": {
+      "blob": "affe54715f4b8ccf4e14d5d628c19ef6df67997a",
+      "sha256": "a1aad8e9c5db09c12e65cc5bcc2b850210ad8a26269232524fb120e31f79505b",
+      "bytes": 1928
+    },
+    "apps/admin/src/test/setup.ts": {
+      "blob": "d7c351377fe4f5622c31dac08a2368fe97f2f10f",
+      "sha256": "34c263dcf784d313c9baf4cd8eecfab3e4c299d27c8ff87d7b4743d8ac776585",
+      "bytes": 706
+    },
+    "apps/admin/src/test/support.test.ts": {
+      "blob": "b06c84527fa324d9ae8c961fb0917cdf7dccdf77",
+      "sha256": "860929af7d4dd26aa72e5c761d3c198241cf883acfef4ee51c3889e6851d34ca",
+      "bytes": 25389
+    },
+    "apps/admin/src/test/supportFixtures.ts": {
+      "blob": "2c382863c720c23b7cbc0db1eb18ac3fe4109804",
+      "sha256": "936fc3accf2d5572a65dbd33041318c5fbf56799caa8fe7e24f90ac895054e0f",
+      "bytes": 3552
+    },
+    "apps/admin/src/test/treasury.test.ts": {
+      "blob": "f472e357dfa9ae25938838f126ca8f4378173e3f",
+      "sha256": "35e4375a193f2dd87e6a4d916c27defd92c920ea6006597e630e98d76e2ce1ff",
+      "bytes": 27794
+    },
+    "apps/admin/src/test/workforce.test.ts": {
+      "blob": "0ac4c92a4fa46b006dde46ed90d8aa3d6129e970",
+      "sha256": "f26934160c5f7223c6c053155728861cfdf93eb835c7c9efadfbfd51fa845853",
+      "bytes": 16908
+    },
+    "apps/admin/tsconfig.audit.json": {
+      "blob": "7ce2f48b1f48ccf8278419e305b1e197e6e5c29f",
+      "sha256": "8ffcdaafe11a507c8d9a4605fa602365776741e72b2b8bcc678d7aab2f43b9fd",
+      "bytes": 346
+    },
+    "apps/admin/tsconfig.checkpoint.json": {
+      "blob": "df256820872d72e37e7d648aa09926866e3a2fab",
+      "sha256": "eb7ecea1b8b21e24f763f9c93d75a184dee36d98daf8616bace2a82dc3858ee9",
+      "bytes": 475
+    },
+    "apps/admin/tsconfig.json": {
+      "blob": "9add598cc33fe70911597156e5a5272b5121afb5",
+      "sha256": "077d9dddc5e5354ef58f063ca9d52a463cfc2260ea44c1e0b34f58e563163603",
+      "bytes": 425
+    },
+    "apps/admin/vite.config.ts": {
+      "blob": "b179fcffad7426510f75f25f3c277fa4560f7d01",
+      "sha256": "54383e267e628672c2d696439c877a40d56cfe3883008ebcb4298580d78ff17a",
+      "bytes": 334
+    },
+    "design/references/admin-v2/A04-dispatch-v3-approved.png": {
+      "blob": "28c2e7b3d72334f816c46da306ea309c530a5918",
+      "sha256": "f233afb053d515c4aac59812923499660ccf7645f9c60f949ef4f6c0ad7471c7",
+      "bytes": 1722114
+    },
+    "docs/evidence/admin-a01-spacing-v01/review/measurements.json": {
+      "blob": "a8a0819691eeb4621b7a67e9fbea1b05ef0da062",
+      "sha256": "dc4294a0a3dbb5d6675713955dd5e7080145d2e0ce70217f13ad2ad71b495c21",
+      "bytes": 173281
+    },
+    "package-lock.json": {
+      "blob": "c8dc75ee52d12e56d44d799ca7a670361e5eaba2",
+      "sha256": "204a9a830f9a60dd82e123c44d368e9670a12f7392abfc2961ae4fb4140f4454",
+      "bytes": 135483
+    },
+    "package.json": {
+      "blob": "64d39e2eafae94426948ea83c0953c94218a9192",
+      "sha256": "b3b36c25a9293ef186b5caf5c7f2da9335452ede19898f277192c60867b7b368",
+      "bytes": 433
+    },
+    "packages/domain/package.json": {
+      "blob": "c253388075f11828234ded2863837707350157d7",
+      "sha256": "2d797b278ddccb4dd315c8f77054e682effc583235db1aa84a6a27d4171b7f51",
+      "bytes": 103
+    },
+    "packages/domain/src/access.ts": {
+      "blob": "5657f740c659e4b986cc6b310d1f7130d4e3758a",
+      "sha256": "75f02f473d8a349e7eda715a6542114a0957b4852f6d39827f9ceb8a3fabc9cc",
+      "bytes": 6830
+    },
+    "packages/domain/src/adminImports.ts": {
+      "blob": "cdd5fb527f7aac0e13a71dc9fdea0814ff6c6693",
+      "sha256": "b6bc523982aa16c02c323fc29e60f26f510d12281bc900410b30a0420a711114",
+      "bytes": 20784
+    },
+    "packages/domain/src/adminUtil.ts": {
+      "blob": "01164922c4e5402dd58b850c8de8f169499e2178",
+      "sha256": "53a5935b64373af859a8bd6008fa0e72159af6e8494bf1021103e8f6bfd8da6c",
+      "bytes": 1532
+    },
+    "packages/domain/src/administration.ts": {
+      "blob": "c36e006733c8bc8b6df11328dcaa703349bef5ec",
+      "sha256": "41284214949447c8f5d12849688b71ef10ca50d2349512e7052ad8be3f884458",
+      "bytes": 49682
+    },
+    "packages/domain/src/areas.ts": {
+      "blob": "94840e33e2c497fe3bc78f1407827ebc42d250af",
+      "sha256": "166d9c6965e9c9076146c9be93a0fff90dc2ca45c4ca2885d17239e4026815cb",
+      "bytes": 12970
+    },
+    "packages/domain/src/bins.ts": {
+      "blob": "39e5553db937525fbc7092b13eb0a99bfe01b157",
+      "sha256": "6115d7dc2c350ab6ea6872aae1aa3d95ec1c27da76794dcedc8308de8ce179cc",
+      "bytes": 34675
+    },
+    "packages/domain/src/business.ts": {
+      "blob": "37661709b55c3cc804eead556534b42bdd48c61b",
+      "sha256": "fa8f2801ac54cff26e4896d313d52a1605cb8545f1a33de4ec2c14d5fcd6e467",
+      "bytes": 55082
+    },
+    "packages/domain/src/finance.ts": {
+      "blob": "b7776488ac13925769dcfeb79bb55be824466e96",
+      "sha256": "71d9045704d4d904e59180967d03493d4fb75a79d796ea2392d75fc67f62b3d6",
+      "bytes": 37797
+    },
+    "packages/domain/src/fuel.ts": {
+      "blob": "e20d8ec2749bfad194e7747768df5bb3c9089767",
+      "sha256": "97f1b9edd1138d0f7d8914572fba828a5c337c86d70e262139b10c61a71464e0",
+      "bytes": 29842
+    },
+    "packages/domain/src/fuelSources.ts": {
+      "blob": "e499dbd8a7ab8c9a156cc357a70254ef50d27c4a",
+      "sha256": "61568c1f77e26861a2022739cf4311166bc3fc46b5de77ce57754728717fbc2e",
+      "bytes": 3347
+    },
+    "packages/domain/src/index.ts": {
+      "blob": "9c60065c0f6aa8d7dedbeca7c44118b5c9350028",
+      "sha256": "76d9eee94692cd54dc26df4c3a489ef7e90397b76236a436b1c30eaad63c6ad9",
+      "bytes": 3184
+    },
+    "packages/domain/src/inventory.ts": {
+      "blob": "886e6de56ab8b92cb53bf3a137d3a3ef4d84ec83",
+      "sha256": "e57ffa1389b071a7ea5aee6db3acd096cff6d0ae51e50fda87961edbee0d0985",
+      "bytes": 46722
+    },
+    "packages/domain/src/people.ts": {
+      "blob": "d932dbe8d8d6232fde913f03aae0eedb5ebdbc87",
+      "sha256": "216007169ade88f3ae4f8515131dc5f8124b49176d8e3e61dbd70053e6ab39c8",
+      "bytes": 28834
+    },
+    "packages/domain/src/pricing.ts": {
+      "blob": "38e68974997c68c303adcb96c952bf6d67f282c9",
+      "sha256": "cf19e9269200ffdd3d582789ff0b8f4ae90a4e7647b227b63282acc646e9591f",
+      "bytes": 29981
+    },
+    "packages/domain/src/purchasing.ts": {
+      "blob": "ce31fe056b0f99c2db2b73d5be2d01c2ebe10a27",
+      "sha256": "75def5b332ce74b687098774d20173546f707f60355f8bc14dc7d05b69e4fb45",
+      "bytes": 37550
+    },
+    "packages/domain/src/reporting.ts": {
+      "blob": "e22d07f3e8d9c87175afc47dd510512d0e50f82c",
+      "sha256": "9a822c2e078bcc8219fb971326e1d5bd48cfbc3dc5af09b32e9f5fbcd9a0db83",
+      "bytes": 42081
+    },
+    "packages/domain/src/routing.ts": {
+      "blob": "43b59c4490f5fe86c3dc354c188cf35c5de9a461",
+      "sha256": "43e57393506ef552bcaf820c81d868c47ce858383eb51043528bf12c86aa81a2",
+      "bytes": 8424
+    },
+    "packages/domain/src/support.ts": {
+      "blob": "6032882d755a57f399431367f650c0dcc95a771b",
+      "sha256": "2217ab0ff3ebf84ba2fa8d1a8ccdb0fa5066bc320f6ef8e0627952568292840c",
+      "bytes": 55712
+    },
+    "packages/domain/src/treasury.ts": {
+      "blob": "0eefcc2990a24e65efc978b4c043db52c4d12233",
+      "sha256": "95cb86faf8a87023e43d0e71ec825fa7ba843b1df736d4f5ce8f08e85d4b7e28",
+      "bytes": 48705
+    },
+    "packages/domain/src/workforce.ts": {
+      "blob": "206ea2115c394aeb9030e3ca96d989d4f853cf7f",
+      "sha256": "15baec67022958e7b047529c57bddbc473bd5d2d05768cd9f0f6f95401334eec",
+      "bytes": 19812
+    }
+  },
+  "generated": {
+    "files": 28,
+    "portReplacements": 19,
+    "onlyChange": "Literal :5173 to :5188 in ignored generated copies; assertions unchanged"
+  },
+  "verificationRoot": ".checkpoint-candidate (ignored raw Git-index export)",
+  "testedInputs": {
+    "apps/admin/e2e/acceptance-register.ts": "3d12a11ad843b0d6253d336ed57d2a59819c150fd39ca460dfc05306387d99df",
+    "apps/admin/e2e/acceptance.spec.ts": "e9bf6417b3642c0c8bd3a37d4fe9f156ff627a2a67758b678043d8fa9370136f",
+    "apps/admin/e2e/admin-v2-pilot.spec.ts": "6aed1c9799af044c15768f84a72dc2fd54e5585a839416dea7412f8be6cc7027",
+    "apps/admin/e2e/admin.spec.ts": "603297063c43593bb2d38f5078fe610329a229f461342df323f10f7cb7a16f39",
+    "apps/admin/e2e/administration.spec.ts": "e1ebfc705eaeb6d329c05202fcf9ab53fafa683d9512266f2926307b724c00fb",
+    "apps/admin/e2e/areas.spec.ts": "bc45950e1017f956a9ea5a3f8ffc8aa7b3b3605887ef76e016c5096407364984",
+    "apps/admin/e2e/bin-helpers.ts": "7be036ed3a4ffa99f33710e8db085939b8a01018431c1bcc3c605335b2a4a05f",
+    "apps/admin/e2e/bins.spec.ts": "7f1f50f7f32d4c56d6d65a5642b92a07c0ce18b750882f753858495cbeb6ec61",
+    "apps/admin/e2e/bookings-v3.spec.ts": "0bca6190af45dd8297c9a6c3a457993005153a34cc034b5434e409cd2e6d133a",
+    "apps/admin/e2e/dashboard-reference.spec.ts": "5639a52451dbb486f8e5bf78be32d84b57456a1ccf08660931ba40eb05dcee12",
+    "apps/admin/e2e/dispatch-v3-fidelity.spec.ts": "483137da0ce5bc14619f5e1126bbdb81a7a58d40e62a952537e8d31a55834573",
+    "apps/admin/e2e/dispatch-v3.spec.ts": "7da17270278f84dd16b5eb596a75c74ffac71773bcd3e6ceb4e26029f9f15537",
+    "apps/admin/e2e/evidence.ts": "ed89d3f17a4824469a3be5e11b239f83b770f369320d5d5e2d8f7e1494857566",
+    "apps/admin/e2e/finance.spec.ts": "34664f9699d16d12cd22d73667782fca7b341ea5ec5bd4703601e7d8159a9285",
+    "apps/admin/e2e/fuel.spec.ts": "5146f2b093cdbddafee3b06dc0dd9ef77a028354736ad6971d053eb96eabe90f",
+    "apps/admin/e2e/interactions.spec.ts": "041ef7dbe7e6436aa60f0a79057b8021ee7794d4465a36d04d45ed0a238b3132",
+    "apps/admin/e2e/inventory.spec.ts": "98963bab8d2c370f771fe547b78baeadd66c3ab2f712256a38449ad32576b052",
+    "apps/admin/e2e/operations.spec.ts": "1a0ba87291e1671f99b88e16da0ea2bf1987d4f163f3ffc3000ec8d1522a9b9d",
+    "apps/admin/e2e/people.spec.ts": "02183a793b859f4002617a195b609c625a598fb96db0821062ba62f03f067bfb",
+    "apps/admin/e2e/pricing.spec.ts": "a19576893c9505a501053e053dc49b99b9f09c7db3e0125655a593126fc0896f",
+    "apps/admin/e2e/purchasing.spec.ts": "bc47454685595d421e7789f065b957b2669bfec179213a554e422fa971bf2f8d",
+    "apps/admin/e2e/reporting.spec.ts": "9bb479a03561fbfee4ed93814100b7076105ebd0449126668d9abb91db196c8f",
+    "apps/admin/e2e/routing-workflows.spec.ts": "9458a4d504ab69dd49ec79ab21252baab0b10a33946d004761ae1e5446efd5a5",
+    "apps/admin/e2e/sidebar.spec.ts": "3bd060cfd1b0bba481efd4fb203288fc978b9cffb93c4552622c6f9acff394f8",
+    "apps/admin/e2e/support.spec.ts": "ed0dcafdd15d1cb57d350169998798e3bff2acbc68b5ea319c85b1deb9c22f20",
+    "apps/admin/e2e/topbar.spec.ts": "a5d0348172bb3c3531ffd11ba7b53ec2547807d585111640267ce2995aadca0e",
+    "apps/admin/e2e/treasury.spec.ts": "4d3db5aa62b87e2342efea248e792e943276b465a2b2c78f9566c3d21b58aa73",
+    "apps/admin/e2e/workforce.spec.ts": "253e86b0e5343006a48c9098523cd35e24bcb47208c9a7fcec0c86c56a6ec19b",
+    "apps/admin/eslint.config.js": "1864198deafb76b8defc3ff17a46bc7f221c202cccb508a0d1eeaf138a56c98c",
+    "apps/admin/index.html": "eced72aaa81ab1c7c792c7e2d89b538014b6e1c1399a48c36d104e143aa150dd",
+    "apps/admin/package.json": "27f939cc271f4a70f73173463b1d7946ccdfd735ae02eddc96e08e4a23002351",
+    "apps/admin/playwright.checkpoint.config.ts": "8404228f6775be91f2d4e9a848320cec865f5a85edd33d0572a1c7a6a20f4bd2",
+    "apps/admin/playwright.config.ts": "a2af0a8448dc8b000b118f89996764f5386201f97888101909eb9255b55a6fc3",
+    "apps/admin/public/assets/catalogue/box-truck.png": "5c284a4fe1480c4ff357943e477aef63c274484bf3a283810c7a1eaf088c15c9",
+    "apps/admin/public/assets/catalogue/large.png": "bffeeef5e7391b19f032a82388d492d317a12c3738073ed369467a9072871cfc",
+    "apps/admin/public/assets/catalogue/medium.png": "cc2c8e09ed507923339e8a68f9ace72ac74d25efd37b53a64cefe4a39063a7f2",
+    "apps/admin/public/assets/catalogue/open-bed-truck.png": "b2b24c20620dbf38729c35278e152730a034327a30d9ea67745c0b45c0d39d2a",
+    "apps/admin/public/assets/catalogue/small.png": "7bf9eb7300316d2e2d3129419cf419fdef887d458ffd65ba2e5fd65ac1d638ea",
+    "apps/admin/public/fonts/OFL-Inter.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "apps/admin/public/fonts/inter-latin-ext.woff2": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2",
+    "apps/admin/public/fonts/inter-latin.woff2": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+    "apps/admin/scripts/acceptance-coverage.mjs": "8dfd92200309bf7cdc372e4deaf4edbe8bb0606b551a1fa8fcb315c829215bc4",
+    "apps/admin/scripts/check-design-preservation.mjs": "9d3f4111b85465aba8bccac377d9bcbd3967d7082065fc44056124e712bf0f03",
+    "apps/admin/scripts/prepare-checkpoint-tests.mjs": "ead225eb34ecff51d64d4248cdafeea29f3fceb20a5bfcad56112e9f0109a7be",
+    "apps/admin/src/App.tsx": "42835d2b6b1b25cb5ebc51b301c3c5545307652f2066978874c5c01cb0df2fdf",
+    "apps/admin/src/admin-v2.css": "1c5937efa6943b1cab85664fab9d1c48504e9321e970a252bcc67737aba29cc2",
+    "apps/admin/src/bookings-v3.css": "4515a5be18cad0e94a32e12fe266a4cce37e3c4a3680b43542eb6f8c174e64aa",
+    "apps/admin/src/components/AreaEditor.tsx": "dbd0f816d44d70c4a2e6b53a4261f30700643c9391237aeb5e5b112d6073ecc1",
+    "apps/admin/src/components/BinOperations.tsx": "e02f777a7520ad060824db38737fe2fc863752db28910ba0395839ac53bb736e",
+    "apps/admin/src/components/BookingPresentation.tsx": "14aae00a6d54dbd4863c17b55a897849b066ca54f0a2c922e8f3c2f99927fd30",
+    "apps/admin/src/components/Commerce.tsx": "355ed2021eb2a21207c70858b99602215aa055a9521f22047d70c63f8db0982e",
+    "apps/admin/src/components/DispatchPresentation.tsx": "e41e03f2311cc879fde7f8e52ee052bca8b2cf20953cc40ccdd4dd37a0edbc08",
+    "apps/admin/src/components/GlobalHeader.tsx": "73ff69fa8966cdf666621b2ff40151b0b241af5ca5a5ae87ef190660017e1912",
+    "apps/admin/src/components/Layout.tsx": "b1221ea39f81f73800ab8a61e6e39b0c33541d5d8367408bdfc9116107ed4d9b",
+    "apps/admin/src/components/People.tsx": "5f85139d1a388c8f48a597c2d71e0f495dbdf5ca59bb88d27a2d801239763772",
+    "apps/admin/src/components/Routing.tsx": "43f4c8f5f34095193627c2e7b78e90a416a2f3cfed4d9c2615c6344eb1063a4f",
+    "apps/admin/src/components/Sidebar.tsx": "a4c66721e0dae6f01873d37056df35b404aa521d5a437a1c2294944e2bad498f",
+    "apps/admin/src/components/Workforce.tsx": "f26bacdbe653ebaf8d7f99d38932d52e4bbd0f06d025e5e5fc9ca6e3cc2a9181",
+    "apps/admin/src/components/operations.tsx": "1dc11787c8d79a994c74f288c8f9021d4a2d6a4d9a2dbbaadf5d3ca0445127ff",
+    "apps/admin/src/components/sidebarPreference.ts": "8e755d381da08bfcafe83d8ea516baca46f858d0e9758c57ac396361e8db824d",
+    "apps/admin/src/components/ui.tsx": "630490410b4348da2ad8f5fe0071d3b5b250edfcf5a0d05fd7300b4bae36b1fa",
+    "apps/admin/src/dashboard-reference.css": "1678aab808e090053c114c8fb96aa88607e7f81c629c8a7096da828af3c50f84",
+    "apps/admin/src/dashboard-v3.css": "1b85b244deefc4edd83d4a8accaf47453ec0e6d139f639ec0236fd5305bcd045",
+    "apps/admin/src/data/MockWorkspace.tsx": "ff4fe567d59ba815aff0a071dfc76af64f32936f5eee75c65c3107f71e3abbc8",
+    "apps/admin/src/data/commands.ts": "ebd40419b981f7fc02b2992d20a03e42f3dad08ff10f2b6adf4b6da27c667c00",
+    "apps/admin/src/data/commerceDraft.ts": "1ee1fd01f4cbe3897e7f2793a5165718348a399dbc43ff041bbc1f98cd430386",
+    "apps/admin/src/data/fixtures.ts": "d6252e7ff169b23582d6e905e42fe28b885993083bff5fa37a41d7e5e449991f",
+    "apps/admin/src/data/persistence.ts": "a7edb3a44c9f2db24210f749b794ea1db0b99168bf9edaf50d2f93e838ec3044",
+    "apps/admin/src/data/seed.ts": "d38822ce6e837345711ebbe99c59b4297d5961f9c28f2bc9cc391328296ba6c5",
+    "apps/admin/src/data/selectors.ts": "3ac6f1c18bd230a0dc6ca75ee11d659574cd947565c73ce72be256fe51ddb569",
+    "apps/admin/src/data/store.ts": "402a18bcc4781bb6aa7f04e92d54663618f5e896bca12dfd64dc3a5d09dc233e",
+    "apps/admin/src/dispatch-v3.css": "bf2fcd8285209da328bf637be6782a26de0e5b3d7062c087f5250b9323fe1781",
+    "apps/admin/src/global-header.css": "d869ae7c514a0acab7472a19873a390e8ae40425998743cb29ed7848e1a3064a",
+    "apps/admin/src/interactions.css": "a1b26c3fcddeb96f6995c23cb4f98944c46599844892c3fbb7df2f5069cab7db",
+    "apps/admin/src/main.tsx": "103d475c5c32ee16d43a53825a77f19ea80febb68622a0811fd9b82fc178859b",
+    "apps/admin/src/pages/Access.tsx": "d0ec3819bebe5ebddfb38dc5925e79f0cb35e338f4c1e7ae4d6425ce1aedf208",
+    "apps/admin/src/pages/Administration.tsx": "9887213960c3f844451e9195369a7bc64f8d7bef786ceabae0cd99ca40670a19",
+    "apps/admin/src/pages/Areas.tsx": "d22a2af7f06919dbd6fd93f113cfca07527dd9afeee034e3b20bd02133ab23f9",
+    "apps/admin/src/pages/Bins.tsx": "43a0fc6e0717f9c2c4d774de533ea119a85e4310f2642a92ba2b287e9f0c797b",
+    "apps/admin/src/pages/BookingDetails.tsx": "a704566c6a406456b833eed0fa7a0845b64b69e2ec258e48fce65eb3f1b9e81f",
+    "apps/admin/src/pages/Bookings.tsx": "9debc78da5626d6e6ea92f9b2861f61de49400b98cab5fde2326cf79d4473007",
+    "apps/admin/src/pages/Catalogue.tsx": "1ccd80f58563283eadaa0da89665c7fd5d29ed7838496c8abd9d85da1154e055",
+    "apps/admin/src/pages/Customers.tsx": "a93ed794bf8f0bd83b850efb5fce9e1cf60e0cfa35afd3e81098e44e00da8446",
+    "apps/admin/src/pages/Dashboard.tsx": "82b3a6851148017e7be6770bb071021425a30d5ae06b59bdbf210f9876a81f69",
+    "apps/admin/src/pages/Dispatch.tsx": "b88d170e5ee9ce189bf2798b212afafec0b2ec4172ac92b068105ce52ec6546d",
+    "apps/admin/src/pages/Drivers.tsx": "8c2db4fc40e60853d09fb2797adce51ba048a3960ba073f5695324b85358996e",
+    "apps/admin/src/pages/Employees.tsx": "2b9c63706d3417cb0056956215da096fdcb7414855d383498782b9c9f2d18176",
+    "apps/admin/src/pages/Finance.tsx": "4e82853ae5f7ee2c1e6d4abab3de25ebcf375fbfb14f718b7d634b3b8302a2bd",
+    "apps/admin/src/pages/Fuel.tsx": "2125667060d62147a0c8485ca6c38dc66cb3d958d9fe2ffbd93ab99fdae65f9d",
+    "apps/admin/src/pages/Inventory.tsx": "267650b53d5de7b7b50be7f83fadeca8f2fb57f9f40e3bea48f34e15073f6ef5",
+    "apps/admin/src/pages/Operations.tsx": "f565514a3ea90000077d60e46d3b5c14d8f08c9a00f2b066c4370d2e61c9264d",
+    "apps/admin/src/pages/Plans.tsx": "db46fd8cf77179318b07cbef80be561b912a3bfe2d94bbb416063940652e8692",
+    "apps/admin/src/pages/PricePreview.tsx": "386d1dcaae12457bf5b5d3422c7a253062de787f6c89087cb837c979a33c8102",
+    "apps/admin/src/pages/Pricing.tsx": "cedf86ca3986e950c2002513b62c85d927f778bd437a28b3a21502f4d6ae57b0",
+    "apps/admin/src/pages/Purchasing.tsx": "c4820be195f795084f4300770f661d90f875cd6ba65da0e354620420f9e78312",
+    "apps/admin/src/pages/Reporting.tsx": "555fb51b42d12bbeea65e8758fc08c575216022969460e9994d4ecf24b35d45a",
+    "apps/admin/src/pages/Routes.tsx": "e745b394b6d683bd82d7c578f0a1e70f211e2522ccc55cb9f0c191c8f3406fd3",
+    "apps/admin/src/pages/Subscriptions.tsx": "91180400a000c3a8a03b29dfa9cbc7ed14563b891622a7f18f0868b0636c25ec",
+    "apps/admin/src/pages/Support.tsx": "f01068cec913664bd6a07b1ad23bb9a691b465398e56f483cdafbb37bd814072",
+    "apps/admin/src/pages/Treasury.tsx": "dbf8d4af87f2fddee1cae570eb8a42fd737240c17dab733ea1f00ad591c25c4d",
+    "apps/admin/src/pages/Vehicles.tsx": "1663e6a749cbe4ae05069ea70f81ca5392b5fae47550f5ee6711bd2973b3cde0",
+    "apps/admin/src/sidebar.css": "2b92105fb51d3d23a1ed2446d2d3ff2d77f9ea9aed44490a34c565dc7a34beb5",
+    "apps/admin/src/styles.css": "437c6c397dd8cc1a69bb3c05f2c6ba90355a589b895ef5b309c0cb0ec6024f86",
+    "apps/admin/src/test/App.test.tsx": "cd8bc35a81642b83dbf715aba4373ae5f708b93e26e4c1330c4d8388e44111f1",
+    "apps/admin/src/test/administration.test.ts": "62891a37645ea0056be56651ab0728e544fb11ccb6a6a4f998fdf5d79d2b904a",
+    "apps/admin/src/test/administrationFixtures.ts": "a1f48159fb4fb54eae7beecffd2ee2178c14e870f7a963c2a51eba27c22aabb8",
+    "apps/admin/src/test/areas.test.ts": "f0b069a06bf96b4530b248913ce4ac7d387ac724722db478a17727d3515f4409",
+    "apps/admin/src/test/bins.test.ts": "5c933533c0f5c9ab9fd212b45cbb62a0e31bebba0c96ba45df8ccfb3514cc7c1",
+    "apps/admin/src/test/business.test.ts": "e09012af6ecb7e02612ebb714bd2b35e5d2cb14291909b667b35fae8c6d75327",
+    "apps/admin/src/test/domain.test.ts": "6b6358bb1cacc2c4b0935ba1668c14b2a258f75b31d1d98704f60dc8005ceabd",
+    "apps/admin/src/test/finance.test.ts": "f0f888c5b48bd255ec2a7ca34c14821e53177b0a1a8fd3eb9c0690c43a77607a",
+    "apps/admin/src/test/fuel.test.ts": "5536ca0fe30a8689c78277301f3ba0044dc32203cd501d237f25502e024f2a82",
+    "apps/admin/src/test/inventory.test.ts": "a14b8b76a73a86adedbe30d3c9cf88fa553c699647377dda9dc1e0d57b361dc8",
+    "apps/admin/src/test/legacy.ts": "ac5d0de8ba6cf83aab82a8404130f1172c437746f5a7e25a83bc7f327a87659c",
+    "apps/admin/src/test/people.test.ts": "fb1542e9d131e6f7e8a0664ec1c2d5e67b2ca6a1c6457b8280adb952de4915d0",
+    "apps/admin/src/test/pricing.test.ts": "4ece1343f0edec5c3bb6e3ec260c09c914453331f9712d0d6498233fb786c4f3",
+    "apps/admin/src/test/purchasing.test.ts": "95f0c971e4c87ec5cf58fa1257ee03208260576ce31a7fb7883bd701eeb73856",
+    "apps/admin/src/test/reporting.test.ts": "3dd62be215e9ccae84ff1d1a32432d5737f315ddc38deb9bb3dae4e5c147a441",
+    "apps/admin/src/test/reportingFixtures.ts": "88091d49ed50d57515a22757a436aedef5e22148ae8683fca15b9ceb76cafc1a",
+    "apps/admin/src/test/routing.test.ts": "b886febb42c9ba4d4b9b150a64b2cd6777136194dde4968b35aace2c089f9011",
+    "apps/admin/src/test/routingFixtures.ts": "a1aad8e9c5db09c12e65cc5bcc2b850210ad8a26269232524fb120e31f79505b",
+    "apps/admin/src/test/setup.ts": "34c263dcf784d313c9baf4cd8eecfab3e4c299d27c8ff87d7b4743d8ac776585",
+    "apps/admin/src/test/support.test.ts": "860929af7d4dd26aa72e5c761d3c198241cf883acfef4ee51c3889e6851d34ca",
+    "apps/admin/src/test/supportFixtures.ts": "936fc3accf2d5572a65dbd33041318c5fbf56799caa8fe7e24f90ac895054e0f",
+    "apps/admin/src/test/treasury.test.ts": "35e4375a193f2dd87e6a4d916c27defd92c920ea6006597e630e98d76e2ce1ff",
+    "apps/admin/src/test/workforce.test.ts": "f26934160c5f7223c6c053155728861cfdf93eb835c7c9efadfbfd51fa845853",
+    "apps/admin/tsconfig.audit.json": "8ffcdaafe11a507c8d9a4605fa602365776741e72b2b8bcc678d7aab2f43b9fd",
+    "apps/admin/tsconfig.checkpoint.json": "eb7ecea1b8b21e24f763f9c93d75a184dee36d98daf8616bace2a82dc3858ee9",
+    "apps/admin/tsconfig.json": "077d9dddc5e5354ef58f063ca9d52a463cfc2260ea44c1e0b34f58e563163603",
+    "apps/admin/vite.config.ts": "54383e267e628672c2d696439c877a40d56cfe3883008ebcb4298580d78ff17a",
+    "design/references/admin-v2/A04-dispatch-v3-approved.png": "f233afb053d515c4aac59812923499660ccf7645f9c60f949ef4f6c0ad7471c7",
+    "docs/evidence/admin-a01-spacing-v01/review/measurements.json": "dc4294a0a3dbb5d6675713955dd5e7080145d2e0ce70217f13ad2ad71b495c21",
+    "package-lock.json": "204a9a830f9a60dd82e123c44d368e9670a12f7392abfc2961ae4fb4140f4454",
+    "package.json": "b3b36c25a9293ef186b5caf5c7f2da9335452ede19898f277192c60867b7b368",
+    "packages/domain/package.json": "2d797b278ddccb4dd315c8f77054e682effc583235db1aa84a6a27d4171b7f51",
+    "packages/domain/src/access.ts": "75f02f473d8a349e7eda715a6542114a0957b4852f6d39827f9ceb8a3fabc9cc",
+    "packages/domain/src/adminImports.ts": "b6bc523982aa16c02c323fc29e60f26f510d12281bc900410b30a0420a711114",
+    "packages/domain/src/adminUtil.ts": "53a5935b64373af859a8bd6008fa0e72159af6e8494bf1021103e8f6bfd8da6c",
+    "packages/domain/src/administration.ts": "41284214949447c8f5d12849688b71ef10ca50d2349512e7052ad8be3f884458",
+    "packages/domain/src/areas.ts": "166d9c6965e9c9076146c9be93a0fff90dc2ca45c4ca2885d17239e4026815cb",
+    "packages/domain/src/bins.ts": "6115d7dc2c350ab6ea6872aae1aa3d95ec1c27da76794dcedc8308de8ce179cc",
+    "packages/domain/src/business.ts": "fa8f2801ac54cff26e4896d313d52a1605cb8545f1a33de4ec2c14d5fcd6e467",
+    "packages/domain/src/finance.ts": "71d9045704d4d904e59180967d03493d4fb75a79d796ea2392d75fc67f62b3d6",
+    "packages/domain/src/fuel.ts": "97f1b9edd1138d0f7d8914572fba828a5c337c86d70e262139b10c61a71464e0",
+    "packages/domain/src/fuelSources.ts": "61568c1f77e26861a2022739cf4311166bc3fc46b5de77ce57754728717fbc2e",
+    "packages/domain/src/index.ts": "76d9eee94692cd54dc26df4c3a489ef7e90397b76236a436b1c30eaad63c6ad9",
+    "packages/domain/src/inventory.ts": "e57ffa1389b071a7ea5aee6db3acd096cff6d0ae51e50fda87961edbee0d0985",
+    "packages/domain/src/people.ts": "216007169ade88f3ae4f8515131dc5f8124b49176d8e3e61dbd70053e6ab39c8",
+    "packages/domain/src/pricing.ts": "cf19e9269200ffdd3d582789ff0b8f4ae90a4e7647b227b63282acc646e9591f",
+    "packages/domain/src/purchasing.ts": "75def5b332ce74b687098774d20173546f707f60355f8bc14dc7d05b69e4fb45",
+    "packages/domain/src/reporting.ts": "9a822c2e078bcc8219fb971326e1d5bd48cfbc3dc5af09b32e9f5fbcd9a0db83",
+    "packages/domain/src/routing.ts": "43e57393506ef552bcaf820c81d868c47ce858383eb51043528bf12c86aa81a2",
+    "packages/domain/src/support.ts": "2217ab0ff3ebf84ba2fa8d1a8ccdb0fa5066bc320f6ef8e0627952568292840c",
+    "packages/domain/src/treasury.ts": "95cb86faf8a87023e43d0e71ec825fa7ba843b1df736d4f5ce8f08e85d4b7e28",
+    "packages/domain/src/workforce.ts": "15baec67022958e7b047529c57bddbc473bd5d2d05768cd9f0f6f95401334eec",
+    "apps/admin/.checkpoint-browser-suite/acceptance-register.ts": "3d12a11ad843b0d6253d336ed57d2a59819c150fd39ca460dfc05306387d99df",
+    "apps/admin/.checkpoint-browser-suite/acceptance.spec.ts": "6cca716878b0b6715c778f1aa5f1fb2831b0cd259de996996bfa0856f3964d9a",
+    "apps/admin/.checkpoint-browser-suite/admin-v2-pilot.spec.ts": "77ee1d5293e83a37890c3026396ac94fa2384a75d8ad2a833332a2c1cc86608d",
+    "apps/admin/.checkpoint-browser-suite/admin.spec.ts": "603297063c43593bb2d38f5078fe610329a229f461342df323f10f7cb7a16f39",
+    "apps/admin/.checkpoint-browser-suite/administration.spec.ts": "f28d09d3a5c46d56c6eb253dc1ca5678057a6f267ba5c36ea800384188c7c631",
+    "apps/admin/.checkpoint-browser-suite/areas.spec.ts": "7b27719afb7730e21e4ce68a45ed5e717ea3737ae4c997fb79c5c928d0f7c22c",
+    "apps/admin/.checkpoint-browser-suite/bin-helpers.ts": "7be036ed3a4ffa99f33710e8db085939b8a01018431c1bcc3c605335b2a4a05f",
+    "apps/admin/.checkpoint-browser-suite/bins.spec.ts": "041420a4a0ca7587c4b145f75bee1f10498af7f98ae944843ad45ed88b403970",
+    "apps/admin/.checkpoint-browser-suite/bookings-v3.spec.ts": "0bca6190af45dd8297c9a6c3a457993005153a34cc034b5434e409cd2e6d133a",
+    "apps/admin/.checkpoint-browser-suite/dashboard-reference.spec.ts": "5639a52451dbb486f8e5bf78be32d84b57456a1ccf08660931ba40eb05dcee12",
+    "apps/admin/.checkpoint-browser-suite/dispatch-v3-fidelity.spec.ts": "483137da0ce5bc14619f5e1126bbdb81a7a58d40e62a952537e8d31a55834573",
+    "apps/admin/.checkpoint-browser-suite/dispatch-v3.spec.ts": "7da17270278f84dd16b5eb596a75c74ffac71773bcd3e6ceb4e26029f9f15537",
+    "apps/admin/.checkpoint-browser-suite/evidence.ts": "ed89d3f17a4824469a3be5e11b239f83b770f369320d5d5e2d8f7e1494857566",
+    "apps/admin/.checkpoint-browser-suite/finance.spec.ts": "d7443e020d6c784b73cd800c33cd2f74e8ad8df7f20fb0acf041d1524961f038",
+    "apps/admin/.checkpoint-browser-suite/fuel.spec.ts": "ec29188190683bcae95d8dc9b1773fbcf9c81838dd0a5bfbf316e5fdb048bc05",
+    "apps/admin/.checkpoint-browser-suite/interactions.spec.ts": "041ef7dbe7e6436aa60f0a79057b8021ee7794d4465a36d04d45ed0a238b3132",
+    "apps/admin/.checkpoint-browser-suite/inventory.spec.ts": "6e5d7510f0f64773882c109d83ac3710bd3f0756eaceada08299d26130dbf502",
+    "apps/admin/.checkpoint-browser-suite/operations.spec.ts": "039d17cc57c225fa49e1c154fa84fc0d0d5b97dcf21aa0befbe9b2e351797242",
+    "apps/admin/.checkpoint-browser-suite/people.spec.ts": "77653ed74195fa5aade33a0e111c5ad2a1c37cda29ef3c57b4dc38b78e6efedf",
+    "apps/admin/.checkpoint-browser-suite/pricing.spec.ts": "7d000464ec2c985ab8eccbe3fe3e8dc79d53e2348ad5c30e4398d17137464c6a",
+    "apps/admin/.checkpoint-browser-suite/purchasing.spec.ts": "a58bfe469ccbe8f4b0bbe7be48d35963d9f3fe8e33a8352070403aa5514daa81",
+    "apps/admin/.checkpoint-browser-suite/reporting.spec.ts": "eccdb8b43ce09fe8f9767af66e1dcd8111d71ca6d925d56b2a13ad77184bdd3e",
+    "apps/admin/.checkpoint-browser-suite/routing-workflows.spec.ts": "1bdee2682e7207165a974e91394860fafdd490cadb90600f453db472e6af76b3",
+    "apps/admin/.checkpoint-browser-suite/sidebar.spec.ts": "97a571032f15c0b711d6e7f841dad42ae204841cb232f5bdbbdaa86b2127c8e7",
+    "apps/admin/.checkpoint-browser-suite/support.spec.ts": "10aeb8ce307551689492a35251e3485805108bfa282eada64b5eba66be5b2bbf",
+    "apps/admin/.checkpoint-browser-suite/topbar.spec.ts": "a5d0348172bb3c3531ffd11ba7b53ec2547807d585111640267ce2995aadca0e",
+    "apps/admin/.checkpoint-browser-suite/treasury.spec.ts": "f973fc616b900bf7c4b14837755dcfaa6e11ed770b380bdc4a65ae9f023b381f",
+    "apps/admin/.checkpoint-browser-suite/workforce.spec.ts": "f62a7890a52825f974690069ea58def36891b18cec2b925c20cfbb1a2cd4e580"
+  }
+}

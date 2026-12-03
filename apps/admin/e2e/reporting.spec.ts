@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
@@ -19,7 +20,10 @@ import {
 } from "@dumpiit/domain";
 import { reportActor } from "../src/test/reportingFixtures";
 const key = "dumpiit.admin.synthetic.v1",
-  output = path.resolve("../../docs/evidence/admin-frontend-acceptance-v02");
+  output = path.resolve(
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+      "../../docs/evidence/admin-frontend-acceptance-v02",
+  );
 test.use({ storageState: { cookies: [], origins: [] } });
 const external = new WeakMap<Page, string[]>();
 test.beforeEach(({ page }) => {
@@ -539,7 +543,13 @@ test("read-only reports hide payroll/fuel and cannot approve adjustments or expo
   await page
     .getByRole("button", { name: "Back to adjustment", exact: true })
     .click();
-  await page.getByRole("link", { name: "Reports", exact: true }).click();
+  await page
+    .getByRole("navigation", {
+      name: "Financial reporting navigation",
+      exact: true,
+    })
+    .getByRole("link", { name: "Reports", exact: true })
+    .click();
   for (const kind of ["Payroll", "Fuel"]) {
     await page.getByLabel("Report family", { exact: true }).selectOption(kind);
     await expect(page.getByRole("alert")).toContainText(
@@ -680,6 +690,3 @@ test("all five primaries and compact source columns remain usable at1024 and390 
     }
   }
 });
-
-
-

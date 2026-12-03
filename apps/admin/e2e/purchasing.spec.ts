@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
@@ -9,7 +10,7 @@ import {
   type Actor,
 } from "@dumpiit/domain";
 const output = path.resolve(
-    "../../docs/evidence/admin-frontend-acceptance-v02",
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ?? "../../docs/evidence/admin-frontend-acceptance-v02",
   ),
   key = "dumpiit.admin.synthetic.v1";
 test.use({ storageState: { cookies: [], origins: [] } });
@@ -779,6 +780,9 @@ test("screens, filters, navigation and compact tables render at1024 and390 witho
   await page
     .getByRole("button", { name: "Clear filters", exact: true })
     .click();
+  await expect(page).toHaveURL(/\/expenses$/);
+  await expect(page.getByLabel("Record status", { exact: true })).toHaveValue("");
+  await expect(page.locator("tbody tr")).toHaveCount(4);
   await page
     .getByLabel("Find purchasing records", { exact: true })
     .fill("internet");

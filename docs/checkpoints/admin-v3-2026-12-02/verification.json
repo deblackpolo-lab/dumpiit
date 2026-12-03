@@ -1,0 +1,130 @@
+{
+  "time": "2026-12-03T00:40:30.713Z",
+  "status": "VERIFIED LOCAL CHECKPOINT SNAPSHOT",
+  "parent": "6244ececd5a29c5d4fdb849015a12375ae17b1c7",
+  "branch": "integration/admin-v3-header-dispatch",
+  "sourceFiles": 155,
+  "frozenInputs": 183,
+  "code": [
+    {
+      "name": "typecheck",
+      "command": "C:\\WINDOWS\\system32\\cmd.exe /d /s /c npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "name": "browser-types",
+      "command": "C:\\Program Files\\nodejs\\node.exe node_modules/typescript/bin/tsc --project apps/admin/tsconfig.checkpoint.json --pretty false",
+      "exitCode": 0
+    },
+    {
+      "name": "lint",
+      "command": "C:\\WINDOWS\\system32\\cmd.exe /d /s /c npm run lint",
+      "exitCode": 0
+    },
+    {
+      "name": "unit",
+      "command": "C:\\WINDOWS\\system32\\cmd.exe /d /s /c npm run test --workspace @dumpiit/admin -- --maxWorkers=2",
+      "exitCode": 0
+    },
+    {
+      "name": "build",
+      "command": "C:\\WINDOWS\\system32\\cmd.exe /d /s /c npm run build",
+      "exitCode": 0
+    },
+    {
+      "name": "links-index",
+      "command": "C:\\Program Files\\nodejs\\node.exe tools/repository-check.mjs links-index",
+      "exitCode": 0
+    }
+  ],
+  "unit": {
+    "files": 17,
+    "passed": 352
+  },
+  "focused": {
+    "passed": 58,
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-12-03T00:06:04.238Z",
+      "duration": 278337.106,
+      "expected": 58,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "full": {
+    "passed": 395,
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-12-03T00:11:23.502Z",
+      "duration": 1717455.066,
+      "expected": 395,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "started": "2026-12-03T00:11:22.559Z",
+    "completed": "2026-12-03T00:40:01.050Z",
+    "rawSHA256": "af814e5d17d8da96d29621cf9e3c51c5372f567028944a779a5215f961359375"
+  },
+  "allSpecStrictDebt": {
+    "exitCode": 2,
+    "diagnostics": [
+      {
+        "file": "admin-v2-pilot.spec.ts",
+        "line": 178,
+        "code": "TS18047"
+      },
+      {
+        "file": "admin-v2-pilot.spec.ts",
+        "line": 179,
+        "code": "TS18047"
+      },
+      {
+        "file": "admin-v2-pilot.spec.ts",
+        "line": 179,
+        "code": "TS18047"
+      },
+      {
+        "file": "admin.spec.ts",
+        "line": 23,
+        "code": "TS18047"
+      },
+      {
+        "file": "admin.spec.ts",
+        "line": 24,
+        "code": "TS18047"
+      },
+      {
+        "file": "admin.spec.ts",
+        "line": 24,
+        "code": "TS18047"
+      },
+      {
+        "file": "bins.spec.ts",
+        "line": 625,
+        "code": "TS7053"
+      },
+      {
+        "file": "finance.spec.ts",
+        "line": 525,
+        "code": "TS7053"
+      }
+    ],
+    "sourceFilesChanged": false
+  },
+  "visual": {
+    "desktopAndPhoneByteIdentical": true,
+    "emptyByteIdentical": true
+  },
+  "scan": {
+    "files": 77,
+    "hits": 0,
+    "privatePaths": 0,
+    "runtimeDifferences": 0
+  },
+  "licenseWhitespace": "Upstream OFL-Inter.txt line21 trailing space retained byte-for-byte; all other staged whitespace clean.",
+  "hooks": "Inspected standard Git LFS hooks; retained without disabling. No push.",
+  "publication": "Local commit only; no main merge or GitHub push; no whole-Admin acceptance"
+}

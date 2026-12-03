@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router";
 import type { CatalogueItem } from "@dumpiit/domain";
 import { useWorkspace } from "../data/MockWorkspace";
 import { PageHeading } from "../components/Layout";
-import { Button, Dialog } from "../components/ui";
+import { Button, Dialog, Icon } from "../components/ui";
 import { CommerceNavigation, CommerceReview } from "../components/Commerce";
 function ItemEditor({
   initial,
@@ -175,7 +175,10 @@ function ItemEditor({
 export default function Catalogue() {
   const mock = useWorkspace(),
     [params, setParams] = useSearchParams(),
-    [editor, setEditor] = useState<CatalogueItem | null>(null);
+    [editor, setEditor] = useState<CatalogueItem | null>(null),
+    [previewId, setPreviewId] = useState<string | null>(null),
+    [view, setView] = useState<"grid" | "list">("grid"),
+    [compactPreview, setCompactPreview] = useState(false);
   const q = (params.get("q") ?? "").toLowerCase(),
     kind = params.get("kind") ?? "",
     status = params.get("status") ?? "";
@@ -191,12 +194,100 @@ export default function Catalogue() {
     else p.delete(key);
     setParams(p, { replace: true });
   };
-  return (
+  const preview = list.find((c) => c.id === previewId) ?? list[0];
+  const imagery = (c: CatalogueItem) =>
+    c.image ??
+    (
+      {
+        "SVC-COLLECTION": "medium.png",
+        "SVC-WASH": "small.png",
+        "SVC-TEMP": "medium.png",
+        "SVC-LOOSE": "open-bed-truck.png",
+        "SVC-VEHICLE": "box-truck.png",
+      } as Record<string, string>
+    )[c.id];
+  const artwork = (c: CatalogueItem) =>
+    imagery(c) ? (
+      <img src={`/assets/catalogue/${imagery(c)}`} alt="" />
+    ) : (
+      <Icon
+        name={
+          c.kind === "Waste"
+            ? "bin"
+            : c.kind === "Vehicle"
+              ? "truck"
+              : "calendar"
+        }
+      />
+    );
+  const previewContent = preview && (
     <>
-      <PageHeading title="Service catalogue" />
+      <div className="catalogue-preview-artwork">{artwork(preview)}</div>
+      <h3>{preview.name}</h3>
+      <p className="small secondary">{preview.code}</p>
+      <dl className="definition-details">
+        <div>
+          <dt>Type</dt>
+          <dd>{preview.kind}</dd>
+        </div>
+        <div>
+          <dt>State</dt>
+          <dd>{preview.status}</dd>
+        </div>
+        <div>
+          <dt>Availability</dt>
+          <dd>{preview.availability}</dd>
+        </div>
+        <div>
+          <dt>Eligibility</dt>
+          <dd>{preview.eligibility}</dd>
+        </div>
+      </dl>
+      <p>{preview.description}</p>
+      {preview.sourceId && (
+        <p className="small secondary">Revision of {preview.sourceId}</p>
+      )}
+      <Button
+        variant="primary"
+        onClick={() => {
+          setCompactPreview(false);
+          setEditor(preview);
+        }}
+      >
+        Inspect definition
+      </Button>
+      <Link className="button secondary" to="/price-preview">
+        Automatic price preview
+      </Link>
+    </>
+  );
+  return (
+    <div className="pilot-catalogue">
+      <PageHeading title="Service catalogue">
+        <Button
+          variant="primary"
+          onClick={() =>
+            setEditor({
+              id: `CAT-DRAFT-${crypto.randomUUID()}`,
+              code: "",
+              name: "",
+              kind: "Service",
+              description: "",
+              status: "Draft",
+              availability: "Available",
+              eligibility: "Unresolved",
+              sourceId: null,
+              image: null,
+            })
+          }
+        >
+          Create service draft
+        </Button>
+      </PageHeading>
       <CommerceNavigation />
-      <div className="booking-toolbar">
-        <label className="search-field">
+      <div className="booking-toolbar catalogue-toolbar">
+        <label className="search-field search-with-icon">
+          <Icon name="search" />
           Search catalogue
           <input
             value={params.get("q") ?? ""}
@@ -230,78 +321,161 @@ export default function Catalogue() {
           </select>
         </label>
         <Button onClick={() => setParams({})}>Clear</Button>
-        <Button
-          variant="primary"
-          onClick={() =>
-            setEditor({
-              id: `CAT-DRAFT-${crypto.randomUUID()}`,
-              code: "",
-              name: "",
-              kind: "Service",
-              description: "",
-              status: "Draft",
-              availability: "Available",
-              eligibility: "Unresolved",
-              sourceId: null,
-              image: null,
-            })
-          }
+        <div className="view-switch" role="group" aria-label="Catalogue view">
+          <Button
+            aria-label="Grid view"
+            aria-pressed={view === "grid"}
+            onClick={() => setView("grid")}
+            className="icon-button"
+          >
+            <Icon name="grid" />
+          </Button>
+          <Button
+            aria-label="List view"
+            aria-pressed={view === "list"}
+            onClick={() => setView("list")}
+            className="icon-button"
+          >
+            <Icon name="list" />
+          </Button>
+        </div>
+      </div>
+      <p className="table-context" role="status">
+        {list.length} catalogue definitions
+      </p>
+      {list.length ? (
+        <div className="catalogue-workspace">
+          <div>
+            {view === "grid" ? (
+              <div className="catalogue-grid">
+                {list.map((c) => (
+                  <article
+                    key={c.id}
+                    className={`catalogue-card ${preview.id === c.id ? "is-selected" : ""}`}
+                    aria-label={c.name}
+                  >
+                    <button
+                      className="catalogue-artwork"
+                      aria-label={`Preview ${c.name}`}
+                      aria-pressed={preview.id === c.id}
+                      onClick={() => {
+                        setPreviewId(c.id);
+                        if (window.matchMedia("(max-width: 999px)").matches)
+                          setCompactPreview(true);
+                      }}
+                    >
+                      {artwork(c)}
+                    </button>
+                    <div className="catalogue-card-body">
+                      <div className="catalogue-card-meta">
+                        <span>{c.kind}</span>
+                        <span
+                          className={`status-pill ${c.status === "Draft" ? "status-lavender" : "status-neutral"}`}
+                        >
+                          {c.status}
+                        </span>
+                      </div>
+                      <h2>{c.name}</h2>
+                      <p className="small secondary">{c.code}</p>
+                      <p className="catalogue-description">{c.description}</p>
+                      <p
+                        className={`small ${c.eligibility !== "Sample supported" ? "eligibility-warning" : "secondary"}`}
+                      >
+                        {c.availability} · {c.eligibility}
+                      </p>
+                      {c.sourceId && (
+                        <p className="small secondary">
+                          Revision of {c.sourceId}
+                        </p>
+                      )}
+                      <Button onClick={() => setEditor(c)}>
+                        Open {c.name}
+                      </Button>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            ) : (
+              <div
+                className="table-scroll"
+                role="region"
+                tabIndex={0}
+                aria-label="Catalogue definitions table"
+              >
+                <table className="operations-table">
+                  <thead>
+                    <tr>
+                      {[
+                        "Definition / code",
+                        "Type / state",
+                        "Availability / eligibility",
+                        "Details",
+                        "Action",
+                      ].map((h) => (
+                        <th key={h}>{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {list.map((c) => (
+                      <tr key={c.id}>
+                        <td>
+                          {c.image && (
+                            <img
+                              className="catalogue-image"
+                              src={`/assets/catalogue/${c.image}`}
+                              alt={c.name}
+                            />
+                          )}
+                          <strong>{c.name}</strong>
+                          <small>{c.code}</small>
+                        </td>
+                        <td>
+                          {c.kind}
+                          <small>{c.status}</small>
+                        </td>
+                        <td>
+                          {c.availability}
+                          <small>{c.eligibility}</small>
+                        </td>
+                        <td>
+                          {c.description}
+                          {c.sourceId && (
+                            <small>Revision of {c.sourceId}</small>
+                          )}
+                        </td>
+                        <td>
+                          <Button onClick={() => setEditor(c)}>
+                            Open {c.name}
+                          </Button>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+          <aside className="catalogue-preview" aria-label="Definition preview">
+            <h2>Definition preview</h2>
+            {previewContent}
+          </aside>
+        </div>
+      ) : (
+        <section className="state-panel">
+          <h2>No catalogue definitions match.</h2>
+          <Button onClick={() => setParams({})}>Clear catalogue filters</Button>
+        </section>
+      )}
+      {compactPreview && preview && (
+        <Dialog
+          title="Definition preview"
+          className="catalogue-preview-dialog"
+          onClose={() => setCompactPreview(false)}
         >
-          Create service draft
-        </Button>
-      </div>
-      <div className="table-scroll">
-        <table className="operations-table">
-          <thead>
-            <tr>
-              {[
-                "Definition / code",
-                "Type / state",
-                "Availability / eligibility",
-                "Details",
-                "Action",
-              ].map((h) => (
-                <th key={h}>{h}</th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {list.map((c) => (
-              <tr key={c.id}>
-                <td>
-                  {c.image && (
-                    <img
-                      className="catalogue-image"
-                      src={`/assets/catalogue/${c.image}`}
-                      alt={c.name}
-                    />
-                  )}
-                  <strong>{c.name}</strong>
-                  <small>{c.code}</small>
-                </td>
-                <td>
-                  {c.kind}
-                  <small>{c.status}</small>
-                </td>
-                <td>
-                  {c.availability}
-                  <small>{c.eligibility}</small>
-                </td>
-                <td>
-                  {c.description}
-                  {c.sourceId && <small>Revision of {c.sourceId}</small>}
-                </td>
-                <td>
-                  <Button onClick={() => setEditor(c)}>Open {c.name}</Button>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        {!list.length && (
-          <p className="state-panel">No catalogue definitions match.</p>
-        )}
-      </div>
+          {previewContent}
+        </Dialog>
+      )}
       {editor && (
         <ItemEditor
           key={editor.id}
@@ -309,6 +483,6 @@ export default function Catalogue() {
           onClose={() => setEditor(null)}
         />
       )}
-    </>
+    </div>
   );
 }

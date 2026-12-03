@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { test, expect, type Page } from "@playwright/test";
 import fs from "node:fs";
 import path from "node:path";
@@ -14,7 +15,10 @@ import {
 } from "@dumpiit/domain";
 import { capture } from "./evidence";
 const key = "dumpiit.admin.synthetic.v1",
-  out = path.resolve("../../docs/evidence/admin-frontend-acceptance-v02");
+  out = path.resolve(
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+      "../../docs/evidence/admin-frontend-acceptance-v02",
+  );
 const preserved = [
   "bookings",
   "payments",
@@ -212,7 +216,7 @@ test("A — original MAJ-A01 reproduction now confirms retained-history reassign
   for (const k of preserved) expect(s[k], k).toEqual(before[k]);
   await page.goto("/bookings");
   await expect(
-    page.getByRole("row").filter({ hasText: "COL-B01-03" }),
+    page.locator(".booking-row").filter({ hasText: "COL-B01-03" }),
   ).toContainText("Kwame Adu");
   await page.goto("/bookings/COL-B01-03");
   await expect(page.locator(".detail-list").first()).toContainText("Kwame Adu");

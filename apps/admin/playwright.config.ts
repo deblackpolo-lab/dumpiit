@@ -1,4 +1,9 @@
 import { defineConfig } from "@playwright/test";
+import path from "node:path";
+const evidenceRoot = path.resolve(
+  process.env.DUMPIIT_EVIDENCE_DIR ??
+    "../../docs/evidence/admin-frontend-acceptance-v02",
+);
 export default defineConfig({
   timeout: 120000,
   testDir: "./e2e",
@@ -9,8 +14,7 @@ export default defineConfig({
     [
       "json",
       {
-        outputFile:
-          "../../docs/evidence/admin-frontend-acceptance-v02/browser-results.json",
+        outputFile: path.join(evidenceRoot, "browser-results.json"),
       },
     ],
   ],
@@ -23,6 +27,5 @@ export default defineConfig({
     },
     trace: "retain-on-failure",
   },
-  outputDir: "../../docs/evidence/admin-frontend-acceptance-v02/test-artifacts",
+  outputDir: path.join(evidenceRoot, "test-artifacts"),
 });
-

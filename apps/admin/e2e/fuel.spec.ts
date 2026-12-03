@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
@@ -22,7 +23,8 @@ import {
   type Actor,
 } from "@dumpiit/domain";
 const output = path.resolve(
-    "../../docs/evidence/admin-frontend-acceptance-v02",
+    evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+      "../../docs/evidence/admin-frontend-acceptance-v02",
   ),
   key = "dumpiit.admin.synthetic.v1";
 test.use({ storageState: { cookies: [], origins: [] } });
@@ -823,6 +825,24 @@ test("Dashboard, Attention and Handover retain the unresolved fuel count after a
   const before = await state(page);
   for (const route of ["/", "/attention", "/handover"]) {
     await page.goto(route);
+    if (route === "/") {
+      const compact = page.getByRole("region", {
+        name: "Stock & Fuel summary",
+        exact: true,
+      });
+      await expect(compact).toContainText("Fuel exceptions: 1");
+      await compact
+        .getByRole("link", {
+          name: "Fuel exceptions: 1 · Open fuel",
+          exact: true,
+        })
+        .click();
+      await expect(
+        page.getByRole("link", { name: /FCOUNT-38/ }).first(),
+      ).toBeVisible();
+      expect((await state(page)).fuelEvents).toEqual(before.fuelEvents);
+      continue;
+    }
     const follow = page.locator(".card").filter({
       has: page.getByRole("heading", {
         name: "Office fuel follow-up",
@@ -891,6 +911,3 @@ test("fuel filters and source disclosure operate without changing accepted recor
   ).toBeVisible();
   expect(await state(page)).toEqual(before);
 });
-
-
-

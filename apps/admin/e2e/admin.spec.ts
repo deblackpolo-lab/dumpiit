@@ -1,36 +1,36 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect } from "@playwright/test";
 import path from "node:path";
 const output = path.resolve(
-  "../../docs/evidence/admin-frontend-acceptance-v02",
+  evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+    "../../docs/evidence/admin-frontend-acceptance-v02",
 );
 for (const width of [1024, 390])
-  test(`status columns remain readable through scrolling at ${width}px`, async ({
+  test(`booking worklist states and detail actions remain readable at ${width}px`, async ({
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/bookings");
-    await expect(page.getByRole("table")).toBeVisible();
     await expect(
-      page.getByText("Scroll horizontally for more columns"),
+      page.getByRole("list", { name: "Bookings worklist" }),
     ).toBeVisible();
-    const scroller = page.locator(".table-scroll");
-    await scroller.focus();
-    await scroller.evaluate((el) => (el.scrollLeft = el.scrollWidth));
-    const rows = page.locator("tbody tr");
-    for (let index = 0; index < (await rows.count()); index++) {
-      const row = rows.nth(index);
-      const status = await row
-        .locator("td")
-        .nth(6)
-        .locator("strong")
-        .boundingBox();
-      const action = await row.locator("td").last().boundingBox();
-      const region = await scroller.boundingBox();
-      expect(status!.x).toBeGreaterThanOrEqual(region!.x);
-      expect(status!.x + status!.width).toBeLessThanOrEqual(action!.x + 1);
+    const rows = page.locator(".booking-row");
+    await expect(rows).toHaveCount(6);
+    for (const row of await rows.all()) {
+      await expect(row.locator(".booking-row-states")).toBeVisible();
+      const box = await row.boundingBox();
+      expect(box.x).toBeGreaterThanOrEqual(0);
+      expect(box.x + box.width).toBeLessThanOrEqual(width);
+      await expect(row.locator("a.open-link")).toBeVisible();
     }
-    await page.evaluate(() => window.scrollTo(0, 0));
+    await page
+      .getByRole("button", { name: "Select Kofi Owusu booking", exact: true })
+      .focus();
+    await page.keyboard.press("Enter");
+    await expect(
+      page.getByRole("complementary", { name: "Selected booking" }),
+    ).toContainText("COL-M5-01");
     await capture(page, {
       path: path.join(output, `A02-statuses-${width}.png`),
       fullPage: true,
@@ -44,8 +44,12 @@ test("compact navigation opens the real Bookings view", async ({ page }) => {
   ).toBeVisible();
   await page.getByRole("button", { name: "Open navigation" }).click();
   await expect(
-    page.getByRole("button", { name: "Open navigation" }),
-  ).toHaveAttribute("aria-expanded", "true");
+    page.getByRole("dialog", { name: "Admin navigation" }),
+  ).toBeVisible();
+  await expect(page.locator(".mobile-menu")).toHaveAttribute(
+    "aria-expanded",
+    "true",
+  );
   await capture(page, {
     path: path.join(output, "navigation-drawer-390.png"),
     fullPage: true,
@@ -58,7 +62,7 @@ test("compact navigation opens the real Bookings view", async ({ page }) => {
     page.getByRole("complementary", { name: "Admin navigation" }),
   ).not.toBeVisible();
 });
-test("connected booking journey retains filters, selected record and table position", async ({
+test("connected booking journey retains filters, selection and vertical worklist position", async ({
   page,
 }) => {
   await page.goto("/");
@@ -93,24 +97,24 @@ test("connected booking journey retains filters, selected record and table posit
   ).toBeFocused();
   await page.setViewportSize({ width: 1024, height: 900 });
   await page.getByRole("button", { name: "Clear", exact: true }).click();
-  await page.locator(".table-scroll").evaluate((el) => (el.scrollLeft = 300));
+  await page.evaluate(() => window.scrollTo(0, 300));
   await page.getByRole("link", { name: "Open Adjoa Asare booking" }).click();
   await page.getByRole("button", { name: "Back to bookings" }).click();
-  expect(
-    await page.locator(".table-scroll").evaluate((el) => el.scrollLeft),
-  ).toBeGreaterThan(100);
+  expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(100);
 });
 test("filters, empty state, live dialog keyboard and global search work", async ({
   page,
 }) => {
   await page.goto("/bookings");
-  await expect(page.getByRole("table")).toBeVisible();
+  await expect(
+    page.getByRole("list", { name: "Bookings worklist" }),
+  ).toBeVisible();
   await page.getByRole("button", { name: "Filters", exact: true }).click();
   await page
     .getByLabel("Collection", { exact: true })
     .selectOption("Completed");
   await page.getByRole("button", { name: "Show results" }).click();
-  await expect(page.getByRole("row")).toHaveCount(3);
+  await expect(page.locator(".booking-row")).toHaveCount(2);
   await page
     .getByRole("textbox", { name: "Search name or reference" })
     .fill("unknown");
@@ -122,7 +126,7 @@ test("filters, empty state, live dialog keyboard and global search work", async 
     fullPage: true,
   });
   await page.getByRole("button", { name: "Clear filters" }).click();
-  await expect(page.getByRole("row")).toHaveCount(7);
+  await expect(page.locator(".booking-row")).toHaveCount(6);
   await page.getByRole("button", { name: "Filters", exact: true }).click();
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog")).toHaveCount(0);
@@ -180,7 +184,9 @@ test("loading and refresh error keep records; retry and render error recovery wo
   page,
 }) => {
   await page.goto("/bookings");
-  await expect(page.getByRole("table")).toBeVisible();
+  await expect(
+    page.getByRole("list", { name: "Bookings worklist" }),
+  ).toBeVisible();
   await page.locator(".account-button").click();
   await page.getByLabel("Preview state").selectOption("loading");
   await page.keyboard.press("Escape");
@@ -197,13 +203,15 @@ test("loading and refresh error keep records; retry and render error recovery wo
   await expect(page.getByRole("alert")).toContainText(
     "last loaded sample records",
   );
-  await expect(page.getByRole("row")).toHaveCount(7);
+  await expect(page.locator(".booking-row")).toHaveCount(6);
   await capture(page, {
     path: path.join(output, "A02-refresh-error.png"),
     fullPage: true,
   });
   await page.getByRole("button", { name: "Retry" }).click();
-  await expect(page.getByRole("table")).toBeVisible();
+  await expect(
+    page.getByRole("list", { name: "Bookings worklist" }),
+  ).toBeVisible();
   await expect(page.getByRole("alert")).toHaveCount(0);
   await page.locator(".account-button").click();
   await page.getByLabel("Preview state").selectOption("crash");
@@ -216,7 +224,7 @@ test("loading and refresh error keep records; retry and render error recovery wo
     fullPage: true,
   });
   await page.getByRole("button", { name: "Reload view" }).click();
-  await expect(page.getByRole("row")).toHaveCount(7);
+  await expect(page.locator(".booking-row")).toHaveCount(6);
 });
 test("detail tabs, saved location dialog and unimplemented modules have honest behaviour", async ({
   page,
@@ -286,10 +294,7 @@ for (const width of [1440, 1366, 1024, 390])
       }));
       expect(sizes.document).toBeLessThanOrEqual(sizes.viewport);
       if (id === "A02")
-        expect(await page.getByRole("table").getByRole("row").count()).toBe(7);
+        expect(await page.locator(".booking-row").count()).toBe(6);
     }
     expect(errors).toEqual([]);
   });
-
-
-

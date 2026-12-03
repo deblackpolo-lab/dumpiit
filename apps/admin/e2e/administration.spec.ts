@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
@@ -16,7 +17,7 @@ import {
   type BusinessState,
 } from "@dumpiit/domain";
 const key = "dumpiit.admin.synthetic.v1",
-  out = path.resolve("../../docs/evidence/admin-frontend-acceptance-v02");
+  out = path.resolve(evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ?? "../../docs/evidence/admin-frontend-acceptance-v02");
 test.use({ storageState: { cookies: [], origins: [] } });
 const external = new WeakMap<Page, string[]>(),
   faults = new WeakMap<Page, string[]>();

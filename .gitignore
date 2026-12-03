@@ -140,3 +140,8 @@ Desktop.ini
 /design/automation/mobile-m5-52-57/order-actions.json
 /design/automation/mobile-m5-52-57/refresh-actions.json
 /design/automation/mobile-m5-58-60/native-current.json
+
+# Reproducible isolated verification outputs (never source)
+apps/admin/.integration-browser-suite/
+apps/admin/.checkpoint-browser-suite/
+.checkpoint-candidate/

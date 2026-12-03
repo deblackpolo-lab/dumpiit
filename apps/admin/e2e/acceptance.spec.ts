@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { test, expect, type Page } from "@playwright/test";
 import fs from "node:fs";
 import path from "node:path";
@@ -13,7 +14,7 @@ import {
   type BusinessState,
 } from "@dumpiit/domain";
 
-const out = path.resolve("../../docs/evidence/admin-frontend-acceptance-v02");
+const out = path.resolve(evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ?? "../../docs/evidence/admin-frontend-acceptance-v02");
 const key = "dumpiit.admin.synthetic.v1";
 fs.mkdirSync(path.join(out, "screens"), { recursive: true });
 test.use({ storageState: { cookies: [], origins: [] } });
@@ -134,7 +135,6 @@ for (const row of acceptanceRoutes)
 test("AUDIT: all emitted record/source navigation targets resolve, including finance and support handoffs", async ({
   page,
 }) => {
-  test.setTimeout(240000);
   const links = new Map<string, string[]>();
   for (const row of acceptanceRoutes) {
     const x = JSON.parse(
@@ -147,9 +147,12 @@ test("AUDIT: all emitted record/source navigation targets resolve, including fin
       links.get(p)!.push(row.id);
     }
   }
+  // Budget the full discovered set; the 156-source audit exceeded the former
+  // fixed four-minute limit under concurrent Chrome load. No target is skipped.
+  test.setTimeout(30_000 + links.size * 5_000);
   const results = [];
   for (const [href, from] of links) {
-    await page.goto(href);
+    await page.goto(href, { timeout: 15_000 });
     await expect(page.locator("main h1").first()).toBeVisible();
     const title = await page.locator("main h1").first().innerText();
     results.push({ href, from, title });

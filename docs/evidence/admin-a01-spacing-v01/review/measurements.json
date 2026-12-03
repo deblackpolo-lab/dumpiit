@@ -1,0 +1,5297 @@
+{
+  "time": "2026-12-01T18:03:31.535Z",
+  "results": [
+    {
+      "name": "A01-1599-expanded",
+      "mode": "expanded",
+      "width": 1599,
+      "height": 984,
+      "documentWidth": 1599,
+      "rects": {
+        "main": {
+          "x": 240,
+          "y": 54,
+          "width": 1359,
+          "height": 1641.5,
+          "top": 54,
+          "right": 1599,
+          "bottom": 1695.5,
+          "left": 240
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 240,
+          "height": 984,
+          "top": 0,
+          "right": 240,
+          "bottom": 984,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 240,
+          "y": 0,
+          "width": 1359,
+          "height": 54,
+          "top": 0,
+          "right": 1599,
+          "bottom": 54,
+          "left": 240
+        },
+        ".dashboard-reference-heading": {
+          "x": 272,
+          "y": 78,
+          "width": 1295,
+          "height": 52,
+          "top": 78,
+          "right": 1567,
+          "bottom": 130,
+          "left": 272
+        },
+        ".dashboard-kpis": {
+          "x": 272,
+          "y": 162,
+          "width": 1295,
+          "height": 156,
+          "top": 162,
+          "right": 1567,
+          "bottom": 318,
+          "left": 272
+        },
+        ".dashboard-middle": {
+          "x": 272,
+          "y": 366,
+          "width": 1295,
+          "height": 335,
+          "top": 366,
+          "right": 1567,
+          "bottom": 701,
+          "left": 272
+        },
+        ".dashboard-bottom": {
+          "x": 272,
+          "y": 741,
+          "width": 1295,
+          "height": 294.5,
+          "top": 741,
+          "right": 1567,
+          "bottom": 1035.5,
+          "left": 272
+        },
+        ".dashboard-follow-up": {
+          "x": 272,
+          "y": 1075.5,
+          "width": 1295,
+          "height": 288,
+          "top": 1075.5,
+          "right": 1567,
+          "bottom": 1363.5,
+          "left": 272
+        },
+        ".dashboard-retained-summaries": {
+          "x": 272,
+          "y": 1403.5,
+          "width": 1295,
+          "height": 244,
+          "top": 1403.5,
+          "right": 1567,
+          "bottom": 1647.5,
+          "left": 272
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 48,
+        "analyticsToBookings": 40,
+        "bookingsToOperations": 40,
+        "operationsToSources": 40,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "32px",
+          "paddingBottom": "48px",
+          "paddingLeft": "32px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "1641.5px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "294.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "288px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "244px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 272,
+            "y": 366,
+            "width": 467.625,
+            "height": 335,
+            "top": 366,
+            "right": 739.625,
+            "bottom": 701,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 763.625,
+            "y": 366,
+            "width": 389.6875,
+            "height": 316,
+            "top": 366,
+            "right": 1153.3125,
+            "bottom": 682,
+            "left": 763.625
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 1177.3125,
+            "y": 366,
+            "width": 389.6875,
+            "height": 322,
+            "top": 366,
+            "right": 1567,
+            "bottom": 688,
+            "left": 1177.3125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 272,
+            "y": 741,
+            "width": 711.078125,
+            "height": 294.5,
+            "top": 741,
+            "right": 983.078125,
+            "bottom": 1035.5,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 1007.078125,
+            "y": 741,
+            "width": 559.921875,
+            "height": 270,
+            "top": 741,
+            "right": 1567,
+            "bottom": 1011,
+            "left": 1007.078125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 272,
+            "y": 1075.5,
+            "width": 461.09375,
+            "height": 288,
+            "top": 1075.5,
+            "right": 733.09375,
+            "bottom": 1363.5,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 757.09375,
+            "y": 1075.5,
+            "width": 384.9375,
+            "height": 270,
+            "top": 1075.5,
+            "right": 1142.03125,
+            "bottom": 1345.5,
+            "left": 757.09375
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 1166.03125,
+            "y": 1075.5,
+            "width": 400.953125,
+            "height": 225.5,
+            "top": 1075.5,
+            "right": 1566.984375,
+            "bottom": 1301,
+            "left": 1166.03125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer\tService\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\n\tCollection\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1599-collapsed",
+      "mode": "collapsed",
+      "width": 1599,
+      "height": 984,
+      "documentWidth": 1599,
+      "rects": {
+        "main": {
+          "x": 76,
+          "y": 54,
+          "width": 1523,
+          "height": 1641.5,
+          "top": 54,
+          "right": 1599,
+          "bottom": 1695.5,
+          "left": 76
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 76,
+          "height": 984,
+          "top": 0,
+          "right": 76,
+          "bottom": 984,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 76,
+          "y": 0,
+          "width": 1523,
+          "height": 54,
+          "top": 0,
+          "right": 1599,
+          "bottom": 54,
+          "left": 76
+        },
+        ".dashboard-reference-heading": {
+          "x": 108,
+          "y": 78,
+          "width": 1459,
+          "height": 52,
+          "top": 78,
+          "right": 1567,
+          "bottom": 130,
+          "left": 108
+        },
+        ".dashboard-kpis": {
+          "x": 108,
+          "y": 162,
+          "width": 1459,
+          "height": 156,
+          "top": 162,
+          "right": 1567,
+          "bottom": 318,
+          "left": 108
+        },
+        ".dashboard-middle": {
+          "x": 108,
+          "y": 366,
+          "width": 1459,
+          "height": 335,
+          "top": 366,
+          "right": 1567,
+          "bottom": 701,
+          "left": 108
+        },
+        ".dashboard-bottom": {
+          "x": 108,
+          "y": 741,
+          "width": 1459,
+          "height": 294.5,
+          "top": 741,
+          "right": 1567,
+          "bottom": 1035.5,
+          "left": 108
+        },
+        ".dashboard-follow-up": {
+          "x": 108,
+          "y": 1075.5,
+          "width": 1459,
+          "height": 288,
+          "top": 1075.5,
+          "right": 1567,
+          "bottom": 1363.5,
+          "left": 108
+        },
+        ".dashboard-retained-summaries": {
+          "x": 108,
+          "y": 1403.5,
+          "width": 1459,
+          "height": 244,
+          "top": 1403.5,
+          "right": 1567,
+          "bottom": 1647.5,
+          "left": 108
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 48,
+        "analyticsToBookings": 40,
+        "bookingsToOperations": 40,
+        "operationsToSources": 40,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "32px",
+          "paddingBottom": "48px",
+          "paddingLeft": "32px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "1641.5px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "294.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "288px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "244px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 108,
+            "y": 366,
+            "width": 529.125,
+            "height": 335,
+            "top": 366,
+            "right": 637.125,
+            "bottom": 701,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 661.125,
+            "y": 366,
+            "width": 440.9375,
+            "height": 316,
+            "top": 366,
+            "right": 1102.0625,
+            "bottom": 682,
+            "left": 661.125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 1126.0625,
+            "y": 366,
+            "width": 440.9375,
+            "height": 322,
+            "top": 366,
+            "right": 1567,
+            "bottom": 688,
+            "left": 1126.0625
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 108,
+            "y": 741,
+            "width": 802.828125,
+            "height": 294.5,
+            "top": 741,
+            "right": 910.828125,
+            "bottom": 1035.5,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 934.828125,
+            "y": 741,
+            "width": 632.15625,
+            "height": 252,
+            "top": 741,
+            "right": 1566.984375,
+            "bottom": 993,
+            "left": 934.828125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 108,
+            "y": 1075.5,
+            "width": 521.75,
+            "height": 288,
+            "top": 1075.5,
+            "right": 629.75,
+            "bottom": 1363.5,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 653.75,
+            "y": 1075.5,
+            "width": 435.546875,
+            "height": 270,
+            "top": 1075.5,
+            "right": 1089.296875,
+            "bottom": 1345.5,
+            "left": 653.75
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 1113.296875,
+            "y": 1075.5,
+            "width": 453.6875,
+            "height": 225.5,
+            "top": 1075.5,
+            "right": 1566.984375,
+            "bottom": 1301,
+            "left": 1113.296875
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer\tService\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\n\tCollection\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1440-expanded",
+      "mode": "expanded",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "rects": {
+        "main": {
+          "x": 240,
+          "y": 54,
+          "width": 1200,
+          "height": 1659.5,
+          "top": 54,
+          "right": 1440,
+          "bottom": 1713.5,
+          "left": 240
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 240,
+          "height": 900,
+          "top": 0,
+          "right": 240,
+          "bottom": 900,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 240,
+          "y": 0,
+          "width": 1200,
+          "height": 54,
+          "top": 0,
+          "right": 1440,
+          "bottom": 54,
+          "left": 240
+        },
+        ".dashboard-reference-heading": {
+          "x": 272,
+          "y": 78,
+          "width": 1136,
+          "height": 52,
+          "top": 78,
+          "right": 1408,
+          "bottom": 130,
+          "left": 272
+        },
+        ".dashboard-kpis": {
+          "x": 272,
+          "y": 162,
+          "width": 1136,
+          "height": 156,
+          "top": 162,
+          "right": 1408,
+          "bottom": 318,
+          "left": 272
+        },
+        ".dashboard-middle": {
+          "x": 272,
+          "y": 366,
+          "width": 1136,
+          "height": 335,
+          "top": 366,
+          "right": 1408,
+          "bottom": 701,
+          "left": 272
+        },
+        ".dashboard-bottom": {
+          "x": 272,
+          "y": 741,
+          "width": 1136,
+          "height": 294.5,
+          "top": 741,
+          "right": 1408,
+          "bottom": 1035.5,
+          "left": 272
+        },
+        ".dashboard-follow-up": {
+          "x": 272,
+          "y": 1075.5,
+          "width": 1136,
+          "height": 288,
+          "top": 1075.5,
+          "right": 1408,
+          "bottom": 1363.5,
+          "left": 272
+        },
+        ".dashboard-retained-summaries": {
+          "x": 272,
+          "y": 1403.5,
+          "width": 1136,
+          "height": 262,
+          "top": 1403.5,
+          "right": 1408,
+          "bottom": 1665.5,
+          "left": 272
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 48,
+        "analyticsToBookings": 40,
+        "bookingsToOperations": 40,
+        "operationsToSources": 40,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "32px",
+          "paddingBottom": "48px",
+          "paddingLeft": "32px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "1659.5px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "294.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "288px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "180px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "262px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 272,
+            "y": 366,
+            "width": 408,
+            "height": 335,
+            "top": 366,
+            "right": 680,
+            "bottom": 701,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 704,
+            "y": 366,
+            "width": 340,
+            "height": 316,
+            "top": 366,
+            "right": 1044,
+            "bottom": 682,
+            "left": 704
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 1068,
+            "y": 366,
+            "width": 340,
+            "height": 322,
+            "top": 366,
+            "right": 1408,
+            "bottom": 688,
+            "left": 1068
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 272,
+            "y": 741,
+            "width": 622.125,
+            "height": 294.5,
+            "top": 741,
+            "right": 894.125,
+            "bottom": 1035.5,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 918.125,
+            "y": 741,
+            "width": 489.875,
+            "height": 270,
+            "top": 741,
+            "right": 1408,
+            "bottom": 1011,
+            "left": 918.125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 272,
+            "y": 1075.5,
+            "width": 402.3125,
+            "height": 288,
+            "top": 1075.5,
+            "right": 674.3125,
+            "bottom": 1363.5,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 698.3125,
+            "y": 1075.5,
+            "width": 335.84375,
+            "height": 270,
+            "top": 1075.5,
+            "right": 1034.15625,
+            "bottom": 1345.5,
+            "left": 698.3125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 1058.15625,
+            "y": 1075.5,
+            "width": 349.84375,
+            "height": 225.5,
+            "top": 1075.5,
+            "right": 1408,
+            "bottom": 1301,
+            "left": 1058.15625
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer / service\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\nCollection\n\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1440-collapsed",
+      "mode": "collapsed",
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "rects": {
+        "main": {
+          "x": 76,
+          "y": 54,
+          "width": 1364,
+          "height": 1641.5,
+          "top": 54,
+          "right": 1440,
+          "bottom": 1695.5,
+          "left": 76
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 76,
+          "height": 900,
+          "top": 0,
+          "right": 76,
+          "bottom": 900,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 76,
+          "y": 0,
+          "width": 1364,
+          "height": 54,
+          "top": 0,
+          "right": 1440,
+          "bottom": 54,
+          "left": 76
+        },
+        ".dashboard-reference-heading": {
+          "x": 108,
+          "y": 78,
+          "width": 1300,
+          "height": 52,
+          "top": 78,
+          "right": 1408,
+          "bottom": 130,
+          "left": 108
+        },
+        ".dashboard-kpis": {
+          "x": 108,
+          "y": 162,
+          "width": 1300,
+          "height": 156,
+          "top": 162,
+          "right": 1408,
+          "bottom": 318,
+          "left": 108
+        },
+        ".dashboard-middle": {
+          "x": 108,
+          "y": 366,
+          "width": 1300,
+          "height": 335,
+          "top": 366,
+          "right": 1408,
+          "bottom": 701,
+          "left": 108
+        },
+        ".dashboard-bottom": {
+          "x": 108,
+          "y": 741,
+          "width": 1300,
+          "height": 294.5,
+          "top": 741,
+          "right": 1408,
+          "bottom": 1035.5,
+          "left": 108
+        },
+        ".dashboard-follow-up": {
+          "x": 108,
+          "y": 1075.5,
+          "width": 1300,
+          "height": 288,
+          "top": 1075.5,
+          "right": 1408,
+          "bottom": 1363.5,
+          "left": 108
+        },
+        ".dashboard-retained-summaries": {
+          "x": 108,
+          "y": 1403.5,
+          "width": 1300,
+          "height": 244,
+          "top": 1403.5,
+          "right": 1408,
+          "bottom": 1647.5,
+          "left": 108
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 48,
+        "analyticsToBookings": 40,
+        "bookingsToOperations": 40,
+        "operationsToSources": 40,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "32px",
+          "paddingBottom": "48px",
+          "paddingLeft": "32px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "1641.5px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "294.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "288px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "244px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 108,
+            "y": 366,
+            "width": 469.5,
+            "height": 335,
+            "top": 366,
+            "right": 577.5,
+            "bottom": 701,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 601.5,
+            "y": 366,
+            "width": 391.25,
+            "height": 316,
+            "top": 366,
+            "right": 992.75,
+            "bottom": 682,
+            "left": 601.5
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 1016.75,
+            "y": 366,
+            "width": 391.25,
+            "height": 322,
+            "top": 366,
+            "right": 1408,
+            "bottom": 688,
+            "left": 1016.75
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 108,
+            "y": 741,
+            "width": 713.875,
+            "height": 294.5,
+            "top": 741,
+            "right": 821.875,
+            "bottom": 1035.5,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 845.875,
+            "y": 741,
+            "width": 562.125,
+            "height": 270,
+            "top": 741,
+            "right": 1408,
+            "bottom": 1011,
+            "left": 845.875
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 108,
+            "y": 1075.5,
+            "width": 462.953125,
+            "height": 288,
+            "top": 1075.5,
+            "right": 570.953125,
+            "bottom": 1363.5,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 594.953125,
+            "y": 1075.5,
+            "width": 386.46875,
+            "height": 270,
+            "top": 1075.5,
+            "right": 981.421875,
+            "bottom": 1345.5,
+            "left": 594.953125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 1005.421875,
+            "y": 1075.5,
+            "width": 402.578125,
+            "height": 225.5,
+            "top": 1075.5,
+            "right": 1408,
+            "bottom": 1301,
+            "left": 1005.421875
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer\tService\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\n\tCollection\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1366-expanded",
+      "mode": "expanded",
+      "width": 1366,
+      "height": 900,
+      "documentWidth": 1366,
+      "rects": {
+        "main": {
+          "x": 240,
+          "y": 54,
+          "width": 1126,
+          "height": 1693.5,
+          "top": 54,
+          "right": 1366,
+          "bottom": 1747.5,
+          "left": 240
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 240,
+          "height": 900,
+          "top": 0,
+          "right": 240,
+          "bottom": 900,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 240,
+          "y": 0,
+          "width": 1126,
+          "height": 54,
+          "top": 0,
+          "right": 1366,
+          "bottom": 54,
+          "left": 240
+        },
+        ".dashboard-reference-heading": {
+          "x": 272,
+          "y": 78,
+          "width": 1062,
+          "height": 52,
+          "top": 78,
+          "right": 1334,
+          "bottom": 130,
+          "left": 272
+        },
+        ".dashboard-kpis": {
+          "x": 272,
+          "y": 162,
+          "width": 1062,
+          "height": 176,
+          "top": 162,
+          "right": 1334,
+          "bottom": 338,
+          "left": 272
+        },
+        ".dashboard-middle": {
+          "x": 272,
+          "y": 386,
+          "width": 1062,
+          "height": 335,
+          "top": 386,
+          "right": 1334,
+          "bottom": 721,
+          "left": 272
+        },
+        ".dashboard-bottom": {
+          "x": 272,
+          "y": 761,
+          "width": 1062,
+          "height": 294.5,
+          "top": 761,
+          "right": 1334,
+          "bottom": 1055.5,
+          "left": 272
+        },
+        ".dashboard-follow-up": {
+          "x": 272,
+          "y": 1095.5,
+          "width": 1062,
+          "height": 302,
+          "top": 1095.5,
+          "right": 1334,
+          "bottom": 1397.5,
+          "left": 272
+        },
+        ".dashboard-retained-summaries": {
+          "x": 272,
+          "y": 1437.5,
+          "width": 1062,
+          "height": 262,
+          "top": 1437.5,
+          "right": 1334,
+          "bottom": 1699.5,
+          "left": 272
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 48,
+        "analyticsToBookings": 40,
+        "bookingsToOperations": 40,
+        "operationsToSources": 40,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "32px",
+          "paddingBottom": "48px",
+          "paddingLeft": "32px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "1693.5px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "176px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "294.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "302px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "176px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "180px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "262px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 272,
+            "y": 386,
+            "width": 380.25,
+            "height": 335,
+            "top": 386,
+            "right": 652.25,
+            "bottom": 721,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 676.25,
+            "y": 386,
+            "width": 316.875,
+            "height": 316,
+            "top": 386,
+            "right": 993.125,
+            "bottom": 702,
+            "left": 676.25
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 1017.125,
+            "y": 386,
+            "width": 316.875,
+            "height": 322,
+            "top": 386,
+            "right": 1334,
+            "bottom": 708,
+            "left": 1017.125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 272,
+            "y": 761,
+            "width": 580.71875,
+            "height": 294.5,
+            "top": 761,
+            "right": 852.71875,
+            "bottom": 1055.5,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 876.71875,
+            "y": 761,
+            "width": 457.28125,
+            "height": 270,
+            "top": 761,
+            "right": 1334,
+            "bottom": 1031,
+            "left": 876.71875
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 272,
+            "y": 1095.5,
+            "width": 374.9375,
+            "height": 288,
+            "top": 1095.5,
+            "right": 646.9375,
+            "bottom": 1383.5,
+            "left": 272
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 670.9375,
+            "y": 1095.5,
+            "width": 313.015625,
+            "height": 302,
+            "top": 1095.5,
+            "right": 983.953125,
+            "bottom": 1397.5,
+            "left": 670.9375
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 1007.953125,
+            "y": 1095.5,
+            "width": 326.03125,
+            "height": 225.5,
+            "top": 1095.5,
+            "right": 1333.984375,
+            "bottom": 1321,
+            "left": 1007.953125
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer / service\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\nCollection\n\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1366-collapsed",
+      "mode": "collapsed",
+      "width": 1366,
+      "height": 900,
+      "documentWidth": 1366,
+      "rects": {
+        "main": {
+          "x": 76,
+          "y": 54,
+          "width": 1290,
+          "height": 1659.5,
+          "top": 54,
+          "right": 1366,
+          "bottom": 1713.5,
+          "left": 76
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 76,
+          "height": 900,
+          "top": 0,
+          "right": 76,
+          "bottom": 900,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 76,
+          "y": 0,
+          "width": 1290,
+          "height": 54,
+          "top": 0,
+          "right": 1366,
+          "bottom": 54,
+          "left": 76
+        },
+        ".dashboard-reference-heading": {
+          "x": 108,
+          "y": 78,
+          "width": 1226,
+          "height": 52,
+          "top": 78,
+          "right": 1334,
+          "bottom": 130,
+          "left": 108
+        },
+        ".dashboard-kpis": {
+          "x": 108,
+          "y": 162,
+          "width": 1226,
+          "height": 156,
+          "top": 162,
+          "right": 1334,
+          "bottom": 318,
+          "left": 108
+        },
+        ".dashboard-middle": {
+          "x": 108,
+          "y": 366,
+          "width": 1226,
+          "height": 335,
+          "top": 366,
+          "right": 1334,
+          "bottom": 701,
+          "left": 108
+        },
+        ".dashboard-bottom": {
+          "x": 108,
+          "y": 741,
+          "width": 1226,
+          "height": 294.5,
+          "top": 741,
+          "right": 1334,
+          "bottom": 1035.5,
+          "left": 108
+        },
+        ".dashboard-follow-up": {
+          "x": 108,
+          "y": 1075.5,
+          "width": 1226,
+          "height": 288,
+          "top": 1075.5,
+          "right": 1334,
+          "bottom": 1363.5,
+          "left": 108
+        },
+        ".dashboard-retained-summaries": {
+          "x": 108,
+          "y": 1403.5,
+          "width": 1226,
+          "height": 262,
+          "top": 1403.5,
+          "right": 1334,
+          "bottom": 1665.5,
+          "left": 108
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 48,
+        "analyticsToBookings": 40,
+        "bookingsToOperations": 40,
+        "operationsToSources": 40,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "32px",
+          "paddingBottom": "48px",
+          "paddingLeft": "32px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "1659.5px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "294.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "24px",
+          "columnGap": "24px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "288px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "335px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "24px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "262px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 108,
+            "y": 366,
+            "width": 441.75,
+            "height": 335,
+            "top": 366,
+            "right": 549.75,
+            "bottom": 701,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 573.75,
+            "y": 366,
+            "width": 368.125,
+            "height": 316,
+            "top": 366,
+            "right": 941.875,
+            "bottom": 682,
+            "left": 573.75
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 965.875,
+            "y": 366,
+            "width": 368.125,
+            "height": 322,
+            "top": 366,
+            "right": 1334,
+            "bottom": 688,
+            "left": 965.875
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 108,
+            "y": 741,
+            "width": 672.484375,
+            "height": 294.5,
+            "top": 741,
+            "right": 780.484375,
+            "bottom": 1035.5,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 804.484375,
+            "y": 741,
+            "width": 529.515625,
+            "height": 270,
+            "top": 741,
+            "right": 1334,
+            "bottom": 1011,
+            "left": 804.484375
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 108,
+            "y": 1075.5,
+            "width": 435.59375,
+            "height": 288,
+            "top": 1075.5,
+            "right": 543.59375,
+            "bottom": 1363.5,
+            "left": 108
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 567.59375,
+            "y": 1075.5,
+            "width": 363.625,
+            "height": 270,
+            "top": 1075.5,
+            "right": 931.21875,
+            "bottom": 1345.5,
+            "left": 567.59375
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 955.21875,
+            "y": 1075.5,
+            "width": 378.78125,
+            "height": 225.5,
+            "top": 1075.5,
+            "right": 1334,
+            "bottom": 1301,
+            "left": 955.21875
+          },
+          "padding": [
+            "24px",
+            "24px",
+            "24px",
+            "24px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer\tService\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\n\tCollection\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1024-expanded",
+      "mode": "expanded",
+      "width": 1024,
+      "height": 900,
+      "documentWidth": 1024,
+      "rects": {
+        "main": {
+          "x": 240,
+          "y": 54,
+          "width": 784,
+          "height": 2639,
+          "top": 54,
+          "right": 1024,
+          "bottom": 2693,
+          "left": 240
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 240,
+          "height": 900,
+          "top": 0,
+          "right": 240,
+          "bottom": 900,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 240,
+          "y": 0,
+          "width": 784,
+          "height": 54,
+          "top": 0,
+          "right": 1024,
+          "bottom": 54,
+          "left": 240
+        },
+        ".dashboard-reference-heading": {
+          "x": 264,
+          "y": 78,
+          "width": 736,
+          "height": 52,
+          "top": 78,
+          "right": 1000,
+          "bottom": 130,
+          "left": 264
+        },
+        ".dashboard-kpis": {
+          "x": 264,
+          "y": 162,
+          "width": 736,
+          "height": 328,
+          "top": 162,
+          "right": 1000,
+          "bottom": 490,
+          "left": 264
+        },
+        ".dashboard-middle": {
+          "x": 264,
+          "y": 530,
+          "width": 736,
+          "height": 585,
+          "top": 530,
+          "right": 1000,
+          "bottom": 1115,
+          "left": 264
+        },
+        ".dashboard-bottom": {
+          "x": 264,
+          "y": 1147,
+          "width": 736,
+          "height": 550.5,
+          "top": 1147,
+          "right": 1000,
+          "bottom": 1697.5,
+          "left": 264
+        },
+        ".dashboard-follow-up": {
+          "x": 264,
+          "y": 1729.5,
+          "width": 736,
+          "height": 497.5,
+          "top": 1729.5,
+          "right": 1000,
+          "bottom": 2227,
+          "left": 264
+        },
+        ".dashboard-retained-summaries": {
+          "x": 264,
+          "y": 2259,
+          "width": 736,
+          "height": 394,
+          "top": 2259,
+          "right": 1000,
+          "bottom": 2653,
+          "left": 264
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 40,
+        "analyticsToBookings": 32,
+        "bookingsToOperations": 32,
+        "operationsToSources": 32,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "40px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "2639px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "328px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "585px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "550.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "497.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "359px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "394px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 264,
+            "y": 530,
+            "width": 358,
+            "height": 359,
+            "top": 530,
+            "right": 622,
+            "bottom": 889,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 642,
+            "y": 530,
+            "width": 358,
+            "height": 308,
+            "top": 530,
+            "right": 1000,
+            "bottom": 838,
+            "left": 642
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 264,
+            "y": 909,
+            "width": 736,
+            "height": 206,
+            "top": 909,
+            "right": 1000,
+            "bottom": 1115,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 264,
+            "y": 1147,
+            "width": 736,
+            "height": 286.5,
+            "top": 1147,
+            "right": 1000,
+            "bottom": 1433.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 264,
+            "y": 1453.5,
+            "width": 736,
+            "height": 244,
+            "top": 1453.5,
+            "right": 1000,
+            "bottom": 1697.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 264,
+            "y": 1729.5,
+            "width": 358,
+            "height": 280,
+            "top": 1729.5,
+            "right": 622,
+            "bottom": 2009.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 642,
+            "y": 1729.5,
+            "width": 358,
+            "height": 262,
+            "top": 1729.5,
+            "right": 1000,
+            "bottom": 1991.5,
+            "left": 642
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 264,
+            "y": 2029.5,
+            "width": 736,
+            "height": 197.5,
+            "top": 2029.5,
+            "right": 1000,
+            "bottom": 2227,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer\tService\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\n\tCollection\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-1024-collapsed",
+      "mode": "collapsed",
+      "width": 1024,
+      "height": 900,
+      "documentWidth": 1024,
+      "rects": {
+        "main": {
+          "x": 76,
+          "y": 54,
+          "width": 948,
+          "height": 2607,
+          "top": 54,
+          "right": 1024,
+          "bottom": 2661,
+          "left": 76
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 76,
+          "height": 900,
+          "top": 0,
+          "right": 76,
+          "bottom": 900,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 76,
+          "y": 0,
+          "width": 948,
+          "height": 54,
+          "top": 0,
+          "right": 1024,
+          "bottom": 54,
+          "left": 76
+        },
+        ".dashboard-reference-heading": {
+          "x": 100,
+          "y": 78,
+          "width": 900,
+          "height": 52,
+          "top": 78,
+          "right": 1000,
+          "bottom": 130,
+          "left": 100
+        },
+        ".dashboard-kpis": {
+          "x": 100,
+          "y": 162,
+          "width": 900,
+          "height": 328,
+          "top": 162,
+          "right": 1000,
+          "bottom": 490,
+          "left": 100
+        },
+        ".dashboard-middle": {
+          "x": 100,
+          "y": 530,
+          "width": 900,
+          "height": 553,
+          "top": 530,
+          "right": 1000,
+          "bottom": 1083,
+          "left": 100
+        },
+        ".dashboard-bottom": {
+          "x": 100,
+          "y": 1115,
+          "width": 900,
+          "height": 550.5,
+          "top": 1115,
+          "right": 1000,
+          "bottom": 1665.5,
+          "left": 100
+        },
+        ".dashboard-follow-up": {
+          "x": 100,
+          "y": 1697.5,
+          "width": 900,
+          "height": 497.5,
+          "top": 1697.5,
+          "right": 1000,
+          "bottom": 2195,
+          "left": 100
+        },
+        ".dashboard-retained-summaries": {
+          "x": 100,
+          "y": 2227,
+          "width": 900,
+          "height": 394,
+          "top": 2227,
+          "right": 1000,
+          "bottom": 2621,
+          "left": 100
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 32,
+        "kpisToAnalytics": 40,
+        "analyticsToBookings": 32,
+        "bookingsToOperations": 32,
+        "operationsToSources": 32,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "40px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "2607px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "328px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "553px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "550.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "497.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "327px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "394px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 100,
+            "y": 530,
+            "width": 440,
+            "height": 327,
+            "top": 530,
+            "right": 540,
+            "bottom": 857,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 560,
+            "y": 530,
+            "width": 440,
+            "height": 308,
+            "top": 530,
+            "right": 1000,
+            "bottom": 838,
+            "left": 560
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 100,
+            "y": 877,
+            "width": 900,
+            "height": 206,
+            "top": 877,
+            "right": 1000,
+            "bottom": 1083,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 100,
+            "y": 1115,
+            "width": 900,
+            "height": 286.5,
+            "top": 1115,
+            "right": 1000,
+            "bottom": 1401.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 100,
+            "y": 1421.5,
+            "width": 900,
+            "height": 244,
+            "top": 1421.5,
+            "right": 1000,
+            "bottom": 1665.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 100,
+            "y": 1697.5,
+            "width": 440,
+            "height": 280,
+            "top": 1697.5,
+            "right": 540,
+            "bottom": 1977.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 560,
+            "y": 1697.5,
+            "width": 440,
+            "height": 262,
+            "top": 1697.5,
+            "right": 1000,
+            "bottom": 1959.5,
+            "left": 560
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 100,
+            "y": 1997.5,
+            "width": 900,
+            "height": 197.5,
+            "top": 1997.5,
+            "right": 1000,
+            "bottom": 2195,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer\tService\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\n\tCollection\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\n\tCollection + washing\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-768-expanded",
+      "mode": "expanded",
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "rects": {
+        "main": {
+          "x": 240,
+          "y": 54,
+          "width": 528,
+          "height": 3883,
+          "top": 54,
+          "right": 768,
+          "bottom": 3937,
+          "left": 240
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 240,
+          "height": 1024,
+          "top": 0,
+          "right": 240,
+          "bottom": 1024,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 240,
+          "y": 0,
+          "width": 528,
+          "height": 54,
+          "top": 0,
+          "right": 768,
+          "bottom": 54,
+          "left": 240
+        },
+        ".dashboard-reference-heading": {
+          "x": 264,
+          "y": 78,
+          "width": 480,
+          "height": 104,
+          "top": 78,
+          "right": 744,
+          "bottom": 182,
+          "left": 264
+        },
+        ".dashboard-kpis": {
+          "x": 264,
+          "y": 214,
+          "width": 480,
+          "height": 500,
+          "top": 214,
+          "right": 744,
+          "bottom": 714,
+          "left": 264
+        },
+        ".dashboard-middle": {
+          "x": 264,
+          "y": 754,
+          "width": 480,
+          "height": 989,
+          "top": 754,
+          "right": 744,
+          "bottom": 1743,
+          "left": 264
+        },
+        ".dashboard-bottom": {
+          "x": 264,
+          "y": 1775,
+          "width": 480,
+          "height": 568.5,
+          "top": 1775,
+          "right": 744,
+          "bottom": 2343.5,
+          "left": 264
+        },
+        ".dashboard-follow-up": {
+          "x": 264,
+          "y": 2375.5,
+          "width": 480,
+          "height": 779.5,
+          "top": 2375.5,
+          "right": 744,
+          "bottom": 3155,
+          "left": 264
+        },
+        ".dashboard-retained-summaries": {
+          "x": 264,
+          "y": 3187,
+          "width": 480,
+          "height": 710,
+          "top": 3187,
+          "right": 744,
+          "bottom": 3897,
+          "left": 264
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 84,
+        "kpisToAnalytics": 40,
+        "analyticsToBookings": 32,
+        "bookingsToOperations": 32,
+        "operationsToSources": 32,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "40px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "3883px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "500px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "989px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "568.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "779.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "327px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "180px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "710px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 264,
+            "y": 754,
+            "width": 480,
+            "height": 327,
+            "top": 754,
+            "right": 744,
+            "bottom": 1081,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 264,
+            "y": 1101,
+            "width": 480,
+            "height": 308,
+            "top": 1101,
+            "right": 744,
+            "bottom": 1409,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 264,
+            "y": 1429,
+            "width": 480,
+            "height": 314,
+            "top": 1429,
+            "right": 744,
+            "bottom": 1743,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 264,
+            "y": 1775,
+            "width": 480,
+            "height": 286.5,
+            "top": 1775,
+            "right": 744,
+            "bottom": 2061.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 264,
+            "y": 2081.5,
+            "width": 480,
+            "height": 262,
+            "top": 2081.5,
+            "right": 744,
+            "bottom": 2343.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 264,
+            "y": 2375.5,
+            "width": 480,
+            "height": 280,
+            "top": 2375.5,
+            "right": 744,
+            "bottom": 2655.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 264,
+            "y": 2675.5,
+            "width": 480,
+            "height": 262,
+            "top": 2675.5,
+            "right": 744,
+            "bottom": 2937.5,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 264,
+            "y": 2957.5,
+            "width": 480,
+            "height": 197.5,
+            "top": 2957.5,
+            "right": 744,
+            "bottom": 3155,
+            "left": 264
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer / service\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\nCollection\n\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-768-collapsed",
+      "mode": "collapsed",
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "rects": {
+        "main": {
+          "x": 76,
+          "y": 54,
+          "width": 692,
+          "height": 3865,
+          "top": 54,
+          "right": 768,
+          "bottom": 3919,
+          "left": 76
+        },
+        ".sidebar": {
+          "x": 0,
+          "y": 0,
+          "width": 76,
+          "height": 1024,
+          "top": 0,
+          "right": 76,
+          "bottom": 1024,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 76,
+          "y": 0,
+          "width": 692,
+          "height": 54,
+          "top": 0,
+          "right": 768,
+          "bottom": 54,
+          "left": 76
+        },
+        ".dashboard-reference-heading": {
+          "x": 100,
+          "y": 78,
+          "width": 644,
+          "height": 104,
+          "top": 78,
+          "right": 744,
+          "bottom": 182,
+          "left": 100
+        },
+        ".dashboard-kpis": {
+          "x": 100,
+          "y": 214,
+          "width": 644,
+          "height": 500,
+          "top": 214,
+          "right": 744,
+          "bottom": 714,
+          "left": 100
+        },
+        ".dashboard-middle": {
+          "x": 100,
+          "y": 754,
+          "width": 644,
+          "height": 989,
+          "top": 754,
+          "right": 744,
+          "bottom": 1743,
+          "left": 100
+        },
+        ".dashboard-bottom": {
+          "x": 100,
+          "y": 1775,
+          "width": 644,
+          "height": 550.5,
+          "top": 1775,
+          "right": 744,
+          "bottom": 2325.5,
+          "left": 100
+        },
+        ".dashboard-follow-up": {
+          "x": 100,
+          "y": 2357.5,
+          "width": 644,
+          "height": 779.5,
+          "top": 2357.5,
+          "right": 744,
+          "bottom": 3137,
+          "left": 100
+        },
+        ".dashboard-retained-summaries": {
+          "x": 100,
+          "y": 3169,
+          "width": 644,
+          "height": 710,
+          "top": 3169,
+          "right": 744,
+          "bottom": 3879,
+          "left": 100
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 32,
+        "headingContentToKpis": 84,
+        "kpisToAnalytics": 40,
+        "analyticsToBookings": 32,
+        "bookingsToOperations": 32,
+        "operationsToSources": 32,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "24px",
+          "paddingRight": "24px",
+          "paddingBottom": "40px",
+          "paddingLeft": "24px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "3865px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "500px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "989px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "550.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "20px",
+          "columnGap": "20px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "779.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "156px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "327px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "162px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "20px",
+          "paddingRight": "20px",
+          "paddingBottom": "20px",
+          "paddingLeft": "20px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "710px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 100,
+            "y": 754,
+            "width": 644,
+            "height": 327,
+            "top": 754,
+            "right": 744,
+            "bottom": 1081,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 100,
+            "y": 1101,
+            "width": 644,
+            "height": 308,
+            "top": 1101,
+            "right": 744,
+            "bottom": 1409,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 100,
+            "y": 1429,
+            "width": 644,
+            "height": 314,
+            "top": 1429,
+            "right": 744,
+            "bottom": 1743,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 100,
+            "y": 1775,
+            "width": 644,
+            "height": 286.5,
+            "top": 1775,
+            "right": 744,
+            "bottom": 2061.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 100,
+            "y": 2081.5,
+            "width": 644,
+            "height": 244,
+            "top": 2081.5,
+            "right": 744,
+            "bottom": 2325.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 100,
+            "y": 2357.5,
+            "width": 644,
+            "height": 280,
+            "top": 2357.5,
+            "right": 744,
+            "bottom": 2637.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 100,
+            "y": 2657.5,
+            "width": 644,
+            "height": 262,
+            "top": 2657.5,
+            "right": 744,
+            "bottom": 2919.5,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 100,
+            "y": 2939.5,
+            "width": 644,
+            "height": 197.5,
+            "top": 2939.5,
+            "right": 744,
+            "bottom": 3137,
+            "left": 100
+          },
+          "padding": [
+            "20px",
+            "20px",
+            "20px",
+            "20px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer / service\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\nCollection\n\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    },
+    {
+      "name": "A01-390-phone",
+      "mode": "expanded",
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "rects": {
+        "main": {
+          "x": 0,
+          "y": 64,
+          "width": 390,
+          "height": 3867,
+          "top": 64,
+          "right": 390,
+          "bottom": 3931,
+          "left": 0
+        },
+        ".topbar": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 64,
+          "top": 0,
+          "right": 390,
+          "bottom": 64,
+          "left": 0
+        },
+        ".dashboard-reference-heading": {
+          "x": 16,
+          "y": 80,
+          "width": 358,
+          "height": 104,
+          "top": 80,
+          "right": 374,
+          "bottom": 184,
+          "left": 16
+        },
+        ".dashboard-kpis": {
+          "x": 16,
+          "y": 208,
+          "width": 358,
+          "height": 508,
+          "top": 208,
+          "right": 374,
+          "bottom": 716,
+          "left": 16
+        },
+        ".dashboard-middle": {
+          "x": 16,
+          "y": 748,
+          "width": 358,
+          "height": 965,
+          "top": 748,
+          "right": 374,
+          "bottom": 1713,
+          "left": 16
+        },
+        ".dashboard-bottom": {
+          "x": 16,
+          "y": 1737,
+          "width": 358,
+          "height": 556.5,
+          "top": 1737,
+          "right": 374,
+          "bottom": 2293.5,
+          "left": 16
+        },
+        ".dashboard-follow-up": {
+          "x": 16,
+          "y": 2317.5,
+          "width": 358,
+          "height": 819.5,
+          "top": 2317.5,
+          "right": 374,
+          "bottom": 3137,
+          "left": 16
+        },
+        ".dashboard-retained-summaries": {
+          "x": 16,
+          "y": 3161,
+          "width": 358,
+          "height": 738,
+          "top": 3161,
+          "right": 374,
+          "bottom": 3899,
+          "left": 16
+        }
+      },
+      "gaps": {
+        "headingBoxToKpis": 24,
+        "headingContentToKpis": 76,
+        "kpisToAnalytics": 32,
+        "analyticsToBookings": 24,
+        "bookingsToOperations": 24,
+        "operationsToSources": 24,
+        "bookingsHeadingToTable": 16,
+        "fleetHeadingToContent": 16,
+        "readyHeadingToRows": 16,
+        "binsHeadingToRows": 16,
+        "sourceHeadingToTiles": 16,
+        "kpiLabelToValue": 8,
+        "kpiValueToNote": 8
+      },
+      "styles": {
+        "main": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "32px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "3867px",
+          "fontSize": "14px",
+          "lineHeight": "21px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpis": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "stretch",
+          "minHeight": "0px",
+          "height": "508px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-middle": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "965px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bottom": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "556.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-follow-up": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "16px",
+          "columnGap": "16px",
+          "alignItems": "start",
+          "minHeight": "0px",
+          "height": "819.5px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-kpi": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "168px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "323px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-resource": {
+          "paddingTop": "12px",
+          "paddingRight": "12px",
+          "paddingBottom": "12px",
+          "paddingLeft": "12px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "flex-start",
+          "minHeight": "0px",
+          "height": "184px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-retained-summaries": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "738px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-source-tile": {
+          "paddingTop": "16px",
+          "paddingRight": "16px",
+          "paddingBottom": "16px",
+          "paddingLeft": "16px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "138px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-activity li": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "12px",
+          "columnGap": "12px",
+          "alignItems": "center",
+          "minHeight": "0px",
+          "height": "54px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-ready-list > a": {
+          "paddingTop": "8px",
+          "paddingRight": "0px",
+          "paddingBottom": "8px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "63px",
+          "fontSize": "13px",
+          "lineHeight": "19.5px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-bookings td": {
+          "paddingTop": "6px",
+          "paddingRight": "8px",
+          "paddingBottom": "6px",
+          "paddingLeft": "8px",
+          "rowGap": "normal",
+          "columnGap": "normal",
+          "alignItems": "normal",
+          "minHeight": "0px",
+          "height": "51px",
+          "fontSize": "12px",
+          "lineHeight": "20px",
+          "fontWeight": "400",
+          "fontFamily": "Inter, sans-serif"
+        },
+        ".dashboard-panel-heading h2": {
+          "paddingTop": "0px",
+          "paddingRight": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "rowGap": "8px",
+          "columnGap": "8px",
+          "alignItems": "center",
+          "minHeight": "auto",
+          "height": "24px",
+          "fontSize": "18px",
+          "lineHeight": "24px",
+          "fontWeight": "700",
+          "fontFamily": "Inter, sans-serif"
+        }
+      },
+      "panels": [
+        {
+          "name": "Collection progress",
+          "rect": {
+            "x": 16,
+            "y": 748,
+            "width": 358,
+            "height": 323,
+            "top": 748,
+            "right": 374,
+            "bottom": 1071,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Area activity",
+          "rect": {
+            "x": 16,
+            "y": 1087,
+            "width": 358,
+            "height": 300,
+            "top": 1087,
+            "right": 374,
+            "bottom": 1387,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Recent activity",
+          "rect": {
+            "x": 16,
+            "y": 1403,
+            "width": 358,
+            "height": 310,
+            "top": 1403,
+            "right": 374,
+            "bottom": 1713,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Recent bookings",
+          "rect": {
+            "x": 16,
+            "y": 1737,
+            "width": 358,
+            "height": 282.5,
+            "top": 1737,
+            "right": 374,
+            "bottom": 2019.5,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Fleet & resources",
+          "rect": {
+            "x": 16,
+            "y": 2035.5,
+            "width": 358,
+            "height": 258,
+            "top": 2035.5,
+            "right": 374,
+            "bottom": 2293.5,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Ready to assign",
+          "rect": {
+            "x": 16,
+            "y": 2317.5,
+            "width": 358,
+            "height": 316,
+            "top": 2317.5,
+            "right": 374,
+            "bottom": 2633.5,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Bin obligations",
+          "rect": {
+            "x": 16,
+            "y": 2649.5,
+            "width": 358,
+            "height": 258,
+            "top": 2649.5,
+            "right": 374,
+            "bottom": 2907.5,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        },
+        {
+          "name": "Attention",
+          "rect": {
+            "x": 16,
+            "y": 2923.5,
+            "width": 358,
+            "height": 213.5,
+            "top": 2923.5,
+            "right": 374,
+            "bottom": 3137,
+            "left": 16
+          },
+          "padding": [
+            "16px",
+            "16px",
+            "16px",
+            "16px"
+          ]
+        }
+      ],
+      "text": "Dashboard\n\nSelected service day · Updated 10:40\n\n15 Feb\nSpintex / Baatsona\nScheduled collections\n5\nConfirmed bookings\nCompleted\n2\nCollection only\nIn progress\n1\nActive collections\nExceptions\n2\nWorkspace issues\nUnassigned\n2\nReady for dispatch\nCollection progress\nSource bookings\n\n5 confirmed collections · Selected day\n\n2\n1\n0\n2\nCompleted\n1\nIn progress\n2\nNot started\n0\nNeeds attention\nCurrent confirmed collection counts: Completed: 2; In progress: 1; Not started: 2; Needs attention: 0. No historical trend is implied.\nArea activity\n\nSpintex / Baatsona · Booked dates\n\nState\n\tTue\n9\n\tWed\n10\n\tThu\n11\n\tFri\n12\n\tSat\n13\n\tSun\n14\n\tMon\n15\n\nScheduled\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n5\n\nCompleted\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nIn progress\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\nUnassigned\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n2\n\nResolution\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n0\n\t—\nNo loaded bookings\n\t—\nNo loaded bookings\n\t\n1\n\n— No loaded bookings\n\nRecent activity\nView all\nPayment received\nPAY-B01-06\n10:35\nWaste collection completed\nCOL-M5-01\n10:10\nIncluded waste collection completed\nCOL-M5-04\n08:10\nCollection covered by the existing monthly package\nCOL-B01-05\n14 Feb · 16:30\nRecent bookings\nView all\nCustomer / service\tArea\tDate / window\tCollection\n\nKO\nKofi Owusu\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tCompleted\n\nBC\nBaatsona Clinic\nCollection\n\tBaatsona\t15 Feb\nCompleted 08:10\n\tCompleted\n\nAA\nAdjoa Asare\nCollection + washing\n\tBaatsona\t15 Feb\n09:00–12:00\n\tNot started\nFleet & resources\nVehicles\n4\n1 marked available\nDrivers\n2\n1 available, unassigned\nCompany bins\n9\n1 currently washing\nReady to assign\nOpen dispatch\nAdjoa Asare\nCOL-B01-03 · Paid GH₵42.00\nOpen\nAbena Addo\nCOL-B01-05 · Monthly collection covered\nOpen\n\n1 company driver available · Yaw Owusu\n\nOpen dispatch\nBin obligations\nView bin work\nOriginal returns\n2\nOriginals ready for return\n1\nOriginals being washed\n1\nTemporary bins to retrieve\n1\nAttention\nReview all exceptions\nKojo Addy\nPAY-B01-06 · Needs resolution\n\n5 / 5 collection reservations · 0 remaining synthetic slots · Service calendar\n\nFinancial, stock & fuel sources\nView details\nSettlement\n\nOperational known receipts\n\nGH₵82.00\nRetained: GH₵82.00 · 2 unknown\nPurchasing\n\nProvisional source costs\n\nGH₵750.00\nO7 pending · Disputed: GH₵200.00\nPayroll\n\nFebruary obligations\n\nGH₵2,850.00\nPaid: GH₵1,200.00 · Cashbook\nStock & Fuel\n\nInventory exceptions\n\n3\nFuel exceptions: 0 · Open fuel",
+      "errors": []
+    }
+  ]
+}

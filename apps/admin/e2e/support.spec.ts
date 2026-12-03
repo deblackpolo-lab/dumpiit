@@ -1,3 +1,4 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
@@ -19,7 +20,7 @@ import {
   type BusinessState,
 } from "@dumpiit/domain";
 const key = "dumpiit.admin.synthetic.v1",
-  output = path.resolve("../../docs/evidence/admin-frontend-acceptance-v02"),
+  output = path.resolve(evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ?? "../../docs/evidence/admin-frontend-acceptance-v02"),
   amaCase = "SUP-B13-DEMO-01",
   reminder = "NOT-SUP-DEMO-02";
 test.use({ storageState: { cookies: [], origins: [] } });

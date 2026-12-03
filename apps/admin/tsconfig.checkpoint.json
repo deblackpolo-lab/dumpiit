@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.audit.json",
+  "include": [
+    "e2e/acceptance.spec.ts",
+    "e2e/acceptance-register.ts",
+    "e2e/evidence.ts",
+    "e2e/bin-helpers.ts",
+    "e2e/routing-workflows.spec.ts",
+    "e2e/topbar.spec.ts",
+    "e2e/dashboard-reference.spec.ts",
+    "e2e/interactions.spec.ts",
+    "e2e/sidebar.spec.ts",
+    "e2e/bookings-v3.spec.ts",
+    "e2e/dispatch-v3.spec.ts",
+    "e2e/dispatch-v3-fidelity.spec.ts",
+    "playwright.checkpoint.config.ts"
+  ]
+}

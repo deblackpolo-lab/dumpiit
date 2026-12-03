@@ -1,8 +1,10 @@
+import { env as evidenceEnvironment } from "node:process";
 import { capture } from "./evidence";
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
 const output = path.resolve(
-  "../../docs/evidence/admin-frontend-acceptance-v02",
+  evidenceEnvironment.DUMPIIT_EVIDENCE_DIR ??
+    "../../docs/evidence/admin-frontend-acceptance-v02",
 );
 test("an interrupted collection stays unfinished through investigation and handover", async ({
   page,
@@ -23,8 +25,10 @@ test("an interrupted collection stays unfinished through investigation and hando
     .getByLabel("Collection", { exact: true })
     .selectOption("Needs attention");
   await page.getByRole("button", { name: "Show results" }).click();
-  await expect(page.getByRole("row")).toHaveCount(2);
-  await expect(page.getByRole("row").last()).toContainText("Kwesi Appiah");
+  await expect(page.locator(".booking-row")).toHaveCount(1);
+  await expect(page.locator(".booking-row").last()).toContainText(
+    "Kwesi Appiah",
+  );
   await page.getByRole("link", { name: "Daily handover", exact: true }).click();
   await page
     .getByLabel("Handover note (required)")
@@ -171,10 +175,10 @@ test("Journey A: assignment updates details, list, dashboard and history", async
   await page
     .getByRole("link", { name: "Open Adjoa Asare", exact: true })
     .click();
-  await expect(page.locator(".detail-list")).toContainText(
+  await expect(page.getByRole("tabpanel")).toContainText(
     "Yaw Owusu · GA-2418-24",
   );
-  await expect(page.locator(".detail-list")).toContainText("Not started");
+  await expect(page.getByRole("tabpanel")).toContainText("Not started");
   await expect(page.getByText("GH₵42.00")).toBeVisible();
   await page.getByRole("tab", { name: "History", exact: true }).click();
   await expect(page.getByRole("tabpanel")).toContainText(
@@ -182,7 +186,7 @@ test("Journey A: assignment updates details, list, dashboard and history", async
   );
   await page.getByRole("link", { name: "Bookings", exact: true }).click();
   await expect(
-    page.getByRole("row").filter({ hasText: "COL-B01-03" }),
+    page.locator(".booking-row").filter({ hasText: "COL-B01-03" }),
   ).toContainText("Yaw Owusu");
   await page.getByRole("link", { name: "Dashboard", exact: true }).click();
   await expect(
@@ -225,19 +229,15 @@ test("Journey B: accepted collection progress updates all projections and keeps 
   await page
     .getByRole("link", { name: "Open booking details", exact: true })
     .click();
-  await expect(page.locator(".detail-list")).toContainText("Completed");
-  await expect(page.locator(".detail-list")).toContainText("Bin taken");
-  await expect(page.locator(".detail-list")).toContainText("19 Feb");
-  await expect(page.locator(".detail-list")).toContainText(
-    "Deletion scheduled",
-  );
+  await expect(page.getByRole("tabpanel")).toContainText("Completed");
+  await expect(page.getByRole("tabpanel")).toContainText("Bin taken");
+  await expect(page.getByRole("tabpanel")).toContainText("19 Feb");
+  await expect(page.getByRole("tabpanel")).toContainText("Deletion scheduled");
   await page.getByRole("link", { name: "Dashboard", exact: true }).click();
   await expect(
     page.locator(".metric").filter({ hasText: "Completed" }),
   ).toContainText("3");
-  await expect(
-    page.locator(".metric").filter({ hasText: "Original returns" }),
-  ).toContainText("3");
+  await expect(page.locator(".dashboard-bin-count dd")).toHaveText("3");
 });
 test("Journey C: unresolved paid booking cannot be assigned and its source stays unchanged", async ({
   page,
@@ -264,10 +264,10 @@ test("Journey C: unresolved paid booking cannot be assigned and its source stays
     fullPage: true,
   });
   await page.locator('a[href="/bookings/PAY-B01-06"]').first().click();
-  await expect(page.locator(".detail-summary")).toContainText(
+  await expect(page.getByRole("region", { name: "Booking identity" })).toContainText(
     "Needs resolution",
   );
-  await expect(page.locator(".detail-list")).toContainText("Not confirmed");
+  await expect(page.getByRole("tabpanel")).toContainText("Not confirmed");
   await expect(page.getByText("GH₵20.00")).toHaveCount(2);
 });
 test("Journey D: sign-in recovery preserves the dispatch destination and resource draft", async ({
@@ -449,7 +449,7 @@ test("investigation updates shared history without resolving payment, capacity o
   });
   await page.getByRole("link", { name: "Bookings", exact: true }).click();
   await page.getByRole("link", { name: "Open Kojo Addy booking" }).click();
-  await expect(page.locator(".detail-summary")).toContainText(
+  await expect(page.getByRole("region", { name: "Booking identity" })).toContainText(
     "Needs resolution",
   );
   await page.getByRole("tab", { name: "History", exact: true }).click();
